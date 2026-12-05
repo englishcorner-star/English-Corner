@@ -1,0 +1,131 @@
+{
+  "id": "rappel-phrase",
+  "title": "Rappel : construire une phrase, de la plus simple à la plus complexe",
+  "rubric": "toolbox",
+  "group": "Rappels",
+  "level": "A1–B1",
+  "status": "a_valider",
+  "goal": "Mettre les mots dans le bon ordre, puis enrichir tes phrases en les reliant entre elles pour exprimer des idées plus complètes.",
+  "learn": [
+    "Construire une phrase simple : sujet + verbe + complément.",
+    "Placer correctement les adverbes et les compléments de manière, lieu et temps.",
+    "Construire une phrase complexe avec une subordonnée (because, when, if, although…).",
+    "Utiliser who, which, that pour préciser un nom."
+  ],
+  "observe": {
+    "intro": "Compare ces deux façons de raconter la même chose :",
+    "text": [
+      "Version 1 : I visited Edinburgh. It was in July. I went with my class. It rained. We loved it.",
+      "Version 2 : Last July, I visited Edinburgh with my class. Although it rained every day, we loved the city, which is full of history."
+    ],
+    "question": "Quelle version est la plus agréable à lire ? Quels mots permettent de relier les idées dans la version 2 ?",
+    "answer": "La version 2 regroupe les informations dans deux phrases riches au lieu de cinq phrases courtes. Les mots qui relient : although (concession) et which (qui précise the city). Les compléments de temps (last July) et d'accompagnement (with my class) sont placés dans la même phrase."
+  },
+  "build": {
+    "title": "L'ordre des mots",
+    "groups": [
+      {
+        "title": "1. La phrase simple",
+        "rule": "SUJET + VERBE + COMPLÉMENT + (manière) + (lieu) + (temps)",
+        "rows": [
+          {"form": "Sujet + verbe", "pattern": "Toujours un sujet exprimé", "example": "It is raining. (jamais Is raining)"},
+          {"form": "+ complément d'objet", "pattern": "Le complément suit directement le verbe", "example": "She speaks English very well. (jamais She speaks very well English)"},
+          {"form": "+ lieu + temps", "pattern": "Lieu avant temps", "example": "We met at the station yesterday."},
+          {"form": "Adverbe de fréquence", "pattern": "Avant le verbe, mais après BE", "example": "I often walk to school. / I am often late."}
+        ],
+        "notes": [
+          "Le sujet est obligatoire, même quand il ne représente rien : It's cold. There is a problem.",
+          "On ne sépare pas le verbe de son complément d'objet : I like very much football ✗ → I like football very much."
+        ]
+      },
+      {
+        "title": "2. La phrase complexe",
+        "rule": "PROPOSITION PRINCIPALE + MOT DE LIAISON + PROPOSITION SUBORDONNÉE (chacune avec son sujet et son verbe)",
+        "rows": [
+          {"form": "Cause", "pattern": "… because / since + proposition", "example": "I stayed home because I was ill."},
+          {"form": "Temps", "pattern": "When / while / before / after + proposition", "example": "When I arrived, the film had started."},
+          {"form": "Condition", "pattern": "If / unless + proposition", "example": "If it rains, we'll stay inside."},
+          {"form": "Concession", "pattern": "Although / even though + proposition", "example": "Although he was tired, he finished the race."},
+          {"form": "Discours", "pattern": "… that + proposition", "example": "She said that the test was easy."},
+          {"form": "Relative", "pattern": "nom + who / which / that + proposition", "example": "The girl who sits next to me is Irish."}
+        ],
+        "notes": [
+          "La subordonnée peut venir en premier : on la sépare alors par une virgule (If it rains, we'll stay inside).",
+          "Who pour une personne, which pour une chose, that pour les deux."
+        ]
+      }
+    ]
+  },
+  "compare": {
+    "title": "L'ordre dans une question",
+    "intro": "La question inverse le sujet et l'auxiliaire. Le reste de l'ordre ne change pas.",
+    "cols": [
+      {"label": "Affirmation", "idea": "Sujet + auxiliaire + verbe", "markers": ["She has finished her essay.", "They can swim."]},
+      {"label": "Question", "idea": "(Wh-) + auxiliaire + sujet + verbe", "markers": ["Has she finished her essay?", "Where can they swim?"]}
+    ],
+    "trap": "En anglais, l'adjectif se place avant le nom (a red car) et non après comme souvent en français. Voir la fiche sur les adjectifs.",
+    "variant": "À l'oral, on peut commencer par le complément de temps pour l'insister : Yesterday, we met at the station."
+  },
+  "mistakes": [
+    {"wrong": "She speaks very well English.", "right": "She speaks English very well.", "rule": "Ne sépare pas le verbe de son complément d'objet."},
+    {"wrong": "Is very cold today.", "right": "It is very cold today.", "rule": "Le sujet est obligatoire : it."},
+    {"wrong": "I go always to the gym.", "right": "I always go to the gym.", "rule": "L'adverbe de fréquence se place avant le verbe."},
+    {"wrong": "The boy which won is my cousin.", "right": "The boy who won is my cousin.", "rule": "Who pour une personne."}
+  ],
+  "exercises": [
+    {
+      "step": "Recognise", "title": "Quelle phrase est dans le bon ordre ?", "type": "mcq",
+      "items": [
+        {"q": "Choisis la phrase correcte.", "options": ["I like very much music.", "I like music very much."], "answer": 1, "hints": ["Le verbe et son complément restent ensemble."], "why": "Like + music, puis very much."},
+        {"q": "Choisis la phrase correcte.", "options": ["We usually have lunch at noon.", "We have usually lunch at noon."], "answer": 0, "hints": ["Où se place un adverbe de fréquence ?"], "why": "Usually avant le verbe have."},
+        {"q": "Choisis la phrase correcte.", "options": ["They arrived yesterday in Dublin.", "They arrived in Dublin yesterday."], "answer": 1, "hints": ["Lieu ou temps en premier ?"], "why": "Lieu (in Dublin) avant temps (yesterday)."},
+        {"q": "Choisis la phrase correcte.", "options": ["She is never late.", "She never is late."], "answer": 0, "hints": ["Avec BE, l'adverbe se place après."], "why": "Après BE : She is never late."},
+        {"q": "Choisis la phrase correcte.", "options": ["The book that you lent me is great.", "The book that you lent me it is great."], "answer": 0, "hints": ["Le sujet est-il répété ?"], "why": "On ne répète pas le sujet : the book … is great."}
+      ]
+    },
+    {
+      "step": "Manipulate", "title": "Relie les deux phrases", "type": "gap",
+      "intro": "Complète avec le mot de liaison qui convient pour faire une seule phrase.",
+      "items": [
+        {"before": "(I was tired. I went to bed early.) → I went to bed early", "verb": "cause", "after": "I was tired.", "answers": ["because", "since", "as"], "hints": ["Pourquoi est-il allé se coucher ?"], "why": "Cause : because (since, as)."},
+        {"before": "(She was nervous. She gave a great speech.) →", "verb": "concession", "after": "she was nervous, she gave a great speech.", "answers": ["although", "even though", "though"], "hints": ["On admet un point qui aurait pu l'empêcher."], "why": "Concession : although / even though."},
+        {"before": "(I have a friend. He lives in Cork.) → I have a friend", "verb": "relatif", "after": "lives in Cork.", "answers": ["who", "that"], "hints": ["Le mot remplace a friend, une personne."], "why": "Relatif pour une personne : who (ou that)."},
+        {"before": "(It rains. We'll cancel the picnic.) →", "verb": "condition", "after": "it rains, we'll cancel the picnic.", "answers": ["if"], "hints": ["Une condition."], "why": "Condition : if."},
+        {"before": "(I read a book. It changed my life.) → I read a book", "verb": "relatif", "after": "changed my life.", "answers": ["which", "that"], "hints": ["Le mot remplace a book, une chose."], "why": "Relatif pour une chose : which (ou that)."}
+      ]
+    },
+    {
+      "step": "Correct", "title": "Grammar Detective", "type": "detective",
+      "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+      "items": [
+        {"tokens": ["He", "plays", "very well", "the guitar."], "error": 2, "fix": "He plays the guitar very well.", "hints": ["Qu'est-ce qui sépare le verbe de son complément ?"], "why": "Very well se place après le complément : plays the guitar very well."},
+        {"tokens": ["Is", "important", "to sleep well."], "error": 0, "fix": "It is important to sleep well.", "hints": ["Il manque un sujet."], "why": "Le sujet it est obligatoire."},
+        {"tokens": ["We", "go", "sometimes", "to the cinema."], "error": 2, "fix": "We sometimes go to the cinema.", "hints": ["Où se place sometimes ?"], "why": "Adverbe de fréquence avant le verbe : sometimes go."},
+        {"tokens": ["The man", "which", "helped me", "was very kind."], "error": 1, "fix": "The man who helped me was very kind.", "hints": ["The man : personne ou chose ?"], "why": "Who pour une personne."}
+      ]
+    },
+    {
+      "step": "Reuse", "title": "Enrichis tes phrases", "type": "write",
+      "task": "Raconte un week-end récent en 50 à 70 mots. Utilise au moins trois phrases complexes reliées par because, when, although, if, who ou which.",
+      "min": 50, "max": 70,
+      "criteria": [
+        "Chaque phrase a un sujet et un verbe.",
+        "J'ai placé les compléments dans l'ordre : lieu puis temps.",
+        "J'ai écrit au moins trois phrases complexes avec des mots de liaison différents.",
+        "J'ai utilisé who ou which pour préciser un nom."
+      ],
+      "toolbox": ["Last Saturday,…", "because…", "When we arrived,…", "Although…", "a friend who…", "a place which…"],
+      "model": "Last Saturday, I went to Nantes with my cousin, who had never visited the city. When we arrived, we took the tram to the castle, which is right in the centre. Although it was cold, we walked along the river for hours. In the evening, we ate pancakes because my cousin wanted to try a real Breton crêperie."
+    }
+  ],
+  "checklist": [
+    "Je respecte l'ordre sujet + verbe + complément.",
+    "Je place correctement les adverbes de fréquence.",
+    "Je relie mes idées avec des mots de liaison.",
+    "J'utilise who, which, that pour préciser un nom."
+  ],
+  "related": [
+    {"id": "adjectifs", "title": "Les adjectifs : place et ordre"},
+    {"id": "questions", "title": "Poser une question et faire une négation"}
+  ]
+}

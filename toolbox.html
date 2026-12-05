@@ -58,7 +58,7 @@ a.f:hover{transform:translateY(-3px)}
     const groups = [...new Set(list.map(f => f.group))];
     box.innerHTML = groups.map(g => `<div class="group"><h2>${esc(g)}</h2><div class="list">${list.filter(f => f.group === g).map(f => {
       const meta = `<span class="meta"><span class="chip lv">${esc(f.level)}</span>${f.ready ? (f.status === 'a_valider' ? '<span class="chip st">Version de travail</span>' : '') : '<span class="chip">En préparation</span>'}</span>`;
-      return f.ready ? `<a class="f" href="fiche.html#${esc(f.id)}"><h3>${esc(f.title)}</h3>${meta}</a>` : `<div class="f soon"><h3>${esc(f.title)}</h3>${meta}</div>`;
+      return f.ready ? `<a class="f" href="${f.href ? esc(f.href) : 'fiche.html#' + esc(f.id)}"><h3>${esc(f.title)}</h3>${meta}</a>` : `<div class="f soon"><h3>${esc(f.title)}</h3>${meta}</div>`;
     }).join('')}</div></div>`).join('');
   };
   data('fiches-index.json').then(d => { all = d.fiches; draw(); }).catch(() => box.innerHTML = '<p>Les fiches n\'ont pas pu être chargées.</p>');

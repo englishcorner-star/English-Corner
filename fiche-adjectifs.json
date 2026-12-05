@@ -1,0 +1,140 @@
+{
+  "id": "adjectifs",
+  "title": "Les adjectifs : place, ordre et accords",
+  "rubric": "toolbox",
+  "group": "Déterminants et adjectifs",
+  "level": "A1–B1",
+  "status": "a_valider",
+  "goal": "Décrire une personne, un lieu ou un objet avec précision, en plaçant les adjectifs au bon endroit et dans le bon ordre.",
+  "learn": [
+    "Placer l'adjectif avant le nom, ou après un verbe d'état (be, look, seem…).",
+    "Retenir que l'adjectif est invariable : jamais de -s.",
+    "Ordonner plusieurs adjectifs (opinion, taille, âge, forme, couleur, origine, matière).",
+    "Distinguer les adjectifs en -ED (ce que je ressens) et en -ING (ce qui provoque)."
+  ],
+  "observe": {
+    "intro": "Une élève décrit sa trouvaille dans une brocante à Édimbourg :",
+    "text": [
+      "I found a beautiful old wooden box in a tiny shop.",
+      "The box was heavy and it looked very ancient.",
+      "Inside, there were three small red stones.",
+      "The story of the box was fascinating, and I was amazed."
+    ],
+    "question": "Où sont placés les adjectifs par rapport au nom ? Pourquoi écrit-on red stones et pas reds stones ? Quelle différence entre fascinating et amazed ?",
+    "answer": "Les adjectifs se placent avant le nom (a tiny shop) ou après un verbe d'état (was heavy, looked ancient). Ils ne prennent jamais de -s, même devant un nom pluriel (red stones). Fascinating décrit ce qui provoque l'émotion (l'histoire) ; amazed décrit ce que ressent la personne."
+  },
+  "tablesTitle": "L'ordre des adjectifs",
+  "tables": [
+    {
+      "intro": "Quand plusieurs adjectifs se suivent, ils respectent un ordre presque fixe. En pratique, on en utilise rarement plus de deux ou trois.",
+      "head": ["Ordre", "Type d'adjectif", "Exemples"],
+      "en": [2],
+      "rows": [
+        ["1", "Opinion", "beautiful, ugly, amazing, boring"],
+        ["2", "Taille", "big, small, huge, tiny, tall"],
+        ["3", "Âge", "old, new, young, ancient"],
+        ["4", "Forme", "round, square, long, flat"],
+        ["5", "Couleur", "red, dark blue, white"],
+        ["6", "Origine", "Scottish, Irish, American, French"],
+        ["7", "Matière", "wooden, leather, cotton, plastic"],
+        ["8", "Usage (souvent un nom)", "a sleeping bag, a running shoe"]
+      ]
+    },
+    {
+      "title": "Quelques exemples",
+      "head": ["Exemple", "Ordre utilisé"],
+      "en": [0],
+      "rows": [
+        ["a lovely little cottage", "opinion + taille"],
+        ["a huge old castle", "taille + âge"],
+        ["a beautiful red Irish dress", "opinion + couleur + origine"],
+        ["a small round wooden table", "taille + forme + matière"]
+      ]
+    }
+  ],
+  "build": {
+    "title": "Les règles de base",
+    "rows": [
+      {"form": "Avant le nom", "pattern": "adjectif + nom", "example": "a fast car, an interesting story"},
+      {"form": "Après un verbe d'état", "pattern": "be / look / seem / feel / become + adjectif", "example": "The city is noisy. You look tired."},
+      {"form": "Invariable", "pattern": "jamais de -s ni de féminin", "example": "a tall boy, two tall girls"},
+      {"form": "Adjectif composé", "pattern": "nombre + nom au singulier, avec trait d'union", "example": "a ten-year-old boy, a two-hour film"}
+    ],
+    "notes": [
+      "Les adjectifs de nationalité prennent toujours une majuscule : an English song, Irish music.",
+      "Avec plusieurs adjectifs de même type, on peut utiliser and ou une virgule : a warm and friendly welcome."
+    ]
+  },
+  "compare": {
+    "title": "-ED ou -ING ?",
+    "intro": "Beaucoup d'adjectifs existent sous deux formes. Elles ne veulent pas dire la même chose.",
+    "cols": [
+      {"label": "-ED : ce que je ressens", "idea": "La personne qui éprouve l'émotion", "markers": ["I'm bored.", "She was interested.", "We were surprised.", "He felt tired."]},
+      {"label": "-ING : ce qui provoque", "idea": "La chose ou la personne qui cause l'émotion", "markers": ["The film is boring.", "The topic is interesting.", "The result was surprising.", "The trip was tiring."]}
+    ],
+    "trap": "I am boring veut dire « je suis ennuyeux » (je fais m'ennuyer les autres) ! Pour dire « je m'ennuie » : I am bored.",
+    "variant": "Certains adjectifs se placent après le nom dans des expressions fixes : the people involved, the room available, the President elect."
+  },
+  "mistakes": [
+    {"wrong": "I have a car red.", "right": "I have a red car.", "rule": "L'adjectif se place avant le nom."},
+    {"wrong": "They are friends olds.", "right": "They are old friends.", "rule": "Adjectif avant le nom, et jamais de -s."},
+    {"wrong": "This lesson is very bored.", "right": "This lesson is very boring.", "rule": "La leçon provoque l'ennui : -ING."},
+    {"wrong": "a ten-years-old girl", "right": "a ten-year-old girl", "rule": "Dans un adjectif composé, le nom reste au singulier."}
+  ],
+  "exercises": [
+    {
+      "step": "Recognise", "title": "Choisis la bonne forme", "type": "mcq",
+      "items": [
+        {"q": "She lives in a ___ .", "options": ["house big", "big house"], "answer": 1, "hints": ["Où se place l'adjectif ?"], "why": "Adjectif avant le nom : a big house."},
+        {"q": "We met some ___ tourists.", "options": ["friendly", "friendlys"], "answer": 0, "hints": ["L'adjectif s'accorde-t-il ?"], "why": "Adjectif invariable : friendly."},
+        {"q": "I was really ___ by the end of the film.", "options": ["surprised", "surprising"], "answer": 0, "hints": ["Qui ressent la surprise ?"], "why": "Je ressens : -ED (surprised)."},
+        {"q": "He bought a ___ jacket.", "options": ["black leather", "leather black"], "answer": 0, "hints": ["Couleur avant matière."], "why": "Couleur (black) avant matière (leather)."},
+        {"q": "It was a ___ walk.", "options": ["three-hours", "three-hour"], "answer": 1, "hints": ["Adjectif composé…"], "why": "Nom au singulier dans un adjectif composé : a three-hour walk."}
+      ]
+    },
+    {
+      "step": "Apply", "title": "Remets les adjectifs dans l'ordre", "type": "gap",
+      "intro": "Écris les adjectifs entre parenthèses dans le bon ordre.",
+      "items": [
+        {"before": "They live in a", "verb": "old / beautiful", "after": "cottage.", "answers": ["beautiful old"], "hints": ["Opinion avant âge."], "why": "Opinion + âge : beautiful old."},
+        {"before": "She wore a", "verb": "cotton / white", "after": "shirt.", "answers": ["white cotton"], "hints": ["Couleur avant matière."], "why": "Couleur + matière : white cotton."},
+        {"before": "We visited a", "verb": "Scottish / huge", "after": "castle.", "answers": ["huge Scottish"], "hints": ["Taille avant origine."], "why": "Taille + origine : huge Scottish."},
+        {"before": "This documentary is really", "verb": "interest", "after": ".", "answers": ["interesting"], "hints": ["Le documentaire provoque l'intérêt."], "why": "Ce qui provoque : -ING (interesting)."},
+        {"before": "After the race, the runners felt", "verb": "exhaust", "after": ".", "answers": ["exhausted"], "hints": ["Ce que ressentent les coureurs."], "why": "Ce qu'on ressent : -ED (exhausted)."}
+      ]
+    },
+    {
+      "step": "Correct", "title": "Grammar Detective", "type": "detective",
+      "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+      "items": [
+        {"tokens": ["I have", "two", "cats blacks", "at home."], "error": 2, "fix": "I have two black cats at home.", "hints": ["Place et accord de l'adjectif."], "why": "Adjectif avant le nom, sans -s : black cats."},
+        {"tokens": ["I'm", "so", "boring", "in this class."], "error": 2, "fix": "I'm so bored in this class.", "hints": ["Ressens-tu l'ennui, ou le provoques-tu ?"], "why": "Je ressens : bored."},
+        {"tokens": ["She bought", "a", "red beautiful", "dress."], "error": 2, "fix": "She bought a beautiful red dress.", "hints": ["Opinion ou couleur en premier ?"], "why": "Opinion avant couleur : beautiful red."},
+        {"tokens": ["We listened to", "irish", "music", "all night."], "error": 1, "fix": "We listened to Irish music all night.", "hints": ["Les adjectifs de nationalité…"], "why": "Majuscule obligatoire : Irish."}
+      ]
+    },
+    {
+      "step": "Reuse", "title": "À toi de décrire", "type": "write",
+      "task": "Décris en 50 à 70 mots un lieu ou un objet qui compte pour toi (une maison, un paysage, un objet de famille…). Utilise des adjectifs variés.",
+      "min": 50, "max": 70,
+      "criteria": [
+        "J'ai placé les adjectifs avant le nom ou après un verbe d'état.",
+        "J'ai utilisé au moins une fois deux adjectifs à la suite, dans le bon ordre.",
+        "J'ai utilisé un adjectif en -ED et un adjectif en -ING.",
+        "Aucun adjectif ne porte de -s."
+      ],
+      "toolbox": ["a lovely little…", "It looks…", "an old wooden…", "I feel relaxed when…", "It's amazing because…"],
+      "model": "My favourite place is my grandmother's garden in Brittany. There is a lovely little pond and a huge old oak tree with a wooden swing. In spring, the garden looks colourful and peaceful. I always feel relaxed there, even after a tiring week. The most amazing thing is the smell of the pink roses near the kitchen window."
+    }
+  ],
+  "checklist": [
+    "Je place l'adjectif avant le nom ou après un verbe d'état.",
+    "Je n'ajoute jamais de -s à un adjectif.",
+    "Je respecte l'ordre opinion, taille, âge, forme, couleur, origine, matière.",
+    "Je distingue -ED (je ressens) et -ING (ça provoque)."
+  ],
+  "related": [
+    {"id": "comparatifs", "title": "Comparer : comparatifs et superlatifs"},
+    {"id": "rappel-phrase", "title": "Rappel : construire une phrase"}
+  ]
+}

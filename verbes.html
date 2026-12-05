@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irregular Verbs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<style>
+.vhead{background:var(--toolbox);color:var(--toolbox-ink)}
+.crumb{font-size:15px;font-weight:700;margin-bottom:14px}.crumb a{color:inherit}
+.vhead p{font-size:19px;max-width:62ch;margin:.4em 0 0}
+.steps{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.steps .chip{background:color-mix(in srgb,var(--paper) 65%,transparent);color:inherit}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
+.tools input{flex:1 1 240px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:18px}
+.vg{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:18px 20px;box-shadow:var(--shadow)}
+.vg header{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.badge{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--strat);color:var(--strat-ink);font:800 20px "Nunito Sans",sans-serif;flex:none}
+.vg h3{margin:0;font-size:20px}
+.tag{font-size:12px;font-weight:800;padding:2px 10px;border-radius:999px;background:var(--vocab);color:var(--vocab-ink);margin-left:auto}
+.vt{width:100%;border-collapse:collapse;font-size:16px}
+.vt th{text-align:left;font-size:13px;color:var(--muted);font-weight:800;padding:6px 8px;border-bottom:2px solid var(--line)}
+.vt td{padding:6px 8px;border-bottom:1px solid var(--line)}
+.vt tr:last-child td{border-bottom:0}
+.vt td.en{font-weight:700}
+.vt .say{min-height:32px;padding:2px 8px;border:0;background:none;color:var(--accent)}
+.vt .say .icon{width:20px;height:20px}
+.vnote{font-size:14px;color:var(--muted);margin:10px 0 0}
+.vg.hide{display:none}.vt tr.hide{display:none}
+.extra{margin-top:40px}
+.extra .vg{max-width:none}
+@media(max-width:600px){.vt{font-size:15px}.vt td,.vt th{padding:6px 4px}}
+</style>
+<section class="band vhead" id="vhead"><div class="wrap">
+  <p class="crumb"><a href="toolbox.html">Language Toolbox</a> · Verbes irréguliers</p>
+  <h1>Irregular Verbs</h1>
+  <p>Les verbes irréguliers classés par familles : ceux qui se ressemblent s'apprennent ensemble. Commence par l'étape 1, puis avance à ton rythme.</p>
+  <div class="steps"><span class="chip">Étape 1 : les incontournables</span><span class="chip">Étape 2</span><span class="chip">Étape 3</span><span class="chip">Étape 4</span><span class="chip">Bonus : les moins connus</span></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="tools">
+    <input id="q" type="search" placeholder="Chercher un verbe (anglais ou français)…" aria-label="Chercher un verbe">
+    <select id="st" aria-label="Étape"><option value="">Toutes les étapes</option><option value="1">Étape 1</option><option value="2">Étape 2</option><option value="3">Étape 3</option><option value="4">Étape 4</option></select>
+    <a class="btn primary" href="#challenge">Irregular Verb Challenge ↓</a>
+  </div>
+  <div class="grid" id="groups"><p class="muted">Chargement…</p></div>
+  <div class="extra" id="extra"></div>
+</div></section>
+
+<style>
+.chal{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:clamp(18px,3vw,32px);box-shadow:var(--shadow)}
+.chal .opts{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.qlist{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.qlist li{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.qlist .bv b{font-size:19px}.qlist .bv span{display:block;font-size:14px;color:var(--muted)}
+.qlist input.good{border-color:var(--ok);background:var(--ok-bg)}
+.qlist input.bad{border-color:var(--ko);background:var(--ko-bg)}
+.qlist .fix{grid-column:1/-1;font-size:14px;color:var(--ko);margin-top:-4px}
+.res{font-weight:800;font-size:18px;margin-top:14px}
+@media(max-width:600px){.qlist li{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.qlist .bv{grid-column:1/-1}}
+</style>
+<section class="band" id="challenge" style="background:var(--strat)"><div class="wrap">
+  <h2>Irregular Verb Challenge</h2>
+  <p>Tu vois la base verbale et sa traduction : écris le prétérit et le participe passé. Les variantes (got / gotten, learnt / learned…) sont acceptées.</p>
+  <div class="chal">
+    <div class="opts">
+      <label>Verbes : <select id="pool"><option value="1">Étape 1</option><option value="2">Étapes 1 et 2</option><option value="3">Étapes 1 à 3</option><option value="4" selected>Toute la liste</option><option value="5">Les moins connus</option></select></label>
+      <label>Nombre : <select id="nb"><option>5</option><option selected>10</option><option>15</option></select></label>
+      <button type="button" class="primary" id="go">Nouvelle série</button>
+    </div>
+    <ul class="qlist" id="qlist"></ul>
+    <button type="button" class="primary" id="ck" hidden>Vérifier</button>
+    <p class="res" id="res" aria-live="polite"></p>
+  </div>
+</div></section>
+</main>
+<script src="site.js"></script>
+<script>
+{
+  const {esc, icon, frame, data, deco, speak, store} = EC;
+  frame('toolbox.html');
+  deco(document.getElementById('vhead'), ['toolbox', 'pen', 'bulb', 'speaker', 'check', 'toolbox']);
+  const row = r => `<tr data-k="${esc((r.join(' ')).toLowerCase())}"><td class="en" lang="en">${esc(r[0])}</td><td lang="en">${esc(r[1])}</td><td lang="en">${esc(r[2])}</td><td>${esc(r[3])}</td><td><button type="button" class="say" data-say="${esc(r[0] + ', ' + r[1].replace(/[()]/g, '') + ', ' + r[2].replace(/[()]/g, ''))}" aria-label="Écouter ${esc(r[0])}">${icon('speaker')}</button></td></tr>`;
+  const table = rows => `<table class="vt"><thead><tr><th>BV</th><th>Prétérit</th><th>Participe</th><th>Traduction</th><th></th></tr></thead><tbody>${rows.map(row).join('')}</tbody></table>`;
+  let D;
+  data('verbes.json').then(d => {
+    D = d;
+    document.getElementById('groups').innerHTML = d.groups.map(g => `<article class="vg" data-step="${g.step}"><header><span class="badge">${g.step}</span><h3>${esc(g.title)}</h3>${g.tag ? `<span class="tag">${esc(g.tag)}</span>` : ''}</header>${table(g.rows)}${g.note ? `<p class="vnote">${esc(g.note)}</p>` : ''}</article>`).join('');
+    const x = d.extra;
+    document.getElementById('extra').innerHTML = `<h2>${esc(x.title)}</h2><p class="muted">${esc(x.intro)}</p><article class="vg" data-step="5"><div class="scroll">${table(x.rows)}</div>${x.note ? `<p class="vnote">${esc(x.note)}</p>` : ''}</article>`;
+    filter();
+  });
+  document.addEventListener('click', e => { const b = e.target.closest('.say'); if (b) speak(b.dataset.say); });
+  const q = document.getElementById('q'), st = document.getElementById('st');
+  function filter() {
+    const v = q.value.trim().toLowerCase(), s = st.value;
+    document.querySelectorAll('.vg').forEach(g => {
+      let any = 0;
+      g.querySelectorAll('tbody tr').forEach(tr => { const ok = !v || tr.dataset.k.includes(v); tr.classList.toggle('hide', !ok); any += ok; });
+      g.classList.toggle('hide', !any || (s && g.dataset.step !== s));
+    });
+  }
+  q.oninput = filter; st.onchange = filter;
+
+  // Challenge
+  const norm = s => s.toLowerCase().replace(/[()]/g, ' ').trim();
+  const forms = s => s.toLowerCase().split(/\s*\/\s*|\s*\(\s*|\s*\)\s*/).map(x => x.trim()).filter(Boolean).concat(s.toLowerCase().replace(/\s/g, ''));
+  let cur = [];
+  document.getElementById('go').onclick = () => {
+    if (!D) return;
+    const p = +document.getElementById('pool').value, n = +document.getElementById('nb').value;
+    let pool = p === 5 ? D.extra.rows : D.groups.filter(g => g.step <= p).flatMap(g => g.rows);
+    pool = pool.slice();
+    for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+    cur = pool.slice(0, n);
+    document.getElementById('qlist').innerHTML = cur.map((r, i) => `<li><span class="bv"><b lang="en">${esc(r[0])}</b><span>${esc(r[3])}</span></span>
+      <input data-i="${i}" data-c="1" placeholder="prétérit" aria-label="Prétérit de ${esc(r[0])}" autocomplete="off" autocapitalize="off" spellcheck="false" lang="en">
+      <input data-i="${i}" data-c="2" placeholder="participe" aria-label="Participe de ${esc(r[0])}" autocomplete="off" autocapitalize="off" spellcheck="false" lang="en"></li>`).join('');
+    document.getElementById('ck').hidden = false;
+    document.getElementById('res').textContent = '';
+  };
+  document.getElementById('ck').onclick = () => {
+    let ok = 0, tot = 0;
+    document.querySelectorAll('#qlist li').forEach(li => { const f = li.querySelector('.fix'); if (f) f.remove(); });
+    document.querySelectorAll('#qlist input').forEach(inp => {
+      const r = cur[+inp.dataset.i], good = forms(r[+inp.dataset.c]).includes(norm(inp.value).replace(/\s+/g, ' '));
+      tot++; if (good) ok++;
+      inp.classList.toggle('good', good); inp.classList.toggle('bad', !good);
+    });
+    document.querySelectorAll('#qlist li').forEach((li, i) => {
+      if (li.querySelector('input.bad')) li.insertAdjacentHTML('beforeend', `<span class="fix">Correction : <b lang="en">${esc(cur[i][0])} – ${esc(cur[i][1])} – ${esc(cur[i][2])}</b></span>`);
+    });
+    const best = store.get('verbs:best', 0), pct = Math.round(ok / tot * 100);
+    if (pct > best) store.set('verbs:best', pct);
+    document.getElementById('res').textContent = `${ok} / ${tot} formes correctes (${pct} %)${pct === 100 ? ' — Perfect!' : pct >= 70 ? ' — Well done!' : ' — Keep practising!'} · Ton meilleur score : ${Math.max(best, pct)} %`;
+  };
+}
+</script>
+</body>
+</html>

@@ -52,53 +52,15 @@
 .mist .r{color:var(--ok);font-weight:700}
 @media(max-width:700px){.duo,.mist{grid-template-columns:minmax(0,1fr)}}
 .review{margin-top:0}
+.bgroup{margin-top:22px;padding:18px 20px;border-radius:20px;background:var(--paper);border:1px solid var(--line)}
+.bgroup:first-of-type{margin-top:6px}
+.small-rule{font-size:18px;margin-top:8px}
+.scroll{overflow-x:auto}
 </style>
 <section class="band fhead" id="fhead"><div class="wrap" id="headwrap"><p>Chargement de la fiche…</p></div></section>
 <div class="wrap"><nav class="toc" id="toc" aria-label="Sommaire de la fiche"></nav><div id="body"></div></div>
 
-<style>
-.ex{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:22px clamp(16px,3vw,28px);margin-bottom:22px;box-shadow:var(--shadow)}
-.ex-head{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
-.step{font-size:13px;font-weight:800;padding:3px 12px;border-radius:999px;background:var(--practice);color:var(--practice-ink)}
-.ex h3{margin:0}
-.items{list-style:none;counter-reset:it;padding:0;margin:10px 0 0;display:grid;gap:14px}
-.item{counter-increment:it;position:relative;padding:14px 0 14px 40px;border-top:1px solid var(--line)}
-.item:first-child{border-top:0}
-.item::before{content:counter(it);position:absolute;left:0;top:14px;width:28px;height:28px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-size:14px;font-weight:800}
-.ex-write .item{padding-left:0}.ex-write .item::before{display:none}
-.q{font-size:19px;margin:0 0 10px}
-.opts{display:flex;gap:10px;flex-wrap:wrap}
-.opt{border-color:var(--line)}
-.opt.good,.tok.bad.fixed{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
-.opt.bad{background:var(--ko-bg);border-color:var(--ko);color:var(--ko)}
-.gapline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:19px}
-.gapline input{width:min(230px,100%)}
-.gapline input.good{border-color:var(--ok);background:var(--ok-bg)}
-.gapline input.shown{border-color:var(--ko);background:var(--ko-bg)}
-.tokens{display:flex;flex-wrap:wrap;gap:8px;font-size:19px;margin:0 0 6px}
-.tok{border:1.5px dashed var(--line);font-weight:600;border-radius:12px;padding:6px 12px}
-.tok.clean{opacity:.5;border-style:solid}
-.tok.bad{background:var(--ko-bg);border:1.5px solid var(--ko);color:var(--ko)}
-.fb{margin-top:10px;padding:12px 16px;border-radius:14px;font-size:16px}
-.fb.ok{background:var(--ok-bg)}
-.fb.ko{background:var(--ko-bg)}
-.help{margin-top:10px}
-.hint{background:var(--hint-bg);border-radius:12px;padding:8px 14px;margin:0 0 8px;font-size:16px}
-.hintbtn{border:0;background:none;padding:6px 0;color:var(--accent);min-height:36px}
-.score{margin:14px 0 0;font-weight:700;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
-.again{min-height:38px;padding:6px 14px;font-size:15px}
-textarea{width:100%;resize:vertical;margin-top:8px}
-.good-count .wc{color:var(--ok);font-weight:800}
-.crit{list-style:none;padding:0;display:grid;gap:6px}
-.crit label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
-.crit input,.checks input{width:20px;height:20px;min-height:0;margin-top:3px;accent-color:var(--accent);flex:none}
-.model{margin-top:12px;background:var(--bg);border-radius:16px;padding:14px 18px}
-.model [lang=en]{font-size:18px;font-style:italic;margin:0}
-h4{font-size:17px;margin:16px 0 8px}
-.checks{list-style:none;padding:0;display:grid;gap:8px}
-.checks label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.related{display:flex;gap:10px;flex-wrap:wrap}
-</style>
+
 </main>
 
 <script src="site.js"></script>
@@ -121,17 +83,25 @@ h4{font-size:17px;margin:16px 0 8px}
     const S = [];
     const sec = (id, title, html) => S.push({id, title, html});
     sec('objectifs', 'Ce que tu vas apprendre', `<ul class="learn">${f.learn.map(l => `<li>${icon('check')}<span>${esc(l)}</span></li>`).join('')}</ul>`);
-    sec('observe', 'Observe', `<p>${esc(f.observe.intro)}</p>
+    if (f.observe) sec('observe', 'Observe', `<p>${esc(f.observe.intro)}</p>
       <div class="letter" lang="en">${f.observe.text.map(t => `<p>${esc(t)}</p>`).join('')}</div>
       <p style="margin-top:16px"><b>${esc(f.observe.question)}</b></p>
       <details class="callout var"><summary style="cursor:pointer;font-weight:700">Vérifier mes hypothèses</summary><p style="margin:.6em 0 0">${esc(f.observe.answer)}</p></details>`);
-    sec('quand', f.when.title || 'Quand l\'utiliser ?', `<p>${esc(f.when.intro)}</p>
+    if (f.when) sec('quand', f.when.title || 'Quand l\'utiliser ?', `<p>${esc(f.when.intro)}</p>
       <table class="tbl stack"><thead><tr><th>Situation</th><th>Exemple</th><th>Pourquoi ?</th></tr></thead><tbody>
       ${f.when.rows.map(r => `<tr><td>${esc(r.situation)}</td><td lang="en">${esc(r.example)}</td><td>${esc(r.why)}</td></tr>`).join('')}</tbody></table>`);
-    sec('construction', f.build.title || 'Comment le construire ?', `<p class="rule">${esc(f.build.rule)}</p>
-      <table class="tbl stack" style="margin-top:16px"><thead><tr><th>Forme</th><th>Construction</th><th>Exemple</th></tr></thead><tbody>
-      ${f.build.rows.map(r => `<tr><td><b>${esc(r.form)}</b></td><td>${esc(r.pattern)}</td><td lang="en">${esc(r.example)}</td></tr>`).join('')}</tbody></table>
-      <ul class="notes">${f.build.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>`);
+    // Tableaux génériques (ex. : tous les pronoms) : head = intitulés, en = colonnes en anglais
+    const gtable = t => `${t.title ? `<h3 style="margin-top:22px">${esc(t.title)}</h3>` : ''}${t.intro ? `<p>${esc(t.intro)}</p>` : ''}
+      <div class="scroll"><table class="tbl stack"><thead><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>
+      ${t.rows.map(r => `<tr>${r.map((c, k) => `<td${(t.en || []).includes(k) ? ' lang="en"' : ''}>${k === 0 ? `<b>${esc(c)}</b>` : esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+    if (f.tables) sec('tableaux', f.tablesTitle || 'Le tableau à retenir', f.tables.map(gtable).join(''));
+    // Construction : un seul tableau, ou plusieurs groupes séparés (ex. : present simple / BE + ING)
+    const btable = (rows) => `<table class="tbl stack" style="margin-top:14px"><thead><tr><th>Forme</th><th>Construction</th><th>Exemple</th></tr></thead><tbody>
+      ${rows.map(r => `<tr><td><b>${esc(r.form)}</b></td><td>${esc(r.pattern)}</td><td lang="en">${esc(r.example)}</td></tr>`).join('')}</tbody></table>`;
+    if (f.build) sec('construction', f.build.title || 'Comment le construire ?',
+      (f.build.rule ? `<p class="rule">${esc(f.build.rule)}</p>` : '') +
+      (f.build.groups ? f.build.groups.map(g => `<div class="bgroup"><h3>${esc(g.title)}</h3>${g.rule ? `<p class="rule small-rule">${esc(g.rule)}</p>` : ''}${btable(g.rows)}${g.notes ? `<ul class="notes">${g.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}</div>`).join('') : btable(f.build.rows)) +
+      (f.build.notes ? `<ul class="notes">${f.build.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>` : ''));
     const col = c => `<div class="card"><h3>${esc(c.label)}</h3><p class="muted" style="margin:0">${esc(c.idea)}</p><div class="markers">${c.markers.map(m => `<span class="chip" lang="en">${esc(m)}</span>`).join('')}</div></div>`;
     if (f.compare) sec('comparer', f.compare.title || 'Ne pas confondre', `<p>${esc(f.compare.intro)}</p><div class="duo">${f.compare.cols.map(col).join('')}</div>
       ${f.compare.trap ? `<div class="callout trap">${icon('bulb')}<p style="margin:0"><b>Piège.</b> ${esc(f.compare.trap)}</p></div>` : ''}
@@ -139,7 +109,7 @@ h4{font-size:17px;margin:16px 0 8px}
     sec('erreurs', 'Erreurs fréquentes', `<div class="mist">${f.mistakes.map(m => `<div class="card"><p lang="en" class="w" style="margin:0">${esc(m.wrong)}</p><p lang="en" class="r" style="margin:.2em 0 .5em">${esc(m.right)}</p><p class="small" style="margin:0">${esc(m.rule)}</p></div>`).join('')}</div>`);
     sec('exercices', 'Entraîne-toi', `<p class="muted">Les exercices vont du plus simple au plus complexe. Si tu bloques, demande un indice : la correction n'arrive qu'à la fin.</p><div id="exs"></div>`);
     sec('bilan', 'Fais le point', `<ul class="checks" id="checks">${f.checklist.map((c, k) => `<li><label><input type="checkbox" data-k="${k}"> ${esc(c)}</label></li>`).join('')}</ul>
-      <h4>Pour aller plus loin</h4><div class="related">${f.related.map(r => `<a class="chip" href="fiche.html#${esc(r.id)}">${esc(r.title)} →</a>`).join('')}</div>`);
+      <h4>Pour aller plus loin</h4><div class="related">${f.related.map(r => `<a class="chip" href="${r.href ? esc(r.href) : 'fiche.html#' + esc(r.id)}">${esc(r.title)} →</a>`).join('')}</div>`);
 
     document.getElementById('toc').innerHTML = S.map((s, i) => `<a href="#${s.id}">${i + 1}. ${esc(s.title)}</a>`).join('');
     document.getElementById('body').innerHTML = (f.status === 'a_valider' ? `<div class="review" style="margin-top:20px">${icon('pen')}<span><b>Version de travail.</b> Cette fiche est en attente de validation par l'enseignante.</span></div>` : '') +

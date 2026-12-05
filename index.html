@@ -183,7 +183,7 @@ a.rub:hover{transform:translateY(-3px)}
   // Recherche globale (rubriques + fiches)
   let index = RUBRICS.map(r => ({t: r.name + ' — ' + r.fr, k: (r.name + ' ' + r.fr + ' ' + r.tag).toLowerCase(), href: r.href, ic: r.id}));
   data('fiches-index.json').then(({fiches}) => {
-    index = index.concat(fiches.map(f => ({t: f.title + (f.ready ? '' : ' (en préparation)'), k: (f.title + ' ' + (f.keywords || []).join(' ') + ' ' + f.level).toLowerCase(), href: f.ready ? 'fiche.html#' + f.id : null, ic: 'toolbox'})));
+    index = index.concat(fiches.map(f => ({t: f.title + (f.ready ? '' : ' (en préparation)'), k: (f.title + ' ' + (f.keywords || []).join(' ') + ' ' + f.level).toLowerCase(), href: f.ready ? (f.href || 'fiche.html#' + f.id) : null, ic: 'toolbox'})));
   }).catch(() => {});
   data('labs-index.json').then(({labs}) => {
     index = index.concat(labs.map(l => ({t: 'Strategy Lab — ' + l.title, k: (l.title + ' ' + l.what + ' stratégie méthodologie compréhension ' + l.skill).toLowerCase(), href: (l.page || 'module') + '.html#' + l.id, ic: 'strat'})));

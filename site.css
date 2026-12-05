@@ -83,3 +83,45 @@ input,textarea,select{font:inherit;font-size:16px;color:var(--ink);background:va
 
 /* Bandeau « à valider » */
 .review{display:flex;gap:10px;align-items:flex-start;background:var(--hint-bg);border-radius:16px;padding:12px 16px;font-size:15px;margin-bottom:24px}
+
+/* Exercices (fiches, erreurs fréquentes) */.ex{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:22px clamp(16px,3vw,28px);margin-bottom:22px;box-shadow:var(--shadow)}
+.ex-head{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.step{font-size:13px;font-weight:800;padding:3px 12px;border-radius:999px;background:var(--practice);color:var(--practice-ink)}
+.ex h3{margin:0}
+.items{list-style:none;counter-reset:it;padding:0;margin:10px 0 0;display:grid;gap:14px}
+.item{counter-increment:it;position:relative;padding:14px 0 14px 40px;border-top:1px solid var(--line)}
+.item:first-child{border-top:0}
+.item::before{content:counter(it);position:absolute;left:0;top:14px;width:28px;height:28px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-size:14px;font-weight:800}
+.ex-write .item{padding-left:0}.ex-write .item::before{display:none}
+.q{font-size:19px;margin:0 0 10px}
+.opts{display:flex;gap:10px;flex-wrap:wrap}
+.opt{border-color:var(--line)}
+.opt.good,.tok.bad.fixed{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+.opt.bad{background:var(--ko-bg);border-color:var(--ko);color:var(--ko)}
+.gapline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:19px}
+.gapline input{width:min(230px,100%)}
+.gapline input.good{border-color:var(--ok);background:var(--ok-bg)}
+.gapline input.shown{border-color:var(--ko);background:var(--ko-bg)}
+.tokens{display:flex;flex-wrap:wrap;gap:8px;font-size:19px;margin:0 0 6px}
+.tok{border:1.5px dashed var(--line);font-weight:600;border-radius:12px;padding:6px 12px}
+.tok.clean{opacity:.5;border-style:solid}
+.tok.bad{background:var(--ko-bg);border:1.5px solid var(--ko);color:var(--ko)}
+.fb{margin-top:10px;padding:12px 16px;border-radius:14px;font-size:16px}
+.fb.ok{background:var(--ok-bg)}
+.fb.ko{background:var(--ko-bg)}
+.help{margin-top:10px}
+.hint{background:var(--hint-bg);border-radius:12px;padding:8px 14px;margin:0 0 8px;font-size:16px}
+.hintbtn{border:0;background:none;padding:6px 0;color:var(--accent);min-height:36px}
+.score{margin:14px 0 0;font-weight:700;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.again{min-height:38px;padding:6px 14px;font-size:15px}
+textarea{width:100%;resize:vertical;margin-top:8px}
+.good-count .wc{color:var(--ok);font-weight:800}
+.crit{list-style:none;padding:0;display:grid;gap:6px}
+.crit label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.crit input,.checks input{width:20px;height:20px;min-height:0;margin-top:3px;accent-color:var(--accent);flex:none}
+.model{margin-top:12px;background:var(--bg);border-radius:16px;padding:14px 18px}
+.model [lang=en]{font-size:18px;font-style:italic;margin:0}
+h4{font-size:17px;margin:16px 0 8px}
+.checks{list-style:none;padding:0;display:grid;gap:8px}
+.checks label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.related{display:flex;gap:10px;flex-wrap:wrap}

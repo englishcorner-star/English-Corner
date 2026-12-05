@@ -1,0 +1,422 @@
+{
+ "id": "determinants",
+ "title": "Les déterminants : a / an, the, Ø, this, that, these, those",
+ "rubric": "toolbox",
+ "group": "Déterminants et adjectifs",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "Choisir le bon petit mot devant un nom : parle-t-on de quelque chose de précis ou en général ? D'un objet proche ou éloigné ?",
+ "learn": [
+  "Distinguer a / an (un élément parmi d'autres) et the (un élément précis, identifié).",
+  "Utiliser l'article zéro (Ø) pour parler en général.",
+  "Choisir entre this, that, these et those.",
+  "Éviter le calque du français : « La vie est belle » → Life is beautiful."
+ ],
+ "observe": {
+  "intro": "Lis ce message posté sur un forum de voyageurs :",
+  "text": [
+   "I love music, and I play the guitar every evening.",
+   "Yesterday I bought an old guitar in Galway. The guitar belonged to a famous folk singer!",
+   "This guitar here sounds amazing, but that one over there is too expensive.",
+   "These photos are from Galway; those ones on the wall are from Dublin."
+  ],
+  "question": "Pourquoi l'auteur dit-il an old guitar puis the guitar ? Pourquoi n'y a-t-il aucun article devant music ? Quelle différence entre this et that, these et those ?",
+  "answer": "A guitar : une guitare parmi d'autres, dont on parle pour la première fois. The guitar : celle-là précisément, déjà mentionnée (et the guitar après play, comme pour tous les instruments). Music sans article : la musique en général. This / these : proche de celui qui parle (here) ; that / those : éloigné (over there). This / that au singulier, these / those au pluriel."
+ },
+ "tablesTitle": "Les tableaux à retenir",
+ "tables": [
+  {
+   "title": "Les articles : spécifique ou non spécifique ?",
+   "head": [
+    "Déterminant",
+    "Quand l'utiliser ?",
+    "Spécifique ou non ?",
+    "Exemple"
+   ],
+   "en": [
+    0,
+    3
+   ],
+   "rows": [
+    [
+     "a / an",
+     "Un élément parmi d'autres, mentionné pour la première fois, ou un métier",
+     "Non spécifique",
+     "I need a pen. / She's a nurse."
+    ],
+    [
+     "the",
+     "Un élément précis, identifié : déjà mentionné, unique ou précisé par la suite",
+     "Spécifique",
+     "The pen on my desk is red. / the sun / the Eiffel Tower"
+    ],
+    [
+     "Ø (rien) + pluriel",
+     "Une catégorie en général",
+     "Non spécifique (général)",
+     "Dogs are loyal animals."
+    ],
+    [
+     "Ø + indénombrable",
+     "Une notion, une matière, une idée en général",
+     "Non spécifique (général)",
+     "Music helps me relax. / Life is short."
+    ],
+    [
+     "the + pluriel ou indénombrable",
+     "Un groupe ou une chose précise",
+     "Spécifique",
+     "The dogs next door bark all night. / The music in this film is sad."
+    ]
+   ]
+  },
+  {
+   "title": "Les démonstratifs : proche ou éloigné ?",
+   "head": [
+    "",
+    "Proche (here, now)",
+    "Éloigné (there, then)"
+   ],
+   "en": [
+    1,
+    2
+   ],
+   "rows": [
+    [
+     "Singulier",
+     "this book",
+     "that book"
+    ],
+    [
+     "Pluriel",
+     "these books",
+     "those books"
+    ],
+    [
+     "Seul (pronom)",
+     "This is my brother.",
+     "That was a great film!"
+    ]
+   ]
+  }
+ ],
+ "build": {
+  "title": "Les règles essentielles",
+  "rows": [
+   {
+    "form": "a ou an ?",
+    "pattern": "Selon le SON qui suit, pas la lettre",
+    "example": "a university, a European ; an hour, an honest man"
+   },
+   {
+    "form": "Pas d'article",
+    "pattern": "Devant les noms de pays, repas, sports, matières, la plupart des noms propres",
+    "example": "France, breakfast, football, maths, Lake Como"
+   },
+   {
+    "form": "The obligatoire",
+    "pattern": "Devant les instruments de musique, les choses uniques, les pays au pluriel",
+    "example": "play the piano, the moon, the United States"
+   },
+   {
+    "form": "Démonstratif + nom",
+    "pattern": "this / that + singulier ; these / those + pluriel",
+    "example": "this girl, these girls"
+   }
+  ],
+  "notes": [
+   "Avec un métier, a / an est obligatoire : She's a doctor (et non She's doctor).",
+   "That s'utilise aussi pour réagir à ce qui vient d'être dit : That's a good idea!"
+  ]
+ },
+ "compare": {
+  "title": "En général ou en particulier ?",
+  "intro": "C'est la grande différence avec le français, qui utilise « le, la, les » dans les deux cas.",
+  "cols": [
+   {
+    "label": "Ø : en général",
+    "idea": "Toute la catégorie",
+    "markers": [
+     "Cats are independent.",
+     "I hate violence.",
+     "Nature is beautiful."
+    ]
+   },
+   {
+    "label": "the : en particulier",
+    "idea": "Un élément précis",
+    "markers": [
+     "The cats in my street are noisy.",
+     "The violence in this film shocked me.",
+     "The nature reserve near my house."
+    ]
+   }
+  ],
+  "trap": "Le français dit « J'aime le chocolat », « Les jeunes sont… », « La vie est belle ». L'anglais n'utilise pas d'article quand on parle en général : I love chocolate, Young people are…, Life is beautiful.",
+  "variant": "En anglais américain, on dit parfois in the hospital ou at the university, là où l'anglais britannique dit in hospital, at university."
+ },
+ "mistakes": [
+  {
+   "wrong": "The life is beautiful.",
+   "right": "Life is beautiful.",
+   "rule": "La vie en général : pas d'article."
+  },
+  {
+   "wrong": "She is teacher.",
+   "right": "She is a teacher.",
+   "rule": "Métier : a / an obligatoire."
+  },
+  {
+   "wrong": "I play piano and guitar.",
+   "right": "I play the piano and the guitar.",
+   "rule": "Instruments de musique : the."
+  },
+  {
+   "wrong": "This shoes are too small.",
+   "right": "These shoes are too small.",
+   "rule": "Pluriel : these (proche) ou those (éloigné)."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis le bon déterminant",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ dogs are often called man's best friend.",
+     "options": [
+      "The",
+      "Ø (aucun article)"
+     ],
+     "answer": 1,
+     "hints": [
+      "Parle-t-on de chiens précis ou des chiens en général ?"
+     ],
+     "why": "Les chiens en général : pas d'article."
+    },
+    {
+     "q": "I've just bought ___ new bike. ___ bike is blue.",
+     "options": [
+      "a … The",
+      "the … A"
+     ],
+     "answer": 0,
+     "hints": [
+      "Première mention, puis la même chose."
+     ],
+     "why": "Première mention : a ; ensuite, ce vélo précis : the."
+    },
+    {
+     "q": "Can you pass me ___ salt, please?",
+     "options": [
+      "the",
+      "a"
+     ],
+     "answer": 0,
+     "hints": [
+      "Il y a un seul sel sur la table, identifié."
+     ],
+     "why": "Le sel précis sur la table : the."
+    },
+    {
+     "q": "Look at ___ birds up there in the sky!",
+     "options": [
+      "these",
+      "those"
+     ],
+     "answer": 1,
+     "hints": [
+      "Up there : proche ou éloigné ?"
+     ],
+     "why": "Éloigné et pluriel : those."
+    },
+    {
+     "q": "He wants to become ___ engineer.",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 1,
+     "hints": [
+      "Engineer commence par un son voyelle."
+     ],
+     "why": "Son voyelle : an engineer."
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète avec a, an, the, this, that, these, those ou rien (Ø)",
+   "type": "gap",
+   "intro": "Écris Ø (ou laisse « rien ») s'il ne faut pas de déterminant.",
+   "items": [
+    {
+     "before": "I love",
+     "verb": "?",
+     "after": "nature, especially mountains.",
+     "answers": [
+      "Ø",
+      "rien",
+      "0",
+      "-"
+     ],
+     "hints": [
+      "La nature en général."
+     ],
+     "why": "Nature en général : pas d'article."
+    },
+    {
+     "before": "She waited for",
+     "verb": "?",
+     "after": "hour before the bus came.",
+     "answers": [
+      "an"
+     ],
+     "hints": [
+      "Le h de hour se prononce-t-il ?"
+     ],
+     "why": "H muet : an hour."
+    },
+    {
+     "before": "",
+     "verb": "?",
+     "after": "Moon looks huge tonight.",
+     "answers": [
+      "The"
+     ],
+     "hints": [
+      "Une chose unique."
+     ],
+     "why": "Chose unique : the Moon."
+    },
+    {
+     "before": "Are",
+     "verb": "?",
+     "after": "your keys here on my desk?",
+     "answers": [
+      "these"
+     ],
+     "hints": [
+      "Pluriel et proche (here)."
+     ],
+     "why": "Pluriel, proche : these."
+    },
+    {
+     "before": "Do you remember",
+     "verb": "?",
+     "after": "summer we spent in Cork? It was amazing.",
+     "answers": [
+      "that"
+     ],
+     "hints": [
+      "Un moment éloigné dans le temps, singulier."
+     ],
+     "why": "Éloigné dans le temps, singulier : that."
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "The",
+      "money",
+      "can't buy",
+      "happiness."
+     ],
+     "error": 0,
+     "fix": "Money can't buy happiness.",
+     "hints": [
+      "Parle-t-on d'un argent précis ?"
+     ],
+     "why": "L'argent en général : pas d'article."
+    },
+    {
+     "tokens": [
+      "My mother",
+      "is",
+      "nurse",
+      "in a hospital."
+     ],
+     "error": 2,
+     "fix": "My mother is a nurse in a hospital.",
+     "hints": [
+      "Un métier…"
+     ],
+     "why": "Métier : a nurse."
+    },
+    {
+     "tokens": [
+      "This",
+      "trainers",
+      "are",
+      "very comfortable."
+     ],
+     "error": 0,
+     "fix": "These trainers are very comfortable.",
+     "hints": [
+      "Trainers est au pluriel."
+     ],
+     "why": "Pluriel : these."
+    },
+    {
+     "tokens": [
+      "She plays",
+      "violin",
+      "in an orchestra."
+     ],
+     "error": 1,
+     "fix": "She plays the violin in an orchestra.",
+     "hints": [
+      "Instruments de musique…"
+     ],
+     "why": "Play the violin."
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Décris en 50 à 70 mots une photo de ta chambre ou d'un lieu que tu aimes, en montrant les objets proches et éloignés, et dis ce que tu aimes en général.",
+   "min": 50,
+   "max": 70,
+   "criteria": [
+    "J'ai utilisé a / an pour présenter un objet, puis the pour en reparler.",
+    "J'ai utilisé this / these et that / those.",
+    "J'ai parlé d'un goût général sans article (I love music…).",
+    "J'ai vérifié a ou an selon le son."
+   ],
+   "toolbox": [
+    "In this picture,…",
+    "There's a… The… is…",
+    "These… / Those… over there",
+    "I love + nom sans article",
+    "an old…"
+   ],
+   "model": "In this picture, you can see my bedroom. There's a desk near the window, and the desk is always covered with books. These posters above my bed are from concerts I went to. That old lamp over there belonged to my grandfather. Those plants in the corner need more light! I love music and nature, so this room really looks like me."
+  }
+ ],
+ "checklist": [
+  "Je distingue a / an (non spécifique) et the (spécifique).",
+  "Je n'utilise pas d'article pour parler en général.",
+  "Je choisis this / these (proche) ou that / those (éloigné).",
+  "Je choisis a ou an selon le son qui suit."
+ ],
+ "related": [
+  {
+   "id": "quantifieurs",
+   "title": "Some, any, much, many"
+  },
+  {
+   "id": "erreurs",
+   "title": "Erreurs fréquentes",
+   "href": "erreurs.html"
+  }
+ ]
+}

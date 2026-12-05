@@ -1,0 +1,567 @@
+{
+ "status": "a_valider",
+ "intro": "Ces erreurs reviennent dans presque toutes les copies, souvent parce qu'on pense en français. Les connaître, c'est déjà gagner des points : relis cette page avant chaque production écrite.",
+ "errors": [
+  {
+   "id": "i-majuscule",
+   "title": "I toujours en majuscule",
+   "wrong": "Yesterday i went to the cinema.",
+   "right": "Yesterday I went to the cinema.",
+   "rule": "Le pronom I (je) s'écrit toujours avec une majuscule, même au milieu d'une phrase. Une minuscule est comptée comme une faute.",
+   "more": [
+    "My friends and I…",
+    "I think I'm right."
+   ],
+   "quiz": [
+    {
+     "q": "My sister and ___ love jazz.",
+     "options": [
+      "i",
+      "I"
+     ],
+     "answer": 1,
+     "why": "I s'écrit toujours en majuscule."
+    }
+   ]
+  },
+  {
+   "id": "people-person",
+   "title": "People ou person ?",
+   "wrong": "There are many persons in the room. / People is nice here.",
+   "right": "There are many people in the room. / People are nice here.",
+   "rule": "A person = une personne (singulier). People = des gens, des personnes : c'est un pluriel, donc are, were, have… Persons existe mais reste très formel (textes officiels).",
+   "more": [
+    "one person, two people",
+    "Young people are…",
+    "The people of Ireland (= le peuple irlandais)"
+   ],
+   "quiz": [
+    {
+     "q": "Most ___ in my class like music.",
+     "options": [
+      "person",
+      "people"
+     ],
+     "answer": 1,
+     "why": "Pluriel : people."
+    },
+    {
+     "q": "People ___ very friendly in Dublin.",
+     "options": [
+      "is",
+      "are"
+     ],
+     "answer": 1,
+     "why": "People est pluriel : are."
+    }
+   ]
+  },
+  {
+   "id": "a-singulier",
+   "title": "A + singulier, rien + pluriel",
+   "wrong": "I have a brothers. / She has a blue eyes.",
+   "right": "I have two brothers. / She has blue eyes.",
+   "rule": "A / an s'utilise seulement devant un nom singulier dénombrable. Au pluriel, il n'y a pas d'article (ou some) : « des » ne se traduit pas.",
+   "more": [
+    "a dog → dogs",
+    "an idea → ideas",
+    "There are (some) apples."
+   ],
+   "quiz": [
+    {
+     "q": "We visited ___ beautiful castles.",
+     "options": [
+      "a",
+      "Ø (rien)"
+     ],
+     "answer": 1,
+     "why": "Castles est pluriel : pas de a."
+    }
+   ]
+  },
+  {
+   "id": "a-an",
+   "title": "A ou an ?",
+   "wrong": "an university, a hour, a apple",
+   "right": "a university, an hour, an apple",
+   "rule": "Ce qui compte, c'est le son qui suit, pas la lettre. A devant un son consonne, an devant un son voyelle. University commence par le son « you » (consonne), hour commence par un h muet (voyelle).",
+   "more": [
+    "a European country",
+    "an honest man",
+    "an MP (on entend « em »)"
+   ],
+   "quiz": [
+    {
+     "q": "She waited for ___ hour.",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 1,
+     "why": "H muet : on entend une voyelle, donc an."
+    },
+    {
+     "q": "He studies at ___ university.",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 0,
+     "why": "On entend « you » : son consonne, donc a."
+    }
+   ]
+  },
+  {
+   "id": "for-to-me",
+   "title": "For me ou to me ?",
+   "wrong": "To me, coffee is essential in the morning.",
+   "right": "For me, coffee is essential in the morning. / To me, she looks tired.",
+   "rule": "For me = personnellement, selon mes besoins ou mon expérience. To me = à mes yeux, il me semble (une perception, une impression). Pour donner une opinion argumentée, in my opinion reste la valeur sûre.",
+   "more": [
+    "For me, this exercise is too hard. (mon expérience)",
+    "To me, it sounds like a good idea. (mon impression)"
+   ],
+   "quiz": [
+    {
+     "q": "___, she doesn't look very happy today.",
+     "options": [
+      "For me",
+      "To me"
+     ],
+     "answer": 1,
+     "why": "Une perception (il me semble) : to me."
+    }
+   ]
+  },
+  {
+   "id": "s-3e-personne",
+   "title": "Le -s de la 3e personne",
+   "wrong": "She live in London. He don't like it.",
+   "right": "She lives in London. He doesn't like it.",
+   "rule": "Au présent simple, he, she, it (et tout nom singulier : my mother, the dog) imposent un -s au verbe. À la négation et à la question, ce -s passe sur does, et le verbe revient à la base verbale.",
+   "more": [
+    "My brother plays…",
+    "Does she play…? / She doesn't play…"
+   ],
+   "quiz": [
+    {
+     "q": "My best friend ___ in Cork.",
+     "options": [
+      "live",
+      "lives"
+     ],
+     "answer": 1,
+     "why": "My best friend = he / she : lives."
+    },
+    {
+     "q": "He ___ like horror films.",
+     "options": [
+      "don't",
+      "doesn't"
+     ],
+     "answer": 1,
+     "why": "3e personne : doesn't."
+    }
+   ]
+  },
+  {
+   "id": "agree",
+   "title": "I am agree",
+   "wrong": "I am agree with you. / I am not agree.",
+   "right": "I agree with you. / I don't agree. / I disagree.",
+   "rule": "Agree est un verbe qui signifie déjà « être d'accord ». On ne met donc pas am devant.",
+   "more": [
+    "Do you agree?",
+    "She agrees with me."
+   ],
+   "quiz": [
+    {
+     "q": "I ___ with your idea.",
+     "options": [
+      "am agree",
+      "agree"
+     ],
+     "answer": 1,
+     "why": "Agree est un verbe : I agree."
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "title": "Dire son âge",
+   "wrong": "I have 16 years.",
+   "right": "I am 16 (years old).",
+   "rule": "En anglais, on « est » son âge : BE + nombre (+ years old). Have ne s'utilise jamais pour l'âge.",
+   "more": [
+    "How old are you?",
+    "a 16-year-old student"
+   ],
+   "quiz": [
+    {
+     "q": "My brother ___ 12.",
+     "options": [
+      "has",
+      "is"
+     ],
+     "answer": 1,
+     "why": "L'âge se dit avec BE : is."
+    }
+   ]
+  },
+  {
+   "id": "say-tell",
+   "title": "Say ou tell ?",
+   "wrong": "She said me the truth. / He told that he was tired.",
+   "right": "She told me the truth. / He said (that) he was tired.",
+   "rule": "Tell est suivi de la personne à qui on parle : tell someone something. Say est suivi de ce qui est dit (ou say something to someone).",
+   "more": [
+    "tell a story, tell a lie, tell the truth",
+    "say hello, say yes, say sorry"
+   ],
+   "quiz": [
+    {
+     "q": "Can you ___ me your name?",
+     "options": [
+      "say",
+      "tell"
+     ],
+     "answer": 1,
+     "why": "Suivi de la personne (me) : tell."
+    }
+   ]
+  },
+  {
+   "id": "make-do",
+   "title": "Make ou do ?",
+   "wrong": "I have to make my homework. / She does a cake.",
+   "right": "I have to do my homework. / She makes a cake.",
+   "rule": "Do : une activité, une tâche, un travail (do homework, do sport, do the shopping). Make : fabriquer, créer, produire (make a cake, make a mistake, make noise, make a decision).",
+   "more": [
+    "do an exercise, do your best",
+    "make friends, make money, make a phone call"
+   ],
+   "quiz": [
+    {
+     "q": "Everyone can ___ a mistake.",
+     "options": [
+      "do",
+      "make"
+     ],
+     "answer": 1,
+     "why": "Make a mistake (expression fixe)."
+    },
+    {
+     "q": "I ___ the washing-up every evening.",
+     "options": [
+      "do",
+      "make"
+     ],
+     "answer": 0,
+     "why": "Une tâche ménagère : do."
+    }
+   ]
+  },
+  {
+   "id": "indenombrables",
+   "title": "Informations, advices, homeworks…",
+   "wrong": "Can you give me some informations? / She gave me good advices.",
+   "right": "Can you give me some information? / She gave me good advice.",
+   "rule": "Certains noms sont indénombrables en anglais alors qu'ils se comptent en français : information, advice, news, homework, furniture, luggage, money, hair (les cheveux). Pas de -s, pas de a.",
+   "more": [
+    "a piece of advice",
+    "The news is good."
+   ],
+   "quiz": [
+    {
+     "q": "I have a lot of ___ tonight.",
+     "options": [
+      "homeworks",
+      "homework"
+     ],
+     "answer": 1,
+     "why": "Homework est indénombrable."
+    }
+   ]
+  },
+  {
+   "id": "the-general",
+   "title": "« The » pour parler en général",
+   "wrong": "The life is beautiful. / I love the chocolate.",
+   "right": "Life is beautiful. / I love chocolate.",
+   "rule": "Pour parler d'une notion ou d'une catégorie en général, l'anglais n'utilise pas d'article. The désigne quelque chose de précis.",
+   "more": [
+    "Teenagers love music.",
+    "The music in this film is sad. (précis)"
+   ],
+   "quiz": [
+    {
+     "q": "___ nature is beautiful in Scotland.",
+     "options": [
+      "The",
+      "Ø (rien)"
+     ],
+     "answer": 1,
+     "why": "La nature en général : pas d'article."
+    }
+   ]
+  },
+  {
+   "id": "adjectifs",
+   "title": "Les adjectifs : place et accord",
+   "wrong": "a car red / reds cars / two news students",
+   "right": "a red car / red cars / two new students",
+   "rule": "L'adjectif se place avant le nom et ne prend jamais de -s, même devant un pluriel.",
+   "more": [
+    "beautiful old houses",
+    "They are happy."
+   ],
+   "quiz": [
+    {
+     "q": "Choisis la bonne forme :",
+     "options": [
+      "three blacks cats",
+      "three black cats"
+     ],
+     "answer": 1,
+     "why": "Adjectif invariable avant le nom."
+    }
+   ]
+  },
+  {
+   "id": "homophones",
+   "title": "Its / it's, your / you're, their / there / they're",
+   "wrong": "Your right! / Its raining. / There house is big.",
+   "right": "You're right! / It's raining. / Their house is big.",
+   "rule": "Ils se prononcent pareil mais n'ont pas le même sens. It's = it is ; its = son, sa (chose). You're = you are ; your = ton, ta. They're = they are ; their = leur ; there = là, il y a (there is).",
+   "more": [
+    "The dog wagged its tail.",
+    "They're late because their bus broke down over there."
+   ],
+   "quiz": [
+    {
+     "q": "___ going to be late!",
+     "options": [
+      "Your",
+      "You're"
+     ],
+     "answer": 1,
+     "why": "You're = you are."
+    },
+    {
+     "q": "The company changed ___ name.",
+     "options": [
+      "its",
+      "it's"
+     ],
+     "answer": 0,
+     "why": "Possession : its."
+    }
+   ]
+  },
+  {
+   "id": "explain-to",
+   "title": "Explain me, listen music…",
+   "wrong": "Can you explain me this rule? / I listen music.",
+   "right": "Can you explain this rule to me? / I listen to music.",
+   "rule": "Certains verbes demandent une préposition, contrairement au français : explain something to someone, listen to, wait for, look at, depend on, ask for.",
+   "more": [
+    "Wait for me!",
+    "It depends on the weather."
+   ],
+   "quiz": [
+    {
+     "q": "I'm waiting ___ the bus.",
+     "options": [
+      "Ø (rien)",
+      "for"
+     ],
+     "answer": 1,
+     "why": "Wait for."
+    }
+   ]
+  },
+  {
+   "id": "since-for",
+   "title": "Depuis : since ou for ?",
+   "wrong": "I live here since three years. / I have lived here for 2020.",
+   "right": "I have lived here for three years. / I have lived here since 2020.",
+   "rule": "For + une durée (three years, two weeks). Since + un point de départ (2020, Monday, last summer). Et avec « depuis », on utilise le present perfect, pas le présent.",
+   "more": [
+    "for ages",
+    "since I was a child"
+   ],
+   "quiz": [
+    {
+     "q": "We have known each other ___ ten years.",
+     "options": [
+      "since",
+      "for"
+     ],
+     "answer": 1,
+     "why": "Ten years est une durée : for."
+    }
+   ]
+  },
+  {
+   "id": "did-ed",
+   "title": "Did + verbe en -ed",
+   "wrong": "Did you watched the match? / I didn't went.",
+   "right": "Did you watch the match? / I didn't go.",
+   "rule": "Le passé est déjà porté par did / didn't : le verbe qui suit revient à la base verbale.",
+   "more": [
+    "Where did you go?",
+    "She didn't see it."
+   ],
+   "quiz": [
+    {
+     "q": "They didn't ___ the answer.",
+     "options": [
+      "knew",
+      "know"
+     ],
+     "answer": 1,
+     "why": "Didn't + base verbale."
+    }
+   ]
+  },
+  {
+   "id": "bored-boring",
+   "title": "I am boring / I am bored",
+   "wrong": "I'm boring in this lesson.",
+   "right": "I'm bored in this lesson.",
+   "rule": "-ED décrit ce que tu ressens (bored = qui s'ennuie). -ING décrit ce qui provoque le sentiment (boring = ennuyeux). I'm boring = je suis ennuyeux !",
+   "more": [
+    "I'm interested / It's interesting",
+    "She was surprised / It was surprising"
+   ],
+   "quiz": [
+    {
+     "q": "This documentary is really ___ .",
+     "options": [
+      "interested",
+      "interesting"
+     ],
+     "answer": 1,
+     "why": "Le documentaire provoque l'intérêt : interesting."
+    }
+   ]
+  }
+ ],
+ "detective": {
+  "step": "Correct",
+  "title": "Grand Grammar Detective",
+  "type": "detective",
+  "intro": "Huit phrases, huit erreurs fréquentes. Clique sur le groupe de mots fautif.",
+  "items": [
+   {
+    "tokens": [
+     "Last summer",
+     "i",
+     "visited",
+     "Dublin."
+    ],
+    "error": 1,
+    "fix": "Last summer I visited Dublin.",
+    "hints": [
+     "Un petit mot très important…"
+    ],
+    "why": "I toujours en majuscule."
+   },
+   {
+    "tokens": [
+     "The people",
+     "is",
+     "very friendly",
+     "here."
+    ],
+    "error": 1,
+    "fix": "The people are very friendly here.",
+    "hints": [
+     "People est-il singulier ou pluriel ?"
+    ],
+    "why": "People est pluriel : are."
+   },
+   {
+    "tokens": [
+     "My brother",
+     "have",
+     "17 years."
+    ],
+    "error": 1,
+    "fix": "My brother is 17 (years old).",
+    "hints": [
+     "Comment dit-on l'âge ?"
+    ],
+    "why": "L'âge se dit avec BE."
+   },
+   {
+    "tokens": [
+     "She",
+     "said me",
+     "a secret."
+    ],
+    "error": 1,
+    "fix": "She told me a secret.",
+    "hints": [
+     "Suivi de la personne…"
+    ],
+    "why": "Tell + personne : told me."
+   },
+   {
+    "tokens": [
+     "I",
+     "must make",
+     "my homework",
+     "tonight."
+    ],
+    "error": 1,
+    "fix": "I must do my homework tonight.",
+    "hints": [
+     "Make ou do ?"
+    ],
+    "why": "Do homework."
+   },
+   {
+    "tokens": [
+     "Thanks for",
+     "your advices,",
+     "they helped me."
+    ],
+    "error": 1,
+    "fix": "Thanks for your advice, it helped me.",
+    "hints": [
+     "Advice se compte-t-il ?"
+    ],
+    "why": "Advice est indénombrable."
+   },
+   {
+    "tokens": [
+     "We",
+     "live",
+     "in Lyon",
+     "since 2019."
+    ],
+    "error": 1,
+    "fix": "We have lived in Lyon since 2019.",
+    "hints": [
+     "Depuis…"
+    ],
+    "why": "Depuis + situation qui dure : present perfect."
+   },
+   {
+    "tokens": [
+     "I",
+     "am",
+     "agree",
+     "with Tom."
+    ],
+    "error": 1,
+    "fix": "I agree with Tom.",
+    "hints": [
+     "Agree est un verbe."
+    ],
+    "why": "Pas de am devant agree."
+   }
+  ]
+ }
+}

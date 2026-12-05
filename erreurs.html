@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erreurs fréquentes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<style>
+.ehead{background:var(--vocab);color:var(--vocab-ink)}
+.crumb{font-size:15px;font-weight:700;margin-bottom:14px}.crumb a{color:inherit}
+.ehead p{font-size:19px;max-width:62ch;margin:.4em 0 0}
+.jump{display:flex;gap:6px;overflow-x:auto;padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:24px}
+.jump a{flex:none;font-size:14px;font-weight:700;text-decoration:none;color:var(--ink);padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+.egrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:18px}
+.err{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:20px 22px;box-shadow:var(--shadow);scroll-margin-top:90px}
+.err h3{display:flex;gap:10px;align-items:center;font-size:21px}
+.err .n{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--vocab);color:var(--vocab-ink);font:800 15px "Nunito Sans",sans-serif;flex:none}
+.wr{display:grid;gap:6px;margin:6px 0 12px}
+.wr p{margin:0;display:flex;gap:10px;align-items:flex-start;font-size:17px}
+.wr .x{color:var(--ko)}.wr .x span{text-decoration:line-through;text-decoration-thickness:2px}
+.wr .v{color:var(--ok);font-weight:700}
+.wr b{flex:none;width:22px}
+.err .more{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.err .more .chip{background:var(--bg)}
+.err .ex{box-shadow:none;margin:14px 0 0;padding:12px 16px;background:var(--bg);border:0}
+.err .items{margin-top:0}
+.err .item{padding-left:0}.err .item::before{display:none}
+.final{margin-top:40px}
+</style>
+<section class="band ehead" id="ehead"><div class="wrap">
+  <p class="crumb"><a href="toolbox.html">Language Toolbox</a> · Erreurs fréquentes</p>
+  <h1>Les erreurs fréquentes</h1>
+  <p id="intro"></p>
+</div></section>
+<section class="band"><div class="wrap">
+  <div id="review"></div>
+  <nav class="jump" id="jump" aria-label="Liste des erreurs"></nav>
+  <div class="egrid" id="grid"><p class="muted">Chargement…</p></div>
+  <div class="final" id="final"></div>
+</div></section>
+</main>
+<script src="site.js"></script>
+<script src="exercises.js"></script>
+<script>
+{
+  const {esc, icon, frame, data, deco} = EC;
+  frame('toolbox.html');
+  deco(document.getElementById('ehead'), ['vocab', 'bulb', 'pen', 'check', 'extra', 'vocab']);
+  data('erreurs.json').then(d => {
+    document.getElementById('intro').textContent = d.intro;
+    if (d.status === 'a_valider') document.getElementById('review').innerHTML = `<div class="review">${icon('pen')}<span><b>Version de travail.</b> Cette page est en attente de validation par l'enseignante.</span></div>`;
+    document.getElementById('jump').innerHTML = d.errors.map((e, i) => `<a href="#${esc(e.id)}">${i + 1}. ${esc(e.title)}</a>`).join('');
+    document.getElementById('jump').onclick = ev => { const a = ev.target.closest('a'); if (!a) return; ev.preventDefault(); document.getElementById(a.getAttribute('href').slice(1)).scrollIntoView({behavior: 'smooth', block: 'start'}); };
+    const grid = document.getElementById('grid');
+    grid.innerHTML = d.errors.map((e, i) => `<article class="err" id="${esc(e.id)}"><h3><span class="n">${i + 1}</span>${esc(e.title)}</h3>
+      <div class="wr"><p class="x" lang="en"><b>✗</b><span>${esc(e.wrong)}</span></p><p class="v" lang="en"><b>✓</b><span>${esc(e.right)}</span></p></div>
+      <p>${esc(e.rule)}</p>${e.more ? `<div class="more">${e.more.map(m => `<span class="chip" lang="en">${esc(m)}</span>`).join('')}</div>` : ''}
+      <div class="ex ex-mcq" data-i="${i}"><p class="small" style="margin:0;font-weight:800">Teste-toi</p></div></article>`).join('');
+    grid.querySelectorAll('.ex').forEach(box => {
+      const e = d.errors[+box.dataset.i];
+      Exercises.render({type: 'mcq', items: e.quiz.map(q => Object.assign({hints: ['Relis la règle juste au-dessus.']}, q))}, box, 'err:' + e.id);
+    });
+    const fin = document.getElementById('final');
+    fin.innerHTML = `<h2>${esc(d.detective.title)}</h2>`;
+    const box = document.createElement('div');
+    box.className = 'ex ex-detective';
+    box.innerHTML = `<p class="muted" style="margin:0">${esc(d.detective.intro)}</p>`;
+    fin.append(box);
+    Exercises.render(d.detective, box, 'err:final');
+  });
+}
+</script>
+</body>
+</html>

@@ -1,6 +1,78 @@
 {
  "fiches": [
   {
+   "id": "rappel-pronoms",
+   "title": "Rappel : les pronoms (I, me, my, mine, myself)",
+   "group": "Rappels",
+   "level": "A1–A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "pronoms",
+    "personnels",
+    "possessifs",
+    "réfléchis",
+    "mine",
+    "myself",
+    "his",
+    "her"
+   ]
+  },
+  {
+   "id": "rappel-phrase",
+   "title": "Rappel : construire une phrase simple et complexe",
+   "group": "Rappels",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "ordre des mots",
+    "phrase",
+    "syntaxe",
+    "subordonnée",
+    "relative",
+    "who",
+    "which"
+   ]
+  },
+  {
+   "id": "verbes",
+   "title": "Les verbes irréguliers",
+   "group": "Rappels",
+   "level": "A1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "verbes irréguliers",
+    "irregular verbs",
+    "prétérit",
+    "participe passé"
+   ],
+   "href": "verbes.html"
+  },
+  {
+   "id": "erreurs",
+   "title": "Les erreurs fréquentes",
+   "group": "Erreurs fréquentes",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "erreurs",
+    "fautes",
+    "people",
+    "person",
+    "a an",
+    "for me",
+    "to me",
+    "I majuscule",
+    "agree",
+    "say tell",
+    "make do"
+   ],
+   "href": "erreurs.html"
+  },
+  {
    "id": "present-simple-be-ing",
    "title": "Present simple ou BE + ING ?",
    "group": "Temps et aspects",
@@ -49,6 +121,103 @@
    ]
   },
   {
+   "id": "past-perfect",
+   "title": "Le past perfect : le passé du passé",
+   "group": "Temps et aspects",
+   "level": "B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "past perfect",
+    "had",
+    "plus-que-parfait",
+    "antériorité"
+   ]
+  },
+  {
+   "id": "futur",
+   "title": "Parler du futur : will, be going to, BE + ING",
+   "group": "Temps et aspects",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "futur",
+    "will",
+    "going to",
+    "won't",
+    "prédiction"
+   ]
+  },
+  {
+   "id": "questions",
+   "title": "Poser une question et faire une négation",
+   "group": "Syntaxe",
+   "level": "A1–A2",
+   "ready": true,
+   "keywords": [
+    "question",
+    "négation",
+    "auxiliaire",
+    "do",
+    "does",
+    "did"
+   ],
+   "status": "a_valider"
+  },
+  {
+   "id": "determinants",
+   "title": "Les déterminants : a / an, the, Ø, this, that, these, those",
+   "group": "Déterminants et adjectifs",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "articles",
+    "the",
+    "a",
+    "an",
+    "this",
+    "that",
+    "these",
+    "those",
+    "démonstratifs"
+   ]
+  },
+  {
+   "id": "quantifieurs",
+   "title": "Some, any, much, many : les quantifieurs",
+   "group": "Déterminants et adjectifs",
+   "level": "A2",
+   "ready": true,
+   "keywords": [
+    "some",
+    "any",
+    "much",
+    "many",
+    "a lot of",
+    "few",
+    "little"
+   ],
+   "status": "a_valider"
+  },
+  {
+   "id": "adjectifs",
+   "title": "Les adjectifs : place, ordre et accords",
+   "group": "Déterminants et adjectifs",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "adjectifs",
+    "ordre des adjectifs",
+    "-ed",
+    "-ing",
+    "bored",
+    "boring"
+   ]
+  },
+  {
    "id": "voix-passive",
    "title": "La voix passive",
    "group": "Structures",
@@ -93,20 +262,35 @@
    "status": "a_valider"
   },
   {
-   "id": "questions",
-   "title": "Poser une question et faire une négation",
-   "group": "Syntaxe",
-   "level": "A1–A2",
+   "id": "conditionnels",
+   "title": "Les if-clauses : exprimer une condition",
+   "group": "Structures",
+   "level": "B1–B2",
    "ready": true,
+   "status": "a_valider",
    "keywords": [
-    "question",
-    "négation",
-    "auxiliaire",
-    "do",
-    "does",
-    "did"
-   ],
-   "status": "a_valider"
+    "if",
+    "conditionnel",
+    "unless",
+    "would",
+    "hypothèse"
+   ]
+  },
+  {
+   "id": "but",
+   "title": "Exprimer le but : to, in order to, so as to, so that",
+   "group": "Connecteurs",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "but",
+    "objectif",
+    "in order to",
+    "so as to",
+    "so that",
+    "pour"
+   ]
   },
   {
    "id": "opposition-concession",
@@ -134,23 +318,6 @@
     "disagree",
     "I think",
     "in my opinion"
-   ],
-   "status": "a_valider"
-  },
-  {
-   "id": "quantifieurs",
-   "title": "Some, any, much, many : les quantifieurs",
-   "group": "Syntaxe",
-   "level": "A2",
-   "ready": true,
-   "keywords": [
-    "some",
-    "any",
-    "much",
-    "many",
-    "a lot of",
-    "few",
-    "little"
    ],
    "status": "a_valider"
   }
