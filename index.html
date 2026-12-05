@@ -185,6 +185,9 @@ a.rub:hover{transform:translateY(-3px)}
   data('fiches-index.json').then(({fiches}) => {
     index = index.concat(fiches.map(f => ({t: f.title + (f.ready ? '' : ' (en préparation)'), k: (f.title + ' ' + (f.keywords || []).join(' ') + ' ' + f.level).toLowerCase(), href: f.ready ? 'fiche.html#' + f.id : null, ic: 'toolbox'})));
   }).catch(() => {});
+  data('labs-index.json').then(({labs}) => {
+    index = index.concat(labs.map(l => ({t: 'Strategy Lab — ' + l.title, k: (l.title + ' ' + l.what + ' stratégie méthodologie compréhension ' + l.skill).toLowerCase(), href: (l.page || 'module') + '.html#' + l.id, ic: 'strat'})));
+  }).catch(() => {});
   const q = document.getElementById('q'), res = document.getElementById('results');
   const run = () => {
     const v = q.value.trim().toLowerCase();
