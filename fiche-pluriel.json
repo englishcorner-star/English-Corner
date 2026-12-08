@@ -278,5 +278,17 @@
    "id": "err-indenombrables",
    "title": "Les indénombrables"
   }
- ]
+ ],
+ "intro": {
+  "what": "Le pluriel indique qu'il y a plusieurs choses ou personnes. En anglais, on ajoute le plus souvent un -S au nom.",
+  "fr": "Comme en français, on ajoute -S… mais en anglais on le prononce, et il y a plus d'exceptions.",
+  "ex": "one cat → two cats ; one child → three children",
+  "exfr": "un chat → deux chats ; un enfant → trois enfants",
+  "how": [
+   "Règle générale : + S (books).",
+   "Après -S, -SH, -CH, -X : + ES (boxes). Consonne + Y : -IES (cities).",
+   "Il existe des pluriels irréguliers à apprendre (men, women, children, feet, teeth, people).",
+   "L'adjectif reste toujours invariable : two red cars."
+  ]
+ }
 }

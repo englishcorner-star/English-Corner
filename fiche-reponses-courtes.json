@@ -233,5 +233,17 @@
    "id": "auxiliaires",
    "title": "Les auxiliaires"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les réponses courtes permettent de répondre à une question fermée sans répéter toute la phrase, mais sans se contenter d'un yes / no un peu sec.",
+  "fr": "En français, on répond simplement « oui » ou « non » ; en anglais, on reprend l'auxiliaire : Yes, I do.",
+  "ex": "Do you like pizza? — Yes, I do.",
+  "exfr": "Tu aimes la pizza ? — Oui.",
+  "how": [
+   "Yes / No + pronom sujet + auxiliaire de la question.",
+   "Do you…? → Yes, I do / No, I don't. Can she…? → Yes, she can / No, she can't.",
+   "Pas de contraction dans la réponse affirmative (Yes, I am).",
+   "Pour « moi aussi / moi non plus » : So do I / Neither do I."
+  ]
+ }
 }

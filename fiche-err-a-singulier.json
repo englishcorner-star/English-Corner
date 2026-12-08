@@ -119,5 +119,16 @@
    "href": "erreurs.html"
   }
  ],
- "rule": "A / an s'utilise seulement devant un nom singulier dénombrable. Au pluriel, il n'y a pas d'article (ou some) : « des » ne se traduit pas."
+ "rule": "A / an s'utilise seulement devant un nom singulier dénombrable. Au pluriel, il n'y a pas d'article (ou some) : « des » ne se traduit pas.",
+ "intro": {
+  "what": "Une erreur très fréquente chez les francophones, souvent parce qu'on traduit mot à mot depuis le français. Cette fiche t'explique la bonne règle et comment ne plus te tromper.",
+  "fr": "A / an s'utilise seulement devant un nom singulier dénombrable. Au pluriel, il n'y a pas d'article (ou some) : « des » ne se traduit pas.",
+  "ex": "I have two brothers. / She has blue eyes.",
+  "exfr": "✗ À éviter : I have a brothers. / She has a blue eyes.",
+  "how": [
+   "Lis la règle et compare la phrase fausse et la phrase juste.",
+   "Retiens l'astuce « Comment ne plus faire cette erreur ».",
+   "Entraîne-toi avec les exercices, puis relis tes propres copies en cherchant cette erreur."
+  ]
+ }
 }

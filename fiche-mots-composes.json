@@ -183,5 +183,17 @@
    "id": "adjectifs",
    "title": "Les adjectifs"
   }
- ]
+ ],
+ "intro": {
+  "what": "Un mot composé est formé de deux mots (ou plus) qui, ensemble, forment un nouveau mot.",
+  "fr": "En français on dit « brosse à dents » ; en anglais, on colle les mots dans l'ordre inverse : toothbrush.",
+  "ex": "a toothbrush / a swimming pool / a ten-minute walk",
+  "exfr": "une brosse à dents / une piscine / une marche de dix minutes",
+  "how": [
+   "Le DERNIER mot est le mot principal : a toothbrush est une brosse.",
+   "Lis donc le mot composé de droite à gauche pour le traduire.",
+   "Le premier nom reste au singulier (a ten-minute walk).",
+   "Il peut s'écrire en un mot, en deux mots ou avec un trait d'union."
+  ]
+ }
 }

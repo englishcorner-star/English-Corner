@@ -365,5 +365,17 @@
    "id": "v-ing",
    "title": "Les verbes en -ING"
   }
- ]
+ ],
+ "intro": {
+  "what": "Un phrasal verb est un verbe suivi d'une petite particule (up, out, off, on…) qui change, souvent complètement, le sens du verbe.",
+  "fr": "Le français utilise un verbe différent : give (donner) + up = give up (abandonner).",
+  "ex": "Don't give up! / Turn off the light.",
+  "exfr": "N'abandonne pas ! / Éteins la lumière.",
+  "how": [
+   "Verbe + particule = un nouveau sens, à apprendre comme un mot de vocabulaire.",
+   "La particule donne parfois une idée (up = complètement, off = éteindre / partir…).",
+   "Avec un pronom, il se place au milieu : turn it off.",
+   "Ils sont très fréquents à l'oral : les connaître aide énormément à comprendre."
+  ]
+ }
 }

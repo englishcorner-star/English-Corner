@@ -1,410 +1,422 @@
 {
-  "id": "futur",
-  "title": "Parler du futur : will, be going to, BE + ING",
-  "rubric": "toolbox",
-  "group": "Temps et aspects",
-  "level": "A2–B1",
-  "status": "a_valider",
-  "goal": "Parler de l'avenir avec la bonne nuance : une prédiction, une décision prise sur le moment, un projet ou un rendez-vous déjà fixé.",
-  "learn": [
-    "Construire le futur avec will (et won't).",
-    "Utiliser be going to pour une intention ou une prédiction fondée sur un indice.",
-    "Utiliser BE + ING pour un projet déjà organisé.",
-    "Ne pas mettre will après when ou if."
+ "id": "futur",
+ "title": "Parler du futur : will, be going to, BE + ING",
+ "rubric": "toolbox",
+ "group": "Temps et aspects",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Parler de l'avenir avec la bonne nuance : une prédiction, une décision prise sur le moment, un projet ou un rendez-vous déjà fixé.",
+ "learn": [
+  "Construire le futur avec will (et won't).",
+  "Utiliser be going to pour une intention ou une prédiction fondée sur un indice.",
+  "Utiliser BE + ING pour un projet déjà organisé.",
+  "Ne pas mettre will après when ou if."
+ ],
+ "observe": {
+  "intro": "Deux amies parlent de leurs vacances :",
+  "text": [
+   "Jade: I'm flying to Dublin on Friday. My tickets are booked!",
+   "Nora: Lucky you! I'm going to look for a summer job.",
+   "Jade: Look at those clouds, it's going to rain.",
+   "Nora: Oh no, I don't have an umbrella. — Don't worry, I'll lend you mine!",
+   "Jade: I think robots will do most jobs one day, anyway."
   ],
-  "observe": {
-    "intro": "Deux amies parlent de leurs vacances :",
-    "text": [
-      "Jade: I'm flying to Dublin on Friday. My tickets are booked!",
-      "Nora: Lucky you! I'm going to look for a summer job.",
-      "Jade: Look at those clouds, it's going to rain.",
-      "Nora: Oh no, I don't have an umbrella. — Don't worry, I'll lend you mine!",
-      "Jade: I think robots will do most jobs one day, anyway."
-    ],
-    "question": "Repère les différentes façons de parler du futur. Laquelle exprime un rendez-vous fixé ? Une intention ? Une décision prise à l'instant ? Une prédiction ?",
-    "answer": "I'm flying = projet organisé (billets réservés). I'm going to look for = intention. It's going to rain = prédiction fondée sur un indice visible (les nuages). I'll lend you = décision prise sur le moment. Robots will do = prédiction générale, une opinion sur l'avenir."
-  },
-  "when": {
-    "title": "Quelle forme choisir ?",
-    "intro": "L'anglais n'a pas un seul futur : il choisit selon ce que tu sais ou ce que tu as décidé.",
+  "question": "Repère les différentes façons de parler du futur. Laquelle exprime un rendez-vous fixé ? Une intention ? Une décision prise à l'instant ? Une prédiction ?",
+  "answer": "I'm flying = projet organisé (billets réservés). I'm going to look for = intention. It's going to rain = prédiction fondée sur un indice visible (les nuages). I'll lend you = décision prise sur le moment. Robots will do = prédiction générale, une opinion sur l'avenir."
+ },
+ "when": {
+  "title": "Quelle forme choisir ?",
+  "intro": "L'anglais n'a pas un seul futur : il choisit selon ce que tu sais ou ce que tu as décidé.",
+  "rows": [
+   {
+    "situation": "Prédiction, opinion sur l'avenir",
+    "example": "I think the team will win.",
+    "why": "will : ce que je crois qu'il arrivera."
+   },
+   {
+    "situation": "Décision prise au moment où l'on parle",
+    "example": "It's cold. I'll close the window.",
+    "why": "will : je décide maintenant."
+   },
+   {
+    "situation": "Promesse, offre, refus",
+    "example": "I'll help you. / I won't tell anyone.",
+    "why": "will / won't : engagement."
+   },
+   {
+    "situation": "Intention déjà décidée",
+    "example": "I'm going to study medicine.",
+    "why": "be going to : c'était prévu avant de parler."
+   },
+   {
+    "situation": "Prédiction avec un indice visible",
+    "example": "Watch out! You're going to fall!",
+    "why": "be going to : je vois ce qui va se passer."
+   },
+   {
+    "situation": "Projet organisé, rendez-vous",
+    "example": "We're meeting Sam at 6.",
+    "why": "BE + ING : c'est organisé (heure, lieu, billets)."
+   }
+  ]
+ },
+ "build": {
+  "title": "Comment les construire ?",
+  "groups": [
+   {
+    "title": "Will",
+    "rule": "WILL + base verbale, à toutes les personnes.",
     "rows": [
-      {
-        "situation": "Prédiction, opinion sur l'avenir",
-        "example": "I think the team will win.",
-        "why": "will : ce que je crois qu'il arrivera."
-      },
-      {
-        "situation": "Décision prise au moment où l'on parle",
-        "example": "It's cold. I'll close the window.",
-        "why": "will : je décide maintenant."
-      },
-      {
-        "situation": "Promesse, offre, refus",
-        "example": "I'll help you. / I won't tell anyone.",
-        "why": "will / won't : engagement."
-      },
-      {
-        "situation": "Intention déjà décidée",
-        "example": "I'm going to study medicine.",
-        "why": "be going to : c'était prévu avant de parler."
-      },
-      {
-        "situation": "Prédiction avec un indice visible",
-        "example": "Watch out! You're going to fall!",
-        "why": "be going to : je vois ce qui va se passer."
-      },
-      {
-        "situation": "Projet organisé, rendez-vous",
-        "example": "We're meeting Sam at 6.",
-        "why": "BE + ING : c'est organisé (heure, lieu, billets)."
-      }
+     {
+      "form": "Affirmative",
+      "pattern": "Sujet + will ('ll) + base verbale",
+      "example": "She'll call you tonight."
+     },
+     {
+      "form": "Négative",
+      "pattern": "Sujet + won't (will not) + base verbale",
+      "example": "It won't take long."
+     },
+     {
+      "form": "Question",
+      "pattern": "Will + sujet + base verbale ?",
+      "example": "Will you come to the party?"
+     }
     ]
-  },
-  "build": {
-    "title": "Comment les construire ?",
-    "groups": [
-      {
-        "title": "Will",
-        "rule": "WILL + base verbale, à toutes les personnes.",
-        "rows": [
-          {
-            "form": "Affirmative",
-            "pattern": "Sujet + will ('ll) + base verbale",
-            "example": "She'll call you tonight."
-          },
-          {
-            "form": "Négative",
-            "pattern": "Sujet + won't (will not) + base verbale",
-            "example": "It won't take long."
-          },
-          {
-            "form": "Question",
-            "pattern": "Will + sujet + base verbale ?",
-            "example": "Will you come to the party?"
-          }
-        ]
-      },
-      {
-        "title": "Be going to",
-        "rule": "AM / IS / ARE + GOING TO + base verbale.",
-        "rows": [
-          {
-            "form": "Affirmative",
-            "pattern": "Sujet + am/is/are going to + base verbale",
-            "example": "They're going to move to Canada."
-          },
-          {
-            "form": "Négative",
-            "pattern": "Sujet + isn't/aren't going to + base verbale",
-            "example": "I'm not going to give up."
-          },
-          {
-            "form": "Question",
-            "pattern": "Am/Is/Are + sujet + going to + base verbale ?",
-            "example": "Are you going to apply?"
-          }
-        ]
-      }
-    ],
-    "notes": [
-      "Will est un modal : pas de -s, pas de to après (She will comes ✗ / She will to come ✗).",
-      "Après when, if, as soon as, before, after : présent, pas will. When I finish, I'll call you."
+   },
+   {
+    "title": "Be going to",
+    "rule": "AM / IS / ARE + GOING TO + base verbale.",
+    "rows": [
+     {
+      "form": "Affirmative",
+      "pattern": "Sujet + am/is/are going to + base verbale",
+      "example": "They're going to move to Canada."
+     },
+     {
+      "form": "Négative",
+      "pattern": "Sujet + isn't/aren't going to + base verbale",
+      "example": "I'm not going to give up."
+     },
+     {
+      "form": "Question",
+      "pattern": "Am/Is/Are + sujet + going to + base verbale ?",
+      "example": "Are you going to apply?"
+     }
     ]
+   }
+  ],
+  "notes": [
+   "Will est un modal : pas de -s, pas de to après (She will comes ✗ / She will to come ✗).",
+   "Après when, if, as soon as, before, after : présent, pas will. When I finish, I'll call you."
+  ]
+ },
+ "compare": {
+  "title": "Will ou going to ?",
+  "intro": "La question à se poser : la décision est-elle prise maintenant, ou l'était-elle déjà ?",
+  "cols": [
+   {
+    "label": "will",
+    "idea": "Décidé maintenant / prédiction / promesse",
+    "markers": [
+     "I think…",
+     "probably",
+     "I'm sure…",
+     "maybe",
+     "I promise…"
+    ]
+   },
+   {
+    "label": "be going to",
+    "idea": "Décidé avant / indice visible",
+    "markers": [
+     "I've decided…",
+     "Look!",
+     "My plan is…",
+     "this summer (projet)"
+    ]
+   }
+  ],
+  "trap": "Après when et if, le futur se met au présent en anglais : When I will be 18 ✗ → When I am 18, I'll learn to drive.",
+  "variant": "À l'oral, going to se prononce souvent gonna (I'm gonna call her). On l'entend partout, mais on ne l'écrit pas dans une copie."
+ },
+ "mistakes": [
+  {
+   "wrong": "When I will arrive, I'll text you.",
+   "right": "When I arrive, I'll text you.",
+   "rule": "Après when : présent."
   },
-  "compare": {
-    "title": "Will ou going to ?",
-    "intro": "La question à se poser : la décision est-elle prise maintenant, ou l'était-elle déjà ?",
-    "cols": [
-      {
-        "label": "will",
-        "idea": "Décidé maintenant / prédiction / promesse",
-        "markers": [
-          "I think…",
-          "probably",
-          "I'm sure…",
-          "maybe",
-          "I promise…"
-        ]
-      },
-      {
-        "label": "be going to",
-        "idea": "Décidé avant / indice visible",
-        "markers": [
-          "I've decided…",
-          "Look!",
-          "My plan is…",
-          "this summer (projet)"
-        ]
-      }
-    ],
-    "trap": "Après when et if, le futur se met au présent en anglais : When I will be 18 ✗ → When I am 18, I'll learn to drive.",
-    "variant": "À l'oral, going to se prononce souvent gonna (I'm gonna call her). On l'entend partout, mais on ne l'écrit pas dans une copie."
+  {
+   "wrong": "She will comes tomorrow.",
+   "right": "She will come tomorrow.",
+   "rule": "Will + base verbale, sans -s."
   },
-  "mistakes": [
+  {
+   "wrong": "I going to visit my aunt.",
+   "right": "I'm going to visit my aunt.",
+   "rule": "Il faut BE : am / is / are going to."
+  },
+  {
+   "wrong": "The phone is ringing. I'm going to answer it.",
+   "right": "The phone is ringing. I'll answer it.",
+   "rule": "Décision prise sur le moment : will."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne forme du futur",
+   "type": "mcq",
+   "items": [
     {
-      "wrong": "When I will arrive, I'll text you.",
-      "right": "When I arrive, I'll text you.",
-      "rule": "Après when : présent."
+     "q": "Look at that black sky! It ___ rain.",
+     "options": [
+      "will",
+      "is going to"
+     ],
+     "answer": 1,
+     "hints": [
+      "Y a-t-il un indice visible ?"
+     ],
+     "why": "Indice visible (le ciel noir) : is going to."
     },
     {
-      "wrong": "She will comes tomorrow.",
-      "right": "She will come tomorrow.",
-      "rule": "Will + base verbale, sans -s."
+     "q": "\"I can't open this jar.\" — \"Give it to me, I ___ help you.\"",
+     "options": [
+      "'ll",
+      "'m going to"
+     ],
+     "answer": 0,
+     "hints": [
+      "La décision est-elle prise à l'instant ?"
+     ],
+     "why": "Décision et offre sur le moment : I'll."
     },
     {
-      "wrong": "I going to visit my aunt.",
-      "right": "I'm going to visit my aunt.",
-      "rule": "Il faut BE : am / is / are going to."
+     "q": "We ___ Grandma on Sunday. It's all organised.",
+     "options": [
+      "are visiting",
+      "will visit"
+     ],
+     "answer": 0,
+     "hints": [
+      "It's all organised…"
+     ],
+     "why": "Projet organisé : BE + ING (are visiting)."
     },
     {
-      "wrong": "The phone is ringing. I'm going to answer it.",
-      "right": "The phone is ringing. I'll answer it.",
-      "rule": "Décision prise sur le moment : will."
+     "q": "I think people ___ live on Mars one day.",
+     "options": [
+      "will",
+      "are going to"
+     ],
+     "answer": 0,
+     "hints": [
+      "I think + prédiction générale."
+     ],
+     "why": "Prédiction, opinion : will."
+    },
+    {
+     "q": "When she ___ her exams, she'll travel.",
+     "options": [
+      "will finish",
+      "finishes"
+     ],
+     "answer": 1,
+     "hints": [
+      "Que se passe-t-il après when ?"
+     ],
+     "why": "Après when : présent (finishes)."
     }
-  ],
-  "exercises": [
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Conjugue au futur qui convient",
+   "type": "gap",
+   "intro": "Le sens est indiqué entre parenthèses.",
+   "items": [
     {
-      "step": "Recognise",
-      "title": "Choisis la bonne forme du futur",
-      "type": "mcq",
-      "items": [
-        {
-          "q": "Look at that black sky! It ___ rain.",
-          "options": [
-            "will",
-            "is going to"
-          ],
-          "answer": 1,
-          "hints": [
-            "Y a-t-il un indice visible ?"
-          ],
-          "why": "Indice visible (le ciel noir) : is going to."
-        },
-        {
-          "q": "\"I can't open this jar.\" — \"Give it to me, I ___ help you.\"",
-          "options": [
-            "'ll",
-            "'m going to"
-          ],
-          "answer": 0,
-          "hints": [
-            "La décision est-elle prise à l'instant ?"
-          ],
-          "why": "Décision et offre sur le moment : I'll."
-        },
-        {
-          "q": "We ___ Grandma on Sunday. It's all organised.",
-          "options": [
-            "are visiting",
-            "will visit"
-          ],
-          "answer": 0,
-          "hints": [
-            "It's all organised…"
-          ],
-          "why": "Projet organisé : BE + ING (are visiting)."
-        },
-        {
-          "q": "I think people ___ live on Mars one day.",
-          "options": [
-            "will",
-            "are going to"
-          ],
-          "answer": 0,
-          "hints": [
-            "I think + prédiction générale."
-          ],
-          "why": "Prédiction, opinion : will."
-        },
-        {
-          "q": "When she ___ her exams, she'll travel.",
-          "options": [
-            "will finish",
-            "finishes"
-          ],
-          "answer": 1,
-          "hints": [
-            "Que se passe-t-il après when ?"
-          ],
-          "why": "Après when : présent (finishes)."
-        }
-      ]
+     "before": "Don't worry, I",
+     "verb": "promesse : not / forget",
+     "after": "your birthday.",
+     "answers": [
+      "won't forget",
+      "will not forget"
+     ],
+     "hints": [
+      "Promesse à la forme négative."
+     ],
+     "why": "Promesse négative : won't forget."
     },
     {
-      "step": "Apply",
-      "title": "Conjugue au futur qui convient",
-      "type": "gap",
-      "intro": "Le sens est indiqué entre parenthèses.",
-      "items": [
-        {
-          "before": "Don't worry, I",
-          "verb": "promesse : not / forget",
-          "after": "your birthday.",
-          "answers": [
-            "won't forget",
-            "will not forget"
-          ],
-          "hints": [
-            "Promesse à la forme négative."
-          ],
-          "why": "Promesse négative : won't forget."
-        },
-        {
-          "before": "My sister",
-          "verb": "intention : study",
-          "after": "law next year.",
-          "answers": [
-            "is going to study",
-            "'s going to study"
-          ],
-          "hints": [
-            "Intention déjà décidée."
-          ],
-          "why": "Intention : is going to study."
-        },
-        {
-          "before": "",
-          "verb": "question : you / be",
-          "after": "at home tonight?",
-          "answers": [
-            "Will you be"
-          ],
-          "hints": [
-            "Question avec will : Will + sujet + base verbale."
-          ],
-          "why": "Will you be…?"
-        },
-        {
-          "before": "I",
-          "verb": "projet organisé : meet",
-          "after": "my friends at 7 — we've booked a table.",
-          "answers": [
-            "am meeting",
-            "'m meeting"
-          ],
-          "hints": [
-            "Rendez-vous fixé."
-          ],
-          "why": "Projet organisé : am meeting."
-        },
-        {
-          "before": "If it",
-          "verb": "snow",
-          "after": ", we'll build a snowman.",
-          "answers": [
-            "snows"
-          ],
-          "hints": [
-            "Après if…"
-          ],
-          "why": "Après if : présent (snows)."
-        }
-      ]
+     "before": "My sister",
+     "verb": "intention : study",
+     "after": "law next year.",
+     "answers": [
+      "is going to study",
+      "'s going to study"
+     ],
+     "hints": [
+      "Intention déjà décidée."
+     ],
+     "why": "Intention : is going to study."
     },
     {
-      "step": "Correct",
-      "title": "Grammar Detective",
-      "type": "detective",
-      "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
-      "items": [
-        {
-          "tokens": [
-            "As soon as",
-            "I will get",
-            "home,",
-            "I'll call you."
-          ],
-          "error": 1,
-          "fix": "As soon as I get home, I'll call you.",
-          "hints": [
-            "Après as soon as…"
-          ],
-          "why": "Après as soon as : présent."
-        },
-        {
-          "tokens": [
-            "He",
-            "will",
-            "goes",
-            "to university."
-          ],
-          "error": 2,
-          "fix": "He will go to university.",
-          "hints": [
-            "Après will…"
-          ],
-          "why": "Will + base verbale : go."
-        },
-        {
-          "tokens": [
-            "We",
-            "going to",
-            "watch",
-            "the match."
-          ],
-          "error": 1,
-          "fix": "We are going to watch the match.",
-          "hints": [
-            "Il manque un mot."
-          ],
-          "why": "BE est obligatoire : are going to."
-        },
-        {
-          "tokens": [
-            "I promise",
-            "I",
-            "am not going to tell",
-            "anyone."
-          ],
-          "error": 2,
-          "fix": "I promise I won't tell anyone.",
-          "hints": [
-            "Une promesse…"
-          ],
-          "why": "Une promesse s'exprime avec will / won't."
-        }
-      ]
+     "before": "",
+     "verb": "question : you / be",
+     "after": "at home tonight?",
+     "answers": [
+      "Will you be"
+     ],
+     "hints": [
+      "Question avec will : Will + sujet + base verbale."
+     ],
+     "why": "Will you be…?"
     },
     {
-      "step": "Reuse",
-      "title": "À toi d'écrire",
-      "type": "write",
-      "task": "Imagine ta vie dans dix ans. En 60 à 80 mots, parle de tes projets (going to), de ce qui est déjà prévu cette année (BE + ING) et de tes prédictions sur le monde (will).",
-      "min": 60,
-      "max": 80,
-      "criteria": [
-        "J'ai utilisé will pour au moins une prédiction.",
-        "J'ai utilisé be going to pour au moins une intention.",
-        "J'ai utilisé BE + ING pour un projet organisé.",
-        "Je n'ai pas mis will après when ou if."
-      ],
-      "toolbox": [
-        "I'm going to…",
-        "This summer, I'm…",
-        "I think… will…",
-        "Maybe…",
-        "When I'm 25,…",
-        "If…, I'll…"
-      ],
-      "model": "This summer, I'm working in a campsite near La Rochelle to save money. After my baccalauréat, I'm going to study engineering because I love solving problems. When I'm 27, I'll probably live abroad, maybe in Canada. I think cars will drive themselves and people will work from home more often. If I have children one day, I'll teach them English and Spanish."
+     "before": "I",
+     "verb": "projet organisé : meet",
+     "after": "my friends at 7 — we've booked a table.",
+     "answers": [
+      "am meeting",
+      "'m meeting"
+     ],
+     "hints": [
+      "Rendez-vous fixé."
+     ],
+     "why": "Projet organisé : am meeting."
+    },
+    {
+     "before": "If it",
+     "verb": "snow",
+     "after": ", we'll build a snowman.",
+     "answers": [
+      "snows"
+     ],
+     "hints": [
+      "Après if…"
+     ],
+     "why": "Après if : présent (snows)."
     }
-  ],
-  "checklist": [
-    "Je construis le futur avec will et won't.",
-    "Je choisis be going to pour une intention ou un indice visible.",
-    "J'utilise BE + ING pour un projet organisé.",
-    "Je mets le présent après when et if."
-  ],
-  "related": [
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
     {
-      "id": "conditionnels",
-      "title": "Les if-clauses : exprimer une condition"
+     "tokens": [
+      "As soon as",
+      "I will get",
+      "home,",
+      "I'll call you."
+     ],
+     "error": 1,
+     "fix": "As soon as I get home, I'll call you.",
+     "hints": [
+      "Après as soon as…"
+     ],
+     "why": "Après as soon as : présent."
     },
     {
-      "id": "modaux",
-      "title": "Les modaux"
+     "tokens": [
+      "He",
+      "will",
+      "goes",
+      "to university."
+     ],
+     "error": 2,
+     "fix": "He will go to university.",
+     "hints": [
+      "Après will…"
+     ],
+     "why": "Will + base verbale : go."
+    },
+    {
+     "tokens": [
+      "We",
+      "going to",
+      "watch",
+      "the match."
+     ],
+     "error": 1,
+     "fix": "We are going to watch the match.",
+     "hints": [
+      "Il manque un mot."
+     ],
+     "why": "BE est obligatoire : are going to."
+    },
+    {
+     "tokens": [
+      "I promise",
+      "I",
+      "am not going to tell",
+      "anyone."
+     ],
+     "error": 2,
+     "fix": "I promise I won't tell anyone.",
+     "hints": [
+      "Une promesse…"
+     ],
+     "why": "Une promesse s'exprime avec will / won't."
     }
-  ],
-  "folder": "temps",
-  "sub": "Le futur"
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Imagine ta vie dans dix ans. En 60 à 80 mots, parle de tes projets (going to), de ce qui est déjà prévu cette année (BE + ING) et de tes prédictions sur le monde (will).",
+   "min": 60,
+   "max": 80,
+   "criteria": [
+    "J'ai utilisé will pour au moins une prédiction.",
+    "J'ai utilisé be going to pour au moins une intention.",
+    "J'ai utilisé BE + ING pour un projet organisé.",
+    "Je n'ai pas mis will après when ou if."
+   ],
+   "toolbox": [
+    "I'm going to…",
+    "This summer, I'm…",
+    "I think… will…",
+    "Maybe…",
+    "When I'm 25,…",
+    "If…, I'll…"
+   ],
+   "model": "This summer, I'm working in a campsite near La Rochelle to save money. After my baccalauréat, I'm going to study engineering because I love solving problems. When I'm 27, I'll probably live abroad, maybe in Canada. I think cars will drive themselves and people will work from home more often. If I have children one day, I'll teach them English and Spanish."
+  }
+ ],
+ "checklist": [
+  "Je construis le futur avec will et won't.",
+  "Je choisis be going to pour une intention ou un indice visible.",
+  "J'utilise BE + ING pour un projet organisé.",
+  "Je mets le présent après when et if."
+ ],
+ "related": [
+  {
+   "id": "conditionnels",
+   "title": "Les if-clauses : exprimer une condition"
+  },
+  {
+   "id": "modaux",
+   "title": "Les modaux"
+  }
+ ],
+ "folder": "temps",
+ "sub": "Le futur",
+ "intro": {
+  "what": "L'anglais n'a pas un seul futur mais plusieurs façons de parler de l'avenir, selon qu'il s'agit d'une décision, d'une prédiction ou d'un projet.",
+  "fr": "En français on dit « j'irai » ou « je vais aller » ; en anglais il faut choisir entre will, be going to et le présent BE + ING.",
+  "ex": "I'll help you! / I'm going to study law. / I'm meeting Sam at 6.",
+  "exfr": "Je vais t'aider ! / Je vais faire du droit. / Je retrouve Sam à 18 h.",
+  "how": [
+   "Will + base verbale : décision immédiate, promesse, prédiction.",
+   "Be going to + base verbale : intention déjà décidée, ou prédiction à partir d'un indice visible.",
+   "Présent BE + ING : rendez-vous ou projet organisé.",
+   "Pas de will après when, if, as soon as : I'll call you when I arrive."
+  ]
+ }
 }

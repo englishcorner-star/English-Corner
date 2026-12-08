@@ -179,5 +179,17 @@
    "id": "decrire-image",
    "title": "Décrire une image"
   }
- ]
+ ],
+ "intro": {
+  "what": "Une fonction langagière, c'est ce que l'on veut FAIRE avec la langue. Cette fiche te donne les expressions pour imaginer, supposer ce qui pourrait être vrai ou ce qui pourrait se passer.",
+  "fr": "Ce ne sont pas des règles de grammaire mais des « blocs » d'expressions toutes faites, à réutiliser à l'oral comme à l'écrit.",
+  "ex": "It might be a protest.",
+  "exfr": "Il se pourrait que ce soit une manifestation.",
+  "how": [
+   "Choisis une expression dans le tableau selon ton niveau et la situation (oral, écrit, registre familier ou soutenu).",
+   "Fais attention à ce qui la suit : une phrase complète, une base verbale, un V-ING ou un nom.",
+   "Varie les expressions pour ne pas répéter toujours la même.",
+   "Réutilise-les dans les exercices et dans Extra Challenges : c'est en s'en servant qu'on les retient."
+  ]
+ }
 }

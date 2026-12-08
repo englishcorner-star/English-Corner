@@ -227,5 +227,17 @@
    "id": "determinants",
    "title": "Les déterminants"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les distributifs servent à parler des éléments d'un groupe un par un, tous ensemble, ou deux à deux : each, every, all, both, either, neither.",
+  "fr": "Ils correspondent à chaque, tous, les deux, l'un ou l'autre, aucun des deux.",
+  "ex": "Both answers are correct. / Every student has a tablet.",
+  "exfr": "Les deux réponses sont justes. / Chaque élève a une tablette.",
+  "how": [
+   "Each / every + nom singulier, verbe au singulier.",
+   "All + pluriel ou indénombrable.",
+   "Pour deux éléments : both (les deux), either (l'un ou l'autre), neither (aucun des deux).",
+   "Neither est déjà négatif : pas de not dans la phrase."
+  ]
+ }
 }

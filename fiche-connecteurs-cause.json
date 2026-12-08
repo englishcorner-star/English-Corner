@@ -245,5 +245,17 @@
    "id": "opposition-concession",
    "title": "Opposition et concession"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les connecteurs de cause expliquent pourquoi ; ceux de conséquence disent ce qui en résulte.",
+  "fr": "Ils correspondent à « parce que », « comme », « donc », « par conséquent ».",
+  "ex": "It was raining, so we stayed at home.",
+  "exfr": "Il pleuvait, donc nous sommes restés à la maison.",
+  "how": [
+   "Cause : because, as, since + phrase ; because of, due to + nom.",
+   "Conséquence : so, therefore, as a result, consequently.",
+   "So … that : si… que (It was so cold that…).",
+   "À l'écrit, remplace so par therefore pour un style plus soutenu."
+  ]
+ }
 }

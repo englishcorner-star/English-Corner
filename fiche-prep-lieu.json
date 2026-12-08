@@ -334,5 +334,17 @@
    "id": "decrire-image",
    "title": "Décrire une image"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les prépositions de lieu indiquent où se trouve quelque chose ; celles de mouvement indiquent où l'on va et dans quelle direction.",
+  "fr": "Elles correspondent à dans, sur, à, sous, vers, à travers… mais une préposition française peut avoir plusieurs équivalents anglais.",
+  "ex": "The keys are on the table. / She walked into the room.",
+  "exfr": "Les clés sont sur la table. / Elle est entrée dans la pièce.",
+  "how": [
+   "Pour un lieu où l'on est : in (dans), on (sur), at (à un point précis).",
+   "Pour un mouvement : to (vers), into (dans, en entrant), out of (hors de).",
+   "Through (à travers un volume), across (d'un côté à l'autre), along (le long de).",
+   "Pas de to devant home : I go home."
+  ]
+ }
 }

@@ -257,5 +257,17 @@
    "id": "donner-exemple",
    "title": "Donner un exemple"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les connecteurs d'addition servent à ajouter une idée ; ceux d'illustration à donner un exemple.",
+  "fr": "Ils correspondent à « de plus », « en outre », « par exemple », « tel que ».",
+  "ex": "The hotel is cheap. Moreover, it is near the beach.",
+  "exfr": "L'hôtel n'est pas cher. De plus, il est près de la plage.",
+  "how": [
+   "Pour ajouter : and, also, in addition, moreover, furthermore, what's more.",
+   "Pour illustrer : for example, for instance, such as, like.",
+   "Moreover et furthermore se placent en début de phrase, suivis d'une virgule.",
+   "Varie-les pour éviter de répéter and."
+  ]
+ }
 }

@@ -296,5 +296,17 @@
    "id": "rappel-phrase",
    "title": "Construire une phrase complexe"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les propositions relatives servent à donner une précision sur un nom, en reliant deux idées dans une seule phrase.",
+  "fr": "Elles correspondent aux relatives françaises avec qui, que, dont, où.",
+  "ex": "The girl who lives next door is Irish.",
+  "exfr": "La fille qui habite à côté est irlandaise.",
+  "how": [
+   "Choisis le pronom : who (personne), which (chose), that (les deux), whose (possession), where (lieu), what (ce que).",
+   "Place la relative juste après le nom qu'elle précise.",
+   "Ne répète pas le complément dans la relative (the book which I read, et non which I read it).",
+   "Entre virgules (information en plus), jamais that."
+  ]
+ }
 }

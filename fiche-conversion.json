@@ -198,5 +198,17 @@
    "id": "form-verbes",
    "title": "Former des verbes"
   }
- ]
+ ],
+ "intro": {
+  "what": "La conversion permet d'utiliser un même mot comme nom ou comme verbe sans le modifier.",
+  "fr": "En français, on change la terminaison (un courriel → envoyer un courriel) ; en anglais, le mot reste identique.",
+  "ex": "an email → to email ; a text → to text",
+  "exfr": "un e-mail → envoyer un e-mail ; un SMS → envoyer un SMS",
+  "how": [
+   "Regarde la place du mot : après a / the → nom ; après un sujet ou to → verbe.",
+   "Le sens reste lié : a book (un livre) → to book (réserver).",
+   "Pour certains mots, l'accent tonique change : a REcord / to reCORD.",
+   "L'anglais crée sans cesse de nouveaux verbes ainsi (to google)."
+  ]
+ }
 }

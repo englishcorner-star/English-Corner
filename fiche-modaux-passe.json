@@ -264,5 +264,17 @@
    "id": "conditionnels",
    "title": "Les conditionnels"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les modaux au passé permettent de parler du passé avec une nuance : reproche, regret, déduction ou hypothèse sur ce qui s'est passé.",
+  "fr": "Ils correspondent à « tu aurais dû », « il a dû », « il aurait pu », « il n'a pas pu »…",
+  "ex": "You should have told me! / She must have forgotten.",
+  "exfr": "Tu aurais dû me le dire ! / Elle a dû oublier.",
+  "how": [
+   "Forme : modal + have + participe passé.",
+   "Should have : reproche ou regret (aurait dû).",
+   "Must have / can't have : déduction (a dû / n'a pas pu).",
+   "Might / could have : hypothèse ou possibilité non réalisée (a peut-être / aurait pu)."
+  ]
+ }
 }

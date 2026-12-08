@@ -234,5 +234,17 @@
    "id": "form-adjectifs",
    "title": "Former des adjectifs"
   }
- ]
+ ],
+ "intro": {
+  "what": "La formation des adverbes permet de créer un adverbe de manière (comment ?) à partir d'un adjectif.",
+  "fr": "En français on ajoute -ment (rapide → rapidement) ; en anglais, on ajoute -LY.",
+  "ex": "quick → quickly ; happy → happily",
+  "exfr": "rapide → rapidement ; heureux → joyeusement",
+  "how": [
+   "Ajoute -LY à l'adjectif (slow → slowly).",
+   "Consonne + Y → -ILY (easy → easily) ; -LE → -LY (gentle → gently).",
+   "Exceptions : good → well ; fast, hard, late restent identiques.",
+   "L'adjectif décrit un nom ; l'adverbe décrit un verbe."
+  ]
+ }
 }

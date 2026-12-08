@@ -249,5 +249,17 @@
    "id": "raconter",
    "title": "Raconter un événement"
   }
- ]
+ ],
+ "intro": {
+  "what": "Le past BE + ING décrit une action en cours de déroulement dans le passé : ce qu'on était en train de faire, ou le décor d'une histoire.",
+  "fr": "Il correspond souvent à l'imparfait : « je regardais », « j'étais en train de regarder ».",
+  "ex": "I was watching TV when the phone rang.",
+  "exfr": "Je regardais la télé quand le téléphone a sonné.",
+  "how": [
+   "Forme : was / were + verbe en -ING.",
+   "Il exprime une action longue ; l'action courte qui l'interrompt se met au prétérit.",
+   "While + action longue ; when + action courte.",
+   "Les verbes d'état (know, like…) ne se mettent pas à cette forme."
+  ]
+ }
 }

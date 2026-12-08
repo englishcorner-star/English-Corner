@@ -1,374 +1,386 @@
 {
-  "id": "conditionnels",
-  "title": "Les if-clauses : exprimer une condition",
-  "rubric": "toolbox",
-  "group": "Verbes et structures",
-  "level": "B1–B2",
-  "status": "a_valider",
-  "goal": "Formuler une hypothèse, une condition et sa conséquence — du plus réel (une vérité générale) à l'imaginaire (ce qui n'est pas arrivé).",
-  "learn": [
-    "Reconnaître les quatre types de phrases avec if.",
-    "Choisir les bons temps dans chaque partie de la phrase.",
-    "Ne jamais mettre will ou would juste après if.",
-    "Utiliser unless (= if … not)."
+ "id": "conditionnels",
+ "title": "Les if-clauses : exprimer une condition",
+ "rubric": "toolbox",
+ "group": "Verbes et structures",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Formuler une hypothèse, une condition et sa conséquence — du plus réel (une vérité générale) à l'imaginaire (ce qui n'est pas arrivé).",
+ "learn": [
+  "Reconnaître les quatre types de phrases avec if.",
+  "Choisir les bons temps dans chaque partie de la phrase.",
+  "Ne jamais mettre will ou would juste après if.",
+  "Utiliser unless (= if … not)."
+ ],
+ "observe": {
+  "intro": "Quatre élèves répondent à la question « Et si les robots remplaçaient les professeurs ? » :",
+  "text": [
+   "If you heat ice, it melts — machines just follow rules like that.",
+   "If my school buys a robot teacher, I'll ask it to do my homework!",
+   "If robots replaced teachers, students would feel lonely.",
+   "If humans had never invented computers, we wouldn't be talking about this."
   ],
-  "observe": {
-    "intro": "Quatre élèves répondent à la question « Et si les robots remplaçaient les professeurs ? » :",
-    "text": [
-      "If you heat ice, it melts — machines just follow rules like that.",
-      "If my school buys a robot teacher, I'll ask it to do my homework!",
-      "If robots replaced teachers, students would feel lonely.",
-      "If humans had never invented computers, we wouldn't be talking about this."
-    ],
-    "question": "Observe les temps dans la partie avec if et dans l'autre partie. Quelle phrase parle d'un fait toujours vrai ? D'une situation possible ? D'une situation imaginaire ? D'un passé qui n'a pas eu lieu ?",
-    "answer": "1 : présent + présent = vérité générale. 2 : présent + will = situation possible, réelle. 3 : prétérit + would = situation imaginaire, peu probable. 4 : past perfect + would have / would = passé irréel (ce n'est pas arrivé)."
-  },
-  "when": {
-    "title": "Les quatre types de conditions",
-    "intro": "Plus la situation est éloignée de la réalité, plus on « recule » les temps dans la phrase.",
-    "rows": [
-      {
-        "situation": "Zero conditional : vérité générale",
-        "example": "If you mix blue and yellow, you get green.",
-        "why": "If + présent, présent : c'est toujours vrai."
-      },
-      {
-        "situation": "First conditional : situation possible, réelle",
-        "example": "If it rains tomorrow, we'll stay inside.",
-        "why": "If + présent, will + base verbale : ça peut vraiment arriver."
-      },
-      {
-        "situation": "Second conditional : situation imaginaire ou peu probable",
-        "example": "If I won the lottery, I would travel the world.",
-        "why": "If + prétérit, would + base verbale : je l'imagine."
-      },
-      {
-        "situation": "Third conditional : passé irréel, regret",
-        "example": "If I had revised, I would have passed.",
-        "why": "If + past perfect, would have + participe passé : ce n'est pas arrivé."
-      }
+  "question": "Observe les temps dans la partie avec if et dans l'autre partie. Quelle phrase parle d'un fait toujours vrai ? D'une situation possible ? D'une situation imaginaire ? D'un passé qui n'a pas eu lieu ?",
+  "answer": "1 : présent + présent = vérité générale. 2 : présent + will = situation possible, réelle. 3 : prétérit + would = situation imaginaire, peu probable. 4 : past perfect + would have / would = passé irréel (ce n'est pas arrivé)."
+ },
+ "when": {
+  "title": "Les quatre types de conditions",
+  "intro": "Plus la situation est éloignée de la réalité, plus on « recule » les temps dans la phrase.",
+  "rows": [
+   {
+    "situation": "Zero conditional : vérité générale",
+    "example": "If you mix blue and yellow, you get green.",
+    "why": "If + présent, présent : c'est toujours vrai."
+   },
+   {
+    "situation": "First conditional : situation possible, réelle",
+    "example": "If it rains tomorrow, we'll stay inside.",
+    "why": "If + présent, will + base verbale : ça peut vraiment arriver."
+   },
+   {
+    "situation": "Second conditional : situation imaginaire ou peu probable",
+    "example": "If I won the lottery, I would travel the world.",
+    "why": "If + prétérit, would + base verbale : je l'imagine."
+   },
+   {
+    "situation": "Third conditional : passé irréel, regret",
+    "example": "If I had revised, I would have passed.",
+    "why": "If + past perfect, would have + participe passé : ce n'est pas arrivé."
+   }
+  ]
+ },
+ "build": {
+  "title": "Les temps dans chaque partie",
+  "rule": "Jamais WILL ni WOULD dans la partie qui commence par IF.",
+  "rows": [
+   {
+    "form": "Zero",
+    "pattern": "If + présent → présent",
+    "example": "If you press here, it starts."
+   },
+   {
+    "form": "First",
+    "pattern": "If + présent → will + base verbale",
+    "example": "If you hurry, you'll catch the bus."
+   },
+   {
+    "form": "Second",
+    "pattern": "If + prétérit → would + base verbale",
+    "example": "If I lived in London, I would go to concerts every week."
+   },
+   {
+    "form": "Third",
+    "pattern": "If + had + participe passé → would have + participe passé",
+    "example": "If they had left earlier, they wouldn't have missed the train."
+   }
+  ],
+  "notes": [
+   "Les deux parties peuvent être inversées : We'll stay inside if it rains. (Pas de virgule quand if est au milieu.)",
+   "Au second conditional, on écrit souvent were avec I, he, she : If I were you, I would apologise (= à ta place).",
+   "Unless = if … not : Unless you hurry, you'll miss the bus = If you don't hurry…"
+  ]
+ },
+ "compare": {
+  "title": "First ou second conditional ?",
+  "intro": "Les deux parlent de l'avenir. La différence, c'est la probabilité que tu donnes à la situation.",
+  "cols": [
+   {
+    "label": "First (réel)",
+    "idea": "Je pense que c'est possible",
+    "markers": [
+     "If I pass my exams, I'll celebrate.",
+     "If you come, I'll be happy."
     ]
-  },
-  "build": {
-    "title": "Les temps dans chaque partie",
-    "rule": "Jamais WILL ni WOULD dans la partie qui commence par IF.",
-    "rows": [
-      {
-        "form": "Zero",
-        "pattern": "If + présent → présent",
-        "example": "If you press here, it starts."
-      },
-      {
-        "form": "First",
-        "pattern": "If + présent → will + base verbale",
-        "example": "If you hurry, you'll catch the bus."
-      },
-      {
-        "form": "Second",
-        "pattern": "If + prétérit → would + base verbale",
-        "example": "If I lived in London, I would go to concerts every week."
-      },
-      {
-        "form": "Third",
-        "pattern": "If + had + participe passé → would have + participe passé",
-        "example": "If they had left earlier, they wouldn't have missed the train."
-      }
-    ],
-    "notes": [
-      "Les deux parties peuvent être inversées : We'll stay inside if it rains. (Pas de virgule quand if est au milieu.)",
-      "Au second conditional, on écrit souvent were avec I, he, she : If I were you, I would apologise (= à ta place).",
-      "Unless = if … not : Unless you hurry, you'll miss the bus = If you don't hurry…"
+   },
+   {
+    "label": "Second (imaginaire)",
+    "idea": "C'est peu probable ou impossible",
+    "markers": [
+     "If I met the King, I'd ask him a question.",
+     "If I were a bird, I'd fly away."
     ]
+   }
+  ],
+  "trap": "Le français dit « si j'aurais » à l'oral familier, mais c'est faux aussi en français ! En anglais, jamais would après if : If I would have money ✗ → If I had money.",
+  "variant": "En anglais américain familier, on entend parfois If I would have known… Ce n'est pas accepté à l'écrit scolaire."
+ },
+ "mistakes": [
+  {
+   "wrong": "If it will rain, we'll stay home.",
+   "right": "If it rains, we'll stay home.",
+   "rule": "Après if : présent, pas will."
   },
-  "compare": {
-    "title": "First ou second conditional ?",
-    "intro": "Les deux parlent de l'avenir. La différence, c'est la probabilité que tu donnes à la situation.",
-    "cols": [
-      {
-        "label": "First (réel)",
-        "idea": "Je pense que c'est possible",
-        "markers": [
-          "If I pass my exams, I'll celebrate.",
-          "If you come, I'll be happy."
-        ]
-      },
-      {
-        "label": "Second (imaginaire)",
-        "idea": "C'est peu probable ou impossible",
-        "markers": [
-          "If I met the King, I'd ask him a question.",
-          "If I were a bird, I'd fly away."
-        ]
-      }
-    ],
-    "trap": "Le français dit « si j'aurais » à l'oral familier, mais c'est faux aussi en français ! En anglais, jamais would après if : If I would have money ✗ → If I had money.",
-    "variant": "En anglais américain familier, on entend parfois If I would have known… Ce n'est pas accepté à l'écrit scolaire."
+  {
+   "wrong": "If I would be rich, I would buy a house.",
+   "right": "If I were rich, I would buy a house.",
+   "rule": "Second conditional : if + prétérit (were)."
   },
-  "mistakes": [
+  {
+   "wrong": "If she had studied, she would pass.",
+   "right": "If she had studied, she would have passed.",
+   "rule": "Passé irréel : would have + participe passé."
+  },
+  {
+   "wrong": "Unless you don't hurry, you'll be late.",
+   "right": "Unless you hurry, you'll be late.",
+   "rule": "Unless contient déjà la négation."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne forme",
+   "type": "mcq",
+   "items": [
     {
-      "wrong": "If it will rain, we'll stay home.",
-      "right": "If it rains, we'll stay home.",
-      "rule": "Après if : présent, pas will."
+     "q": "If you heat water to 100 °C, it ___ .",
+     "options": [
+      "boils",
+      "would boil"
+     ],
+     "answer": 0,
+     "hints": [
+      "Vérité générale ou hypothèse ?"
+     ],
+     "why": "Vérité générale (zero conditional) : présent, boils."
     },
     {
-      "wrong": "If I would be rich, I would buy a house.",
-      "right": "If I were rich, I would buy a house.",
-      "rule": "Second conditional : if + prétérit (were)."
+     "q": "If I ___ time tomorrow, I'll help you.",
+     "options": [
+      "have",
+      "will have"
+     ],
+     "answer": 0,
+     "hints": [
+      "Après if…"
+     ],
+     "why": "Après if : présent (have)."
     },
     {
-      "wrong": "If she had studied, she would pass.",
-      "right": "If she had studied, she would have passed.",
-      "rule": "Passé irréel : would have + participe passé."
+     "q": "If I ___ you, I would talk to her.",
+     "options": [
+      "am",
+      "were"
+     ],
+     "answer": 1,
+     "hints": [
+      "Situation imaginaire : je ne suis pas toi."
+     ],
+     "why": "Second conditional : If I were you."
     },
     {
-      "wrong": "Unless you don't hurry, you'll be late.",
-      "right": "Unless you hurry, you'll be late.",
-      "rule": "Unless contient déjà la négation."
+     "q": "If we had left earlier, we ___ the plane.",
+     "options": [
+      "wouldn't miss",
+      "wouldn't have missed"
+     ],
+     "answer": 1,
+     "hints": [
+      "Ça s'est passé dans le passé…"
+     ],
+     "why": "Passé irréel : wouldn't have missed."
+    },
+    {
+     "q": "You won't succeed ___ you work harder.",
+     "options": [
+      "if",
+      "unless"
+     ],
+     "answer": 1,
+     "hints": [
+      "= si tu ne travailles pas plus…"
+     ],
+     "why": "Unless = if … not."
     }
-  ],
-  "exercises": [
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Conjugue le verbe entre parenthèses",
+   "type": "gap",
+   "items": [
     {
-      "step": "Recognise",
-      "title": "Choisis la bonne forme",
-      "type": "mcq",
-      "items": [
-        {
-          "q": "If you heat water to 100 °C, it ___ .",
-          "options": [
-            "boils",
-            "would boil"
-          ],
-          "answer": 0,
-          "hints": [
-            "Vérité générale ou hypothèse ?"
-          ],
-          "why": "Vérité générale (zero conditional) : présent, boils."
-        },
-        {
-          "q": "If I ___ time tomorrow, I'll help you.",
-          "options": [
-            "have",
-            "will have"
-          ],
-          "answer": 0,
-          "hints": [
-            "Après if…"
-          ],
-          "why": "Après if : présent (have)."
-        },
-        {
-          "q": "If I ___ you, I would talk to her.",
-          "options": [
-            "am",
-            "were"
-          ],
-          "answer": 1,
-          "hints": [
-            "Situation imaginaire : je ne suis pas toi."
-          ],
-          "why": "Second conditional : If I were you."
-        },
-        {
-          "q": "If we had left earlier, we ___ the plane.",
-          "options": [
-            "wouldn't miss",
-            "wouldn't have missed"
-          ],
-          "answer": 1,
-          "hints": [
-            "Ça s'est passé dans le passé…"
-          ],
-          "why": "Passé irréel : wouldn't have missed."
-        },
-        {
-          "q": "You won't succeed ___ you work harder.",
-          "options": [
-            "if",
-            "unless"
-          ],
-          "answer": 1,
-          "hints": [
-            "= si tu ne travailles pas plus…"
-          ],
-          "why": "Unless = if … not."
-        }
-      ]
+     "before": "If you",
+     "verb": "not / water",
+     "after": "plants, they die.",
+     "answers": [
+      "don't water",
+      "do not water"
+     ],
+     "hints": [
+      "Vérité générale : présent."
+     ],
+     "why": "Zero conditional : don't water."
     },
     {
-      "step": "Apply",
-      "title": "Conjugue le verbe entre parenthèses",
-      "type": "gap",
-      "items": [
-        {
-          "before": "If you",
-          "verb": "not / water",
-          "after": "plants, they die.",
-          "answers": [
-            "don't water",
-            "do not water"
-          ],
-          "hints": [
-            "Vérité générale : présent."
-          ],
-          "why": "Zero conditional : don't water."
-        },
-        {
-          "before": "If she gets the job, she",
-          "verb": "move",
-          "after": "to Manchester.",
-          "answers": [
-            "will move",
-            "'ll move"
-          ],
-          "hints": [
-            "First conditional : will + base verbale."
-          ],
-          "why": "Situation possible : will move."
-        },
-        {
-          "before": "If I",
-          "verb": "speak",
-          "after": "Japanese, I would work in Tokyo.",
-          "answers": [
-            "spoke"
-          ],
-          "hints": [
-            "Second conditional : if + prétérit.",
-            "speak – spoke – spoken"
-          ],
-          "why": "Situation imaginaire : if + prétérit (spoke)."
-        },
-        {
-          "before": "If they had trained more, they",
-          "verb": "win",
-          "after": "the final.",
-          "answers": [
-            "would have won",
-            "'d have won"
-          ],
-          "hints": [
-            "Third conditional : would have + participe passé."
-          ],
-          "why": "Passé irréel : would have won."
-        },
-        {
-          "before": "If I had a dog, I",
-          "verb": "walk",
-          "after": "it every morning.",
-          "answers": [
-            "would walk",
-            "'d walk"
-          ],
-          "hints": [
-            "Second conditional : would + base verbale."
-          ],
-          "why": "Second conditional : would walk."
-        }
-      ]
+     "before": "If she gets the job, she",
+     "verb": "move",
+     "after": "to Manchester.",
+     "answers": [
+      "will move",
+      "'ll move"
+     ],
+     "hints": [
+      "First conditional : will + base verbale."
+     ],
+     "why": "Situation possible : will move."
     },
     {
-      "step": "Correct",
-      "title": "Grammar Detective",
-      "type": "detective",
-      "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
-      "items": [
-        {
-          "tokens": [
-            "If",
-            "you will come,",
-            "bring",
-            "some snacks."
-          ],
-          "error": 1,
-          "fix": "If you come, bring some snacks.",
-          "hints": [
-            "Après if…"
-          ],
-          "why": "Pas de will après if."
-        },
-        {
-          "tokens": [
-            "If",
-            "I would have",
-            "a car,",
-            "I would drive to school."
-          ],
-          "error": 1,
-          "fix": "If I had a car, I would drive to school.",
-          "hints": [
-            "Pas de would après if."
-          ],
-          "why": "Second conditional : if + prétérit (had)."
-        },
-        {
-          "tokens": [
-            "If",
-            "he had called me,",
-            "I would help",
-            "him."
-          ],
-          "error": 2,
-          "fix": "If he had called me, I would have helped him.",
-          "hints": [
-            "L'action est passée et n'a pas eu lieu."
-          ],
-          "why": "Third conditional : would have helped."
-        },
-        {
-          "tokens": [
-            "Unless",
-            "you don't",
-            "hurry,",
-            "you'll miss the bus."
-          ],
-          "error": 1,
-          "fix": "Unless you hurry, you'll miss the bus.",
-          "hints": [
-            "Unless contient déjà une négation."
-          ],
-          "why": "Unless + affirmatif : unless you hurry."
-        }
-      ]
+     "before": "If I",
+     "verb": "speak",
+     "after": "Japanese, I would work in Tokyo.",
+     "answers": [
+      "spoke"
+     ],
+     "hints": [
+      "Second conditional : if + prétérit.",
+      "speak – spoke – spoken"
+     ],
+     "why": "Situation imaginaire : if + prétérit (spoke)."
     },
     {
-      "step": "Reuse",
-      "title": "À toi d'imaginer",
-      "type": "write",
-      "task": "Réponds en 60 à 80 mots à la question : « What would you do if you could change one thing in your school? » Utilise au moins trois types de conditions.",
-      "min": 60,
-      "max": 80,
-      "criteria": [
-        "J'ai utilisé le second conditional (if + prétérit, would).",
-        "J'ai utilisé le first conditional (if + présent, will).",
-        "J'ai essayé un third conditional ou unless.",
-        "Aucun will ni would après if."
-      ],
-      "toolbox": [
-        "If I could…, I would…",
-        "If I were the head teacher,…",
-        "If we have…, we'll…",
-        "Unless…",
-        "If … had…, … would have…"
-      ],
-      "model": "If I could change one thing in my school, I would create a quiet room where students could read or rest. If I were the head teacher, I would also start classes at nine. Some people say it's too expensive, but if we organise a fundraising event, we'll find the money. Unless we act, nothing will change. If someone had suggested this idea before, students would have felt less stressed."
+     "before": "If they had trained more, they",
+     "verb": "win",
+     "after": "the final.",
+     "answers": [
+      "would have won",
+      "'d have won"
+     ],
+     "hints": [
+      "Third conditional : would have + participe passé."
+     ],
+     "why": "Passé irréel : would have won."
+    },
+    {
+     "before": "If I had a dog, I",
+     "verb": "walk",
+     "after": "it every morning.",
+     "answers": [
+      "would walk",
+      "'d walk"
+     ],
+     "hints": [
+      "Second conditional : would + base verbale."
+     ],
+     "why": "Second conditional : would walk."
     }
-  ],
-  "checklist": [
-    "Je reconnais les quatre types de conditions.",
-    "Je choisis les bons temps dans chaque partie.",
-    "Je ne mets jamais will ou would après if.",
-    "J'utilise unless correctement."
-  ],
-  "related": [
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
     {
-      "id": "futur",
-      "title": "Parler du futur"
+     "tokens": [
+      "If",
+      "you will come,",
+      "bring",
+      "some snacks."
+     ],
+     "error": 1,
+     "fix": "If you come, bring some snacks.",
+     "hints": [
+      "Après if…"
+     ],
+     "why": "Pas de will après if."
     },
     {
-      "id": "past-perfect",
-      "title": "Le past perfect"
+     "tokens": [
+      "If",
+      "I would have",
+      "a car,",
+      "I would drive to school."
+     ],
+     "error": 1,
+     "fix": "If I had a car, I would drive to school.",
+     "hints": [
+      "Pas de would après if."
+     ],
+     "why": "Second conditional : if + prétérit (had)."
+    },
+    {
+     "tokens": [
+      "If",
+      "he had called me,",
+      "I would help",
+      "him."
+     ],
+     "error": 2,
+     "fix": "If he had called me, I would have helped him.",
+     "hints": [
+      "L'action est passée et n'a pas eu lieu."
+     ],
+     "why": "Third conditional : would have helped."
+    },
+    {
+     "tokens": [
+      "Unless",
+      "you don't",
+      "hurry,",
+      "you'll miss the bus."
+     ],
+     "error": 1,
+     "fix": "Unless you hurry, you'll miss the bus.",
+     "hints": [
+      "Unless contient déjà une négation."
+     ],
+     "why": "Unless + affirmatif : unless you hurry."
     }
-  ],
-  "folder": "verbes",
-  "sub": "Conditions, souhaits et préférences"
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'imaginer",
+   "type": "write",
+   "task": "Réponds en 60 à 80 mots à la question : « What would you do if you could change one thing in your school? » Utilise au moins trois types de conditions.",
+   "min": 60,
+   "max": 80,
+   "criteria": [
+    "J'ai utilisé le second conditional (if + prétérit, would).",
+    "J'ai utilisé le first conditional (if + présent, will).",
+    "J'ai essayé un third conditional ou unless.",
+    "Aucun will ni would après if."
+   ],
+   "toolbox": [
+    "If I could…, I would…",
+    "If I were the head teacher,…",
+    "If we have…, we'll…",
+    "Unless…",
+    "If … had…, … would have…"
+   ],
+   "model": "If I could change one thing in my school, I would create a quiet room where students could read or rest. If I were the head teacher, I would also start classes at nine. Some people say it's too expensive, but if we organise a fundraising event, we'll find the money. Unless we act, nothing will change. If someone had suggested this idea before, students would have felt less stressed."
+  }
+ ],
+ "checklist": [
+  "Je reconnais les quatre types de conditions.",
+  "Je choisis les bons temps dans chaque partie.",
+  "Je ne mets jamais will ou would après if.",
+  "J'utilise unless correctement."
+ ],
+ "related": [
+  {
+   "id": "futur",
+   "title": "Parler du futur"
+  },
+  {
+   "id": "past-perfect",
+   "title": "Le past perfect"
+  }
+ ],
+ "folder": "verbes",
+ "sub": "Conditions, souhaits et préférences",
+ "intro": {
+  "what": "Les conditionnels expriment une condition et sa conséquence : ce qui arrive (ou arriverait, ou serait arrivé) si…",
+  "fr": "Ils correspondent aux phrases en « si » françaises : « Si tu viens, on ira… », « Si j'étais riche, je voyagerais… ».",
+  "ex": "If I were rich, I would travel the world.",
+  "exfr": "Si j'étais riche, je ferais le tour du monde.",
+  "how": [
+   "Type 0 : If + présent, présent (vérité générale).",
+   "Type 1 : If + présent, will + base verbale (possible, réel).",
+   "Type 2 : If + prétérit, would + base verbale (imaginaire, irréel).",
+   "Type 3 : If + past perfect, would have + participe passé (irréel du passé). Jamais de will / would après if."
+  ]
+ }
 }

@@ -171,5 +171,17 @@
    "id": "infinitif-to",
    "title": "Infinitif ou V-ING"
   }
- ]
+ ],
+ "intro": {
+  "what": "Une fonction langagière, c'est ce que l'on veut FAIRE avec la langue. Cette fiche te donne les expressions pour dire ce que l'on aime ou n'aime pas, avec des nuances.",
+  "fr": "Ce ne sont pas des règles de grammaire mais des « blocs » d'expressions toutes faites, à réutiliser à l'oral comme à l'écrit.",
+  "ex": "I'm really into manga, but I can't stand horror films.",
+  "exfr": "Je suis fan de mangas, mais je ne supporte pas les films d'horreur.",
+  "how": [
+   "Choisis une expression dans le tableau selon ton niveau et la situation (oral, écrit, registre familier ou soutenu).",
+   "Fais attention à ce qui la suit : une phrase complète, une base verbale, un V-ING ou un nom.",
+   "Varie les expressions pour ne pas répéter toujours la même.",
+   "Réutilise-les dans les exercices et dans Extra Challenges : c'est en s'en servant qu'on les retient."
+  ]
+ }
 }

@@ -236,5 +236,17 @@
    "id": "mots-interrogatifs",
    "title": "How often…?"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les adverbes de fréquence indiquent à quelle fréquence on fait quelque chose : toujours, souvent, parfois, jamais…",
+  "fr": "Ils correspondent à toujours, d'habitude, souvent, parfois, rarement, jamais.",
+  "ex": "I always walk to school. / She is never late.",
+  "exfr": "Je vais toujours à l'école à pied. / Elle n'est jamais en retard.",
+  "how": [
+   "Du plus fréquent au moins fréquent : always, usually, often, sometimes, rarely, never.",
+   "Ils se placent devant le verbe principal (I often go).",
+   "Mais après BE (She is always late).",
+   "Les expressions (every day, twice a week) se placent en fin de phrase."
+  ]
+ }
 }

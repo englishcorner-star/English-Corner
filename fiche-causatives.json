@@ -217,5 +217,17 @@
    "id": "infinitif-to",
    "title": "L'infinitif avec ou sans TO"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les structures causatives servent à dire qu'on fait faire quelque chose par quelqu'un, qu'on oblige quelqu'un ou qu'on le laisse faire.",
+  "fr": "Elles correspondent à « faire faire », « se faire + infinitif », « laisser faire ».",
+  "ex": "I had my hair cut. / My parents let me go out.",
+  "exfr": "Je me suis fait couper les cheveux. / Mes parents me laissent sortir.",
+  "how": [
+   "Have / get + objet + participe passé : faire faire (par un professionnel).",
+   "Make + personne + base verbale : obliger.",
+   "Let + personne + base verbale : laisser, autoriser.",
+   "Get + personne + to + base verbale : persuader quelqu'un de faire."
+  ]
+ }
 }

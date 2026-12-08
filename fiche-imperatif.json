@@ -183,5 +183,17 @@
    "id": "politesse",
    "title": "Exprimer la politesse"
   }
- ]
+ ],
+ "intro": {
+  "what": "L'impératif sert à donner un ordre, une consigne, un conseil ou une invitation.",
+  "fr": "Comme en français (« Ferme la porte ! », « Allons-y ! »), mais il n'y a qu'une seule forme pour tu et vous.",
+  "ex": "Close the door, please. / Let's go!",
+  "exfr": "Ferme la porte, s'il te plaît. / Allons-y !",
+  "how": [
+   "Affirmatif : base verbale seule, sans sujet (Listen!).",
+   "Négatif : don't + base verbale (Don't touch!).",
+   "Pour « nous » : let's + base verbale (Let's start).",
+   "Ajoute please pour être poli."
+  ]
+ }
 }

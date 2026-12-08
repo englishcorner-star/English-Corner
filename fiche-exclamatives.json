@@ -205,5 +205,17 @@
    "id": "adjectifs",
    "title": "Les adjectifs"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les phrases exclamatives expriment une émotion forte : surprise, admiration, indignation.",
+  "fr": "Elles correspondent à « Quel… ! », « Comme c'est… ! », « tellement… » en français.",
+  "ex": "What a beautiful day! / It's so funny!",
+  "exfr": "Quelle belle journée ! / C'est tellement drôle !",
+  "how": [
+   "Avec un nom : What a / an + (adjectif) + nom singulier ; What + nom pluriel ou indénombrable.",
+   "Avec un adjectif seul : How + adjectif ! ou so + adjectif.",
+   "Such a + (adjectif) + nom : She's such a nice person.",
+   "So / such … that : pour une conséquence (It was so cold that…)."
+  ]
+ }
 }

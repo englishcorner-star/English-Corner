@@ -214,5 +214,17 @@
    "id": "hypothese",
    "title": "Formuler une hypothèse"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les connecteurs de condition posent une condition : si, à moins que, à condition que, au cas où…",
+  "fr": "Ils correspondent à « si », « à moins que », « tant que », « à condition que », « au cas où ».",
+  "ex": "You can go out as long as you're back by ten.",
+  "exfr": "Tu peux sortir du moment que tu rentres avant 22 h.",
+  "how": [
+   "If : si. Unless : à moins que, sauf si (= if … not).",
+   "As long as / provided that : à condition que.",
+   "In case : au cas où (par précaution). Otherwise : sinon.",
+   "Pas de will après ces connecteurs : présent pour le futur."
+  ]
+ }
 }

@@ -283,5 +283,17 @@
    "id": "present-perfect",
    "title": "Le present perfect"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les prépositions de temps situent un moment (at, on, in) ou expriment une durée (for, since, during, until…).",
+  "fr": "« À », « en », « le », « pendant », « depuis » se traduisent différemment selon le contexte.",
+  "ex": "I was born in 2009, on 5 May, at 6 am.",
+  "exfr": "Je suis né en 2009, le 5 mai, à 6 heures.",
+  "how": [
+   "At : heure, moment précis. On : jour, date. In : mois, saison, année.",
+   "For : durée (for two hours). Since : point de départ (since Monday).",
+   "During : pendant (au cours de) ; until : jusqu'à ; by : au plus tard.",
+   "Ago se place après la durée : three years ago."
+  ]
+ }
 }

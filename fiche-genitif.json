@@ -222,5 +222,17 @@
    "id": "determinants",
    "title": "Les déterminants"
   }
- ]
+ ],
+ "intro": {
+  "what": "Le génitif ('s) sert à exprimer la possession ou un lien entre une personne et une chose.",
+  "fr": "Il remplace « le … de … » : le vélo de Tom → Tom's bike. L'ordre est inversé par rapport au français.",
+  "ex": "This is my sister's room.",
+  "exfr": "C'est la chambre de ma sœur.",
+  "how": [
+   "Possesseur + 's + objet possédé (Tom's bike).",
+   "Pluriel en -s : apostrophe seule (my parents' house).",
+   "Pas d'article devant l'objet (Tom's car, pas the Tom's car).",
+   "Pour les choses, on préfère of : the end of the film."
+  ]
+ }
 }

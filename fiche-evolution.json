@@ -191,5 +191,17 @@
    "id": "present-perfect",
    "title": "Le present perfect"
   }
- ]
+ ],
+ "intro": {
+  "what": "Une fonction langagière, c'est ce que l'on veut FAIRE avec la langue. Cette fiche te donne les expressions pour décrire comment une situation change : hausse, baisse, stabilité.",
+  "fr": "Ce ne sont pas des règles de grammaire mais des « blocs » d'expressions toutes faites, à réutiliser à l'oral comme à l'écrit.",
+  "ex": "Prices have risen sharply since 2020.",
+  "exfr": "Les prix ont fortement augmenté depuis 2020.",
+  "how": [
+   "Choisis une expression dans le tableau selon ton niveau et la situation (oral, écrit, registre familier ou soutenu).",
+   "Fais attention à ce qui la suit : une phrase complète, une base verbale, un V-ING ou un nom.",
+   "Varie les expressions pour ne pas répéter toujours la même.",
+   "Réutilise-les dans les exercices et dans Extra Challenges : c'est en s'en servant qu'on les retient."
+  ]
+ }
 }

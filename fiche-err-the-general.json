@@ -116,5 +116,16 @@
    "href": "erreurs.html"
   }
  ],
- "rule": "Pour parler d'une notion ou d'une catégorie en général, l'anglais n'utilise pas d'article. The désigne quelque chose de précis."
+ "rule": "Pour parler d'une notion ou d'une catégorie en général, l'anglais n'utilise pas d'article. The désigne quelque chose de précis.",
+ "intro": {
+  "what": "Une erreur très fréquente chez les francophones, souvent parce qu'on traduit mot à mot depuis le français. Cette fiche t'explique la bonne règle et comment ne plus te tromper.",
+  "fr": "Pour parler d'une notion ou d'une catégorie en général, l'anglais n'utilise pas d'article. The désigne quelque chose de précis.",
+  "ex": "Life is beautiful. / I love chocolate.",
+  "exfr": "✗ À éviter : The life is beautiful. / I love the chocolate.",
+  "how": [
+   "Lis la règle et compare la phrase fausse et la phrase juste.",
+   "Retiens l'astuce « Comment ne plus faire cette erreur ».",
+   "Entraîne-toi avec les exercices, puis relis tes propres copies en cherchant cette erreur."
+  ]
+ }
 }

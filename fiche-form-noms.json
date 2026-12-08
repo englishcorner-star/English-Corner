@@ -210,5 +210,17 @@
    "id": "orthographe-mots",
    "title": "Les transformations orthographiques"
   }
- ]
+ ],
+ "intro": {
+  "what": "La formation des noms permet de fabriquer un nom à partir d'un adjectif ou d'un verbe, en ajoutant une terminaison (un suffixe).",
+  "fr": "Comme en français : heureux → bonheur, développer → développement.",
+  "ex": "happy → happiness ; develop → development",
+  "exfr": "heureux → bonheur ; développer → développement",
+  "how": [
+   "Repère le mot de base (adjectif ou verbe).",
+   "Ajoute le suffixe adapté : -ness, -ity, -ment, -tion, -er…",
+   "Attention aux changements d'orthographe (happy → happiness).",
+   "Le suffixe t'aide à reconnaître un nom dans un texte, même inconnu."
+  ]
+ }
 }

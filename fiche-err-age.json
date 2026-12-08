@@ -115,5 +115,16 @@
    "href": "erreurs.html"
   }
  ],
- "rule": "En anglais, on « est » son âge : BE + nombre (+ years old). Have ne s'utilise jamais pour l'âge."
+ "rule": "En anglais, on « est » son âge : BE + nombre (+ years old). Have ne s'utilise jamais pour l'âge.",
+ "intro": {
+  "what": "Une erreur très fréquente chez les francophones, souvent parce qu'on traduit mot à mot depuis le français. Cette fiche t'explique la bonne règle et comment ne plus te tromper.",
+  "fr": "En anglais, on « est » son âge : BE + nombre (+ years old). Have ne s'utilise jamais pour l'âge.",
+  "ex": "I am 16 (years old).",
+  "exfr": "✗ À éviter : I have 16 years.",
+  "how": [
+   "Lis la règle et compare la phrase fausse et la phrase juste.",
+   "Retiens l'astuce « Comment ne plus faire cette erreur ».",
+   "Entraîne-toi avec les exercices, puis relis tes propres copies en cherchant cette erreur."
+  ]
+ }
 }

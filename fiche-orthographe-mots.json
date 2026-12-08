@@ -238,5 +238,17 @@
    "id": "err-homophones",
    "title": "Erreur fréquente : les homophones"
   }
- ]
+ ],
+ "intro": {
+  "what": "Quand on ajoute une terminaison à un mot (-s, -ed, -ing, -er, -ness, -ly…), son orthographe change parfois.",
+  "fr": "Comme en français, il y a des règles : on n'écrit pas « happyness » mais happiness.",
+  "ex": "lonely → loneliness ; stop → stopped ; make → making",
+  "exfr": "seul → solitude ; arrêter → arrêté ; faire → en faisant",
+  "how": [
+   "Consonne + Y → I devant la terminaison (happy → happiness).",
+   "Le E muet tombe devant une voyelle (make → making).",
+   "Une consonne finale se double après une voyelle courte accentuée (stop → stopped).",
+   "Relis toujours spécialement tes -ing, -ed et -ness."
+  ]
+ }
 }

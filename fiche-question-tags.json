@@ -225,5 +225,17 @@
    "id": "auxiliaires",
    "title": "Les auxiliaires"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les question tags sont de petites questions ajoutées à la fin d'une phrase pour demander confirmation ou pour inviter l'autre à réagir.",
+  "fr": "C'est l'équivalent de « n'est-ce pas ? », « hein ? », « non ? » en français.",
+  "ex": "It's cold today, isn't it?",
+  "exfr": "Il fait froid aujourd'hui, n'est-ce pas ?",
+  "how": [
+   "Repère l'auxiliaire de la phrase (is, are, have, can, will…). S'il n'y en a pas, utilise do / does / did.",
+   "Inverse la polarité : phrase affirmative → tag négatif ; phrase négative → tag affirmatif.",
+   "Reprends le sujet sous forme de pronom (Tom → he).",
+   "Intonation montante = vraie question ; descendante = on attend juste une confirmation."
+  ]
+ }
 }

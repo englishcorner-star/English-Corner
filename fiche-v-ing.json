@@ -228,5 +228,17 @@
    "id": "present-simple-be-ing",
    "title": "Present simple et BE + ING"
   }
- ]
+ ],
+ "intro": {
+  "what": "La forme en -ING ne sert pas qu'aux temps en BE + ING : elle peut être un nom (le fait de faire) ou équivaloir au participe présent (en faisant).",
+  "fr": "Elle se traduit souvent par un infinitif (« Nager est bon ») ou par « en + participe présent » (« en mangeant »).",
+  "ex": "Swimming is good for you. / You learn by practising.",
+  "exfr": "Nager est bon pour la santé. / On apprend en pratiquant.",
+  "how": [
+   "Comme sujet : Reading is fun (lire).",
+   "Après une préposition : without saying, before leaving, by working.",
+   "By + V-ING = moyen ; while + V-ING = en même temps.",
+   "Après un nom : the girl sitting next to me (la fille assise à côté de moi)."
+  ]
+ }
 }

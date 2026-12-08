@@ -234,5 +234,17 @@
    "id": "politesse",
    "title": "Exprimer la politesse"
   }
- ]
+ ],
+ "intro": {
+  "what": "Une question indirecte est une question « emballée » dans une phrase : pour être plus poli, ou pour rapporter la question de quelqu'un.",
+  "fr": "Comme en français : « Où est la gare ? » → « Pourriez-vous me dire où est la gare ? ».",
+  "ex": "Could you tell me where the station is?",
+  "exfr": "Pourriez-vous me dire où se trouve la gare ?",
+  "how": [
+   "On commence par une formule : Could you tell me…? Do you know…? I wonder…, He asked…",
+   "Puis on remet l'ordre normal : sujet + verbe (plus d'inversion !).",
+   "Do / does / did disparaissent.",
+   "Question fermée : on ajoute if ou whether (I wonder if he's coming)."
+  ]
+ }
 }

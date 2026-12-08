@@ -370,5 +370,17 @@
    "id": "auxiliaires",
    "title": "Les auxiliaires"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les mots interrogatifs (les « WH- words ») servent à poser des questions ouvertes : qui, quoi, où, quand, pourquoi, comment, combien…",
+  "fr": "Ils correspondent à qui, que, où, quand, pourquoi, comment, combien en français.",
+  "ex": "Why are you late?",
+  "exfr": "Pourquoi es-tu en retard ?",
+  "how": [
+   "Choisis le mot selon l'information demandée (lieu → where, temps → when, raison → why…).",
+   "Place-le en début de phrase, suivi de l'auxiliaire puis du sujet.",
+   "How peut se combiner : how much, how many, how long, how often, how old.",
+   "What … like? sert à demander une description : What's your town like?"
+  ]
+ }
 }

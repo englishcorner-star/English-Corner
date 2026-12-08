@@ -256,5 +256,17 @@
    "id": "emotions",
    "title": "Exprimer ses émotions"
   }
- ]
+ ],
+ "intro": {
+  "what": "Beaucoup d'adjectifs existent sous deux formes : en -ED pour ce que l'on ressent, en -ING pour ce qui provoque ce sentiment.",
+  "fr": "En français, on a souvent deux mots différents : intéressé / intéressant, fatigué / fatigant.",
+  "ex": "I'm bored because this film is boring.",
+  "exfr": "Je m'ennuie parce que ce film est ennuyeux.",
+  "how": [
+   "-ED : décrit une personne et ce qu'elle ressent (I'm interested).",
+   "-ING : décrit la cause, la chose ou la personne qui provoque le sentiment (it's interesting).",
+   "Pose-toi la question : je parle de l'émotion ou de ce qui la provoque ?",
+   "Attention : I'm boring = je suis ennuyeux !"
+  ]
+ }
 }

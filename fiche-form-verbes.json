@@ -159,5 +159,17 @@
    "id": "suffixes",
    "title": "Les suffixes"
   }
- ]
+ ],
+ "intro": {
+  "what": "La formation des verbes permet de créer un verbe à partir d'un adjectif ou d'un nom.",
+  "fr": "Comme en français : moderne → moderniser, simple → simplifier.",
+  "ex": "modern → modernise ; simple → simplify",
+  "exfr": "moderne → moderniser ; simple → simplifier",
+  "how": [
+   "Repère l'adjectif ou le nom de base.",
+   "Ajoute un suffixe (-ise, -ify, -en, -ate) ou un préfixe (en-).",
+   "-ise (UK) et -ize (US) sont tous les deux corrects.",
+   "Certains verbes se forment sans rien ajouter (an email → to email)."
+  ]
+ }
 }

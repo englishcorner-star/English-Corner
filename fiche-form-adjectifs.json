@@ -212,5 +212,17 @@
    "id": "form-adverbes",
    "title": "Former des adverbes"
   }
- ]
+ ],
+ "intro": {
+  "what": "La formation des adjectifs permet de fabriquer un adjectif à partir d'un nom ou d'un verbe grâce à un suffixe.",
+  "fr": "Comme en français : danger → dangereux, utile → inutile.",
+  "ex": "danger → dangerous ; care → careful / careless",
+  "exfr": "danger → dangereux ; soin → soigneux / négligent",
+  "how": [
+   "Repère le nom ou le verbe de base.",
+   "Ajoute un suffixe : -ous, -ful (plein de), -less (sans), -able (qu'on peut), -al, -ive, -y…",
+   "-ful et -less sont souvent contraires (careful / careless).",
+   "-ful ne prend qu'un seul L (beautiful)."
+  ]
+ }
 }

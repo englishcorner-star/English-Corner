@@ -52,6 +52,15 @@
 .mist .r{color:var(--ok);font-weight:700}
 @media(max-width:700px){.duo,.mist{grid-template-columns:minmax(0,1fr)}}
 .review{margin-top:0}
+.intro .what{font-size:19px;margin:0 0 12px}
+.intro .frq{display:flex;gap:10px;align-items:flex-start;background:var(--hint-bg);border-radius:16px;padding:12px 16px;margin:0 0 12px}
+.intro .frq .icon{flex:none;margin-top:3px}
+.intro .iex{border-left:5px solid var(--toolbox-ink);background:var(--paper);border-radius:0 16px 16px 0;padding:12px 18px;margin:0 0 14px}
+.intro .iex p{margin:0}.intro .iex p[lang=en]{font-size:19px}
+.intro h4{margin:6px 0 8px}
+.intro .how{margin:0;padding-left:0;list-style:none;counter-reset:h;display:grid;gap:8px}
+.intro .how li{display:flex;gap:10px;counter-increment:h}
+.intro .how li::before{content:counter(h);flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--toolbox);color:var(--toolbox-ink);font-weight:800;font-size:14px}
 .say{min-height:30px;padding:2px 8px;border-color:var(--line);vertical-align:middle;margin-left:4px}.say .icon{width:16px;height:16px}
 .callout.tipbig{background:var(--ok-bg);font-size:17px}
 .bgroup{margin-top:22px;padding:18px 20px;border-radius:20px;background:var(--paper);border:1px solid var(--line)}
@@ -87,6 +96,11 @@
 
     const S = [];
     const sec = (id, title, html) => S.push({id, title, html});
+    if (f.intro) sec('intro', "C'est quoi ? Comment ça marche ?", `<div class="intro">
+      <p class="what">${esc(f.intro.what)}</p>
+      <p class="frq">${icon('bulb')} <span><b>Et en français ?</b> ${esc(f.intro.fr)}</span></p>
+      <div class="iex"><p lang="en"><b>${esc(f.intro.ex)}</b> <button type="button" class="say" data-t="${esc(f.intro.ex)}" aria-label="Écouter">${icon('speaker')}</button></p><p class="muted">${esc(f.intro.exfr)}</p></div>
+      <h4>Comment ça marche, étape par étape</h4><ol class="how">${f.intro.how.map(h => `<li>${esc(h)}</li>`).join('')}</ol></div>`);
     if (f.learn) sec('objectifs', 'Ce que tu vas apprendre', `<ul class="learn">${f.learn.map(l => `<li>${icon('check')}<span>${esc(l)}</span></li>`).join('')}</ul>`);
     if (f.observe) sec('observe', 'Observe', `<p>${esc(f.observe.intro)}</p>
       <div class="letter" lang="en">${f.observe.text.map(t => `<p>${esc(t)}</p>`).join('')}</div>

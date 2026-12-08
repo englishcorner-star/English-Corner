@@ -261,5 +261,17 @@
    "id": "past-be-ing",
    "title": "Le past BE + ING"
   }
- ]
+ ],
+ "intro": {
+  "what": "Used to et would servent à parler d'habitudes passées qui n'existent plus aujourd'hui.",
+  "fr": "Ils traduisent l'imparfait d'habitude : « avant, je jouais… », « j'avais l'habitude de… ».",
+  "ex": "I used to live in Lyon.",
+  "exfr": "Avant, j'habitais à Lyon (mais plus maintenant).",
+  "how": [
+   "Used to + base verbale : habitude ou état passé (I used to be shy).",
+   "Would + base verbale : action répétée dans un récit de souvenirs (pas pour les états).",
+   "Négation / question : didn't use to, did you use to…?",
+   "Ne pas confondre avec be used to + V-ING : être habitué à."
+  ]
+ }
 }

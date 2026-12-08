@@ -279,5 +279,17 @@
    "id": "voix-passive",
    "title": "La voix passive"
   }
- ]
+ ],
+ "intro": {
+  "what": "Ces prépositions indiquent le moyen ou la manière (comment ?) et la cause (pourquoi ?).",
+  "fr": "Elles correspondent à « en », « par », « avec », « à cause de », « grâce à ».",
+  "ex": "I go to school by bus. / The match was cancelled because of the rain.",
+  "exfr": "Je vais à l'école en bus. / Le match a été annulé à cause de la pluie.",
+  "how": [
+   "By + moyen de transport ou de communication (by car, by email) ; on foot.",
+   "With + instrument (with a knife).",
+   "Because of + nom (cause) ; thanks to + nom (cause positive).",
+   "Like = comme (ressemblance) ; as = en tant que (fonction)."
+  ]
+ }
 }

@@ -143,5 +143,17 @@
    "id": "argumenter",
    "title": "Développer un argument"
   }
- ]
+ ],
+ "intro": {
+  "what": "Une fonction langagière, c'est ce que l'on veut FAIRE avec la langue. Cette fiche te donne les expressions pour illustrer une idée avec un exemple précis pour la rendre plus convaincante.",
+  "fr": "Ce ne sont pas des règles de grammaire mais des « blocs » d'expressions toutes faites, à réutiliser à l'oral comme à l'écrit.",
+  "ex": "Many sports, such as rugby, are popular in Wales.",
+  "exfr": "Beaucoup de sports, comme le rugby, sont populaires au pays de Galles.",
+  "how": [
+   "Choisis une expression dans le tableau selon ton niveau et la situation (oral, écrit, registre familier ou soutenu).",
+   "Fais attention à ce qui la suit : une phrase complète, une base verbale, un V-ING ou un nom.",
+   "Varie les expressions pour ne pas répéter toujours la même.",
+   "Réutilise-les dans les exercices et dans Extra Challenges : c'est en s'en servant qu'on les retient."
+  ]
+ }
 }

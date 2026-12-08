@@ -207,5 +207,17 @@
    "id": "decrire-image",
    "title": "Décrire une image"
   }
- ]
+ ],
+ "intro": {
+  "what": "There is / there are sert à dire ce qu'il y a, ce qui existe dans un lieu ou une situation.",
+  "fr": "C'est l'équivalent de « il y a ». Attention : on ne le traduit jamais par it has ou it is.",
+  "ex": "There is a cat in the garden. / There are two cats.",
+  "exfr": "Il y a un chat dans le jardin. / Il y a deux chats.",
+  "how": [
+   "There is + nom singulier ou indénombrable ; there are + nom pluriel.",
+   "Le verbe BE change de temps : there was / were, there has been, there will be.",
+   "Négation et question : there isn't, is there…?",
+   "« Il y a » + durée passée se dit ago : two years ago."
+  ]
+ }
 }

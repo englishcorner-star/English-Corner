@@ -193,5 +193,17 @@
    "id": "prefixes",
    "title": "Les préfixes"
   }
- ]
+ ],
+ "intro": {
+  "what": "Un suffixe est un élément placé À LA FIN d'un mot. Il indique souvent sa nature : nom, adjectif, verbe ou adverbe.",
+  "fr": "Comme en français : -tion, -ment, -able, -ment… existent aussi.",
+  "ex": "care → careful → carefully → carelessness",
+  "exfr": "soin → soigneux → soigneusement → négligence",
+  "how": [
+   "Repère la terminaison du mot.",
+   "-ness, -ity, -ment, -tion → nom ; -ful, -less, -able, -ous → adjectif ; -ise, -ify → verbe ; -ly → adverbe.",
+   "On peut empiler plusieurs suffixes (hope → hopeless → hopelessly).",
+   "C'est un outil très utile pour deviner le sens d'un mot inconnu."
+  ]
+ }
 }

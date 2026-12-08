@@ -227,5 +227,17 @@
    "id": "familles-mots",
    "title": "Les familles de mots"
   }
- ]
+ ],
+ "intro": {
+  "what": "Un préfixe est un petit élément placé AU DÉBUT d'un mot pour en modifier le sens (le contraire, la répétition, l'excès…).",
+  "fr": "Comme en français : heureux → malheureux, faire → refaire.",
+  "ex": "happy → unhappy ; write → rewrite",
+  "exfr": "heureux → malheureux ; écrire → réécrire",
+  "how": [
+   "Repère le préfixe et le mot de base.",
+   "Un-, dis-, in- / im- / il- / ir- : le contraire. Re- : de nouveau. Over- : trop. Mis- : mal.",
+   "Le préfixe ne change pas la nature du mot (adjectif reste adjectif).",
+   "Décomposer les mots longs aide à comprendre un mot inconnu."
+  ]
+ }
 }

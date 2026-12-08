@@ -1,375 +1,387 @@
 {
-  "id": "but",
-  "title": "Exprimer le but : to, in order to, so as to, so that",
-  "rubric": "toolbox",
-  "group": "Connecteurs",
-  "level": "A2–B1",
-  "status": "a_valider",
-  "goal": "Expliquer pourquoi on fait quelque chose, dans quel objectif — et éviter le calque « for + verbe ».",
-  "learn": [
-    "Exprimer le but avec to + base verbale.",
-    "Utiliser in order to et so as to dans un registre plus soutenu.",
-    "Construire la négation du but : in order not to, so as not to.",
-    "Utiliser so that + sujet + modal quand le sujet change."
+ "id": "but",
+ "title": "Exprimer le but : to, in order to, so as to, so that",
+ "rubric": "toolbox",
+ "group": "Connecteurs",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Expliquer pourquoi on fait quelque chose, dans quel objectif — et éviter le calque « for + verbe ».",
+ "learn": [
+  "Exprimer le but avec to + base verbale.",
+  "Utiliser in order to et so as to dans un registre plus soutenu.",
+  "Construire la négation du but : in order not to, so as not to.",
+  "Utiliser so that + sujet + modal quand le sujet change."
+ ],
+ "observe": {
+  "intro": "Une association présente ses actions sur son site :",
+  "text": [
+   "We collect unsold food from supermarkets to help families in need.",
+   "Volunteers meet every Saturday in order to prepare food parcels.",
+   "We use bikes so as not to pollute the city.",
+   "We share our recipes online so that families can cook healthy meals."
   ],
-  "observe": {
-    "intro": "Une association présente ses actions sur son site :",
-    "text": [
-      "We collect unsold food from supermarkets to help families in need.",
-      "Volunteers meet every Saturday in order to prepare food parcels.",
-      "We use bikes so as not to pollute the city.",
-      "We share our recipes online so that families can cook healthy meals."
-    ],
-    "question": "Repère les mots qui expriment un but. Qu'est-ce qui suit to, in order to et so as not to ? Et so that ?",
-    "answer": "to, in order to et so as not to sont suivis d'une base verbale (help, prepare, pollute). So that est suivi d'une proposition complète avec un sujet et souvent un modal (families can cook)."
-  },
-  "when": {
-    "title": "Quelle structure choisir ?",
-    "intro": "Toutes expriment un but. Le choix dépend du registre et du sujet de la phrase.",
-    "rows": [
-      {
-        "situation": "But simple, très courant",
-        "example": "I went to the library to borrow a book.",
-        "why": "to + base verbale : le plus naturel à l'oral comme à l'écrit."
-      },
-      {
-        "situation": "But dans un texte plus soutenu",
-        "example": "The council closed the road in order to reduce pollution.",
-        "why": "in order to / so as to : plus formel, utile dans un essai."
-      },
-      {
-        "situation": "But négatif",
-        "example": "She whispered so as not to wake the baby.",
-        "why": "in order not to / so as not to (jamais to not seul en registre soutenu)."
-      },
-      {
-        "situation": "Le sujet change",
-        "example": "I'll explain again so that everyone can understand.",
-        "why": "so that + sujet + modal (can, could, will, would)."
-      }
+  "question": "Repère les mots qui expriment un but. Qu'est-ce qui suit to, in order to et so as not to ? Et so that ?",
+  "answer": "to, in order to et so as not to sont suivis d'une base verbale (help, prepare, pollute). So that est suivi d'une proposition complète avec un sujet et souvent un modal (families can cook)."
+ },
+ "when": {
+  "title": "Quelle structure choisir ?",
+  "intro": "Toutes expriment un but. Le choix dépend du registre et du sujet de la phrase.",
+  "rows": [
+   {
+    "situation": "But simple, très courant",
+    "example": "I went to the library to borrow a book.",
+    "why": "to + base verbale : le plus naturel à l'oral comme à l'écrit."
+   },
+   {
+    "situation": "But dans un texte plus soutenu",
+    "example": "The council closed the road in order to reduce pollution.",
+    "why": "in order to / so as to : plus formel, utile dans un essai."
+   },
+   {
+    "situation": "But négatif",
+    "example": "She whispered so as not to wake the baby.",
+    "why": "in order not to / so as not to (jamais to not seul en registre soutenu)."
+   },
+   {
+    "situation": "Le sujet change",
+    "example": "I'll explain again so that everyone can understand.",
+    "why": "so that + sujet + modal (can, could, will, would)."
+   }
+  ]
+ },
+ "build": {
+  "title": "Comment les construire ?",
+  "rows": [
+   {
+    "form": "to",
+    "pattern": "+ base verbale",
+    "example": "He saves money to buy a bike."
+   },
+   {
+    "form": "in order to / so as to",
+    "pattern": "+ base verbale",
+    "example": "We left early in order to avoid the traffic."
+   },
+   {
+    "form": "in order not to / so as not to",
+    "pattern": "+ base verbale",
+    "example": "I took notes so as not to forget."
+   },
+   {
+    "form": "so that",
+    "pattern": "+ sujet + can / could / will / would + base verbale",
+    "example": "She speaks slowly so that we can follow."
+   }
+  ],
+  "notes": [
+   "Avec so that au passé : could ou would. I gave him my number so that he could call me.",
+   "For s'utilise devant un nom, pas devant un verbe : I went out for a walk (nom) / I went out to walk (verbe)."
+  ]
+ },
+ "compare": {
+  "title": "To ou for ?",
+  "intro": "Le piège classique des francophones : « pour » ne se traduit pas toujours par for.",
+  "cols": [
+   {
+    "label": "to + VERBE",
+    "idea": "But exprimé par une action",
+    "markers": [
+     "I came to see you.",
+     "She studies to become a nurse.",
+     "We stopped to eat."
     ]
-  },
-  "build": {
-    "title": "Comment les construire ?",
-    "rows": [
-      {
-        "form": "to",
-        "pattern": "+ base verbale",
-        "example": "He saves money to buy a bike."
-      },
-      {
-        "form": "in order to / so as to",
-        "pattern": "+ base verbale",
-        "example": "We left early in order to avoid the traffic."
-      },
-      {
-        "form": "in order not to / so as not to",
-        "pattern": "+ base verbale",
-        "example": "I took notes so as not to forget."
-      },
-      {
-        "form": "so that",
-        "pattern": "+ sujet + can / could / will / would + base verbale",
-        "example": "She speaks slowly so that we can follow."
-      }
-    ],
-    "notes": [
-      "Avec so that au passé : could ou would. I gave him my number so that he could call me.",
-      "For s'utilise devant un nom, pas devant un verbe : I went out for a walk (nom) / I went out to walk (verbe)."
+   },
+   {
+    "label": "for + NOM",
+    "idea": "But exprimé par une chose",
+    "markers": [
+     "I came for the concert.",
+     "She studies for her exam.",
+     "We stopped for lunch."
     ]
+   }
+  ],
+  "trap": "For + base verbale est toujours une erreur : I came for see you ✗ / I came for to see you ✗ → I came to see you.",
+  "variant": "For + V-ING existe, mais pour décrire la fonction d'un objet : This knife is for cutting bread (= sert à couper)."
+ },
+ "mistakes": [
+  {
+   "wrong": "I came for see you.",
+   "right": "I came to see you.",
+   "rule": "Pour + verbe : to + base verbale."
   },
-  "compare": {
-    "title": "To ou for ?",
-    "intro": "Le piège classique des francophones : « pour » ne se traduit pas toujours par for.",
-    "cols": [
-      {
-        "label": "to + VERBE",
-        "idea": "But exprimé par une action",
-        "markers": [
-          "I came to see you.",
-          "She studies to become a nurse.",
-          "We stopped to eat."
-        ]
-      },
-      {
-        "label": "for + NOM",
-        "idea": "But exprimé par une chose",
-        "markers": [
-          "I came for the concert.",
-          "She studies for her exam.",
-          "We stopped for lunch."
-        ]
-      }
-    ],
-    "trap": "For + base verbale est toujours une erreur : I came for see you ✗ / I came for to see you ✗ → I came to see you.",
-    "variant": "For + V-ING existe, mais pour décrire la fonction d'un objet : This knife is for cutting bread (= sert à couper)."
+  {
+   "wrong": "We left early for not miss the bus.",
+   "right": "We left early so as not to miss the bus.",
+   "rule": "But négatif : so as not to / in order not to."
   },
-  "mistakes": [
+  {
+   "wrong": "She explains slowly so that we understand can.",
+   "right": "She explains slowly so that we can understand.",
+   "rule": "So that + sujet + modal + base verbale."
+  },
+  {
+   "wrong": "He works hard in order to he can pass.",
+   "right": "He works hard in order to pass. / so that he can pass.",
+   "rule": "In order to + base verbale ; si on veut un sujet : so that."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne structure",
+   "type": "mcq",
+   "items": [
     {
-      "wrong": "I came for see you.",
-      "right": "I came to see you.",
-      "rule": "Pour + verbe : to + base verbale."
+     "q": "I went to the shop ___ some bread.",
+     "options": [
+      "for buy",
+      "to buy"
+     ],
+     "answer": 1,
+     "hints": [
+      "Pour + verbe…"
+     ],
+     "why": "To + base verbale : to buy."
     },
     {
-      "wrong": "We left early for not miss the bus.",
-      "right": "We left early so as not to miss the bus.",
-      "rule": "But négatif : so as not to / in order not to."
+     "q": "We're saving money ___ our holiday.",
+     "options": [
+      "for",
+      "to"
+     ],
+     "answer": 0,
+     "hints": [
+      "Our holiday : un nom ou un verbe ?"
+     ],
+     "why": "Devant un nom : for."
     },
     {
-      "wrong": "She explains slowly so that we understand can.",
-      "right": "She explains slowly so that we can understand.",
-      "rule": "So that + sujet + modal + base verbale."
+     "q": "Speak louder ___ everyone can hear you.",
+     "options": [
+      "so that",
+      "in order to"
+     ],
+     "answer": 0,
+     "hints": [
+      "Le sujet de la 2e partie (everyone) est différent."
+     ],
+     "why": "Le sujet change : so that + sujet + can."
     },
     {
-      "wrong": "He works hard in order to he can pass.",
-      "right": "He works hard in order to pass. / so that he can pass.",
-      "rule": "In order to + base verbale ; si on veut un sujet : so that."
+     "q": "She set two alarms ___ oversleep.",
+     "options": [
+      "so as not to",
+      "for not"
+     ],
+     "answer": 0,
+     "hints": [
+      "But négatif."
+     ],
+     "why": "But négatif : so as not to oversleep."
+    },
+    {
+     "q": "The government raised taxes ___ fund new hospitals.",
+     "options": [
+      "in order to",
+      "so that"
+     ],
+     "answer": 0,
+     "hints": [
+      "Même sujet, registre soutenu, suivi d'une base verbale."
+     ],
+     "why": "In order to + base verbale (même sujet)."
     }
-  ],
-  "exercises": [
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète avec la bonne expression du but",
+   "type": "gap",
+   "intro": "Indication entre parenthèses.",
+   "items": [
     {
-      "step": "Recognise",
-      "title": "Choisis la bonne structure",
-      "type": "mcq",
-      "items": [
-        {
-          "q": "I went to the shop ___ some bread.",
-          "options": [
-            "for buy",
-            "to buy"
-          ],
-          "answer": 1,
-          "hints": [
-            "Pour + verbe…"
-          ],
-          "why": "To + base verbale : to buy."
-        },
-        {
-          "q": "We're saving money ___ our holiday.",
-          "options": [
-            "for",
-            "to"
-          ],
-          "answer": 0,
-          "hints": [
-            "Our holiday : un nom ou un verbe ?"
-          ],
-          "why": "Devant un nom : for."
-        },
-        {
-          "q": "Speak louder ___ everyone can hear you.",
-          "options": [
-            "so that",
-            "in order to"
-          ],
-          "answer": 0,
-          "hints": [
-            "Le sujet de la 2e partie (everyone) est différent."
-          ],
-          "why": "Le sujet change : so that + sujet + can."
-        },
-        {
-          "q": "She set two alarms ___ oversleep.",
-          "options": [
-            "so as not to",
-            "for not"
-          ],
-          "answer": 0,
-          "hints": [
-            "But négatif."
-          ],
-          "why": "But négatif : so as not to oversleep."
-        },
-        {
-          "q": "The government raised taxes ___ fund new hospitals.",
-          "options": [
-            "in order to",
-            "so that"
-          ],
-          "answer": 0,
-          "hints": [
-            "Même sujet, registre soutenu, suivi d'une base verbale."
-          ],
-          "why": "In order to + base verbale (même sujet)."
-        }
-      ]
+     "before": "He trains every day",
+     "verb": "but, simple",
+     "after": "win the race.",
+     "answers": [
+      "to",
+      "in order to",
+      "so as to"
+     ],
+     "hints": [
+      "Suivi d'une base verbale."
+     ],
+     "why": "To (ou in order to / so as to) + base verbale."
     },
     {
-      "step": "Apply",
-      "title": "Complète avec la bonne expression du but",
-      "type": "gap",
-      "intro": "Indication entre parenthèses.",
-      "items": [
-        {
-          "before": "He trains every day",
-          "verb": "but, simple",
-          "after": "win the race.",
-          "answers": [
-            "to",
-            "in order to",
-            "so as to"
-          ],
-          "hints": [
-            "Suivi d'une base verbale."
-          ],
-          "why": "To (ou in order to / so as to) + base verbale."
-        },
-        {
-          "before": "I turned off my phone",
-          "verb": "but négatif",
-          "after": "be distracted.",
-          "answers": [
-            "so as not to",
-            "in order not to"
-          ],
-          "hints": [
-            "Négation du but."
-          ],
-          "why": "so as not to / in order not to."
-        },
-        {
-          "before": "I'll send you the link",
-          "verb": "le sujet change",
-          "after": "you can register.",
-          "answers": [
-            "so that",
-            "so"
-          ],
-          "hints": [
-            "Suivi de you can…"
-          ],
-          "why": "So that + sujet + modal."
-        },
-        {
-          "before": "They came",
-          "verb": "but avec un nom",
-          "after": "the festival.",
-          "answers": [
-            "for"
-          ],
-          "hints": [
-            "The festival est un nom."
-          ],
-          "why": "For + nom."
-        },
-        {
-          "before": "She lowered her voice so that the baby",
-          "verb": "not / wake up",
-          "after": ".",
-          "answers": [
-            "wouldn't wake up",
-            "would not wake up",
-            "couldn't wake up"
-          ],
-          "hints": [
-            "Au passé, so that + would / could."
-          ],
-          "why": "Récit au passé : so that the baby wouldn't wake up."
-        }
-      ]
+     "before": "I turned off my phone",
+     "verb": "but négatif",
+     "after": "be distracted.",
+     "answers": [
+      "so as not to",
+      "in order not to"
+     ],
+     "hints": [
+      "Négation du but."
+     ],
+     "why": "so as not to / in order not to."
     },
     {
-      "step": "Correct",
-      "title": "Grammar Detective",
-      "type": "detective",
-      "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
-      "items": [
-        {
-          "tokens": [
-            "She",
-            "went to London",
-            "for learn",
-            "English."
-          ],
-          "error": 2,
-          "fix": "She went to London to learn English.",
-          "hints": [
-            "Pour + verbe…"
-          ],
-          "why": "To learn."
-        },
-        {
-          "tokens": [
-            "I wrote it down",
-            "for not",
-            "forget",
-            "it."
-          ],
-          "error": 1,
-          "fix": "I wrote it down so as not to forget it.",
-          "hints": [
-            "But négatif."
-          ],
-          "why": "So as not to (ou in order not to)."
-        },
-        {
-          "tokens": [
-            "Turn up the volume",
-            "so that",
-            "we hear can",
-            "the music."
-          ],
-          "error": 2,
-          "fix": "Turn up the volume so that we can hear the music.",
-          "hints": [
-            "Ordre : sujet + modal + verbe."
-          ],
-          "why": "So that we can hear."
-        },
-        {
-          "tokens": [
-            "We stopped",
-            "to",
-            "lunch",
-            "in a small village."
-          ],
-          "error": 1,
-          "fix": "We stopped for lunch in a small village.",
-          "hints": [
-            "Lunch est un nom."
-          ],
-          "why": "Devant un nom : for lunch."
-        }
-      ]
+     "before": "I'll send you the link",
+     "verb": "le sujet change",
+     "after": "you can register.",
+     "answers": [
+      "so that",
+      "so"
+     ],
+     "hints": [
+      "Suivi de you can…"
+     ],
+     "why": "So that + sujet + modal."
     },
     {
-      "step": "Reuse",
-      "title": "À toi d'écrire",
-      "type": "write",
-      "task": "Tu crées un club au lycée (jardinage, débat, jeux vidéo, cuisine…). Présente-le en 50 à 70 mots en expliquant ses objectifs.",
-      "min": 50,
-      "max": 70,
-      "criteria": [
-        "J'ai utilisé to + base verbale.",
-        "J'ai utilisé in order to ou so as to.",
-        "J'ai utilisé un but négatif (so as not to / in order not to).",
-        "J'ai utilisé so that + sujet + modal."
-      ],
-      "toolbox": [
-        "We meet to…",
-        "in order to…",
-        "so as not to…",
-        "so that everyone can…",
-        "for + nom"
-      ],
-      "model": "Our debating club meets every Thursday to discuss current topics in English. We choose a new question each week in order to explore different points of view. Everyone speaks at least once, so that shy students can gain confidence. We record our debates so as not to forget the best arguments. Join us for a fun hour of speaking!"
+     "before": "They came",
+     "verb": "but avec un nom",
+     "after": "the festival.",
+     "answers": [
+      "for"
+     ],
+     "hints": [
+      "The festival est un nom."
+     ],
+     "why": "For + nom."
+    },
+    {
+     "before": "She lowered her voice so that the baby",
+     "verb": "not / wake up",
+     "after": ".",
+     "answers": [
+      "wouldn't wake up",
+      "would not wake up",
+      "couldn't wake up"
+     ],
+     "hints": [
+      "Au passé, so that + would / could."
+     ],
+     "why": "Récit au passé : so that the baby wouldn't wake up."
     }
-  ],
-  "checklist": [
-    "J'exprime un but avec to + base verbale.",
-    "J'utilise in order to / so as to dans un texte soutenu.",
-    "Je construis un but négatif correctement.",
-    "Je n'écris plus for + verbe."
-  ],
-  "related": [
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
     {
-      "id": "opinion",
-      "title": "Donner et justifier son opinion"
+     "tokens": [
+      "She",
+      "went to London",
+      "for learn",
+      "English."
+     ],
+     "error": 2,
+     "fix": "She went to London to learn English.",
+     "hints": [
+      "Pour + verbe…"
+     ],
+     "why": "To learn."
     },
     {
-      "id": "opposition-concession",
-      "title": "Nuancer : however, whereas, although, despite"
+     "tokens": [
+      "I wrote it down",
+      "for not",
+      "forget",
+      "it."
+     ],
+     "error": 1,
+     "fix": "I wrote it down so as not to forget it.",
+     "hints": [
+      "But négatif."
+     ],
+     "why": "So as not to (ou in order not to)."
+    },
+    {
+     "tokens": [
+      "Turn up the volume",
+      "so that",
+      "we hear can",
+      "the music."
+     ],
+     "error": 2,
+     "fix": "Turn up the volume so that we can hear the music.",
+     "hints": [
+      "Ordre : sujet + modal + verbe."
+     ],
+     "why": "So that we can hear."
+    },
+    {
+     "tokens": [
+      "We stopped",
+      "to",
+      "lunch",
+      "in a small village."
+     ],
+     "error": 1,
+     "fix": "We stopped for lunch in a small village.",
+     "hints": [
+      "Lunch est un nom."
+     ],
+     "why": "Devant un nom : for lunch."
     }
-  ],
-  "folder": "connecteurs"
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Tu crées un club au lycée (jardinage, débat, jeux vidéo, cuisine…). Présente-le en 50 à 70 mots en expliquant ses objectifs.",
+   "min": 50,
+   "max": 70,
+   "criteria": [
+    "J'ai utilisé to + base verbale.",
+    "J'ai utilisé in order to ou so as to.",
+    "J'ai utilisé un but négatif (so as not to / in order not to).",
+    "J'ai utilisé so that + sujet + modal."
+   ],
+   "toolbox": [
+    "We meet to…",
+    "in order to…",
+    "so as not to…",
+    "so that everyone can…",
+    "for + nom"
+   ],
+   "model": "Our debating club meets every Thursday to discuss current topics in English. We choose a new question each week in order to explore different points of view. Everyone speaks at least once, so that shy students can gain confidence. We record our debates so as not to forget the best arguments. Join us for a fun hour of speaking!"
+  }
+ ],
+ "checklist": [
+  "J'exprime un but avec to + base verbale.",
+  "J'utilise in order to / so as to dans un texte soutenu.",
+  "Je construis un but négatif correctement.",
+  "Je n'écris plus for + verbe."
+ ],
+ "related": [
+  {
+   "id": "opinion",
+   "title": "Donner et justifier son opinion"
+  },
+  {
+   "id": "opposition-concession",
+   "title": "Nuancer : however, whereas, although, despite"
+  }
+ ],
+ "folder": "connecteurs",
+ "intro": {
+  "what": "Les expressions de but disent dans quel objectif on fait une action.",
+  "fr": "Elles correspondent à « pour », « afin de », « pour que », « de peur que ».",
+  "ex": "I'm saving money to buy a bike.",
+  "exfr": "J'économise pour acheter un vélo.",
+  "how": [
+   "To + base verbale : le plus simple et le plus courant.",
+   "In order to / so as to + base verbale : plus soutenu.",
+   "So that + sujet + can / will : pour que.",
+   "Ne dis jamais for to : I came to see you (et non for to see)."
+  ]
+ }
 }

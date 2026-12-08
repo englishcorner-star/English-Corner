@@ -207,5 +207,17 @@
    "id": "modaux",
    "title": "Les modaux"
   }
- ]
+ ],
+ "intro": {
+  "what": "Would rather, would prefer et had better servent à exprimer une préférence (je préférerais) ou un conseil pressant (tu ferais mieux de).",
+  "fr": "Ils correspondent à « je préférerais », « plutôt que » et « tu ferais mieux de ».",
+  "ex": "I'd rather stay home. / You'd better hurry!",
+  "exfr": "Je préférerais rester à la maison. / Tu ferais mieux de te dépêcher !",
+  "how": [
+   "Would rather + base verbale (than…) : préférence.",
+   "Would prefer + to + base verbale : préférence.",
+   "Had better + base verbale : conseil, sinon il y aura un problème.",
+   "Attention : I'd = I would (rather) mais You'd better = You had better."
+  ]
+ }
 }

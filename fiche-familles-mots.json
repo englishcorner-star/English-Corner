@@ -237,5 +237,17 @@
    "id": "mots-composes",
    "title": "Les mots composés"
   }
- ]
+ ],
+ "intro": {
+  "what": "Une famille de mots regroupe tous les mots construits sur la même racine : verbe, nom, adjectif, adverbe.",
+  "fr": "Comme en français : agir, action, actif, activement.",
+  "ex": "act → action → active → actively",
+  "exfr": "agir → action → actif → activement",
+  "how": [
+   "Pars du mot que tu connais.",
+   "Cherche les autres membres de la famille avec les préfixes et suffixes.",
+   "Note toute la famille dans ton cahier de vocabulaire.",
+   "Utilise-les à l'écrit pour éviter les répétitions."
+  ]
+ }
 }

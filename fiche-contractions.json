@@ -349,5 +349,17 @@
    "id": "err-homophones",
    "title": "Erreur fréquente : its / it's"
   }
- ]
+ ],
+ "intro": {
+  "what": "Une contraction est une forme raccourcie de deux mots, avec une apostrophe à la place des lettres supprimées.",
+  "fr": "Le français en a quelques-unes (« l'arbre », « j'ai ») ; l'anglais en a beaucoup plus, surtout à l'oral.",
+  "ex": "I'm = I am ; don't = do not ; won't = will not",
+  "exfr": "je suis ; ne… pas ; ne… pas (futur)",
+  "how": [
+   "L'apostrophe remplace les lettres supprimées (do not → don't).",
+   "'s = is ou has ; 'd = would ou had : regarde ce qui suit.",
+   "Contractions normales à l'oral et à l'écrit informel ; formes pleines dans un écrit formel.",
+   "Attention aux pièges : it's (it is) / its (son, sa) ; won't = will not."
+  ]
+ }
 }

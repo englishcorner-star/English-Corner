@@ -291,5 +291,17 @@
    "id": "causatives",
    "title": "Les structures causatives"
   }
- ]
+ ],
+ "intro": {
+  "what": "Quand deux verbes se suivent, le second prend une forme qui dépend du premier : to + base verbale, base verbale seule, ou V-ING.",
+  "fr": "En français, le second verbe est presque toujours à l'infinitif ; en anglais, il faut connaître la bonne construction.",
+  "ex": "I want to travel. / I enjoy travelling. / You must travel.",
+  "exfr": "Je veux voyager. / J'aime voyager. / Tu dois voyager.",
+  "how": [
+   "Après want, decide, hope, would like… : to + base verbale.",
+   "Après un modal, make, let : base verbale seule.",
+   "Après enjoy, avoid, finish, mind… et après une préposition : V-ING.",
+   "Certains verbes changent de sens : stop to do (s'arrêter pour) / stop doing (arrêter de)."
+  ]
+ }
 }

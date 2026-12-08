@@ -281,5 +281,17 @@
    "id": "questions",
    "title": "Poser des questions"
   }
- ]
+ ],
+ "intro": {
+  "what": "La négation sert à dire non, à nier une information. En anglais, on la forme avec NOT, souvent accompagné d'un auxiliaire.",
+  "fr": "En français, la négation a deux mots : ne… pas. En anglais, un seul : not (ou n't).",
+  "ex": "I don't like spiders.",
+  "exfr": "Je n'aime pas les araignées.",
+  "how": [
+   "Avec BE, HAVE (auxiliaire) ou un modal : on ajoute simplement NOT (I'm not, she can't).",
+   "Avec tous les autres verbes : DO / DOES / DID + NOT + base verbale (he doesn't play).",
+   "Une seule négation par phrase : I don't know anything (et non nothing).",
+   "Autres mots négatifs : never (jamais), nothing (rien), nobody (personne), no (aucun)."
+  ]
+ }
 }

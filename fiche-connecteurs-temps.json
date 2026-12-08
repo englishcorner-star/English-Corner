@@ -230,5 +230,17 @@
    "id": "prep-temps",
    "title": "Prépositions de temps"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les connecteurs de temps organisent les événements dans le temps : avant, pendant, après, dès que, jusqu'à ce que…",
+  "fr": "Ils correspondent à « quand », « pendant que », « dès que », « jusqu'à ce que », « pendant ce temps ».",
+  "ex": "While I was cooking, my brother was reading.",
+  "exfr": "Pendant que je cuisinais, mon frère lisait.",
+  "how": [
+   "When : quand. While : pendant que. As soon as : dès que.",
+   "Before, after, until, since, once : avant, après, jusqu'à ce que, depuis que, une fois que.",
+   "Meanwhile : pendant ce temps (adverbe, en début de phrase).",
+   "Pas de will après ces connecteurs : I'll call you when I arrive."
+  ]
+ }
 }

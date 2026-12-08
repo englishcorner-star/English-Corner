@@ -337,5 +337,17 @@
    "id": "question-tags",
    "title": "Les question tags"
   }
- ]
+ ],
+ "intro": {
+  "what": "Les auxiliaires sont de petits verbes « outils » qui aident le verbe principal à former les temps, les questions et les négations. En anglais, il y en a trois : BE, HAVE et DO.",
+  "fr": "En français, on utilise aussi des auxiliaires (être, avoir : « j'ai mangé ») mais jamais pour faire une question ou une négation.",
+  "ex": "Do you like tea? — No, I don't.",
+  "exfr": "Tu aimes le thé ? — Non.",
+  "how": [
+   "Chaque temps a son auxiliaire : BE pour les formes en -ING et le passif, HAVE pour le present perfect, DO pour le present simple et le prétérit.",
+   "Pour poser une question, on place l'auxiliaire AVANT le sujet.",
+   "Pour la négation, on ajoute NOT après l'auxiliaire (don't, isn't, haven't).",
+   "BE, HAVE et DO peuvent aussi être de « vrais » verbes : être, avoir, faire."
+  ]
+ }
 }
