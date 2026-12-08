@@ -1,0 +1,134 @@
+{
+ "id": "exo-a1-possessifs",
+ "title": "Les pronoms et les possessifs (I / me / my…)",
+ "rubric": "practice",
+ "folder": "a1",
+ "group": "Niveau A1",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Sujet : I, you, he, she, it, we, they. Possessif : my, your, his, her, its, our, their.",
+  "His = à lui ; her = à elle (on regarde le possesseur, pas l'objet)."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "This is Tom and this is ___ bike.",
+     "options": [
+      "his",
+      "her"
+     ],
+     "answer": 0,
+     "why": "Possesseur masculin : his.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Emma loves ___ dog.",
+     "options": [
+      "his",
+      "her"
+     ],
+     "answer": 1,
+     "why": "Possesseur féminin : her.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "We love ___ school.",
+     "options": [
+      "our",
+      "their"
+     ],
+     "answer": 0,
+     "why": "We → our.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ are my friends.",
+     "options": [
+      "They",
+      "Their"
+     ],
+     "answer": 0,
+     "why": "Sujet : they.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Can you help ___?",
+     "options": [
+      "I",
+      "me"
+     ],
+     "answer": 1,
+     "why": "Complément : me.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "My parents and ",
+     "verb": "leur",
+     "after": " car.",
+     "answers": [
+      "their"
+     ],
+     "why": "They → their.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "I like ",
+     "verb": "elle (complément)",
+     "after": " very much.",
+     "answers": [
+      "her"
+     ],
+     "why": "Complément : her.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "What's ",
+     "verb": "ton",
+     "after": " name?",
+     "answers": [
+      "your"
+     ],
+     "why": "Your.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "rappel-pronoms",
+   "title": "Les pronoms et possessifs"
+  }
+ ]
+}

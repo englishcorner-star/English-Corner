@@ -59,23 +59,24 @@ textarea.essay{min-height:340px;font-size:18px;line-height:1.7}
     const h = location.hash.slice(1), topic = X.topics.find(t => t.id === h);
     if (!topic) {
       const lv = ['A2', 'B1', 'B2'].includes(h) ? h : 'A2';
-      hw.innerHTML = `<h1>Extra Challenges</h1><p>Go further. Challenge yourself. Des sujets d'expression écrite où tu dois <b>donner ton opinion</b> et <b>la justifier</b>. Choisis ton niveau, puis un sujet.</p>`;
+      hw.innerHTML = `<h1>Extra Challenges</h1><p>Go further. Challenge yourself. Des sujets d'expression écrite, en anglais, où tu dois <b>donner ton opinion</b> et <b>la justifier</b>. Choisis ton niveau, puis un sujet. Tu peux ensuite donner ton texte à ton professeur, qui pourra l'évaluer (sans le noter) pour t'aider à progresser.</p>`;
       view.innerHTML = `<nav class="tabs">${['A2', 'B1', 'B2'].map(l => `<a href="#${l}" class="${l === lv ? 'on' : ''}">Niveau ${l} · ${X.min[l]} mots minimum</a>`).join('')}</nav>
         <div class="list">${X.topics.filter(t => t.level === lv).map(t => { const n = count(store.get('essay:' + t.id, ''));
-          return `<a class="item" href="#${esc(t.id)}"><h3 lang="en">${esc(t.title)}</h3><p>${esc(t.fr)}</p><span class="meta"><span class="chip x">${t.level}</span><span class="chip">${X.min[t.level]} mots min.</span>${n ? `<span class="chip" style="${n >= X.min[t.level] ? 'background:var(--ok-bg);color:var(--ok)' : 'background:var(--hint-bg)'}">Brouillon : ${n} mots</span>` : ''}</span></a>`; }).join('')}</div>`;
+          return `<a class="item" href="#${esc(t.id)}"><h3 lang="en">${esc(t.title)}</h3><p lang="en">${esc(t.prompt)}</p><span class="meta"><span class="chip x">${t.level}</span><span class="chip">${X.min[t.level]} mots min.</span>${n ? `<span class="chip" style="${n >= X.min[t.level] ? 'background:var(--ok-bg);color:var(--ok)' : 'background:var(--hint-bg)'}">Brouillon : ${n} mots</span>` : ''}</span></a>`; }).join('')}</div>`;
       return;
     }
     const min = X.min[topic.level], key = 'essay:' + topic.id;
     hw.innerHTML = `<p class="crumb"><a href="extra.html">Extra Challenges</a> · <a href="extra.html#${topic.level}">Niveau ${topic.level}</a></p><h1 lang="en">${esc(topic.title)}</h1>`;
     view.innerHTML = `<div class="layout"><div>
-      <div class="subject"><p class="en" lang="en">${esc(topic.prompt)}</p><p style="margin:0">${esc(topic.fr)}</p>
-        <div class="rules"><span class="chip x">Niveau ${topic.level}</span><span class="chip">${icon('pen')} ${min} mots minimum</span><span class="chip">Donne ton opinion</span><span class="chip">Justifie-la</span></div></div>
+      <div class="subject"><p class="en" lang="en">${esc(topic.prompt)}</p>
+        <div class="rules" lang="en"><span class="chip x">Level ${topic.level}</span><span class="chip">${icon('pen')} ${min} words minimum</span><span class="chip">Give your opinion</span><span class="chip">Justify it</span></div></div>
       <h2 style="margin-top:26px">Ton texte</h2>
       <textarea class="essay" id="essay" lang="en" spellcheck="false" placeholder="Write your text here… Start by giving your opinion clearly."></textarea>
       <div class="count"><b id="n">0 mot</b><div class="meter"><span id="bar"></span></div><span class="small muted">${min} mots minimum</span></div>
       <p id="msg" class="small" aria-live="polite"></p>
       <p style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" id="copy">Copier mon texte</button><button type="button" id="clear">Effacer</button><a class="btn" href="extra.html#${topic.level}">← Autres sujets</a></p>
-      <p class="small muted">Ton brouillon est enregistré automatiquement sur cet appareil. Pour le rendre à ton professeur, copie-le dans un e-mail ou un document.</p>
+      <p class="card" style="padding:14px 18px;background:var(--hint-bg)">${icon('bulb')} <b>Tu peux donner ton texte à ton professeur</b> : il pourra l'évaluer (sans le noter) pour t'aider à te perfectionner et à comprendre tes erreurs.</p>
+      <p class="small muted">Ton brouillon est enregistré automatiquement sur cet appareil. Pour le transmettre, utilise « Copier mon texte » puis colle-le dans un e-mail ou un document.</p>
       </div><aside class="side">
         <div class="card"><h3 style="margin-top:0">${icon('check')} Vérifie avant de rendre</h3><ul>${X.criteria[topic.level].map((c, i) => `<li><label><input type="checkbox" data-i="${i}"> <span>${esc(c)}</span></label></li>`).join('')}</ul></div>
         <div class="card"><h3 style="margin-top:0">${icon('toolbox')} Boîte à expressions</h3><p class="small muted" style="margin-top:0">Clique pour l'ajouter à ton texte.</p><div class="tools">${X.tools[topic.level].map(t => `<button type="button" lang="en">${esc(t)}</button>`).join('')}</div>

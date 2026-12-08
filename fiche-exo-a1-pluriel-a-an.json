@@ -1,0 +1,138 @@
+{
+ "id": "exo-a1-pluriel-a-an",
+ "title": "Le pluriel et a / an",
+ "rubric": "practice",
+ "folder": "a1",
+ "group": "Niveau A1",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "A + son consonne (a cat, a university) ; an + son voyelle (an apple, an hour).",
+  "Pluriel : + S (cats), + ES après S, SH, CH, X (boxes), Y → IES (cities). Irréguliers : children, men, women, feet, teeth, people."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I eat ___ apple every day.",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 1,
+     "why": "Son voyelle : an.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "She has ___ cat.",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 0,
+     "why": "Son consonne : a.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Two ___ are playing.",
+     "options": [
+      "childs",
+      "children"
+     ],
+     "answer": 1,
+     "why": "Irrégulier.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Three ___.",
+     "options": [
+      "boxs",
+      "boxes"
+     ],
+     "answer": 1,
+     "why": "-X → -ES.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Many ___ live in London.",
+     "options": [
+      "people",
+      "peoples"
+     ],
+     "answer": 0,
+     "why": "People = pluriel.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I've got two ",
+     "verb": "brother",
+     "after": ".",
+     "answers": [
+      "brothers"
+     ],
+     "why": "Pluriel régulier : + S.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "London and Paris are big ",
+     "verb": "city",
+     "after": ".",
+     "answers": [
+      "cities"
+     ],
+     "why": "Y → IES.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "He's ",
+     "verb": "un(e)",
+     "after": " honest man.",
+     "answers": [
+      "an"
+     ],
+     "why": "H muet : an.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "pluriel",
+   "title": "Le pluriel des noms"
+  },
+  {
+   "id": "err-a-an",
+   "title": "A ou an ?"
+  }
+ ]
+}

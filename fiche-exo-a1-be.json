@@ -1,0 +1,164 @@
+{
+ "id": "exo-a1-be",
+ "title": "Le verbe BE au présent (am, is, are)",
+ "rubric": "practice",
+ "folder": "a1",
+ "group": "Niveau A1",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "I am / you are / he, she, it is / we, you, they are. Contractions : I'm, you're, he's, she's, it's, we're, they're.",
+  "Négation : I'm not, he isn't, they aren't. Question : Are you…? Is she…?"
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I ___ fifteen.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "answer": 0,
+     "why": "I + am.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "My sister ___ a nurse.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "answer": 1,
+     "why": "My sister = she → is.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "We ___ from France.",
+     "options": [
+      "is",
+      "are"
+     ],
+     "answer": 1,
+     "why": "We + are.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ you hungry?",
+     "options": [
+      "Is",
+      "Are"
+     ],
+     "answer": 1,
+     "why": "Question avec you : are.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Tom and Ella ___ friends.",
+     "options": [
+      "is",
+      "are"
+     ],
+     "answer": 1,
+     "why": "Deux personnes = they → are.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "It ___ cold today.",
+     "options": [
+      "is",
+      "are"
+     ],
+     "answer": 0,
+     "why": "It + is.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I ",
+     "verb": "be, négation",
+     "after": " tired.",
+     "answers": [
+      "'m not",
+      "am not"
+     ],
+     "why": "I'm not.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "They ",
+     "verb": "be",
+     "after": " in the garden.",
+     "answers": [
+      "are",
+      "'re"
+     ],
+     "why": "They are.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "be, question",
+     "after": " your brother at home?",
+     "answers": [
+      "Is"
+     ],
+     "why": "Is + sujet singulier.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "She ",
+     "verb": "be, négation",
+     "after": " English, she's Irish.",
+     "answers": [
+      "isn't",
+      "is not",
+      "'s not"
+     ],
+     "why": "She isn't.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "auxiliaires",
+   "title": "Les auxiliaires BE, HAVE, DO"
+  }
+ ]
+}

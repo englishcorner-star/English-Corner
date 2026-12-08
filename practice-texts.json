@@ -2,6 +2,246 @@
  "status": "a_valider",
  "texts": [
   {
+   "id": "a1-leeds",
+   "level": "A1",
+   "title": "Hello from Leeds!",
+   "theme": "Se présenter",
+   "axis": "Thème libre",
+   "text": [
+    "Hi! My name is Amira. I am fourteen years old and I live in Leeds, a big city in the north of England.",
+    "I live with my mum, my dad and my little brother, Omar. He is eight. We have a cat. Her name is Luna and she is black and white.",
+    "I go to Park Lane School. My favourite subject is art because I love drawing. I don't like maths very much.",
+    "At the weekend, I play basketball with my friends and I watch films with my family.",
+    "What about you? Where do you live?"
+   ],
+   "glossary": [
+    [
+     "I live",
+     "j'habite"
+    ],
+    [
+     "little brother",
+     "petit frère"
+    ],
+    [
+     "favourite subject",
+     "matière préférée"
+    ],
+    [
+     "drawing",
+     "dessiner"
+    ],
+    [
+     "at the weekend",
+     "le week-end"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "How old is Amira?",
+     "a": "She is fourteen (years old)."
+    },
+    {
+     "q": "Where does she live?",
+     "a": "In Leeds, a big city in the north of England."
+    },
+    {
+     "q": "Who is Omar?",
+     "a": "Her little brother. He is eight."
+    },
+    {
+     "q": "What is her favourite subject? Why?",
+     "a": "Art, because she loves drawing."
+    },
+    {
+     "q": "What does she do at the weekend?",
+     "a": "She plays basketball with her friends and watches films with her family."
+    }
+   ],
+   "words": 96,
+   "status": "a_valider"
+  },
+  {
+   "id": "a1-house",
+   "level": "A1",
+   "title": "My House",
+   "theme": "La maison",
+   "axis": "Thème libre",
+   "text": [
+    "My name is Tom and this is my house. It is not very big, but I love it.",
+    "Downstairs, there is a kitchen, a living room and a small bathroom. The kitchen is yellow. There is a big table in the living room.",
+    "Upstairs, there are three bedrooms. My bedroom is blue. There is a bed, a desk and a lot of books.",
+    "Behind the house, there is a garden with two trees and a lot of flowers. My dog, Rex, plays in the garden every day.",
+    "My favourite room is my bedroom because it is quiet."
+   ],
+   "glossary": [
+    [
+     "downstairs",
+     "en bas"
+    ],
+    [
+     "upstairs",
+     "en haut"
+    ],
+    [
+     "bedroom",
+     "chambre"
+    ],
+    [
+     "behind",
+     "derrière"
+    ],
+    [
+     "quiet",
+     "calme"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Is Tom's house very big?",
+     "a": "No, it is not very big."
+    },
+    {
+     "q": "What rooms are downstairs?",
+     "a": "A kitchen, a living room and a small bathroom."
+    },
+    {
+     "q": "What colour is Tom's bedroom?",
+     "a": "It is blue."
+    },
+    {
+     "q": "What is in the garden?",
+     "a": "Two trees and a lot of flowers (and Rex the dog plays there)."
+    },
+    {
+     "q": "What is Tom's favourite room? Why?",
+     "a": "His bedroom, because it is quiet."
+    }
+   ],
+   "words": 97,
+   "status": "a_valider"
+  },
+  {
+   "id": "a1-school",
+   "level": "A1",
+   "title": "A Day at School",
+   "theme": "L'école",
+   "axis": "Thème libre",
+   "text": [
+    "I get up at seven o'clock. I have breakfast and I take the bus to school.",
+    "School starts at half past eight. In the morning, I have English, maths and history. At eleven o'clock, there is a break. I eat an apple and I talk with my friends.",
+    "At lunchtime, I eat in the canteen. I usually have pasta and a salad.",
+    "In the afternoon, I have science and PE. I love PE because we play football.",
+    "School finishes at four o'clock. I go home, I do my homework and I play video games."
+   ],
+   "glossary": [
+    [
+     "I get up",
+     "je me lève"
+    ],
+    [
+     "break",
+     "récréation"
+    ],
+    [
+     "lunchtime",
+     "l'heure du déjeuner"
+    ],
+    [
+     "canteen",
+     "cantine"
+    ],
+    [
+     "PE",
+     "EPS"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "What time does the narrator get up?",
+     "a": "At seven o'clock."
+    },
+    {
+     "q": "How does the narrator go to school?",
+     "a": "By bus."
+    },
+    {
+     "q": "What does the narrator do at the break?",
+     "a": "Eats an apple and talks with friends."
+    },
+    {
+     "q": "Why does the narrator love PE?",
+     "a": "Because they play football."
+    },
+    {
+     "q": "What does the narrator do after school?",
+     "a": "Goes home, does homework and plays video games."
+    }
+   ],
+   "words": 94,
+   "status": "a_valider"
+  },
+  {
+   "id": "a1-weekend",
+   "level": "A1",
+   "title": "My Favourite Day",
+   "theme": "Loisirs",
+   "axis": "Thème libre",
+   "text": [
+    "My favourite day is Saturday. I don't go to school, so I get up late, at ten o'clock.",
+    "In the morning, I go to the market with my grandmother. We buy fruit, cheese and bread. My grandmother is very funny.",
+    "In the afternoon, I go to the swimming pool with my best friend, Jack. We swim for one hour.",
+    "In the evening, we eat pizza at home and we watch a film. I like comedies, but my sister likes horror films!",
+    "I go to bed at eleven o'clock. Saturday is great!"
+   ],
+   "glossary": [
+    [
+     "late",
+     "tard"
+    ],
+    [
+     "market",
+     "marché"
+    ],
+    [
+     "funny",
+     "drôle"
+    ],
+    [
+     "swimming pool",
+     "piscine"
+    ],
+    [
+     "horror films",
+     "films d'horreur"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "What is the narrator's favourite day?",
+     "a": "Saturday."
+    },
+    {
+     "q": "What time does the narrator get up on Saturday? Why?",
+     "a": "At ten o'clock, because there is no school."
+    },
+    {
+     "q": "What do they buy at the market?",
+     "a": "Fruit, cheese and bread."
+    },
+    {
+     "q": "Who is Jack and what do they do together?",
+     "a": "The narrator's best friend; they go to the swimming pool and swim for one hour."
+    },
+    {
+     "q": "What films does the sister like?",
+     "a": "Horror films."
+    }
+   ],
+   "words": 91,
+   "status": "a_valider"
+  },
+  {
    "id": "a2-dublin",
    "level": "A2",
    "title": "Sami's First Week in Dublin",
@@ -754,10 +994,10 @@
    "status": "a_valider"
   },
   {
-   "id": "c1-multitasking",
-   "level": "C1",
+   "id": "b2-multitasking",
+   "level": "B2",
    "title": "The Myth of Multitasking",
-   "theme": "Cerveau et attention",
+   "theme": "Cerveau et attention (B2+)",
    "axis": "Thème libre",
    "text": [
     "Many of us take pride in our ability to do several things at once. We answer messages while listening to a lecture, check social media while writing an essay, or follow a series while chatting with friends. Multitasking, we tell ourselves, is simply the way modern life works – and young people, raised with screens, are supposedly experts at it.",
@@ -818,10 +1058,10 @@
    "status": "a_valider"
   },
   {
-   "id": "c1-moon",
-   "level": "C1",
+   "id": "b2-moon",
+   "level": "B2",
    "title": "Who Owns the Moon?",
-   "theme": "Espace et droit",
+   "theme": "Espace et droit (B2+)",
    "axis": "Première — Innovations scientifiques et responsabilité",
    "text": [
     "For most of human history, the question of who owns the Moon would have sounded absurd. It was a distant light in the sky, the subject of myths and poems rather than property disputes. Yet as space agencies and private companies plan to return to the lunar surface – and, eventually, to extract its resources – the question has become surprisingly serious.",
@@ -882,10 +1122,10 @@
    "status": "a_valider"
   },
   {
-   "id": "c1-nations",
-   "level": "C1",
+   "id": "b2-nations",
+   "level": "B2",
    "title": "One Kingdom, Four Nations",
-   "theme": "Le Royaume-Uni",
+   "theme": "Le Royaume-Uni (B2+)",
    "axis": "Terminale — Le Royaume-Uni et ses nations",
    "text": [
     "To many foreigners, « England » and « Britain » mean much the same thing. To a Scot, a Welsh speaker or someone from Belfast, the confusion can be irritating – and revealing. The United Kingdom is, after all, a union of four nations, each with its own history, identity and, increasingly, its own political institutions.",
@@ -946,10 +1186,10 @@
    "status": "a_valider"
   },
   {
-   "id": "c1-attention",
-   "level": "C1",
+   "id": "b2-attention",
+   "level": "B2",
    "title": "The Attention Economy",
-   "theme": "Numérique",
+   "theme": "Numérique (B2+)",
    "axis": "Terminale — Citoyenneté et mondes virtuels / Enjeux et formes de la communication",
    "text": [
     "« If you are not paying for the product, you are the product. » The phrase has become something of a cliché, yet it captures an essential feature of the digital world. Most of the apps we use every day are free, but they are far from charitable. Their business model rests on a single, precious resource: our attention.",
@@ -1007,6 +1247,303 @@
     }
    ],
    "words": 296,
+   "status": "a_valider"
+  },
+  {
+   "id": "c1-merit",
+   "level": "C1",
+   "title": "The Trouble with Merit",
+   "theme": "Société et méritocratie",
+   "axis": "Terminale — Espace privé et espace public / Débat",
+   "text": [
+    "Few ideals enjoy such unanimous endorsement as meritocracy. Politicians of every stripe invoke it; schools build their mission statements around it; parents, quite understandably, invest small fortunes in it. The premise seems unimpeachable: positions of responsibility and reward ought to go to those who have earned them through talent and effort, rather than to those who have merely inherited them. Who, after all, would argue for the opposite?",
+    "And yet, over the past decade, a growing chorus of philosophers, sociologists and economists has begun to question whether the meritocratic ideal, however admirable in principle, has curdled into something rather less benign in practice. Their critique is not that merit is irrelevant, but that the systems purporting to measure it are neither as neutral nor as fair as we like to believe.",
+    "Consider, to begin with, the matter of who gets to display merit in the first place. Success in competitive examinations correlates stubbornly with parental income, not because wealthier children are innately cleverer, but because their advantages compound from infancy: books on the shelves, private tutoring, quiet rooms in which to study, the tacit knowledge of how institutions work and what they reward. By the time students sit the exams that will sort them, the race has long since been run. What looks like a fair contest at the finish line is, on closer inspection, a relay in which some teams started laps ahead.",
+    "Subtler still is the psychological toll exacted on winners and losers alike. A society that attributes success entirely to individual desert implicitly attributes failure to individual deficiency. Those who fall behind are invited not merely to accept their lot but to internalise it as deserved – a recipe, critics argue, for resentment, humiliation and the kind of political anger that has reshaped elections across the Western world. Nor are the successful spared: convinced that they owe their position solely to their own exertions, they may come to view their good fortune as a vindication and to regard those below them with something perilously close to contempt.",
+    "Defenders of meritocracy are quick to counter that the alternatives are worse. Abandon the pursuit of merit, they warn, and one reverts to nepotism, patronage and the dead hand of inherited privilege – the very evils meritocracy was designed to dismantle. Would we really prefer surgeons chosen by lottery, or judges appointed for their family connections? The point is well taken, and few critics seriously advocate such remedies.",
+    "What they propose instead is a recalibration. Some suggest that elite universities, rather than pretending to select only on 'pure' talent, might admit a proportion of qualified applicants by lottery, thereby puncturing the illusion that admission reflects some intrinsic superiority. Others call for a revaluation of work that requires no degree – care, construction, maintenance – whose social importance the pandemic laid bare but whose status and pay remain stubbornly low. Still others insist that the real task lies upstream: in levelling the conditions under which merit develops, long before anyone is asked to prove it.",
+    "Underlying all these proposals is a shift in moral emphasis – from the question of who deserves to rise, to the question of what kind of society we wish to live in. A community in which the fortunate acknowledge the role of luck in their success, and the less fortunate retain their dignity irrespective of their rank, may well prove more cohesive than one obsessed with sorting its citizens into winners and losers. Merit, in other words, is a useful servant but a dangerous master."
+   ],
+   "glossary": [
+    [
+     "endorsement",
+     "approbation, soutien"
+    ],
+    [
+     "unimpeachable",
+     "irréprochable, incontestable"
+    ],
+    [
+     "to curdle into",
+     "tourner à, dégénérer en"
+    ],
+    [
+     "to compound",
+     "s'accumuler, se cumuler"
+    ],
+    [
+     "tacit",
+     "implicite"
+    ],
+    [
+     "desert",
+     "mérite (ce que l'on mérite)"
+    ],
+    [
+     "nepotism",
+     "népotisme"
+    ],
+    [
+     "upstream",
+     "en amont"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Explain why the author describes the premise of meritocracy as « unimpeachable » in the first paragraph, and what rhetorical effect the final question produces.",
+     "a": "The principle (rewarding talent and effort rather than inheritance) seems impossible to contest. The rhetorical question « Who would argue for the opposite? » makes the reader agree, which prepares the reversal of the next paragraph."
+    },
+    {
+     "q": "Rephrase the relay metaphor in the third paragraph in your own words and explain what it reveals about examinations.",
+     "a": "Exams seem to be a fair race judged at the finish line, but advantages built up since childhood mean some candidates effectively started far ahead; exams therefore measure accumulated privilege as much as merit."
+    },
+    {
+     "q": "According to the fourth paragraph, how can meritocracy harm both « winners and losers »?",
+     "a": "Losers are made to feel their failure is deserved, causing humiliation, resentment and political anger; winners believe they owe everything to themselves, which may lead to arrogance and contempt for others."
+    },
+    {
+     "q": "How does the author treat the defenders' argument in the fifth paragraph? Is it dismissed? Justify with a precise quotation.",
+     "a": "The author concedes it is valid (« The point is well taken ») and notes that few critics want to abolish merit; the critique is presented as a correction, not a rejection."
+    },
+    {
+     "q": "Explain the final sentence « Merit is a useful servant but a dangerous master » and say whether you agree. (Réponse personnelle argumentée)",
+     "a": "Merit is useful to select competent people, but if it becomes the supreme value that justifies every inequality, it divides society and humiliates people. Personal opinion to justify."
+    }
+   ],
+   "words": 584,
+   "status": "a_valider"
+  },
+  {
+   "id": "c1-languages",
+   "level": "C1",
+   "title": "Do Languages Shape the Way We Think?",
+   "theme": "Langues et pensée",
+   "axis": "Première — Identités et échanges",
+   "text": [
+    "It is one of those questions that seems to belong as much to the café as to the laboratory: does the language we speak shape the way we perceive the world? Bilinguals routinely report feeling like subtly different people in each of their languages – more assertive in one, more playful in another – and translators have long complained that certain words simply refuse to cross borders. Yet for much of the twentieth century, the idea that language might influence thought was treated in academic circles with something approaching embarrassment.",
+    "The reason lies largely with its most famous proponent. In the 1930s and 1940s, the American linguist Benjamin Lee Whorf argued, in its strongest form, that speakers of different languages inhabit fundamentally different conceptual worlds, and that the grammar of one's mother tongue effectively imprisons the mind. His claims about the language of the Hopi people, who he suggested had no real concept of time as Europeans understood it, proved difficult to substantiate and were later disputed. By the 1960s, the pendulum had swung decisively the other way: with the rise of theories emphasising a universal human capacity for language, the notion that languages could constrain cognition came to seem not merely unproven but faintly naive.",
+    "What has emerged since the 1990s, however, is a more modest – and, arguably, more interesting – picture. Few researchers today would claim that language determines thought, in the sense of making certain ideas literally unthinkable. Many, however, have found evidence that it can nudge attention, memory and perception in measurable ways. Studies of languages that describe space using cardinal directions ('the cup is to the north of the plate') rather than egocentric ones ('to the left') have suggested that their speakers remain remarkably well oriented even in unfamiliar surroundings. Experiments with languages that divide colours differently have reported small but consistent differences in how quickly speakers distinguish between shades that straddle a linguistic boundary.",
+    "Grammar may play a role too. Languages that oblige speakers to mark whether they witnessed an event themselves or merely heard about it second-hand arguably encourage a heightened sensitivity to sources of information. Languages with grammatical gender, meanwhile, have prompted a lively and still unresolved debate as to whether calling a bridge masculine or feminine colours the adjectives speakers spontaneously associate with it.",
+    "Sceptics urge caution, and with reason. Effects observed in a laboratory are often slight; they may reflect culture as much as language, and the two are notoriously hard to disentangle. Moreover, the fact that a concept lacks a single word in a given language hardly means its speakers cannot grasp it: the French may have no exact equivalent of 'cosy', but they are perfectly capable of enjoying an evening by the fire.",
+    "Still, the revival of the question matters beyond academic circles. If each language offers a slightly different lens on experience, then the disappearance of a language – and linguists estimate that a large proportion of the world's languages are endangered – represents not just the loss of a means of communication but of a distinctive way of attending to the world. Learning another language, by the same token, may be less a matter of acquiring new labels for familiar things than of discovering that the things themselves can be carved up differently. Seen in this light, the bilingual's sense of becoming someone else is perhaps not an illusion at all."
+   ],
+   "glossary": [
+    [
+     "proponent",
+     "défenseur, partisan"
+    ],
+    [
+     "to substantiate",
+     "étayer, prouver"
+    ],
+    [
+     "the pendulum had swung",
+     "le balancier était reparti"
+    ],
+    [
+     "to nudge",
+     "orienter légèrement, pousser"
+    ],
+    [
+     "to straddle",
+     "chevaucher"
+    ],
+    [
+     "to disentangle",
+     "démêler"
+    ],
+    [
+     "by the same token",
+     "de même, pour la même raison"
+    ],
+    [
+     "to carve up",
+     "découper, répartir"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Why was the idea that language influences thought treated « with something approaching embarrassment » for much of the twentieth century?",
+     "a": "Because of Whorf's extreme claims (language imprisons thought), some of which could not be proved and were disputed, and because later theories stressed a universal language capacity, which made the idea seem naive."
+    },
+    {
+     "q": "Explain the difference between the « strong » and the « modest » versions of the theory, using the verbs « determine » and « nudge ».",
+     "a": "Strong version: language determines thought and makes some ideas impossible. Modest version: language only nudges, slightly influencing attention, memory and perception."
+    },
+    {
+     "q": "Give two examples of experimental evidence mentioned in the text and explain what each suggests.",
+     "a": "Cardinal-direction languages: speakers stay oriented even in unfamiliar places. Colour categories: speakers distinguish shades faster when they cross a linguistic boundary. (Also: evidential grammar and sensitivity to information sources.)"
+    },
+    {
+     "q": "What are the sceptics' objections? Explain the example of the word « cosy ».",
+     "a": "Effects are small and may come from culture rather than language. Lacking a word does not mean lacking the concept: French speakers can enjoy cosiness without an exact word for it."
+    },
+    {
+     "q": "Why does the issue matter « beyond academic circles », according to the last paragraph? Do you agree that becoming bilingual changes who you are? (Réponse personnelle)",
+     "a": "Losing a language means losing a unique way of seeing the world; learning one means discovering new ways of dividing up reality. Personal opinion to justify."
+    }
+   ],
+   "words": 561,
+   "status": "a_valider"
+  },
+  {
+   "id": "c1-archive",
+   "level": "C1",
+   "title": "The Fragile Memory of the Digital Age",
+   "theme": "Mémoire et archives",
+   "axis": "Terminale — Territoire et mémoire",
+   "text": [
+    "Historians of the future may well look back on the early twenty-first century with a peculiar mixture of envy and frustration. Envy, because no previous era has generated so prodigious a volume of records: billions of photographs, messages, videos and posts produced every single day. Frustration, because a startling proportion of this material may prove unreadable, inaccessible or simply gone by the time anyone thinks to look for it. Paradoxically, the most documented generation in human history risks becoming one of the least remembered.",
+    "The problem is not, as one might assume, primarily one of storage. Space is cheap and getting cheaper. The difficulty lies rather in the peculiar fragility of digital information. A medieval manuscript, provided it escapes fire and damp, can be read by anyone who knows the language centuries later; a parchment requires nothing but light and a pair of eyes. A digital file, by contrast, is meaningless without the hardware to retrieve it, the software to interpret it and the format specifications that tell the software what the stream of ones and zeros is supposed to represent. Each of these links in the chain is subject to obsolescence, and the chain is only as strong as its weakest link. Anyone who has tried to open a document written on a long-forgotten word processor, or to retrieve photographs from a device that no longer has a working connector, has had a foretaste of the problem.",
+    "Compounding this technical vulnerability is a commercial one. Much of our collective memory now resides not in public institutions but on platforms owned by private companies, whose priorities are dictated by shareholders rather than posterity. When a service is discontinued, as many have been, the content it hosted can vanish overnight, sometimes with only a few weeks' notice. Web pages, too, are notoriously ephemeral: studies of links cited in academic articles and court rulings have repeatedly found that a substantial share no longer lead where they once did, a phenomenon archivists have dubbed 'link rot'.",
+    "Not that the picture is uniformly bleak. Libraries, universities and non-profit organisations have embarked on ambitious efforts to capture and preserve the web, migrating files to new formats before the old ones become unreadable and emulating obsolete systems so that early software and games can still be experienced as they were. National libraries in several countries now have a legal mandate to collect websites published under their domain, much as they have long collected printed books.",
+    "Yet preservation inevitably entails selection, and selection is never neutral. Which voices will be kept, and which allowed to fade? The archives of the past were notoriously skewed towards the powerful – those who could write, who owned property, whose deeds were deemed worthy of record. There was hope that the digital age, by allowing anyone to publish, might democratise the historical record. Whether it does so will depend on choices being made now, often quietly, by institutions with limited budgets and corporations with other priorities.",
+    "There is, perhaps, a lesson here for individuals too. Most of us entrust our memories – the photographs of grandparents, the messages from friends long gone – to devices and services we do not control and scarcely think about. Printing a handful of cherished images, or keeping copies in more than one place, may seem quaintly old-fashioned. It may also be the most reliable way of ensuring that what we wish to remember outlives the technology on which we recorded it."
+   ],
+   "glossary": [
+    [
+     "prodigious",
+     "prodigieux, colossal"
+    ],
+    [
+     "parchment",
+     "parchemin"
+    ],
+    [
+     "to retrieve",
+     "récupérer, extraire"
+    ],
+    [
+     "obsolescence",
+     "obsolescence"
+    ],
+    [
+     "posterity",
+     "postérité"
+    ],
+    [
+     "ephemeral",
+     "éphémère"
+    ],
+    [
+     "link rot",
+     "liens morts (dégradation des liens)"
+    ],
+    [
+     "skewed towards",
+     "biaisé en faveur de"
+    ],
+    [
+     "quaintly",
+     "de manière désuète, pittoresque"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Explain the paradox expressed in the first paragraph.",
+     "a": "Our era produces more records than any other, yet much of this material may become unreadable or disappear, so the most documented generation may be one of the least remembered."
+    },
+    {
+     "q": "Why is a digital file more fragile than a medieval manuscript? Explain the image of the « chain ».",
+     "a": "A manuscript only needs light and eyes; a digital file needs hardware, software and format specifications. If one of these elements becomes obsolete, the file can no longer be read: the chain breaks at its weakest link."
+    },
+    {
+     "q": "What is the « commercial » vulnerability, and what is « link rot »?",
+     "a": "Our memory is stored on private platforms driven by profit, which can close and delete content; link rot is the fact that many web links stop working over time."
+    },
+    {
+     "q": "Why does the author say that « selection is never neutral »? Refer to the archives of the past.",
+     "a": "Archivists must choose what to keep, and choices reflect power: past archives mainly recorded the powerful. Digital archives could democratise memory or repeat these biases depending on current choices."
+    },
+    {
+     "q": "What practical lesson does the author draw for individuals, and how does the tone change in the last paragraph? (Réponse personnelle sur la pratique)",
+     "a": "Print or duplicate precious photos and messages instead of trusting a single device or service. The tone becomes more personal and gently ironic (« quaintly old-fashioned »). Personal opinion on your own practices."
+    }
+   ],
+   "words": 577,
+   "status": "a_valider"
+  },
+  {
+   "id": "c1-rewilding",
+   "level": "C1",
+   "title": "Rewilding Britain: Restoration or Romantic Fantasy?",
+   "theme": "Nature et environnement",
+   "axis": "Première — L'être humain et la nature / Terminale — Le Royaume-Uni et ses nations",
+   "text": [
+    "Britain likes to think of itself as a green and pleasant land, yet by many measures it is among the most nature-depleted countries in Europe. Centuries of agriculture, industry and urban expansion have left much of its countryside closer to a carefully managed garden than to anything resembling wilderness. The rolling hills celebrated in poetry and painting are, for the most part, the product of sheep grazing rather than untouched nature. Against this backdrop, a movement known as 'rewilding' has, over the past two decades, moved from the fringes of conservation to the centre of public debate.",
+    "Rewilding departs from traditional conservation in a crucial respect. Where conservationists have typically sought to preserve particular habitats or species – a meadow here, a colony of rare birds there – often through intensive and permanent management, rewilders aim to restore natural processes and then, as far as possible, step back. Allow rivers to meander and flood, let woodland regenerate on its own, reintroduce species that once shaped the landscape, and nature, the argument goes, will largely look after itself.",
+    "The flagship examples have attracted considerable attention. On a former arable estate in southern England, farmland that had become economically unviable was handed back to free-roaming herds of cattle, pigs, ponies and deer, standing in for the large grazing animals that once roamed the country. Within a couple of decades, the estate had become a refuge for species that had all but vanished elsewhere. Elsewhere, beavers – hunted to extinction in Britain several centuries ago – have been reintroduced, and their dams have been credited with slowing floodwaters, filtering pollutants and creating wetlands teeming with life.",
+    "Not everyone is persuaded. Farmers, in particular, have voiced fears that rewilding casts them as the villains of the story and threatens both their livelihoods and food production. Why, they ask, should productive land be surrendered to brambles at a time of concern over food security? The prospect of reintroducing predators such as the lynx has proved especially divisive, with sheep farmers warning of attacks on livestock and rewilders countering that compensation schemes and careful monitoring could address such risks. Others object on cultural grounds: the managed landscapes rewilding seeks to transform are, they point out, part of the national heritage, shaped by generations of human labour and worthy of protection in their own right.",
+    "There are subtler criticisms too. Some ecologists warn that 'rewilding' has become a fashionable label applied to projects of wildly varying ambition, and that the restoration of a 'natural' baseline is itself a slippery notion: nature has always been in flux, and there is no single moment in the past to which landscapes could, or should, be returned. Others worry that high-profile reintroductions can distract from less glamorous but arguably more urgent tasks, such as reducing pesticide use or restoring degraded soils.",
+    "What the debate ultimately reveals is a tension at the heart of the relationship between humans and nature. Rewilding invites us to accept a measure of unpredictability – to relinquish some control over landscapes we have long sought to tame. For its champions, that is precisely the point: in an age of ecological crisis, they argue, the illusion of total control is part of the problem. For its critics, it is a romantic fantasy that overlooks the people who live and work on the land. The most promising projects, perhaps unsurprisingly, are those that refuse to choose between the two, treating farmers not as obstacles to be overcome but as partners in deciding what a wilder Britain might look like."
+   ],
+   "glossary": [
+    [
+     "nature-depleted",
+     "appauvri en nature"
+    ],
+    [
+     "against this backdrop",
+     "dans ce contexte"
+    ],
+    [
+     "to meander",
+     "serpenter, former des méandres"
+    ],
+    [
+     "unviable",
+     "non rentable"
+    ],
+    [
+     "teeming with",
+     "grouillant de"
+    ],
+    [
+     "livelihood",
+     "gagne-pain, moyens de subsistance"
+    ],
+    [
+     "baseline",
+     "état de référence"
+    ],
+    [
+     "to relinquish",
+     "renoncer à, céder"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Why does the author qualify Britain's image of « a green and pleasant land »? Explain the comparison with « a carefully managed garden ».",
+     "a": "Despite this image, Britain has lost much of its nature; its landscapes are shaped by agriculture and sheep grazing rather than wild nature, like a garden designed and maintained by humans."
+    },
+    {
+     "q": "How does rewilding differ from traditional conservation?",
+     "a": "Conservation preserves particular habitats or species through constant management; rewilding restores natural processes and then lets nature act with minimal human intervention."
+    },
+    {
+     "q": "Present the two flagship examples and the benefits attributed to beavers.",
+     "a": "An unprofitable farm estate given to free-roaming herds, which became a refuge for rare species; reintroduced beavers whose dams slow floods, filter pollution and create wetlands rich in wildlife."
+    },
+    {
+     "q": "Classify the objections into economic, cultural and scientific ones.",
+     "a": "Economic: threat to farmers' livelihoods, food production, attacks on livestock by predators such as the lynx. Cultural: managed landscapes are part of the national heritage. Scientific: vague use of the label, no single natural baseline to return to, distraction from urgent tasks like reducing pesticides."
+    },
+    {
+     "q": "Explain the « tension » described in the conclusion and the author's position. Do you think wolves or lynx should be reintroduced in France? (Réponse personnelle)",
+     "a": "Tension between accepting unpredictability and keeping control over nature; the author favours a middle way involving farmers as partners. Personal opinion to justify."
+    }
+   ],
+   "words": 588,
    "status": "a_valider"
   }
  ]

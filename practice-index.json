@@ -1,6 +1,69 @@
 {
  "levels": [
   {
+   "id": "a1",
+   "level": "A1",
+   "title": "Niveau A1",
+   "desc": "Textes très courts au présent : se présenter, la maison, l'école, les loisirs. Grammaire de toute première base.",
+   "texts": [
+    {
+     "id": "a1-leeds",
+     "title": "Hello from Leeds!",
+     "theme": "Se présenter",
+     "axis": "Thème libre",
+     "words": 96
+    },
+    {
+     "id": "a1-house",
+     "title": "My House",
+     "theme": "La maison",
+     "axis": "Thème libre",
+     "words": 97
+    },
+    {
+     "id": "a1-school",
+     "title": "A Day at School",
+     "theme": "L'école",
+     "axis": "Thème libre",
+     "words": 94
+    },
+    {
+     "id": "a1-weekend",
+     "title": "My Favourite Day",
+     "theme": "Loisirs",
+     "axis": "Thème libre",
+     "words": 91
+    }
+   ],
+   "exos": [
+    {
+     "id": "exo-a1-be",
+     "title": "Le verbe BE au présent (am, is, are)",
+     "n": 10
+    },
+    {
+     "id": "exo-a1-have-got",
+     "title": "Have got / has got (avoir)",
+     "n": 8
+    },
+    {
+     "id": "exo-a1-present-simple",
+     "title": "Le present simple (avec le -S)",
+     "n": 10
+    },
+    {
+     "id": "exo-a1-possessifs",
+     "title": "Les pronoms et les possessifs (I / me / my…)",
+     "n": 8
+    },
+    {
+     "id": "exo-a1-pluriel-a-an",
+     "title": "Le pluriel et a / an",
+     "n": 8
+    }
+   ]
+  },
+  {
    "id": "a2",
    "level": "A2",
    "title": "Niveau A2",
@@ -140,7 +203,7 @@
    "id": "b2",
    "level": "B2",
    "title": "Niveau B2",
-   "desc": "Articles et débats de société. Passif, modaux de déduction, discours indirect.",
+   "desc": "Articles et débats de société, du B2 au B2+. Passif, modaux de déduction, discours indirect.",
    "texts": [
     {
      "id": "b2-homework",
@@ -169,6 +232,34 @@
      "theme": "Intelligence artificielle",
      "axis": "Première — Innovations scientifiques et responsabilité",
      "words": 265
+    },
+    {
+     "id": "b2-multitasking",
+     "title": "The Myth of Multitasking",
+     "theme": "Cerveau et attention (B2+)",
+     "axis": "Thème libre",
+     "words": 317
+    },
+    {
+     "id": "b2-moon",
+     "title": "Who Owns the Moon?",
+     "theme": "Espace et droit (B2+)",
+     "axis": "Première — Innovations scientifiques et responsabilité",
+     "words": 341
+    },
+    {
+     "id": "b2-nations",
+     "title": "One Kingdom, Four Nations",
+     "theme": "Le Royaume-Uni (B2+)",
+     "axis": "Terminale — Le Royaume-Uni et ses nations",
+     "words": 330
+    },
+    {
+     "id": "b2-attention",
+     "title": "The Attention Economy",
+     "theme": "Numérique (B2+)",
+     "axis": "Terminale — Citoyenneté et mondes virtuels / Enjeux et formes de la communication",
+     "words": 296
     }
    ],
    "exos": [
@@ -208,35 +299,35 @@
    "id": "c1",
    "level": "C1",
    "title": "Niveau C1",
-   "desc": "Textes argumentatifs complexes. Inversion, mise en relief, style soutenu.",
+   "desc": "Essais longs et denses, vocabulaire soutenu, nuances et ironie : un vrai niveau C1. Inversion, mise en relief, style soutenu.",
    "texts": [
     {
-     "id": "c1-multitasking",
-     "title": "The Myth of Multitasking",
-     "theme": "Cerveau et attention",
-     "axis": "Thème libre",
-     "words": 317
+     "id": "c1-merit",
+     "title": "The Trouble with Merit",
+     "theme": "Société et méritocratie",
+     "axis": "Terminale — Espace privé et espace public / Débat",
+     "words": 584
     },
     {
-     "id": "c1-moon",
-     "title": "Who Owns the Moon?",
-     "theme": "Espace et droit",
-     "axis": "Première — Innovations scientifiques et responsabilité",
-     "words": 341
+     "id": "c1-languages",
+     "title": "Do Languages Shape the Way We Think?",
+     "theme": "Langues et pensée",
+     "axis": "Première — Identités et échanges",
+     "words": 561
     },
     {
-     "id": "c1-nations",
-     "title": "One Kingdom, Four Nations",
-     "theme": "Le Royaume-Uni",
-     "axis": "Terminale — Le Royaume-Uni et ses nations",
-     "words": 330
+     "id": "c1-archive",
+     "title": "The Fragile Memory of the Digital Age",
+     "theme": "Mémoire et archives",
+     "axis": "Terminale — Territoire et mémoire",
+     "words": 577
     },
     {
-     "id": "c1-attention",
-     "title": "The Attention Economy",
-     "theme": "Numérique",
-     "axis": "Terminale — Citoyenneté et mondes virtuels / Enjeux et formes de la communication",
-     "words": 296
+     "id": "c1-rewilding",
+     "title": "Rewilding Britain: Restoration or Romantic Fantasy?",
+     "theme": "Nature et environnement",
+     "axis": "Première — L'être humain et la nature / Terminale — Le Royaume-Uni et ses nations",
+     "words": 588
     }
    ],
    "exos": [

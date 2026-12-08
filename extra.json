@@ -182,6 +182,216 @@
    "title": "Fiction and reality",
    "prompt": "Can novels, films and series help us understand the real world better than the news? Give your opinion and support it with examples.",
    "fr": "Les fictions peuvent-elles nous aider à mieux comprendre le monde que l'actualité ? Donne ton opinion, exemples à l'appui."
+  },
+  {
+   "id": "a2-holiday-memory",
+   "level": "A2",
+   "title": "My best holiday",
+   "prompt": "Describe the best holiday you have ever had. Why was it so special for you?",
+   "fr": ""
+  },
+  {
+   "id": "a2-friend",
+   "level": "A2",
+   "title": "A good friend",
+   "prompt": "What makes a good friend? Give your opinion and explain with examples.",
+   "fr": ""
+  },
+  {
+   "id": "a2-school-day",
+   "level": "A2",
+   "title": "The perfect school day",
+   "prompt": "Describe your perfect school day. Do you think school should start later? Why?",
+   "fr": ""
+  },
+  {
+   "id": "a2-phone",
+   "level": "A2",
+   "title": "My phone and me",
+   "prompt": "Can you live without your phone for one day? Explain why or why not.",
+   "fr": ""
+  },
+  {
+   "id": "a2-sport",
+   "level": "A2",
+   "title": "Sport",
+   "prompt": "Do you think sport is important? Which sport do you prefer and why?",
+   "fr": ""
+  },
+  {
+   "id": "a2-music",
+   "level": "A2",
+   "title": "Music in my life",
+   "prompt": "What kind of music do you like? Do you think music can change your mood? Explain.",
+   "fr": ""
+  },
+  {
+   "id": "a2-hero",
+   "level": "A2",
+   "title": "My hero",
+   "prompt": "Who is your hero (a real person or a character)? Why do you admire this person?",
+   "fr": ""
+  },
+  {
+   "id": "a2-birthday",
+   "level": "A2",
+   "title": "Birthdays",
+   "prompt": "Do you prefer a big birthday party or a quiet day with your family? Why?",
+   "fr": ""
+  },
+  {
+   "id": "a2-animals",
+   "level": "A2",
+   "title": "Animals in the city",
+   "prompt": "Is it a good idea to have a big dog in a small flat? Give your opinion.",
+   "fr": ""
+  },
+  {
+   "id": "a2-games",
+   "level": "A2",
+   "title": "Video games",
+   "prompt": "Are video games good or bad for teenagers? Give your opinion and two reasons.",
+   "fr": ""
+  },
+  {
+   "id": "b1-homework",
+   "level": "B1",
+   "title": "Homework",
+   "prompt": "Should homework be banned? Give your opinion and support it with examples from your own experience.",
+   "fr": ""
+  },
+  {
+   "id": "b1-online-friends",
+   "level": "B1",
+   "title": "Online friends",
+   "prompt": "Can you have real friends you have only met online? Explain your point of view.",
+   "fr": ""
+  },
+  {
+   "id": "b1-uniform-b1",
+   "level": "B1",
+   "title": "Dress codes",
+   "prompt": "Should teenagers be free to wear whatever they want at school? Give arguments for and against, then your opinion.",
+   "fr": ""
+  },
+  {
+   "id": "b1-cars",
+   "level": "B1",
+   "title": "Cars in city centres",
+   "prompt": "Should cars be banned from city centres? Explain the advantages and disadvantages, and give your opinion.",
+   "fr": ""
+  },
+  {
+   "id": "b1-reality-tv",
+   "level": "B1",
+   "title": "Reality TV",
+   "prompt": "Is reality TV just harmless entertainment, or does it send a bad message to young people? Justify your answer.",
+   "fr": ""
+  },
+  {
+   "id": "b1-job",
+   "level": "B1",
+   "title": "Part-time jobs",
+   "prompt": "Is it a good idea for students to have a part-time job? Explain your opinion with examples.",
+   "fr": ""
+  },
+  {
+   "id": "b1-travel",
+   "level": "B1",
+   "title": "Travelling",
+   "prompt": "Is travelling the best way to learn about other cultures? Give your opinion and examples.",
+   "fr": ""
+  },
+  {
+   "id": "b1-fame",
+   "level": "B1",
+   "title": "Becoming famous",
+   "prompt": "Would you like to be famous? What are the advantages and the drawbacks of fame?",
+   "fr": ""
+  },
+  {
+   "id": "b1-recycling",
+   "level": "B1",
+   "title": "Saving the planet",
+   "prompt": "Can individuals really make a difference to protect the planet, or is it the job of governments? Explain.",
+   "fr": ""
+  },
+  {
+   "id": "b1-reading",
+   "level": "B1",
+   "title": "Books or screens?",
+   "prompt": "Do young people still need to read books in the age of screens? Give your opinion and justify it.",
+   "fr": ""
+  },
+  {
+   "id": "b2-four-day",
+   "level": "B2",
+   "title": "The four-day week",
+   "prompt": "Some companies have introduced a four-day working week. Would this be a positive change for society? Discuss.",
+   "fr": ""
+  },
+  {
+   "id": "b2-space",
+   "level": "B2",
+   "title": "Space exploration",
+   "prompt": "Is spending billions on space exploration justified when there are so many problems on Earth? Discuss and give your opinion.",
+   "fr": ""
+  },
+  {
+   "id": "b2-social-media-age",
+   "level": "B2",
+   "title": "Social media and age limits",
+   "prompt": "Should social media be banned for people under 16? Weigh up the arguments and give your opinion.",
+   "fr": ""
+  },
+  {
+   "id": "b2-zoos",
+   "level": "B2",
+   "title": "Zoos",
+   "prompt": "Are zoos still acceptable in the 21st century? Discuss their role and give your opinion.",
+   "fr": ""
+  },
+  {
+   "id": "b2-gap-year",
+   "level": "B2",
+   "title": "A gap year",
+   "prompt": "Should young people take a gap year before university? Discuss the benefits and risks.",
+   "fr": ""
+  },
+  {
+   "id": "b2-surveillance",
+   "level": "B2",
+   "title": "Security or privacy?",
+   "prompt": "Are more CCTV cameras in public spaces a good way to make people safer, or a threat to our freedom? Discuss.",
+   "fr": ""
+  },
+  {
+   "id": "b2-fast-fashion",
+   "level": "B2",
+   "title": "Fast fashion",
+   "prompt": "Should governments tax fast fashion to protect the environment? Present the arguments and give your opinion.",
+   "fr": ""
+  },
+  {
+   "id": "b2-ai-art",
+   "level": "B2",
+   "title": "Art made by machines",
+   "prompt": "Can a work created by artificial intelligence be considered real art? Discuss and justify your position.",
+   "fr": ""
+  },
+  {
+   "id": "b2-languages",
+   "level": "B2",
+   "title": "Learning languages",
+   "prompt": "With translation apps becoming better every year, is it still worth learning foreign languages? Discuss.",
+   "fr": ""
+  },
+  {
+   "id": "b2-monarchy",
+   "level": "B2",
+   "title": "The British monarchy",
+   "prompt": "Does the British monarchy still have a role to play in the 21st century? Present different points of view and your own.",
+   "fr": ""
   }
  ]
 }

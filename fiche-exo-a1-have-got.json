@@ -1,0 +1,140 @@
+{
+ "id": "exo-a1-have-got",
+ "title": "Have got / has got (avoir)",
+ "rubric": "practice",
+ "folder": "a1",
+ "group": "Niveau A1",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "I / you / we / they have got → I've got. He / she / it has got → he's got.",
+  "Négation : I haven't got, she hasn't got. Question : Have you got…? Has he got…?"
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I ___ a dog.",
+     "options": [
+      "have got",
+      "has got"
+     ],
+     "answer": 0,
+     "why": "I + have got.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "My dad ___ a beard.",
+     "options": [
+      "have got",
+      "has got"
+     ],
+     "answer": 1,
+     "why": "My dad = he → has got.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ you got a pen?",
+     "options": [
+      "Have",
+      "Has"
+     ],
+     "answer": 0,
+     "why": "Have you got…?",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "She ___ any brothers.",
+     "options": [
+      "hasn't got",
+      "haven't got"
+     ],
+     "answer": 0,
+     "why": "She → hasn't got.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "We ___ a big garden.",
+     "options": [
+      "'ve got",
+      "'s got"
+     ],
+     "answer": 0,
+     "why": "We've got.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "They ",
+     "verb": "have got",
+     "after": " two cats.",
+     "answers": [
+      "have got",
+      "'ve got"
+     ],
+     "why": "They have got.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "He ",
+     "verb": "have got, négation",
+     "after": " a phone.",
+     "answers": [
+      "hasn't got",
+      "has not got"
+     ],
+     "why": "He hasn't got.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "have, question",
+     "after": " she got long hair?",
+     "answers": [
+      "Has"
+     ],
+     "why": "Has + she.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "auxiliaires",
+   "title": "Les auxiliaires"
+  },
+  {
+   "id": "err-age",
+   "title": "L'âge : BE et non HAVE"
+  }
+ ]
+}

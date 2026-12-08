@@ -1,0 +1,163 @@
+{
+ "id": "exo-a1-present-simple",
+ "title": "Le present simple (avec le -S)",
+ "rubric": "practice",
+ "folder": "a1",
+ "group": "Niveau A1",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Present simple = habitudes, goûts, vérités. Base verbale pour I, you, we, they ; + S pour he, she, it.",
+  "Négation : don't / doesn't + base verbale. Question : Do / Does + sujet + base verbale."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "She ___ tennis.",
+     "options": [
+      "play",
+      "plays"
+     ],
+     "answer": 1,
+     "why": "She + plays.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I ___ like fish.",
+     "options": [
+      "don't",
+      "doesn't"
+     ],
+     "answer": 0,
+     "why": "I + don't.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ he live in London?",
+     "options": [
+      "Do",
+      "Does"
+     ],
+     "answer": 1,
+     "why": "He → does.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "My parents ___ in a bank.",
+     "options": [
+      "work",
+      "works"
+     ],
+     "answer": 0,
+     "why": "They → work.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "He doesn't ___ coffee.",
+     "options": [
+      "drink",
+      "drinks"
+     ],
+     "answer": 0,
+     "why": "Après doesn't : base verbale.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "The bus ___ at 8.",
+     "options": [
+      "leave",
+      "leaves"
+     ],
+     "answer": 1,
+     "why": "The bus = it → leaves.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "Tom ",
+     "verb": "watch",
+     "after": " TV every evening.",
+     "answers": [
+      "watches"
+     ],
+     "why": "-CH → -ES.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "We ",
+     "verb": "not / eat",
+     "after": " meat.",
+     "answers": [
+      "don't eat",
+      "do not eat"
+     ],
+     "why": "We don't.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "you / speak",
+     "after": " English?",
+     "answers": [
+      "Do you speak"
+     ],
+     "why": "Do + you + base verbale.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "My cat ",
+     "verb": "sleep",
+     "after": " all day.",
+     "answers": [
+      "sleeps"
+     ],
+     "why": "It → sleeps.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "present-simple-be-ing",
+   "title": "Le present simple"
+  },
+  {
+   "id": "err-s-3e-personne",
+   "title": "Le -S de la 3e personne"
+  }
+ ]
+}
