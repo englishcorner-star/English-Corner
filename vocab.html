@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vocabulary</title>
+<title>Vocabulary — The English Corner</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
@@ -12,172 +12,335 @@
 <body>
 <main>
 <style>
-.vhead{background:var(--vocab);color:var(--vocab-ink)}
+.head{background:var(--vocab);color:var(--vocab-ink)}
+.head p{font-size:19px;max-width:66ch;margin:.4em 0 0}
 .crumb{font-size:15px;font-weight:700;margin-bottom:14px}.crumb a{color:inherit}
-.vhead p{font-size:19px;max-width:62ch;margin:.4em 0 0}
-.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.cat{display:flex;flex-direction:column;gap:8px;padding:26px;border-radius:28px;background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);text-decoration:none;color:var(--ink);min-height:220px;transition:transform .2s}
-.cat:hover{transform:translateY(-3px)}
-.cat h2{margin:0}
-.cat .lv{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
-.cat .lv .chip{background:var(--vocab);color:var(--vocab-ink)}
-@media(max-width:760px){.cats{grid-template-columns:minmax(0,1fr)}}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-.tabs button{border-color:var(--line)}
-.tabs button.on{background:var(--vocab);border-color:var(--vocab-ink);color:var(--vocab-ink)}
-.sets{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px}
-.sets button{flex:none;border-color:var(--line);font-size:15px;padding:8px 14px;border-radius:16px;text-align:left;display:block}
-.sets button small{display:block;font-weight:600;color:var(--muted);font-size:12px}
-.sets button.on{background:var(--vocab);border-color:var(--vocab-ink);color:var(--vocab-ink)}
-.sets button.on small{color:inherit}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+.tabs a{display:inline-flex;gap:8px;align-items:center;padding:10px 16px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:800;background:var(--paper);font-size:15px}
+.tabs a.on{background:var(--vocab);color:var(--vocab-ink);border-color:var(--vocab-ink)}
+.tabs .icon{width:18px;height:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
+.tile{display:flex;flex-direction:column;gap:6px;padding:18px 20px;border-radius:var(--radius);background:var(--paper);border:1px solid var(--line);text-decoration:none;color:var(--ink);box-shadow:var(--shadow);min-height:120px;transition:transform .2s}
+.tile:hover{transform:translateY(-3px)}
+.tile h3{margin:0;font-size:18px}
+.tile .n{margin-top:auto;font-size:14px;font-weight:800;color:var(--vocab-ink)}
+.tile .num{font-family:Fraunces,serif;font-size:28px;color:var(--vocab-ink);line-height:1}
+.classes h2{margin:28px 0 12px}
+.filters{display:grid;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:16px 18px;margin-bottom:18px}
+.frow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.frow .lbl{font-weight:800;font-size:14px;margin-right:4px;min-width:92px}
+.fchip{min-height:34px;padding:4px 12px;font-size:14px;border-color:var(--line);font-weight:700;border-radius:999px}
+.fchip[aria-pressed="true"]{background:var(--vocab);color:var(--vocab-ink);border-color:var(--vocab-ink)}
+.frow select{min-height:38px;max-width:100%}
+.modes{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 18px}
+.modes button{border-color:var(--line)}
+.modes button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.count{font-size:15px;margin:0 0 12px}
+.group h3{display:flex;gap:10px;align-items:center;margin:26px 0 10px;font-size:22px}
+.group h3 .chip{font-family:'Nunito Sans',sans-serif}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.w{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.w .wtop{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.w .en{font-family:Fraunces,serif;font-size:21px;font-weight:600}
+.w .ipa{color:var(--muted);font-size:15px}
+.w .fr{font-weight:700}
+.w .wex{font-style:italic;font-size:15px;color:var(--muted)}
+.w .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:4px}
+.w .tags a{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--bg);color:var(--muted);text-decoration:none;font-weight:700}
+.w .acts{display:flex;gap:6px;margin-left:auto}
+.ib{min-height:32px;padding:3px 9px;font-size:13px;border-color:var(--line);font-weight:800}
+.ib.on{background:var(--level);border-color:var(--level-ink)}
+.lv{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--vocab);color:var(--vocab-ink);font-weight:800}
+.card2{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:clamp(20px,4vw,34px);box-shadow:var(--shadow);max-width:640px;margin:0 auto;text-align:center}
+.flash{min-height:220px;display:grid;place-items:center;cursor:pointer;border-radius:22px;background:var(--bg);padding:20px;margin:12px 0}
+.flash .big{font-family:Fraunces,serif;font-size:clamp(28px,5vw,40px)}
+.opts{display:grid;gap:10px;margin-top:14px}
+.opts button{justify-content:center;border-color:var(--line)}
+.opts .good{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+.opts .bad{border-color:#c0392b;color:#c0392b}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 22px}
+.links a{font-size:14px}
+.lists{display:grid;gap:10px}
+.empty{padding:22px;text-align:center}
+@media(max-width:600px){.frow .lbl{min-width:100%}}
 </style>
-<section class="band vhead" id="vhead"><div class="wrap">
-  <p class="crumb" id="crumb"><a href="index.html">Accueil</a> · Vocabulary</p>
-  <h1 id="h1">Vocabulary</h1>
-  <p id="lead">Find the right words. Des banques de mots classées par thème et par niveau, à écouter, réviser en flashcards et tester en quiz.</p>
+<section class="band head" id="head"><div class="wrap" id="hw">
+  <h1>Vocabulary</h1>
+  <p>Find the right words. Une seule banque lexicale : chaque mot n'existe qu'une fois, avec sa traduction, son niveau, sa prononciation britannique et américaine et un exemple. Il apparaît dans tous les thèmes, axes et banques auxquels il appartient.</p>
 </div></section>
-<section class="band"><div class="wrap" id="app"><p class="muted">Chargement…</p></div></section>
-
-<style>
-.panel{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:clamp(18px,3vw,30px);box-shadow:var(--shadow)}
-.ph{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start;justify-content:space-between}
-.ph h2{margin:0 0 .2em}
-.axis{font-size:13px;font-weight:800;color:var(--vocab-ink);background:var(--vocab);padding:3px 10px;border-radius:999px}
-.modes{display:flex;gap:6px;flex-wrap:wrap}
-.modes button{border-color:var(--line);min-height:40px;padding:6px 14px;font-size:15px}
-.modes button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.wl{width:100%;border-collapse:collapse;margin-top:14px}
-.wl th{text-align:left;font-size:13px;color:var(--muted);padding:6px 8px;border-bottom:2px solid var(--line)}
-.wl td{padding:8px;border-bottom:1px solid var(--line);vertical-align:middle}
-.wl td.en{font-weight:700;font-size:17px}
-.wl .lvl{font-size:12px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--bg)}
-.say{min-height:34px;padding:2px 8px;border:0;background:none;color:var(--accent)}
-.say .icon{width:20px;height:20px}
-.phr{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap}
-.phr .chip{background:var(--bg);font-weight:600}
-.lf{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
-.lf button{min-height:34px;padding:4px 12px;font-size:14px;border-color:var(--line)}
-.lf button.on{background:var(--vocab);border-color:var(--vocab-ink);color:var(--vocab-ink)}
-.flash{display:grid;place-items:center;gap:14px;margin-top:18px}
-.fc{width:min(100%,480px);min-height:230px;border-radius:26px;border:2px solid var(--vocab-ink);background:var(--vocab);color:var(--vocab-ink);display:grid;place-items:center;text-align:center;padding:24px;cursor:pointer;font:inherit}
-.fc b{font-family:Fraunces,serif;font-size:clamp(28px,5vw,40px);font-weight:600;display:block}
-.fc small{display:block;margin-top:8px;font-weight:700;opacity:.8}
-.fc.back{background:var(--paper);color:var(--ink)}
-.fnav{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
-.count{font-weight:800;color:var(--muted)}
-.qz{list-style:none;padding:0;display:grid;gap:14px;margin-top:16px}
-.qz li{padding-bottom:12px;border-bottom:1px solid var(--line)}
-.qz .w{font-family:Fraunces,serif;font-size:22px;font-weight:600;margin:0 0 8px}
-.qz .opts{display:flex;gap:8px;flex-wrap:wrap}
-.qz .opt{border-color:var(--line);font-weight:600}
-.qz .opt.good{background:var(--ok-bg);border-color:var(--ok)}.qz .opt.bad{background:var(--ko-bg);border-color:var(--ko)}
-.qres{font-weight:800;font-size:18px}
-</style>
+<section class="band"><div class="wrap">
+  <nav class="tabs" id="tabs" aria-label="Rubriques du vocabulaire"></nav>
+  <div id="view"><p class="muted">Chargement du lexique…</p></div>
+</div></section>
 </main>
 <script src="site.js"></script>
 <script>
 {
-  const {esc, icon, frame, data, deco, speak, store} = EC;
+  const {esc, icon, frame, data, store, speak, deco} = EC;
   frame('vocab.html');
-  deco(document.getElementById('vhead'), ['vocab', 'speaker', 'bulb', 'pen', 'check', 'vocab']);
-  const app = document.getElementById('app');
-  let G, L, mode = 'list', setId = null, lvF = '';
-  const clean = s => s.replace(/\s*\(.*?\)/g, '');
+  deco(document.getElementById('head'), ['vocab', 'speaker', 'bulb', 'vocab', 'check', 'pen']);
+  const view = document.getElementById('view'), tabs = document.getElementById('tabs'), hw = document.getElementById('hw');
+  const HEAD = hw.innerHTML;
+  const POS = [['n', 'Noms'], ['v', 'Verbes'], ['adj', 'Adjectifs'], ['adv', 'Adverbes'], ['pv', 'Phrasal verbs'], ['expr', 'Expressions'], ['colloc', 'Collocations'], ['idiom', 'Expressions idiomatiques'], ['conn', 'Connecteurs']];
+  const POS1 = {n: 'nom', v: 'verbe', adj: 'adjectif', adv: 'adverbe', pv: 'phrasal verb', expr: 'expression', colloc: 'collocation', idiom: 'idiome', conn: 'connecteur'};
+  const LVS = ['A1', 'A2', 'B1', 'B2', 'C1'];
+  const CLASSES = [['seconde', 'Seconde'], ['premiere', 'Première'], ['terminale', 'Terminale']];
+  // Liens vers le reste du site
+  const BANK_LINKS = {
+    b1: [['fiche.html#verbes', 'Les verbes irréguliers'], ['fiche.html#infinitif-to', 'Infinitif ou V-ING'], ['fiche.html#phrasal-verbs', 'Les phrasal verbs']],
+    b2: [['fiche.html#adjectifs', 'Les adjectifs'], ['fiche.html#adjectifs-ed-ing', 'Adjectifs en -ED / -ING'], ['fiche.html#comparatifs', 'Les comparatifs']],
+    b3: [['fiche.html#adverbes-frequence', 'Les adverbes de fréquence'], ['fiche.html#form-adverbes', 'Former des adverbes'], ['fiche.html#connecteurs-addition', 'Les connecteurs']],
+    b4: [['fiche.html#form-noms', 'Former des noms'], ['fiche.html#argumenter', 'Développer un argument']],
+    b5: [['fiche.html#phrasal-verbs', 'Fiche : les phrasal verbs'], ['fiche.html#exo-c1-phrasal', 'Exercices C1']],
+    b6: [['fiche.html#emotions', 'Exprimer ses émotions']],
+    b7: [['fiche.html#err-make-do', 'Make ou do ?'], ['fiche.html#err-explain-to', 'Les bonnes prépositions']],
+    b8: [['fiche.html#reformuler', 'Reformuler une idée'], ['extra.html', 'Extra Challenges : écrire']],
+    b9: [['fiche.html#prefixes', 'Les préfixes'], ['fiche.html#suffixes', 'Les suffixes'], ['fiche.html#familles-mots', 'Les familles de mots'], ['module.html#breakdown', 'Strategy Lab : Break the word down!']],
+    b10: [['erreurs.html', 'Les erreurs fréquentes'], ['fiche.html#err-homophones', 'Les homophones'], ['module.html#transparent', 'Strategy Lab : mots transparents']],
+    b11: [['fiche.html#decrire-image', 'Décrire une image'], ['fiche.html#chiffres', 'Commenter des chiffres'], ['practice.html', 'Practice Zone : textes']],
+    b12: [['toolbox.html#fonctions', 'Fonctions langagières'], ['fiche.html#politesse', 'La politesse'], ['pratique.html#phrases', "S'entraîner à prononcer"]]
+  };
+  let W = [], X, TEXTS = [];
+  const fav = () => new Set(store.get('vocab:fav', []));
+  const lists = () => store.get('vocab:lists', []);
+  const keyOf = w => w[0];
 
-  Promise.all([data('vocab-general.json'), data('vocab-lycee.json')]).then(([g, l]) => { G = g; L = l; route(); });
-  window.addEventListener('hashchange', () => { setId = null; mode = 'list'; route(); });
+  // ------- Sélections (renvoient {title, crumb, words, sub:[{name, test}], links})
+  function selection(route) {
+    const [kind, a, b] = route;
+    if (kind === 'theme') {
+      const s = X.sections.find(x => x.id === a); if (!s) return null;
+      const ids = new Set(s.champs.map(c => c.i));
+      const subs = s.champs.map(c => ({name: c.name, test: w => w[7].includes(c.i)})).filter(sb => W.some(sb.test));
+      return {title: `${s.n}. ${s.title}`, crumb: ['#themes', 'Par thème'], words: W.filter(w => w[7].some(i => ids.has(i))), sub: subs, subLabel: 'Champ lexical'};
+    }
+    if (kind === 'axe') {
+      const ax = X.axes.find(x => x.id === a); if (!ax) return null;
+      const champIds = new Set(ax.champs.flatMap(c => c.map));
+      const inAx = w => w[9].includes(ax.i) || w[7].some(i => champIds.has(i));
+      const subs = [{name: "Vocabulaire essentiel de l'axe", test: w => w[9].includes(ax.i)}]
+        .concat(ax.champs.map(c => ({name: c.name, test: w => w[7].some(i => c.map.includes(i))}))).filter(sb => W.some(w => inAx(w) && sb.test(w)));
+      const cl = CLASSES.find(c => c[0] === ax.classe)[1];
+      const texts = TEXTS.filter(t => t.axis && t.axis.toLowerCase().includes(ax.title.toLowerCase().slice(0, 18)));
+      return {title: `${cl} — Axe ${ax.n} : ${ax.title}`, crumb: ['#axes', 'Par classe et axe'], words: W.filter(inAx), sub: subs, subLabel: "Thème de l'axe", banques: ax.banques,
+        links: texts.map(t => [`texte.html#${t.id}`, `Texte : ${t.title} (${t.level})`]).concat([['extra.html', "S'exprimer à l'écrit (Extra Challenges)"]])};
+    }
+    if (kind === 'bank') {
+      const g = X.banks.find(x => x.id === a); if (!g) return null;
+      const ids = new Set(g.banks.map(c => c.i));
+      const subs = g.banks.map(c => ({name: c.name, test: w => w[8].includes(c.i)})).filter(sb => W.some(sb.test));
+      return {title: g.title, crumb: ['#toolbox', 'Vocabulary Toolbox'], words: W.filter(w => w[8].some(i => ids.has(i))), sub: subs, subLabel: 'Banque', links: BANK_LINKS[g.id]};
+    }
+    if (kind === 'all') return {title: 'Tout le lexique', crumb: null, words: W, sub: []};
+    if (kind === 'fav') { const f = fav(); return {title: 'Mes favoris', crumb: ['#mine', 'Mes mots'], words: W.filter(w => f.has(keyOf(w))), sub: [], mine: true}; }
+    if (kind === 'list') { const L = lists().find(l => l.id === a); if (!L) return null; const s = new Set(L.words); return {title: L.name, crumb: ['#mine', 'Mes mots'], words: W.filter(w => s.has(keyOf(w))), sub: [], mine: true}; }
+    if (kind === 'word') { const w = W.find(x => x[0] === decodeURIComponent(a || '')); return w ? {title: w[0], crumb: ['#all', 'Tout le lexique'], words: [w], sub: []} : null; }
+    return null;
+  }
+
+  // ------- Filtres (mémorisés pendant la session)
+  let F = {q: '', lv: new Set(), pos: new Set(), sub: '', favOnly: false, mode: 'list', dir: 'en'};
+  function filtered(sel) {
+    const q = F.q.trim().toLowerCase(), f = fav();
+    const sub = sel.sub[+F.sub - 1];
+    return sel.words.filter(w => (!q || w[0].toLowerCase().includes(q) || w[1].toLowerCase().includes(q))
+      && (!F.lv.size || F.lv.has(w[3])) && (!F.pos.size || F.pos.has(w[2])) && (!sub || sub.test(w)) && (!F.favOnly || f.has(keyOf(w))));
+  }
+
+  // ------- Rendu d'un mot
+  function tagLinks(w) {
+    const out = [];
+    w[9].slice(0, 2).forEach(i => { const a = X.axes.find(x => x.i === i); if (a) out.push(`<a href="#axe/${a.id}">${esc(CLASSES.find(c => c[0] === a.classe)[1])} · Axe ${a.n}</a>`); });
+    const secs = new Set(); w[7].forEach(i => { const s = X.sections.find(s => s.champs.some(c => c.i === i)); if (s) secs.add(s); });
+    [...secs].slice(0, 2).forEach(s => out.push(`<a href="#theme/${s.id}">${esc(s.title)}</a>`));
+    const gs = new Set(); w[8].forEach(i => { const g = X.banks.find(g => g.banks.some(c => c.i === i)); if (g) gs.add(g); });
+    [...gs].slice(0, 2).forEach(g => out.push(`<a href="#bank/${g.id}">${esc(g.title.replace(/^Les /, ''))}</a>`));
+    return out.join('');
+  }
+  function wordCard(w) {
+    const f = fav().has(keyOf(w));
+    return `<article class="w" data-k="${esc(w[0])}"><div class="wtop"><span class="en" lang="en">${esc(w[0])}</span><span class="lv">${esc(w[3])}</span>
+      <span class="acts"><button type="button" class="ib say" data-a="GB" title="Prononciation britannique">${icon('speaker')} UK</button><button type="button" class="ib say" data-a="US" title="Prononciation américaine">US</button>
+      <button type="button" class="ib fav${f ? ' on' : ''}" aria-pressed="${f}" title="Ajouter aux favoris">★</button><button type="button" class="ib addl" title="Ajouter à une liste">＋</button></span></div>
+      <span class="ipa">${esc(w[4])}${w[5] ? ` · US ${esc(w[5])}` : ''} · ${esc(POS1[w[2]])}</span><span class="fr">${esc(w[1])}</span>${w[6] ? `<span class="wex" lang="en">${esc(w[6])}</span>` : ''}
+      <span class="tags">${tagLinks(w)}</span></article>`;
+  }
+  const spoken = w => w[0].replace(/^to /, '').replace(/…/g, '').replace(/\(.*?\)/g, '');
+
+  // ------- Modes d'entraînement
+  const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const norm = s => s.toLowerCase().replace(/^to /, '').replace(/[’']/g, "'").replace(/[.,!?…]/g, '').replace(/\s+/g, ' ').trim();
+  // Révision espacée (boîtes de Leitner)
+  const DAY = () => Math.floor((Date.now() - new Date(2020, 0, 1)) / 864e5);
+  const GAPS = [0, 1, 3, 7, 16, 35];
+  const SRS = () => store.get('vocab:srs', {});
+  function grade(w, ok) { const s = SRS(), k = keyOf(w), cur = s[k] || {b: 0}; const b = ok ? Math.min(5, cur.b + 1) : 1; s[k] = {b, due: DAY() + GAPS[b]}; store.set('vocab:srs', s); }
+  const dueWords = () => { const s = SRS(), d = DAY(); return W.filter(w => s[keyOf(w)] && s[keyOf(w)].due <= d); };
+
+  function trainer(box, ws, mode) {
+    if (!ws.length) { box.innerHTML = '<p class="empty muted">Aucun mot avec ces filtres.</p>'; return; }
+    let deck = shuffle(ws), i = 0, score = 0;
+    const done = () => { box.innerHTML = `<div class="card2"><p class="big" style="font-family:Fraunces,serif;font-size:42px;margin:0">${score} / ${deck.length}</p><p>Série terminée !</p><button type="button" class="primary" id="again">Recommencer</button></div>`; box.querySelector('#again').onclick = () => trainer(box, ws, mode); };
+    const next = () => { i++; i < deck.length ? draw() : done(); };
+    function others(w, field, n) { const pool = shuffle(W.filter(x => x !== w && x[field] !== w[field] && x[2] === w[2])); const out = []; for (const x of pool) { if (out.length === n) break; if (!out.some(o => o[field] === x[field])) out.push(x); } return out; }
+    function draw() {
+      const w = deck[i], head = `<p class="small muted" style="margin:0">${i + 1} / ${deck.length} · ${esc(POS1[w[2]])} · ${esc(w[3])}</p>`;
+      if (mode === 'flash' || mode === 'review') {
+        const front = F.dir === 'en' ? `<span class="big" lang="en">${esc(w[0])}</span>` : `<span class="big">${esc(w[1])}</span>`;
+        const back = `<div><p class="big" lang="en" style="margin:0">${esc(w[0])}</p><p class="muted">${esc(w[4])}</p><p style="font-weight:800;font-size:20px">${esc(w[1])}</p><p class="wex" lang="en" style="font-style:italic">${esc(w[6])}</p></div>`;
+        box.innerHTML = `<div class="card2">${head}<div class="flash" id="fl" tabindex="0" role="button" aria-label="Retourner la carte">${front}</div>
+          <p style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><button type="button" class="ib say" data-a="GB">${icon('speaker')} UK</button><button type="button" class="ib say" data-a="US">US</button></p>
+          <p style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap" id="gr" hidden><button type="button" id="ko">À revoir</button><button type="button" class="primary" id="ok">Je savais ✓</button></p>
+          <p class="small muted" id="hint">Clique sur la carte pour la retourner.</p></div>`;
+        const fl = box.querySelector('#fl'); let flipped = false;
+        const flip = () => { flipped = !flipped; fl.innerHTML = flipped ? back : front; box.querySelector('#gr').hidden = !flipped; box.querySelector('#hint').hidden = flipped; };
+        fl.onclick = flip; fl.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } };
+        box.querySelectorAll('.say').forEach(b => b.onclick = () => speak(spoken(w), .85, b.dataset.a));
+        box.querySelector('#ok').onclick = () => { grade(w, true); score++; next(); };
+        box.querySelector('#ko').onclick = () => { grade(w, false); next(); };
+        return;
+      }
+      if (mode === 'quiz') {
+        const opts = shuffle([w, ...others(w, 1, 3)]);
+        box.innerHTML = `<div class="card2">${head}<p class="big" lang="en" style="font-family:Fraunces,serif;font-size:34px;margin:10px 0">${esc(w[0])}</p><p class="muted">Quelle est la bonne traduction ?</p>
+          <div class="opts">${opts.map((o, j) => `<button type="button" data-j="${j}">${esc(o[1])}</button>`).join('')}</div><p id="fb" aria-live="polite"></p></div>`;
+        let tried = false;
+        box.querySelector('.opts').onclick = e => { const bt = e.target.closest('button'); if (!bt || box.querySelector('.good')) return;
+          if (opts[+bt.dataset.j] === w) { bt.classList.add('good'); if (!tried) score++; grade(w, !tried); speak(spoken(w), .9); setTimeout(next, 900); } else { bt.classList.add('bad'); tried = true; } };
+        return;
+      }
+      if (mode === 'write') {
+        box.innerHTML = `<div class="card2">${head}<p class="big" style="font-family:Fraunces,serif;font-size:30px;margin:10px 0">${esc(w[1])}</p><p class="muted">Écris le mot ou l'expression en anglais.</p>
+          <form id="f" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><input id="in" lang="en" autocomplete="off" spellcheck="false" style="max-width:320px" aria-label="Ta réponse en anglais"><button class="primary">Vérifier</button></form>
+          <p id="fb" aria-live="polite"></p><p><button type="button" id="sk" class="ib">Voir la réponse</button></p></div>`;
+        const inp = box.querySelector('#in'), fb = box.querySelector('#fb'); inp.focus(); let tries = 0;
+        const reveal = ok => { fb.innerHTML = `${ok ? '<b style="color:var(--ok)">Bravo !</b>' : 'La réponse :'} <b lang="en">${esc(w[0])}</b> ${esc(w[4])}`; speak(spoken(w), .9); grade(w, ok); if (ok) score++; setTimeout(next, ok ? 1100 : 2200); };
+        box.querySelector('#f').onsubmit = e => { e.preventDefault(); if (norm(inp.value) === norm(w[0].replace(/\(.*?\)/g, ''))) reveal(tries === 0); else { tries++; fb.innerHTML = `Pas tout à fait… Indice : le mot commence par <b>${esc(w[0].replace(/^to /, '').slice(0, 2))}</b>.`; } };
+        box.querySelector('#sk').onclick = () => reveal(false);
+        return;
+      }
+      if (mode === 'reuse') {
+        const target = w[0].replace(/^to /, '').replace(/…/g, '').trim();
+        const re = new RegExp('\\b' + target.split(' ')[0].replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\w*', 'i');
+        if (!w[6] || !re.test(w[6])) { next(); return; }
+        const gapped = esc(w[6]).replace(re, '<b>_____</b>');
+        const opts = shuffle([w, ...others(w, 0, 3)]);
+        box.innerHTML = `<div class="card2">${head}<p class="muted">Complète la phrase avec le bon mot (${esc(w[1])}).</p><p lang="en" style="font-size:22px">${gapped}</p>
+          <div class="opts">${opts.map((o, j) => `<button type="button" lang="en" data-j="${j}">${esc(o[0])}</button>`).join('')}</div></div>`;
+        let tried = false;
+        box.querySelector('.opts').onclick = e => { const bt = e.target.closest('button'); if (!bt || box.querySelector('.good')) return;
+          if (opts[+bt.dataset.j] === w) { bt.classList.add('good'); if (!tried) score++; grade(w, !tried); speak(w[6], .9); setTimeout(next, 1400); } else { bt.classList.add('bad'); tried = true; } };
+      }
+    }
+    // pour le réemploi, on ne garde que les mots dont l'exemple contient le mot
+    if (mode === 'reuse') { deck = deck.filter(w => { const t = w[0].replace(/^to /, '').replace(/…/g, '').trim().split(' ')[0]; return w[6] && new RegExp('\\b' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i').test(w[6]); }); if (!deck.length) { box.innerHTML = '<p class="empty muted">Pas de phrase d\'exemple utilisable avec ces filtres.</p>'; return; } }
+    deck = deck.slice(0, 20); draw();
+  }
+
+  // ------- Vue d'une sélection
+  function showSelection(sel) {
+    hw.innerHTML = `${sel.crumb ? `<p class="crumb"><a href="vocab.html">Vocabulary</a> · <a href="${sel.crumb[0]}">${esc(sel.crumb[1])}</a></p>` : ''}<h1 lang="${sel.words.length === 1 ? 'en' : 'fr'}">${esc(sel.title)}</h1>
+      <p>${sel.words.length} mot${sel.words.length > 1 ? 's' : ''} et expressions, classés par catégorie grammaticale.</p>`;
+    const subSel = sel.sub.length ? `<div class="frow"><span class="lbl">${esc(sel.subLabel)}</span><select id="sub"><option value="">Tous (${sel.sub.length})</option>${sel.sub.map((s, i) => `<option value="${i + 1}"${F.sub == i + 1 ? ' selected' : ''}>${esc(s.name)}</option>`).join('')}</select></div>` : '';
+    view.innerHTML = `${sel.links && sel.links.length ? `<div class="links"><span class="small muted" style="font-weight:800">Pour aller plus loin :</span>${sel.links.map(([h, t]) => `<a class="chip" href="${h}">${esc(t)}</a>`).join('')}</div>` : ''}
+      ${sel.banques ? `<details style="margin-bottom:16px"><summary style="cursor:pointer;font-weight:800">Banques lexicales ciblées pour cet axe</summary><ul>${Object.entries(sel.banques).map(([k, v]) => `<li><b>${esc(k)}</b> : ${esc(v)}</li>`).join('')}</ul></details>` : ''}
+      <div class="filters">
+        <div class="frow"><span class="lbl">Chercher</span><input id="q" type="search" placeholder="Un mot en anglais ou en français…" value="${esc(F.q)}" style="flex:1 1 240px"></div>
+        <div class="frow"><span class="lbl">Niveau</span>${LVS.map(l => `<button type="button" class="fchip" data-lv="${l}" aria-pressed="${F.lv.has(l)}">${l}</button>`).join('')}</div>
+        <div class="frow"><span class="lbl">Catégorie</span>${POS.filter(([p]) => sel.words.some(w => w[2] === p)).map(([p, n]) => `<button type="button" class="fchip" data-pos="${p}" aria-pressed="${F.pos.has(p)}">${n}</button>`).join('')}</div>
+        ${subSel}
+        <div class="frow"><span class="lbl">Mes mots</span><button type="button" class="fchip" id="favonly" aria-pressed="${F.favOnly}">★ Favoris seulement</button></div>
+      </div>
+      <div class="modes" role="group" aria-label="Mode">${[['list', 'Liste'], ['flash', 'Flashcards'], ['quiz', 'Reconnaissance (QCM)'], ['write', 'Mémorisation (écrire)'], ['reuse', 'Réemploi (phrases)']].map(([m, n]) => `<button type="button" data-m="${m}" aria-pressed="${F.mode === m}">${n}</button>`).join('')}
+        <span style="margin-left:auto;display:${F.mode === 'flash' ? 'flex' : 'none'};gap:6px" id="dirbox"><button type="button" class="fchip" data-d="en" aria-pressed="${F.dir === 'en'}">Anglais → français</button><button type="button" class="fchip" data-d="fr" aria-pressed="${F.dir === 'fr'}">Français → anglais</button></span></div>
+      <div id="out"></div>`;
+    const out = view.querySelector('#out');
+    const render = () => {
+      const ws = filtered(sel);
+      if (F.mode !== 'list') { trainer(out, ws, F.mode); return; }
+      if (!ws.length) { out.innerHTML = '<p class="empty muted">Aucun mot ne correspond à ces filtres.</p>'; return; }
+      out.innerHTML = `<p class="count muted">${ws.length} résultat${ws.length > 1 ? 's' : ''}</p>` + POS.map(([p, n]) => {
+        const g = ws.filter(w => w[2] === p); if (!g.length) return '';
+        return `<section class="group"><h3>${esc(n)} <span class="chip">${g.length}</span></h3><div class="words">${g.slice(0, 300).map(wordCard).join('')}</div>${g.length > 300 ? '<p class="muted small">Affine ta recherche pour voir les autres mots.</p>' : ''}</section>`;
+      }).join('');
+    };
+    render();
+    let t; view.querySelector('#q').oninput = e => { clearTimeout(t); t = setTimeout(() => { F.q = e.target.value; render(); }, 200); };
+    view.querySelectorAll('[data-lv]').forEach(b => b.onclick = () => { F.lv.has(b.dataset.lv) ? F.lv.delete(b.dataset.lv) : F.lv.add(b.dataset.lv); b.setAttribute('aria-pressed', F.lv.has(b.dataset.lv)); render(); });
+    view.querySelectorAll('[data-pos]').forEach(b => b.onclick = () => { F.pos.has(b.dataset.pos) ? F.pos.delete(b.dataset.pos) : F.pos.add(b.dataset.pos); b.setAttribute('aria-pressed', F.pos.has(b.dataset.pos)); render(); });
+    const sub = view.querySelector('#sub'); if (sub) sub.onchange = () => { F.sub = sub.value; render(); };
+    view.querySelector('#favonly').onclick = e => { F.favOnly = !F.favOnly; e.currentTarget.setAttribute('aria-pressed', F.favOnly); render(); };
+    view.querySelectorAll('[data-m]').forEach(b => b.onclick = () => { F.mode = b.dataset.m; view.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); view.querySelector('#dirbox').style.display = F.mode === 'flash' ? 'flex' : 'none'; render(); });
+    view.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { F.dir = b.dataset.d; view.querySelectorAll('[data-d]').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); });
+    out.onclick = e => {
+      const card = e.target.closest('.w'); if (!card) return; const w = W.find(x => x[0] === card.dataset.k); if (!w) return;
+      const sb = e.target.closest('.say'); if (sb) { speak(spoken(w), .85, sb.dataset.a); return; }
+      if (e.target.closest('.fav')) { const f = fav(); f.has(w[0]) ? f.delete(w[0]) : f.add(w[0]); store.set('vocab:fav', [...f]); const b = e.target.closest('.fav'); b.classList.toggle('on', f.has(w[0])); b.setAttribute('aria-pressed', f.has(w[0])); return; }
+      if (e.target.closest('.addl')) addToList(w, e.target.closest('.addl'));
+    };
+  }
+  function addToList(w, btn) {
+    const L = lists();
+    const menu = document.createElement('div');
+    menu.className = 'card'; menu.style.cssText = 'position:absolute;z-index:20;padding:12px;min-width:220px;display:grid;gap:6px';
+    menu.innerHTML = `<b style="font-size:14px">Ajouter « ${esc(w[0])} » à :</b>${L.map(l => `<button type="button" class="ib" data-l="${esc(l.id)}">${esc(l.name)}${l.words.includes(w[0]) ? ' ✓' : ''}</button>`).join('')}
+      <form style="display:flex;gap:6px"><input placeholder="Nouvelle liste…" style="min-height:34px;font-size:14px" aria-label="Nom de la nouvelle liste"><button class="ib">OK</button></form><button type="button" class="ib" data-x>Fermer</button>`;
+    const r = btn.getBoundingClientRect(); menu.style.left = Math.max(8, r.left + scrollX - 160) + 'px'; menu.style.top = (r.bottom + scrollY + 6) + 'px';
+    document.body.append(menu);
+    const close = () => menu.remove();
+    menu.onclick = e => { const b = e.target.closest('[data-l]'); if (b) { const L2 = lists(), l = L2.find(x => x.id === b.dataset.l); if (!l.words.includes(w[0])) l.words.push(w[0]); store.set('vocab:lists', L2); close(); } if (e.target.closest('[data-x]')) close(); };
+    menu.querySelector('form').onsubmit = e => { e.preventDefault(); const name = menu.querySelector('input').value.trim(); if (!name) return; const L2 = lists(); L2.push({id: 'l' + Date.now(), name, words: [w[0]]}); store.set('vocab:lists', L2); close(); };
+    menu.querySelector('input').focus();
+  }
+
+  // ------- Pages d'accueil des rubriques
+  const count = test => W.filter(test).length;
+  function home(tab) {
+    hw.innerHTML = HEAD;
+    if (tab === 'themes') {
+      view.innerHTML = `<div class="grid">${X.sections.map(s => { const ids = new Set(s.champs.map(c => c.i)); const n = count(w => w[7].some(i => ids.has(i)));
+        return `<a class="tile" href="#theme/${s.id}"><span class="num">${s.n}</span><h3>${esc(s.title)}</h3><span class="n">${n} mots →</span></a>`; }).join('')}</div>`;
+    } else if (tab === 'axes') {
+      view.innerHTML = `<div class="classes">${CLASSES.map(([c, name]) => `<h2>${name}</h2><div class="grid">${X.axes.filter(a => a.classe === c).map(a => {
+        const ids = new Set(a.champs.flatMap(x => x.map)); const n = count(w => w[9].includes(a.i) || w[7].some(i => ids.has(i)));
+        return `<a class="tile" href="#axe/${a.id}"><span class="small muted">Axe ${a.n}</span><h3>${esc(a.title)}</h3><span class="n">${n} mots →</span></a>`; }).join('')}</div>`).join('')}</div>`;
+    } else if (tab === 'toolbox') {
+      view.innerHTML = `<p class="muted">Des banques transversales à réutiliser dans toutes tes productions, quel que soit le thème.</p><div class="grid">${X.banks.map(g => { const ids = new Set(g.banks.map(c => c.i)); const n = count(w => w[8].some(i => ids.has(i)));
+        return `<a class="tile" href="#bank/${g.id}"><span class="num">${g.n}</span><h3>${esc(g.title)}</h3><span class="n">${n} entrées →</span></a>`; }).join('')}</div>`;
+    } else if (tab === 'mine') {
+      const L = lists(), f = fav();
+      view.innerHTML = `<div class="grid"><a class="tile" href="#fav"><span class="num">★</span><h3>Mes favoris</h3><span class="n">${f.size} mot${f.size > 1 ? 's' : ''} →</span></a>
+        ${L.map(l => `<div class="tile"><h3>${esc(l.name)}</h3><span class="small muted">${l.words.length} mot${l.words.length > 1 ? 's' : ''}</span><span style="display:flex;gap:6px;margin-top:auto"><a class="btn" href="#list/${esc(l.id)}">Ouvrir</a><button type="button" class="ib" data-del="${esc(l.id)}">Supprimer</button></span></div>`).join('')}
+        <form class="tile" id="newl"><h3>Nouvelle liste</h3><input placeholder="Nom de la liste (ex. : Séquence Brexit)" aria-label="Nom de la nouvelle liste"><button class="primary" style="margin-top:auto">Créer</button></form></div>
+        <p class="small muted" style="margin-top:16px">Tes favoris et tes listes sont enregistrés sur cet appareil. Pour ajouter un mot à une liste, clique sur ＋ à côté du mot.</p>`;
+      view.querySelector('#newl').onsubmit = e => { e.preventDefault(); const v = e.target.querySelector('input').value.trim(); if (!v) return; const L2 = lists(); L2.push({id: 'l' + Date.now(), name: v, words: []}); store.set('vocab:lists', L2); home('mine'); };
+      view.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { if (b.dataset.armed) { store.set('vocab:lists', lists().filter(l => l.id !== b.dataset.del)); home('mine'); } else { b.dataset.armed = 1; b.textContent = 'Confirmer ?'; } });
+    } else if (tab === 'review') {
+      const s = SRS(), due = dueWords(), boxes = [1, 2, 3, 4, 5].map(b => Object.values(s).filter(x => x.b === b).length);
+      view.innerHTML = `<div class="card2" style="max-width:760px;text-align:left"><h2 style="margin-top:0">Révision espacée</h2>
+        <p>Chaque mot que tu travailles (flashcards, QCM, écriture, phrases) entre dans une boîte. Si tu le sais, il passe à la boîte suivante et revient plus tard (1, 3, 7, 16 puis 35 jours). Si tu te trompes, il revient dès le lendemain.</p>
+        <p style="display:flex;gap:8px;flex-wrap:wrap">${boxes.map((n, i) => `<span class="chip">Boîte ${i + 1} : ${n}</span>`).join('')}</p>
+        <p style="font-size:20px"><b>${due.length}</b> mot${due.length > 1 ? 's' : ''} à revoir aujourd'hui.</p>
+        ${due.length ? '<button type="button" class="primary" id="go">Commencer la révision</button>' : '<p class="muted">Rien à revoir aujourd\'hui. Entraîne-toi sur un thème pour ajouter des mots à tes révisions !</p>'}</div><div id="rv" style="margin-top:20px"></div>`;
+      const go = view.querySelector('#go'); if (go) go.onclick = () => { go.hidden = true; trainer(view.querySelector('#rv'), due, 'review'); };
+    }
+  }
 
   function route() {
-    const h = location.hash.slice(1);
-    const h1 = document.getElementById('h1'), lead = document.getElementById('lead'), crumb = document.getElementById('crumb');
-    if (h === 'general') {
-      h1.textContent = G.title; lead.textContent = G.intro;
-      crumb.innerHTML = '<a href="index.html">Accueil</a> · <a href="vocab.html">Vocabulary</a> · Vocabulaire général';
-      return view(G.sets, '');
-    }
-    const lv = L.levels.find(x => h === 'lycee-' + x.id);
-    if (h.startsWith('lycee')) {
-      const cur = lv || L.levels[0];
-      h1.textContent = L.title; lead.textContent = L.intro;
-      crumb.innerHTML = '<a href="index.html">Accueil</a> · <a href="vocab.html">Vocabulary</a> · Axes du lycée';
-      const tabs = `<div class="tabs" role="tablist">${L.levels.map(x => `<button type="button" role="tab" aria-selected="${x === cur}" class="${x === cur ? 'on' : ''}" data-h="lycee-${x.id}">${esc(x.title)} <span class="small">· ${esc(x.target)}</span></button>`).join('')}</div>`;
-      return view(cur.sets, tabs + `<p class="small muted">${esc(L.source)}</p>`);
-    }
-    h1.textContent = 'Vocabulary'; lead.textContent = 'Find the right words. Des banques de mots classées par thème et par niveau, à écouter, réviser en flashcards et tester en quiz.';
-    crumb.innerHTML = '<a href="index.html">Accueil</a> · Vocabulary';
-    const n = G.sets.reduce((a, s) => a + s.words.length, 0), m = L.levels.reduce((a, x) => a + x.sets.reduce((b, s) => b + s.words.length, 0), 0);
-    app.innerHTML = `<div class="cats">
-      <a class="cat" href="#general">${icon('vocab')}<h2>Vocabulaire général</h2><p>Le vocabulaire du quotidien en ${G.sets.length} champs lexicaux : maison, émotions, voyages, école, métiers, environnement, médias…</p><span class="lv"><span class="chip">${n} mots</span><span class="chip">A1 → B2</span></span></a>
-      <a class="cat" href="#lycee-seconde">${icon('level')}<h2>Vocabulaire des axes du lycée</h2><p>Une banque lexicale pour chacun des axes du programme d'anglais, en Seconde, Première et Terminale.</p><span class="lv"><span class="chip">Seconde · 6 axes</span><span class="chip">Première · 6 axes</span><span class="chip">Terminale · 6 axes</span><span class="chip">${m} mots</span></span></a>
-    </div>`;
+    const h = decodeURIComponent(location.hash.slice(1)) || 'themes';
+    const parts = h.split('/');
+    const TABS = [['themes', 'Par thème', 'vocab'], ['axes', 'Par classe et axe', 'level'], ['toolbox', 'Vocabulary Toolbox', 'toolbox'], ['all', 'Tout le lexique', 'search'], ['mine', 'Mes mots', 'check'], ['review', 'Révisions', 'clock']];
+    const cur = {theme: 'themes', axe: 'axes', bank: 'toolbox', fav: 'mine', list: 'mine', word: 'all'}[parts[0]] || parts[0];
+    tabs.innerHTML = TABS.map(([id, n, ic]) => `<a href="#${id}" class="${cur === id ? 'on' : ''}">${icon(ic)}${n}${id === 'review' && dueWords().length ? ` <span class="chip">${dueWords().length}</span>` : ''}</a>`).join('');
+    if (['themes', 'axes', 'toolbox', 'mine', 'review'].includes(parts[0])) { home(parts[0]); return; }
+    const sel = selection(parts[0] === 'all' ? ['all'] : parts);
+    if (!sel) { home('themes'); return; }
+    if (route.last !== h) { F.sub = ''; F.q = ''; F.lv = new Set(); F.pos = new Set(); F.favOnly = false; F.mode = 'list'; route.last = h; }
+    showSelection(sel);
   }
-
-  function view(sets, top) {
-    if (!sets.find(s => s.id === setId)) setId = sets[0].id;
-    const s = sets.find(x => x.id === setId);
-    app.innerHTML = top + `<div class="sets" role="list">${sets.map(x => `<button type="button" data-s="${esc(x.id)}" class="${x.id === setId ? 'on' : ''}">${x.axis ? `<small>${esc(x.axis)}</small>` : ''}${esc(x.title)}</button>`).join('')}</div>
-      <div class="panel"><div class="ph"><div>${s.axis ? `<span class="axis">${esc(s.axis)}</span>` : ''}<h2>${esc(s.title)}</h2><p class="muted" style="margin:0">${esc(s.desc || s.en || '')}</p></div>
-      <div class="modes">${[['list', 'Liste'], ['flash', 'Flashcards'], ['quiz', 'Quiz']].map(([k, t]) => `<button type="button" data-m="${k}" class="${mode === k ? 'on' : ''}">${t}</button>`).join('')}</div></div>
-      <div id="body"></div></div>`;
-    app.querySelectorAll('.tabs button').forEach(b => b.onclick = () => { location.hash = b.dataset.h; });
-    app.querySelector('.sets').onclick = e => { const b = e.target.closest('button'); if (b) { setId = b.dataset.s; lvF = ''; view(sets, top); } };
-    app.querySelector('.modes').onclick = e => { const b = e.target.closest('button'); if (b) { mode = b.dataset.m; view(sets, top); } };
-    ({list, flash, quiz})[mode](s, app.querySelector('#body'));
-  }
-
-  function list(s, el) {
-    const lvls = [...new Set(s.words.map(w => w[2]))].sort();
-    const draw = () => {
-      const ws = s.words.filter(w => !lvF || w[2] === lvF);
-      el.querySelector('tbody').innerHTML = ws.map(w => `<tr><td class="en" lang="en">${esc(w[0])}</td><td>${esc(w[1])}</td><td><span class="lvl">${esc(w[2])}</span></td><td><button type="button" class="say" data-say="${esc(clean(w[0]))}" aria-label="Écouter ${esc(w[0])}">${icon('speaker')}</button></td></tr>`).join('');
-    };
-    el.innerHTML = `<div class="lf">${['', ...lvls].map(l => `<button type="button" data-l="${l}" class="${l === lvF ? 'on' : ''}">${l || 'Tous les niveaux'}</button>`).join('')}</div>
-      <div class="scroll"><table class="wl"><thead><tr><th>English</th><th>Français</th><th>Niveau</th><th></th></tr></thead><tbody></tbody></table></div>
-      ${s.phrases ? `<h3 style="margin-top:20px;font-size:18px">Expressions utiles</h3><div class="phr">${s.phrases.map(p => `<span class="chip" lang="en">${esc(p)}</span>`).join('')}</div>` : ''}`;
-    draw();
-    el.querySelector('.lf').onclick = e => { const b = e.target.closest('button'); if (!b) return; lvF = b.dataset.l; el.querySelectorAll('.lf button').forEach(x => x.classList.toggle('on', x === b)); draw(); };
-    el.onclick = e => { const b = e.target.closest('.say'); if (b) speak(b.dataset.say); };
-  }
-
-  function flash(s, el) {
-    let i = 0, back = false, dir = store.get('flashdir', 'en');
-    const known = new Set(store.get('known:' + s.id, []));
-    const deck = s.words.slice();
-    const draw = () => {
-      const w = deck[i], front = dir === 'en' ? w[0] : w[1], rear = dir === 'en' ? w[1] : w[0];
-      el.innerHTML = `<div class="flash">
-        <div class="fnav"><label class="small">Sens : <select id="dir"><option value="en"${dir === 'en' ? ' selected' : ''}>anglais → français</option><option value="fr"${dir === 'fr' ? ' selected' : ''}>français → anglais</option></select></label></div>
-        <button type="button" class="fc${back ? ' back' : ''}" id="card" aria-live="polite"><span><b ${back === (dir === 'fr') ? 'lang="en"' : ''}>${esc(back ? rear : front)}</b><small>${back ? 'Clique pour revoir le recto' : 'Clique pour retourner la carte'}</small></span></button>
-        <p class="count">${i + 1} / ${deck.length} · ${known.size} mot${known.size > 1 ? 's' : ''} su${known.size > 1 ? 's' : ''}</p>
-        <div class="fnav"><button type="button" id="prev">←</button><button type="button" id="say">${icon('speaker')} Écouter</button><button type="button" id="ko">À revoir</button><button type="button" class="primary" id="ok">Je savais ✓</button><button type="button" id="next">→</button></div></div>`;
-      el.querySelector('#card').onclick = () => { back = !back; draw(); };
-      el.querySelector('#prev').onclick = () => { i = (i - 1 + deck.length) % deck.length; back = false; draw(); };
-      el.querySelector('#next').onclick = () => { i = (i + 1) % deck.length; back = false; draw(); };
-      el.querySelector('#say').onclick = () => speak(clean(w[0]));
-      el.querySelector('#ok').onclick = () => { known.add(w[0]); store.set('known:' + s.id, [...known]); i = (i + 1) % deck.length; back = false; draw(); };
-      el.querySelector('#ko').onclick = () => { known.delete(w[0]); store.set('known:' + s.id, [...known]); deck.push(deck.splice(i, 1)[0]); back = false; draw(); };
-      el.querySelector('#dir').onchange = e => { dir = e.target.value; store.set('flashdir', dir); back = false; draw(); };
-    };
-    draw();
-  }
-
-  function quiz(s, el) {
-    const shuffle = a => { a = a.slice(); for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; } return a; };
-    const qs = shuffle(s.words).slice(0, Math.min(8, s.words.length)).map(w => ({w, opts: shuffle([w, ...shuffle(s.words.filter(x => x !== w && x[1] !== w[1])).slice(0, 3)])}));
-    let ok = 0, done = 0;
-    el.innerHTML = `<p class="muted" style="margin-top:14px">Choisis la bonne traduction. ${qs.length} questions.</p><ol class="qz">${qs.map((q, i) => `<li data-i="${i}"><p class="w" lang="en">${esc(q.w[0])}</p><div class="opts">${q.opts.map((o, k) => `<button type="button" class="opt" data-k="${k}">${esc(o[1])}</button>`).join('')}</div></li>`).join('')}</ol>
-      <p class="qres" id="qres" aria-live="polite"></p><button type="button" class="primary" id="again">Nouveau quiz</button>`;
-    el.querySelector('.qz').onclick = e => {
-      const b = e.target.closest('.opt'); if (!b) return;
-      const li = b.closest('li'); if (li.dataset.done) return;
-      const q = qs[+li.dataset.i], good = q.opts[+b.dataset.k] === q.w;
-      li.dataset.done = 1; done++; if (good) ok++;
-      b.classList.add(good ? 'good' : 'bad');
-      if (!good) li.querySelectorAll('.opt').forEach((x, k) => { if (q.opts[k] === q.w) x.classList.add('good'); });
-      if (done === qs.length) el.querySelector('#qres').textContent = `Score : ${ok} / ${qs.length}${ok === qs.length ? ' — Perfect!' : ok >= qs.length * .7 ? ' — Well done!' : ' — Révise avec les flashcards et réessaie !'}`;
-    };
-    el.querySelector('#again').onclick = () => quiz(s, el);
-  }
+  Promise.all([data('lexique.json'), data('vocab-taxo.json'), data('practice-texts.json').catch(() => ({texts: []}))]).then(([L, T, P]) => {
+    W = L.words; X = T; TEXTS = P.texts; route(); window.addEventListener('hashchange', () => { route(); window.scrollTo({top: 0}); });
+  }).catch(() => view.innerHTML = '<p>Le lexique n\'a pas pu être chargé.</p>');
 }
 </script>
 </body>

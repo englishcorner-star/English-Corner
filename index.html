@@ -149,30 +149,32 @@ a.rub:hover{transform:translateY(-3px)}
     if (st) document.getElementById('dstreak').textContent = `Série en cours : ${st} jour${st > 1 ? 's' : ''}${days.has(E) ? ' ✓' : ''}`; }
   // Word of the Day
   const card = document.getElementById('wotd');
-  const POS = {noun:'nom', verb:'verbe', adjective:'adjectif', adverb:'adverbe', conjunction:'conjonction'};
+  const POS = {n: 'nom', v: 'verbe', adj: 'adjectif', adv: 'adverbe', pv: 'phrasal verb', idiom: 'expression idiomatique', expr: 'expression', colloc: 'collocation', conn: 'connecteur'};
   function show(w, date) {
     document.getElementById('wotd-date').textContent = date;
     card.querySelector('.wotd-body').innerHTML = `
-      <div class="wotd-word"><h2 lang="en">${esc(w.word)}</h2><span class="chip">${esc(w.level)}</span></div>
-      <p style="margin:.3em 0 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="ipa">${esc(w.ipa)} · ${esc(POS[w.pos] || w.pos)}</span>
-        <button class="listen" type="button" id="say">${icon('speaker')} Écouter</button></p>
-      <p class="fr">${esc(w.fr)}</p>
-      <p>${esc(w.def)}</p>
-      <div class="ex" lang="en">${esc(w.ex)}<div class="ex-fr" id="exfr" hidden>${esc(w.exFr)}</div></div>
-      <p style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin:0">
-        ${w.extra ? `<span class="extra"><b>${esc(w.extra.type)}</b> <span>${esc(w.extra.value)}</span></span>` : ''}
-        <button class="reveal" type="button" id="tr">Voir la traduction de l'exemple</button></p>`;
-    card.querySelector('#say').onclick = () => speak(w.word + '. ' + w.ex);
-    card.querySelector('#tr').onclick = e => { const f = card.querySelector('#exfr'); f.hidden = !f.hidden; e.target.textContent = f.hidden ? "Voir la traduction de l'exemple" : 'Masquer la traduction'; };
+      <div class="wotd-word"><h2 lang="en">${esc(w[0])}</h2><span class="chip">${esc(w[3])}</span></div>
+      <p style="margin:.3em 0 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="ipa">${esc(w[4])} · ${esc(POS[w[2]] || w[2])}</span>
+        <button class="listen" type="button" id="say">${icon('speaker')} Écouter (UK)</button><button class="listen" type="button" id="sayus">US</button></p>
+      <p class="fr">${esc(w[1])}</p>
+      <div class="ex" lang="en">${esc(w[6])}</div>
+      <p style="margin:0"><a class="btn" href="vocab.html#word/${encodeURIComponent(w[0])}">Voir dans le lexique →</a></p>`;
+    card.querySelector('#say').onclick = () => speak(w[0].replace(/^to /, '') + '. ' + w[6], .9, 'GB');
+    card.querySelector('#sayus').onclick = () => speak(w[0].replace(/^to /, '') + '. ' + w[6], .9, 'US');
   }
 
-  data('words.json').then(({words}) => {
-    const t = today(), n = words.length;
-    const pick = d => words[((dayIndex(d) % n) + n) % n];
+  // Le mot du jour est tiré automatiquement de la banque lexicale (lexique.json)
+  data('lexique.json').then(({words}) => {
+    const pool = words.filter(w => ['n', 'v', 'adj', 'adv', 'pv', 'idiom'].includes(w[2]) && ['A2', 'B1', 'B2'].includes(w[3]) && w[6] && /^[a-z]/.test(w[0]) && !/^the /.test(w[0]));
+    // ordre mélangé mais stable (le même pour tout le monde)
+    let s = 12345; const rnd = () => (s = (s * 1103515245 + 12345) % 2147483648) / 2147483648;
+    for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+    const t = today(), n = pool.length;
+    const pick = d => pool[((dayIndex(d) % n) + n) % n];
     show(pick(t), fmtDate(t));
     const past = Array.from({length: 14}, (_, i) => { const d = new Date(t); d.setDate(t.getDate() - i - 1); return d; });
     const arch = document.getElementById('arch');
-    arch.innerHTML = past.map((d, i) => { const w = pick(d); return `<li><button type="button" data-i="${i}"><span class="d">${esc(fmtDate(d))}</span><b lang="en">${esc(w.word)}</b><span class="f">${esc(w.fr)} · ${esc(w.level)}</span></button></li>`; }).join('');
+    arch.innerHTML = past.map((d, i) => { const w = pick(d); return `<li><button type="button" data-i="${i}"><span class="d">${esc(fmtDate(d))}</span><b lang="en">${esc(w[0])}</b><span class="f">${esc(w[1])} · ${esc(w[3])}</span></button></li>`; }).join('');
     arch.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const d = past[+b.dataset.i]; show(pick(d), fmtDate(d)); card.scrollIntoView({behavior:'smooth', block:'center'}); });
   }).catch(() => { card.querySelector('.wotd-body').innerHTML = '<p>Le mot du jour n\'a pas pu être chargé.</p>'; });
 

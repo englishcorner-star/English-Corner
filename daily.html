@@ -77,7 +77,7 @@
   const nextBtn = (label, fn) => { const p = document.createElement('div'); p.className = 'next'; const b = document.createElement('button'); b.className = 'primary'; b.textContent = label; b.onclick = () => { fn(); window.scrollTo({top: 0, behavior: 'smooth'}); }; p.append(b); stage.append(p); };
   let score = 0, max = 0;
 
-  Promise.all([data('fiches-index.json'), data('vocab-general.json'), data('words.json'), data('phono.json')]).then(async ([idx, vg, wd, ph]) => {
+  Promise.all([data('fiches-index.json'), data('lexique.json'), data('phono.json')]).then(async ([idx, lx, ph]) => {
     // 1. Grammaire : une fiche au hasard parmi celles qui ont des exercices
     const pool = shuffle(idx.fiches.filter(f => !f.href));
     let fiche = null, ex = null;
@@ -91,8 +91,9 @@
       } catch (e) {}
     }
     // 2. Vocabulaire : 4 mots des champs lexicaux + 1 phrasal verb
-    const all = vg.sets.flatMap(s => s.words.map(w => ({en: w[0], fr: w[1], set: s.title})));
-    const pvs = wd.words.filter(w => w.pos === 'phrasal verb').map(w => ({en: w.word, fr: w.fr, set: 'Phrasal verb'}));
+    const POSFR = {n: 'Nom', v: 'Verbe', adj: 'Adjectif', adv: 'Adverbe', pv: 'Phrasal verb', idiom: 'Expression idiomatique', expr: 'Expression', colloc: 'Collocation'};
+    const all = lx.words.filter(w => w[2] !== 'pv' && ['A1', 'A2', 'B1', 'B2'].includes(w[3])).map(w => ({en: w[0], fr: w[1], set: POSFR[w[2]] + ' · ' + w[3]}));
+    const pvs = lx.words.filter(w => w[2] === 'pv').map(w => ({en: w[0], fr: w[1], set: 'Phrasal verb · ' + w[3]}));
     const words = [];
     for (const w of shuffle(all)) { if (words.length === 4) break; if (!words.some(x => x.fr === w.fr)) words.push(w); }
     if (pvs.length) words.push(pick(pvs));

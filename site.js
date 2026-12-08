@@ -89,9 +89,13 @@ window.EC = (() => {
     if (/daniel|serena|kate|libby|sonia|ryan|thomas|samantha|ava|aria|jenny|guy|martha|arthur/i.test(v.name)) sc += 2;
     return sc;
   }
-  function bestVoice() {
-    const wanted = store.get('voice', '');
+  function bestVoice(accent) {
     const en = englishVoices();
+    if (accent) { // accent imposé (bouton UK / US)
+      const sc = v => (new RegExp('en[-_]' + accent, 'i').test(v.lang) ? 100 : 0) + voiceScore(v);
+      return en.slice().sort((a, b) => sc(b) - sc(a))[0] || null;
+    }
+    const wanted = store.get('voice', '');
     return en.find(v => v.name === wanted) || en.sort((a, b) => voiceScore(b) - voiceScore(a))[0] || null;
   }
   function noVoiceHelp() {
@@ -105,10 +109,10 @@ window.EC = (() => {
       <button type="button" style="display:block;margin-top:10px" onclick="this.parentNode.remove()">Compris</button></div>`);
   }
   // Renvoie une promesse résolue à la fin de la lecture
-  async function speak(text, rate) {
+  async function speak(text, rate, accent) {
     try {
       await voicesReady;
-      const v = bestVoice();
+      const v = bestVoice(accent);
       if (!v) { noVoiceHelp(); return; }
       return await new Promise(res => {
         const u = new SpeechSynthesisUtterance(text);
