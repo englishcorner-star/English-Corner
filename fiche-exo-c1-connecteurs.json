@@ -1,0 +1,166 @@
+{
+ "id": "exo-c1-connecteurs",
+ "title": "Connecteurs avancés",
+ "rubric": "practice",
+ "folder": "c1",
+ "group": "Niveau C1",
+ "level": "C1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Opposition : whereas, while, albeit, nevertheless, nonetheless, notwithstanding. Concession : even though, despite / in spite of + nom ou V-ING.",
+  "Cause / conséquence : owing to, given that, hence, thus, thereby. Ajout : furthermore, moreover, not to mention."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ the rain, the match went ahead.",
+     "options": [
+      "Although",
+      "Despite"
+     ],
+     "answer": 1,
+     "why": "Despite + nom.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "She is rich, ___ her brother is poor.",
+     "options": [
+      "whereas",
+      "despite"
+     ],
+     "answer": 0,
+     "why": "Opposition entre deux propositions.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Prices rose; ___, demand fell.",
+     "options": [
+      "hence",
+      "consequently"
+     ],
+     "answer": 1,
+     "why": "Conséquence + virgule.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "It was a useful, ___ brief, meeting.",
+     "options": [
+      "albeit",
+      "despite"
+     ],
+     "answer": 0,
+     "why": "Albeit + adjectif.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ the fact that he was tired, he kept working.",
+     "options": [
+      "Despite",
+      "In spite"
+     ],
+     "answer": 0,
+     "why": "Despite the fact that.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "The plan is risky. It is, ___, our best option.",
+     "options": [
+      "nevertheless",
+      "whereas"
+     ],
+     "answer": 0,
+     "why": "Néanmoins.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "",
+     "verb": "Bien que",
+     "after": " he had little money, he travelled a lot.",
+     "answers": [
+      "Although",
+      "Even though",
+      "Though"
+     ],
+     "why": "Although + phrase.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "In spite ",
+     "verb": "de",
+     "after": " the cold, we went swimming.",
+     "answers": [
+      "of"
+     ],
+     "why": "In spite of.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "Étant donné que",
+     "after": " we have no time, let's be brief.",
+     "answers": [
+      "Given that",
+      "Since",
+      "As"
+     ],
+     "why": "Given that.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "The road was icy, ",
+     "verb": "d'où",
+     "after": " the accident.",
+     "answers": [
+      "hence"
+     ],
+     "why": "Hence + nom.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "opposition-concession",
+   "title": "Opposition et concession"
+  },
+  {
+   "id": "connecteurs-cause",
+   "title": "Cause et conséquence"
+  }
+ ]
+}

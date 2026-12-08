@@ -1,0 +1,162 @@
+{
+ "id": "exo-b2-to-ing",
+ "title": "Infinitif ou V-ING ?",
+ "rubric": "practice",
+ "folder": "b2",
+ "group": "Niveau B2",
+ "level": "B2",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "+ to : want, decide, hope, refuse, manage, afford, promise, expect. + V-ING : enjoy, avoid, mind, finish, keep, can't stand, look forward to, après une préposition.",
+  "Sens différent : stop / remember / forget / try + to ou + V-ING."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I enjoy ___ in the sea.",
+     "options": [
+      "to swim",
+      "swimming"
+     ],
+     "answer": 1,
+     "why": "Enjoy + V-ING.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "She refused ___ the question.",
+     "options": [
+      "to answer",
+      "answering"
+     ],
+     "answer": 0,
+     "why": "Refuse + to.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I'm looking forward to ___ you.",
+     "options": [
+      "see",
+      "seeing"
+     ],
+     "answer": 1,
+     "why": "To = préposition.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "He stopped ___ when he saw a friend. (s'est arrêté pour parler)",
+     "options": [
+      "to talk",
+      "talking"
+     ],
+     "answer": 0,
+     "why": "Stop + to = pour.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I remember ___ the door. I'm sure it's locked.",
+     "options": [
+      "to lock",
+      "locking"
+     ],
+     "answer": 1,
+     "why": "Souvenir d'avoir fait.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "They managed ___ the summit.",
+     "options": [
+      "to reach",
+      "reaching"
+     ],
+     "answer": 0,
+     "why": "Manage + to.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "Would you mind ",
+     "verb": "open",
+     "after": " the window?",
+     "answers": [
+      "opening"
+     ],
+     "why": "Mind + V-ING.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "We can't afford ",
+     "verb": "buy",
+     "after": " a new car.",
+     "answers": [
+      "to buy"
+     ],
+     "why": "Afford + to.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "She's good at ",
+     "verb": "draw",
+     "after": ".",
+     "answers": [
+      "drawing"
+     ],
+     "why": "Préposition + V-ING.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "Don't forget ",
+     "verb": "call",
+     "after": " your grandmother.",
+     "answers": [
+      "to call"
+     ],
+     "why": "Penser à faire : to.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "infinitif-to",
+   "title": "L'infinitif avec ou sans TO"
+  },
+  {
+   "id": "v-ing",
+   "title": "Les verbes en -ING"
+  }
+ ]
+}

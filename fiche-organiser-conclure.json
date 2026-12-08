@@ -1,0 +1,175 @@
+{
+ "id": "organiser-conclure",
+ "title": "Organiser et conclure son discours",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "A2–B2",
+ "status": "a_valider",
+ "goal": "Annoncer son plan, enchaîner ses idées et conclure clairement, à l'écrit comme à l'oral.",
+ "sub": "Donner son avis et argumenter",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "To begin with / First of all, …",
+     "pour commencer",
+     "To begin with, I will describe the document."
+    ],
+    [
+     "I am going to talk about…",
+     "je vais parler de",
+     "I'm going to talk about two problems."
+    ],
+    [
+     "Then / Next / After that, …",
+     "ensuite",
+     "Next, I will explain the causes."
+    ],
+    [
+     "Moving on to…",
+     "passons à",
+     "Moving on to the second point, …"
+    ],
+    [
+     "Finally / Lastly, …",
+     "enfin",
+     "Finally, let's look at the solutions."
+    ],
+    [
+     "To conclude / In conclusion, …",
+     "pour conclure",
+     "In conclusion, the situation is improving."
+    ],
+    [
+     "All in all / Overall, …",
+     "dans l'ensemble",
+     "All in all, it was a success."
+    ],
+    [
+     "To sum up, …",
+     "pour résumer",
+     "To sum up, there are pros and cons."
+    ],
+    [
+     "Thank you for listening.",
+     "merci de votre attention",
+     "Thank you for listening. Any questions?"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "À l'oral, annonce ton plan dès le début : I'm going to talk about three things. Ton auditoire te suivra plus facilement.",
+  "La conclusion ne doit pas ajouter de nouvelle idée : résume, puis donne ton avis final ou ouvre sur une question.",
+  "Attention : finally = enfin, en dernier ; at last = enfin (après une longue attente)."
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___, I'll present the document.",
+     "options": [
+      "To begin with",
+      "At last"
+     ],
+     "answer": 0,
+     "why": "Pour commencer.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ conclusion, I'd say the project is useful.",
+     "options": [
+      "In",
+      "On"
+     ],
+     "answer": 0,
+     "why": "In conclusion.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ to my second point, …",
+     "options": [
+      "Moving on",
+      "Moving"
+     ],
+     "answer": 0,
+     "why": "Moving on to.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "",
+     "verb": "Pour conclure",
+     "after": ", I think tourism has more advantages than drawbacks.",
+     "answers": [
+      "To conclude",
+      "In conclusion"
+     ],
+     "why": "To conclude / In conclusion.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Rédige l'introduction et la conclusion d'une présentation orale sur ton film préféré.",
+   "min": 50,
+   "max": 110,
+   "criteria": [
+    "J'annonce mon plan.",
+    "J'utilise au moins 4 connecteurs d'organisation.",
+    "Ma conclusion résume et donne mon avis."
+   ],
+   "toolbox": [
+    "I'm going to talk about…",
+    "First of all…",
+    "Then…",
+    "To conclude…"
+   ],
+   "model": "Today, I'm going to talk about my favourite film, Coco. First of all, I will present the story. Then, I will explain why the music is so important. Finally, I will tell you what I learnt from it. … To conclude, Coco is a moving film about family and memory. I really recommend it. Thank you for listening!"
+  }
+ ],
+ "related": [
+  {
+   "id": "argumenter",
+   "title": "Développer un argument"
+  },
+  {
+   "id": "connecteurs-temps",
+   "title": "Connecteurs de temps"
+  }
+ ]
+}

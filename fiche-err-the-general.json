@@ -1,0 +1,120 @@
+{
+ "id": "err-the-general",
+ "title": "« The » pour parler en général",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A2",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 12 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "The life is beautiful. / I love the chocolate."
+    ],
+    [
+     "✓ Juste",
+     "Life is beautiful. / I love chocolate."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "Teenagers love music."
+    ],
+    [
+     "The music in this film is sad. (précis)"
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "Pour parler d'une notion ou d'une catégorie en général, l'anglais n'utilise pas d'article. The désigne quelque chose de précis.",
+  "Demande-toi : je parle de cette chose en général, ou d'une chose précise ? En général : pas de the.",
+  "Les notions (life, love, nature, music, money) et les pluriels généraux (teenagers, dogs) n'ont pas d'article.",
+  "The revient dès qu'on précise : the music of this film."
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ nature is beautiful in Scotland.",
+     "options": [
+      "The",
+      "Ø (rien)"
+     ],
+     "answer": 1,
+     "why": "La nature en général : pas d'article.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "___ teenagers spend a lot of time online.",
+     "options": [
+      "The",
+      "Ø (rien)"
+     ],
+     "answer": 1,
+     "why": "Les adolescents en général : pas d'article.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "I think",
+      "the",
+      "money",
+      "doesn't bring happiness."
+     ],
+     "error": 1,
+     "fix": "I think money doesn't bring happiness.",
+     "why": "L'argent en général : pas d'article.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "Pour parler d'une notion ou d'une catégorie en général, l'anglais n'utilise pas d'article. The désigne quelque chose de précis."
+}

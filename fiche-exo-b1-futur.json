@@ -1,0 +1,178 @@
+{
+ "id": "exo-b1-futur",
+ "title": "Will, be going to ou présent BE + ING ?",
+ "rubric": "practice",
+ "folder": "b1",
+ "group": "Niveau B1",
+ "level": "B1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Will : décision prise sur le moment, prédiction, promesse, offre. I'll help you!",
+  "Be going to : intention déjà décidée, ou prédiction basée sur un indice visible. Look at the clouds! It's going to rain.",
+  "Présent BE + ING : rendez-vous ou projet organisé (date, heure). I'm meeting Sam at 6."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "The phone is ringing. — I ___ answer it!",
+     "options": [
+      "will",
+      "am going to"
+     ],
+     "answer": 0,
+     "why": "Décision sur le moment.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Look at those clouds! It ___ rain.",
+     "options": [
+      "will",
+      "is going to"
+     ],
+     "answer": 1,
+     "why": "Indice visible.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I've decided: I ___ study medicine.",
+     "options": [
+      "will",
+      "am going to"
+     ],
+     "answer": 1,
+     "why": "Intention déjà décidée.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I ___ my dentist at 3 pm tomorrow.",
+     "options": [
+      "am seeing",
+      "will see"
+     ],
+     "answer": 0,
+     "why": "Rendez-vous fixé.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I promise I ___ tell anyone.",
+     "options": [
+      "won't",
+      "am not going to"
+     ],
+     "answer": 0,
+     "why": "Promesse : will.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "In 2100, people ___ probably live on Mars.",
+     "options": [
+      "will",
+      "are living"
+     ],
+     "answer": 0,
+     "why": "Prédiction lointaine.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "Watch out! You ",
+     "verb": "fall",
+     "after": "!",
+     "answers": [
+      "are going to fall",
+      "'re going to fall"
+     ],
+     "why": "Indice visible.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "It's cold. — OK, I ",
+     "verb": "close",
+     "after": " the window.",
+     "answers": [
+      "will close",
+      "'ll close"
+     ],
+     "why": "Décision immédiate.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "We ",
+     "verb": "fly",
+     "after": " to Rome on Friday. The tickets are booked.",
+     "answers": [
+      "are flying",
+      "'re flying",
+      "are going to fly",
+      "'re going to fly"
+     ],
+     "why": "Projet organisé.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "I think she ",
+     "verb": "win",
+     "after": " the match.",
+     "answers": [
+      "will win",
+      "'ll win"
+     ],
+     "why": "Prédiction / opinion (I think).",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "What ",
+     "verb": "you / do",
+     "after": " next summer?",
+     "answers": [
+      "are you going to do",
+      "are you doing"
+     ],
+     "why": "Intention / projet.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "futur",
+   "title": "Le futur"
+  }
+ ]
+}

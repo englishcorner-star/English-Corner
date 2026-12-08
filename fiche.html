@@ -52,6 +52,8 @@
 .mist .r{color:var(--ok);font-weight:700}
 @media(max-width:700px){.duo,.mist{grid-template-columns:minmax(0,1fr)}}
 .review{margin-top:0}
+.say{min-height:30px;padding:2px 8px;border-color:var(--line);vertical-align:middle;margin-left:4px}.say .icon{width:16px;height:16px}
+.callout.tipbig{background:var(--ok-bg);font-size:17px}
 .bgroup{margin-top:22px;padding:18px 20px;border-radius:20px;background:var(--paper);border:1px solid var(--line)}
 .bgroup:first-of-type{margin-top:6px}
 .small-rule{font-size:18px;margin-top:8px}
@@ -67,22 +69,25 @@
 <script src="exercises.js"></script>
 <script>
 {
-  const {esc, icon, frame, data, store, deco} = EC;
-  frame('toolbox.html');
+  const {esc, icon, frame, data, store, deco, speak} = EC;
+  frame(/^#son-/.test(location.hash) ? 'sound.html' : /^#exo-/.test(location.hash) ? 'practice.html' : 'toolbox.html');
   deco(document.getElementById('fhead'), ['toolbox', 'bulb', 'pen', 'check', 'clock', 'strat']);
   const id = (location.hash.slice(1) || 'present-perfect').replace(/[^a-z0-9-]/g, '');
 
   data(`fiche-${id}.json`).then(f => {
     document.title = f.title + ' — The English Corner';
+    const R = {sound: ['sound.html', 'Sound & Speak'], practice: ['practice.html', 'Practice Zone']}[f.rubric] || ['toolbox.html', 'Language Toolbox'];
+    const home = R[0], homeName = R[1];
+    if (f.rubric === 'sound' || f.rubric === 'practice') { document.getElementById('fhead').style.background = `var(--${f.rubric})`; document.getElementById('fhead').style.color = `var(--${f.rubric}-ink)`; }
     document.getElementById('headwrap').innerHTML = `
-      <p class="crumb"><a href="toolbox.html">Language Toolbox</a> · ${esc(f.group)}</p>
+      <p class="crumb"><a href="${home}">${homeName}</a> · <a href="${home}${f.folder ? '#' + esc(f.folder) : ''}">${esc(f.group)}</a>${f.sub ? ' · ' + esc(f.sub) : ''}</p>
       <h1>${esc(f.title)}</h1>
       <p class="goal">${esc(f.goal)}</p>
       <div class="chips"><span class="chip">Niveau ${esc(f.level)}</span><span class="chip">Explications en français</span><span class="chip">Exercices corrigés et expliqués</span></div>`;
 
     const S = [];
     const sec = (id, title, html) => S.push({id, title, html});
-    sec('objectifs', 'Ce que tu vas apprendre', `<ul class="learn">${f.learn.map(l => `<li>${icon('check')}<span>${esc(l)}</span></li>`).join('')}</ul>`);
+    if (f.learn) sec('objectifs', 'Ce que tu vas apprendre', `<ul class="learn">${f.learn.map(l => `<li>${icon('check')}<span>${esc(l)}</span></li>`).join('')}</ul>`);
     if (f.observe) sec('observe', 'Observe', `<p>${esc(f.observe.intro)}</p>
       <div class="letter" lang="en">${f.observe.text.map(t => `<p>${esc(t)}</p>`).join('')}</div>
       <p style="margin-top:16px"><b>${esc(f.observe.question)}</b></p>
@@ -93,7 +98,7 @@
     // Tableaux génériques (ex. : tous les pronoms) : head = intitulés, en = colonnes en anglais
     const gtable = t => `${t.title ? `<h3 style="margin-top:22px">${esc(t.title)}</h3>` : ''}${t.intro ? `<p>${esc(t.intro)}</p>` : ''}
       <div class="scroll"><table class="tbl stack"><thead><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>
-      ${t.rows.map(r => `<tr>${r.map((c, k) => `<td${(t.en || []).includes(k) ? ' lang="en"' : ''}>${k === 0 ? `<b>${esc(c)}</b>` : esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      ${t.rows.map(r => `<tr>${r.map((c, k) => `<td${(t.en || []).includes(k) ? ' lang="en"' : ''}>${k === 0 ? `<b>${esc(c)}</b>` : esc(c)}${(t.say || []).includes(k) && c ? ` <button type="button" class="say" data-t="${esc(c)}" aria-label="Écouter">${icon('speaker')}</button>` : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
     if (f.tables) sec('tableaux', f.tablesTitle || 'Le tableau à retenir', f.tables.map(gtable).join(''));
     // Construction : un seul tableau, ou plusieurs groupes séparés (ex. : present simple / BE + ING)
     const btable = (rows) => `<table class="tbl stack" style="margin-top:14px"><thead><tr><th>Forme</th><th>Construction</th><th>Exemple</th></tr></thead><tbody>
@@ -106,20 +111,25 @@
     if (f.compare) sec('comparer', f.compare.title || 'Ne pas confondre', `<p>${esc(f.compare.intro)}</p><div class="duo">${f.compare.cols.map(col).join('')}</div>
       ${f.compare.trap ? `<div class="callout trap">${icon('bulb')}<p style="margin:0"><b>Piège.</b> ${esc(f.compare.trap)}</p></div>` : ''}
       ${f.compare.variant ? `<div class="callout var">${icon('sound')}<p style="margin:0"><b>Variantes de l'anglais.</b> ${esc(f.compare.variant)}</p></div>` : ''}`);
-    sec('erreurs', 'Erreurs fréquentes', `<div class="mist">${f.mistakes.map(m => `<div class="card"><p lang="en" class="w" style="margin:0">${esc(m.wrong)}</p><p lang="en" class="r" style="margin:.2em 0 .5em">${esc(m.right)}</p><p class="small" style="margin:0">${esc(m.rule)}</p></div>`).join('')}</div>`);
-    sec('exercices', 'Entraîne-toi', `<p class="muted">Les exercices vont du plus simple au plus complexe. Si tu bloques, demande un indice : la correction n'arrive qu'à la fin.</p><div id="exs"></div>`);
-    sec('bilan', 'Fais le point', `<ul class="checks" id="checks">${f.checklist.map((c, k) => `<li><label><input type="checkbox" data-k="${k}"> ${esc(c)}</label></li>`).join('')}</ul>
-      <h4>Pour aller plus loin</h4><div class="related">${f.related.map(r => `<a class="chip" href="${r.href ? esc(r.href) : 'fiche.html#' + esc(r.id)}">${esc(r.title)} →</a>`).join('')}</div>`);
+    if (f.tip) sec('astuce', f.tipTitle || 'Comment ne plus se tromper', `<div class="callout tipbig">${icon('bulb')}<div>${[].concat(f.tip).map(t => `<p style="margin:0 0 .5em">${esc(t)}</p>`).join('')}</div></div>`);
+    if (f.mistakes) sec('erreurs', 'Erreurs fréquentes', `<div class="mist">${f.mistakes.map(m => `<div class="card"><p lang="en" class="w" style="margin:0">${esc(m.wrong)}</p><p lang="en" class="r" style="margin:.2em 0 .5em">${esc(m.right)}</p><p class="small" style="margin:0">${esc(m.rule)}</p></div>`).join('')}</div>`);
+    if (f.exercises) sec('exercices', 'Entraîne-toi', `<p class="muted">Les exercices vont du plus simple au plus complexe. Si tu bloques, demande un indice : la correction n'arrive qu'à la fin.</p><div id="exs"></div>`);
+    if (f.checklist || f.related) sec('bilan', 'Fais le point', `<ul class="checks" id="checks">${(f.checklist || []).map((c, k) => `<li><label><input type="checkbox" data-k="${k}"> ${esc(c)}</label></li>`).join('')}</ul>
+      ${f.related ? `<h4>Pour aller plus loin</h4>` : ''}<div class="related">${(f.related || []).map(r => `<a class="chip" href="${r.href ? esc(r.href) : 'fiche.html#' + esc(r.id)}">${esc(r.title)} →</a>`).join('')}</div>`);
 
     document.getElementById('toc').innerHTML = S.map((s, i) => `<a href="#${s.id}">${i + 1}. ${esc(s.title)}</a>`).join('');
     document.getElementById('body').innerHTML = (f.status === 'a_valider' ? `<div class="review" style="margin-top:20px">${icon('pen')}<span><b>Version de travail.</b> Cette fiche est en attente de validation par l'enseignante.</span></div>` : '') +
       S.map((s, i) => `<section class="sec" id="${s.id}"><h2><span class="num">${i + 1}</span>${esc(s.title)}</h2>${s.html}</section>`).join('');
 
+    // Boutons « écouter » des tableaux (on retire les transcriptions /…/ et les parenthèses)
+    document.getElementById('body').addEventListener('click', e => { const b = e.target.closest('.say'); if (!b) return;
+      const txt = b.dataset.t.replace(/\s:\s.*$/, '').replace(/\/[^\/]*\//g, ' ').replace(/\([^)]*\)/g, ' ').replace(/[«»→✗✓]/g, ' ').replace(/\s\/\s/g, ', ').replace(/\s+/g, ' ').trim().replace(/\b(?=\w*[a-z])(?=\w*[A-Z])\w+\b/g, w => w.length > 1 && !/^[A-Z][a-z]+$/.test(w) ? w.toLowerCase() : w);
+      speak(txt, .8); });
     // Les liens du sommaire défilent sans changer l'adresse (l'ancre sert à choisir la fiche)
     document.getElementById('toc').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; e.preventDefault(); document.getElementById(a.getAttribute('href').slice(1)).scrollIntoView({behavior: 'smooth'}); });
 
     const exs = document.getElementById('exs');
-    f.exercises.forEach((ex, n) => {
+    (f.exercises || []).forEach((ex, n) => {
       const box = document.createElement('div');
       box.className = 'ex ex-' + ex.type;
       box.innerHTML = `<div class="ex-head"><span class="step">${esc(ex.step)}</span><h3>${esc(ex.title)}</h3></div>${ex.intro ? `<p class="muted" style="margin:0">${esc(ex.intro)}</p>` : ''}`;
@@ -129,8 +139,8 @@
 
     const ck = 'check:' + f.id, saved = store.get(ck, []);
     const checks = document.getElementById('checks');
-    checks.querySelectorAll('input').forEach(c => c.checked = saved.includes(+c.dataset.k));
-    checks.addEventListener('change', () => store.set(ck, [...checks.querySelectorAll('input:checked')].map(c => +c.dataset.k)));
+    if (checks) checks.querySelectorAll('input').forEach(c => c.checked = saved.includes(+c.dataset.k));
+    if (checks) checks.addEventListener('change', () => store.set(ck, [...checks.querySelectorAll('input:checked')].map(c => +c.dataset.k)));
   }).catch(() => {
     document.getElementById('headwrap').innerHTML = '<h1>Fiche introuvable</h1><p>Cette fiche n\'existe pas encore. <a href="toolbox.html">Retour à la Language Toolbox</a></p>';
   });

@@ -1,0 +1,172 @@
+{
+ "id": "son-th",
+ "title": "Le TH : /θ/ et /ð/",
+ "rubric": "sound",
+ "folder": "th",
+ "group": "Le TH",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "Prononcer le TH, ce son qui n'existe pas en français, et savoir quand il est « soufflé » (/θ/) ou « vibrant » (/ð/).",
+ "tables": [
+  {
+   "head": [
+    "Son",
+    "Comment le faire",
+    "Quand ?",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "/θ/ sourd (soufflé)",
+     "bout de la langue entre les dents, on SOUFFLE sans faire vibrer la gorge (comme un « f » avec la langue)",
+     "TH au début des mots « pleins » (noms, verbes, adjectifs, nombres) ; TH en fin de mot ; mots d'origine grecque",
+     "think /θɪŋk/, three /θriː/, thank /θæŋk/, Thursday /ˈθɜːzdeɪ/, bath /bɑːθ/, mouth /maʊθ/, month /mʌnθ/, fifth /fɪfθ/, theatre /ˈθɪətə/, method /ˈmeθəd/"
+    ],
+    [
+     "/ð/ sonore (vibrant)",
+     "même position de la langue, mais la gorge VIBRE (comme un « z » avec la langue)",
+     "les petits mots grammaticaux ; TH entre deux voyelles dans les mots courants ; verbes en -THE",
+     "the /ðə/, this /ðɪs/, that /ðæt/, they /ðeɪ/, there /ðeə/, then /ðen/, mother /ˈmʌðə/, father /ˈfɑːðə/, weather /ˈweðə/, together /təˈɡeðə/, breathe /briːð/"
+    ]
+   ],
+   "en": [
+    3
+   ],
+   "title": "Les deux sons du TH",
+   "say": [
+    3
+   ]
+  },
+  {
+   "head": [
+    "Paire",
+    "Attention à la différence"
+   ],
+   "rows": [
+    [
+     "think / sink",
+     "penser / couler"
+    ],
+    [
+     "three / free / tree",
+     "trois / libre / arbre"
+    ],
+    [
+     "thin / sin / fin",
+     "mince / péché / nageoire"
+    ],
+    [
+     "mouth / mouse",
+     "bouche / souris"
+    ],
+    [
+     "they / day",
+     "ils / jour"
+    ],
+    [
+     "then / zen",
+     "puis / zen"
+    ],
+    [
+     "breath / breathe",
+     "le souffle /θ/ / respirer /ð/"
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Les paires à ne pas confondre",
+   "say": [
+    0
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Les francophones remplacent souvent le TH par /s/ (« sink » au lieu de think), /z/ (« ze » au lieu de the), /f/ ou /t/. Résultat : on peut ne pas te comprendre !",
+  "Entraîne-toi devant un miroir : tu dois VOIR le bout de ta langue entre tes dents. N'aie pas peur d'exagérer au début.",
+  "/θ/ ou /ð/ ? Si c'est un petit mot très courant (the, this, that, they, there, then, than, though, with) → /ð/. Si c'est un mot « plein » qui commence par TH (think, thing, three, theatre) → /θ/.",
+  "Nom en /θ/, verbe en /ð/ : bath / bathe, breath / breathe, cloth / clothe."
+ ],
+ "tipTitle": "Comment faire le TH",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Le TH de « think » est…",
+     "options": [
+      "/θ/ soufflé",
+      "/ð/ vibrant"
+     ],
+     "answer": 0,
+     "why": "Mot plein → /θ/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le TH de « the » est…",
+     "options": [
+      "/θ/ soufflé",
+      "/ð/ vibrant"
+     ],
+     "answer": 1,
+     "why": "Petit mot grammatical → /ð/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le TH de « mother » est…",
+     "options": [
+      "/θ/",
+      "/ð/"
+     ],
+     "answer": 1,
+     "why": "Entre deux voyelles dans un mot courant → /ð/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Pour faire le TH, la langue est…",
+     "options": [
+      "contre le palais",
+      "entre les dents"
+     ],
+     "answer": 1,
+     "why": "Le bout de la langue entre les dents.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Three » mal prononcé « free » veut dire…",
+     "options": [
+      "libre",
+      "arbre"
+     ],
+     "answer": 0,
+     "why": "Free = libre ! D'où l'importance du TH.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-accent-anglais",
+   "title": "Parler avec un accent anglais"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

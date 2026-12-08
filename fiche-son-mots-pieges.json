@@ -1,0 +1,196 @@
+{
+ "id": "son-mots-pieges",
+ "title": "Les mots pièges (que tout le monde prononce mal)",
+ "rubric": "sound",
+ "folder": "accent-anglais",
+ "group": "Parler avec un accent anglais",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Les mots transparents ou trompeurs que les francophones prononcent « à la française » : apprends leur vraie prononciation.",
+ "tables": [
+  {
+   "head": [
+    "Mot",
+    "Prononciation",
+    "Le piège"
+   ],
+   "rows": [
+    [
+     "comfortable",
+     "/ˈkʌmftəbl/",
+     "3 syllabes : « KEUMF-teu-beul », accent au début"
+    ],
+    [
+     "vegetable",
+     "/ˈvedʒtəbl/",
+     "3 syllabes : « VEDJ-teu-beul »"
+    ],
+    [
+     "Wednesday",
+     "/ˈwenzdeɪ/",
+     "le premier D est muet : « WENZ-déï »"
+    ],
+    [
+     "chocolate",
+     "/ˈtʃɒklət/",
+     "2 syllabes : « TCHOK-leut »"
+    ],
+    [
+     "island",
+     "/ˈaɪlənd/",
+     "S muet : « AÏ-leund »"
+    ],
+    [
+     "recipe",
+     "/ˈresəpi/",
+     "3 syllabes, le E final se prononce"
+    ],
+    [
+     "hotel",
+     "/həʊˈtel/",
+     "H aspiré, accent à la fin"
+    ],
+    [
+     "clothes",
+     "/kləʊðz/",
+     "1 syllabe, comme « close »"
+    ],
+    [
+     "colleague",
+     "/ˈkɒliːɡ/",
+     "accent au début, « KOL-liig »"
+    ],
+    [
+     "iron",
+     "/ˈaɪən/",
+     "le R ne s'entend pas : « AÏ-eun »"
+    ],
+    [
+     "Leicester",
+     "/ˈlestə/",
+     "ville : « LESS-teu »"
+    ],
+    [
+     "suite",
+     "/swiːt/",
+     "comme « sweet »"
+    ],
+    [
+     "determine",
+     "/dɪˈtɜːmɪn/",
+     "pas « dé-ter-MINE » : la fin rime avec « in »"
+    ],
+    [
+     "the environment",
+     "/ðiː ɪnˈvaɪrənmənt/",
+     "accent sur VI, pas de nasale"
+    ],
+    [
+     "interesting",
+     "/ˈɪntrəstɪŋ/",
+     "3 syllabes, accent au début"
+    ],
+    [
+     "photograph",
+     "/ˈfəʊtəɡrɑːf/",
+     "accent au début"
+    ],
+    [
+     "television",
+     "/ˈtelɪvɪʒn/",
+     "accent au début"
+    ],
+    [
+     "area",
+     "/ˈeəriə/",
+     "« ÈÏ-ri-eu »"
+    ],
+    [
+     "idea",
+     "/aɪˈdɪə/",
+     "« aï-DI-eu »"
+    ],
+    [
+     "euro",
+     "/ˈjʊərəʊ/",
+     "« YOU-reou »"
+    ]
+   ],
+   "en": [
+    0,
+    1
+   ],
+   "title": "Les mots les plus souvent francisés",
+   "say": [
+    0
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Ces mots ressemblent au français, alors on les prononce à la française sans réfléchir. Repère-les dans tes textes et vérifie leur prononciation.",
+  "Beaucoup de mots longs « perdent » une syllabe à l'oral : comfortable, vegetable, chocolate, interesting, different (/ˈdɪfrənt/), family (/ˈfæmli/), every (/ˈevri/).",
+  "Clique sur 🔊 et répète chaque mot 3 fois."
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Combien de syllabes dans « comfortable » ?",
+     "options": [
+      "3",
+      "4"
+     ],
+     "answer": 0,
+     "why": "/ˈkʌmftəbl/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Dans « Wednesday », le premier D est…",
+     "options": [
+      "prononcé",
+      "muet"
+     ],
+     "answer": 1,
+     "why": "/ˈwenzdeɪ/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Clothes » se prononce…",
+     "options": [
+      "en 1 syllabe",
+      "en 2 syllabes : « clo-zez »"
+     ],
+     "answer": 0,
+     "why": "/kləʊðz/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-accent-anglais",
+   "title": "Les 10 réflexes"
+  },
+  {
+   "id": "son-muettes",
+   "title": "Les lettres muettes"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

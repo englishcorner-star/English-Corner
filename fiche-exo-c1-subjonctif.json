@@ -1,0 +1,163 @@
+{
+ "id": "exo-c1-subjonctif",
+ "title": "It's time, would rather, as if, suggest that",
+ "rubric": "practice",
+ "folder": "c1",
+ "group": "Niveau C1",
+ "level": "C1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "It's (high) time + sujet + prétérit : il est temps que… / I'd rather + sujet + prétérit / as if + prétérit (irréel).",
+  "Suggest / insist / recommend that + sujet + base verbale (subjonctif) : I suggest that he leave (ou should leave)."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "It's high time you ___ a job.",
+     "options": [
+      "find",
+      "found"
+     ],
+     "answer": 1,
+     "why": "It's time + prétérit.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I'd rather you ___ smoke here.",
+     "options": [
+      "don't",
+      "didn't"
+     ],
+     "answer": 1,
+     "why": "Would rather + prétérit.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "He talks as if he ___ the boss.",
+     "options": [
+      "is",
+      "were"
+     ],
+     "answer": 1,
+     "why": "Irréel : were.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "The doctor recommended that she ___ more.",
+     "options": [
+      "rest",
+      "rests"
+     ],
+     "answer": 0,
+     "why": "Subjonctif : base verbale.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "It's time ___ home.",
+     "options": [
+      "to go",
+      "going"
+     ],
+     "answer": 0,
+     "why": "It's time + to (général).",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I insist that he ___ present.",
+     "options": [
+      "be",
+      "is being"
+     ],
+     "answer": 0,
+     "why": "Subjonctif : be.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "It's about time we ",
+     "verb": "leave",
+     "after": ".",
+     "answers": [
+      "left"
+     ],
+     "why": "Prétérit.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "She looks as if she ",
+     "verb": "see",
+     "after": " a ghost.",
+     "answers": [
+      "had seen"
+     ],
+     "why": "Irréel passé : past perfect.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "I'd rather you ",
+     "verb": "tell",
+     "after": " me the truth.",
+     "answers": [
+      "told"
+     ],
+     "why": "Prétérit.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "They suggested that the meeting ",
+     "verb": "postpone, passif",
+     "after": ".",
+     "answers": [
+      "be postponed",
+      "should be postponed"
+     ],
+     "why": "Subjonctif passif.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "would-rather",
+   "title": "Would rather / had better"
+  },
+  {
+   "id": "souhaits",
+   "title": "Exprimer ses souhaits"
+  }
+ ]
+}

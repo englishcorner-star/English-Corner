@@ -1,0 +1,187 @@
+{
+ "status": "a_valider",
+ "min": {
+  "A2": 60,
+  "B1": 120,
+  "B2": 180
+ },
+ "tools": {
+  "A2": [
+   "I think that…",
+   "In my opinion…",
+   "I like / I don't like… because…",
+   "First… / Then… / Finally…",
+   "and / but / so / because"
+  ],
+  "B1": [
+   "In my opinion, …",
+   "I strongly believe that…",
+   "On the one hand… on the other hand…",
+   "For example, …",
+   "Moreover, …",
+   "However, …",
+   "To conclude, …"
+  ],
+  "B2": [
+   "It seems to me that…",
+   "I am convinced that…",
+   "Admittedly, … but…",
+   "Not only… but also…",
+   "Some people argue that…, whereas…",
+   "This is why…",
+   "All things considered, …"
+  ]
+ },
+ "criteria": {
+  "A2": [
+   "Je réponds à la question posée.",
+   "Je donne clairement mon opinion (I think…, In my opinion…).",
+   "Je justifie avec au moins 2 raisons (because…).",
+   "J'utilise des connecteurs simples (and, but, so, because).",
+   "J'écris au moins 60 mots."
+  ],
+  "B1": [
+   "Je donne clairement mon opinion dès l'introduction.",
+   "Je justifie avec au moins 2 arguments développés.",
+   "Je donne au moins un exemple précis.",
+   "J'organise mon texte (introduction, arguments, conclusion) avec des connecteurs.",
+   "J'écris au moins 120 mots."
+  ],
+  "B2": [
+   "Je présente le sujet et j'annonce ma position.",
+   "Je développe au moins 3 arguments justifiés et illustrés d'exemples.",
+   "J'envisage un argument contraire et j'y réponds (concession).",
+   "J'utilise des connecteurs variés et un vocabulaire précis.",
+   "Ma conclusion reprend ma position.",
+   "J'écris au moins 180 mots."
+  ]
+ },
+ "topics": [
+  {
+   "id": "a2-uniform",
+   "level": "A2",
+   "title": "School uniforms",
+   "prompt": "Some schools in the UK have a uniform. Would you like to wear a uniform at your school? Why or why not?",
+   "fr": "Aimerais-tu porter un uniforme ? Donne ton avis et explique pourquoi."
+  },
+  {
+   "id": "a2-pet",
+   "level": "A2",
+   "title": "The perfect pet",
+   "prompt": "Which is the best pet for a teenager: a cat, a dog, or another animal? Give your opinion and explain.",
+   "fr": "Quel est le meilleur animal de compagnie pour un ado ? Donne ton avis et justifie."
+  },
+  {
+   "id": "a2-holidays",
+   "level": "A2",
+   "title": "Holidays: sea or mountains?",
+   "prompt": "Do you prefer holidays at the seaside or in the mountains? Explain why.",
+   "fr": "Mer ou montagne ? Dis ce que tu préfères et pourquoi."
+  },
+  {
+   "id": "a2-weekend",
+   "level": "A2",
+   "title": "A perfect weekend",
+   "prompt": "Describe your perfect weekend. Is it better to stay at home or to go out with friends? Why?",
+   "fr": "Décris ton week-end idéal : rester à la maison ou sortir ? Justifie."
+  },
+  {
+   "id": "a2-food",
+   "level": "A2",
+   "title": "Fast food",
+   "prompt": "Do you like fast food? Do you think it is a good idea to eat it often? Explain your opinion.",
+   "fr": "Aimes-tu la restauration rapide ? Est-ce une bonne idée d'en manger souvent ?"
+  },
+  {
+   "id": "a2-city",
+   "level": "A2",
+   "title": "City or countryside?",
+   "prompt": "Where would you like to live when you are an adult: in a big city or in the countryside? Why?",
+   "fr": "Ville ou campagne pour ta vie d'adulte ? Explique ton choix."
+  },
+  {
+   "id": "b1-phones-school",
+   "level": "B1",
+   "title": "Phones at school",
+   "prompt": "In many countries, mobile phones are banned at school. Do you think this is a good rule? Give your opinion and justify it with examples.",
+   "fr": "Faut-il interdire les téléphones au lycée ? Donne ton opinion et justifie avec des exemples."
+  },
+  {
+   "id": "b1-sport",
+   "level": "B1",
+   "title": "Sport at school",
+   "prompt": "Should students do more sport at school, even if it means fewer hours of other subjects? Explain your point of view.",
+   "fr": "Plus de sport au lycée, quitte à réduire d'autres matières ? Donne ton point de vue."
+  },
+  {
+   "id": "b1-abroad",
+   "level": "B1",
+   "title": "Studying abroad",
+   "prompt": "Would you like to spend a year studying in an English-speaking country? What would be the advantages and the difficulties?",
+   "fr": "Aimerais-tu passer une année dans un pays anglophone ? Avantages, difficultés, et ton avis."
+  },
+  {
+   "id": "b1-influencers",
+   "level": "B1",
+   "title": "Influencers",
+   "prompt": "Are social media influencers good role models for teenagers? Give your opinion with examples.",
+   "fr": "Les influenceurs sont-ils de bons modèles pour les ados ? Donne ton avis avec des exemples."
+  },
+  {
+   "id": "b1-grandparents",
+   "level": "B1",
+   "title": "Learning from older people",
+   "prompt": "Do you think young people can learn important things from their grandparents? Explain with examples from your life or from books and films.",
+   "fr": "Les jeunes peuvent-ils apprendre de leurs grands-parents ? Justifie avec des exemples."
+  },
+  {
+   "id": "b1-meat",
+   "level": "B1",
+   "title": "Eating less meat",
+   "prompt": "Some people say we should all eat less meat to protect the planet. Do you agree? Why or why not?",
+   "fr": "Faut-il manger moins de viande pour la planète ? Es-tu d'accord ? Justifie."
+  },
+  {
+   "id": "b2-ai-school",
+   "level": "B2",
+   "title": "Artificial intelligence at school",
+   "prompt": "Should students be allowed to use artificial intelligence tools to do their homework? Discuss and give your opinion.",
+   "fr": "Les élèves doivent-ils pouvoir utiliser l'IA pour leurs devoirs ? Discute et donne ton opinion."
+  },
+  {
+   "id": "b2-vote16",
+   "level": "B2",
+   "title": "Voting at 16",
+   "prompt": "Some people think that the voting age should be lowered to 16. Do you think 16-year-olds are mature enough to vote?",
+   "fr": "Faut-il abaisser le droit de vote à 16 ans ? Les jeunes de 16 ans sont-ils assez mûrs ?"
+  },
+  {
+   "id": "b2-tourism",
+   "level": "B2",
+   "title": "Mass tourism",
+   "prompt": "Mass tourism brings money but also causes problems for local people and the environment. Should the number of tourists be limited in popular places?",
+   "fr": "Faut-il limiter le nombre de touristes dans les lieux très visités ? Discute."
+  },
+  {
+   "id": "b2-museums",
+   "level": "B2",
+   "title": "Returning museum objects",
+   "prompt": "Should museums return objects taken during the colonial period to their countries of origin? Discuss the question and give your opinion.",
+   "fr": "Les musées doivent-ils restituer les objets pris pendant la colonisation ? Discute et donne ton avis."
+  },
+  {
+   "id": "b2-success",
+   "level": "B2",
+   "title": "What is success?",
+   "prompt": "« Success means earning a lot of money. » To what extent do you agree with this statement?",
+   "fr": "« Réussir, c'est gagner beaucoup d'argent. » Dans quelle mesure es-tu d'accord ?"
+  },
+  {
+   "id": "b2-fiction",
+   "level": "B2",
+   "title": "Fiction and reality",
+   "prompt": "Can novels, films and series help us understand the real world better than the news? Give your opinion and support it with examples.",
+   "fr": "Les fictions peuvent-elles nous aider à mieux comprendre le monde que l'actualité ? Donne ton opinion, exemples à l'appui."
+  }
+ ]
+}

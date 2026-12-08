@@ -1,0 +1,165 @@
+{
+ "id": "son-o",
+ "title": "Tous les sons de la lettre O",
+ "rubric": "sound",
+ "folder": "voyelles",
+ "group": "Les voyelles",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "La lettre O a plus de 10 sons ! Les reconnaître pour ne plus tout prononcer « o ».",
+ "sub": "La lettre O",
+ "tables": [
+  {
+   "head": [
+    "Son",
+    "Quand ?",
+    "Exemples (clique pour écouter)"
+   ],
+   "rows": [
+    [
+     "/ɒ/ (o court et ouvert ; US : /ɑː/)",
+     "O + consonne (syllabe fermée)",
+     "hot /hɒt/, dog /dɒɡ/, stop /stɒp/, box /bɒks/"
+    ],
+    [
+     "/əʊ/ (« eu-ou » ; US : /oʊ/)",
+     "O + consonne + E muet ; OA ; OW ; O final ; OLD, OST",
+     "home /həʊm/, note /nəʊt/, boat /bəʊt/, show /ʃəʊ/, go /ɡəʊ/, cold /kəʊld/, most /məʊst/"
+    ],
+    [
+     "/ʌ/ (« a » bref et sourd, comme dans cup)",
+     "dans des mots très courants : à apprendre !",
+     "love /lʌv/, come /kʌm/, son /sʌn/, mother /ˈmʌðə/, money /ˈmʌni/, some /sʌm/"
+    ],
+    [
+     "/uː/ (ou long)",
+     "OO ; et do, who, move, lose, two",
+     "food /fuːd/, moon /muːn/, do /duː/, who /huː/, move /muːv/"
+    ],
+    [
+     "/ʊ/ (ou court et relâché)",
+     "OO dans quelques mots ; OULD",
+     "book /bʊk/, good /ɡʊd/, look /lʊk/, could /kʊd/, woman /ˈwʊmən/"
+    ],
+    [
+     "/ɔː/ (o long et ouvert)",
+     "OR, ORE, OOR, OUR ; OUGHT",
+     "born /bɔːn/, more /mɔː/, door /dɔː/, four /fɔː/, bought /bɔːt/"
+    ],
+    [
+     "/aʊ/ (« aou »)",
+     "OU, OW",
+     "house /haʊs/, out /aʊt/, now /naʊ/, how /haʊ/, town /taʊn/"
+    ],
+    [
+     "/ɔɪ/ (« oï »)",
+     "OI, OY",
+     "coin /kɔɪn/, noise /nɔɪz/, boy /bɔɪ/, enjoy /ɪnˈdʒɔɪ/"
+    ],
+    [
+     "/ɜː/ (« eu » long)",
+     "WOR",
+     "work /wɜːk/, word /wɜːd/, world /wɜːld/"
+    ],
+    [
+     "/ə/ (schwa)",
+     "O dans une syllabe non accentuée",
+     "today /təˈdeɪ/, lemon /ˈlemən/, doctor /ˈdɒktə/"
+    ],
+    [
+     "/ɪ/",
+     "une exception célèbre",
+     "women /ˈwɪmɪn/"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Les sons de O",
+   "say": [
+    2
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Le /əʊ/ anglais n'est JAMAIS un « o » pur comme en français : go se dit « geou », no se dit « neou ». C'est une des clés de l'accent anglais !",
+  "Beaucoup de mots très fréquents ont un O prononcé /ʌ/ : love, come, some, son, mother, brother, month, money, nothing, Monday. Apprends-les par cœur.",
+  "OW a deux sons : /aʊ/ (now, how, town) et /əʊ/ (show, slow, know). Quand tu découvres un mot, vérifie dans le dictionnaire.",
+  "Clique sur 🔊 pour écouter les exemples. Répète chaque mot à voix haute, en exagérant le son au début."
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Quel mot contient le son /ʌ/ ?",
+     "options": [
+      "love",
+      "lot",
+      "loan"
+     ],
+     "answer": 0,
+     "why": "Love /lʌv/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Go » se prononce…",
+     "options": [
+      "comme le « go » français",
+      "« geou » /ɡəʊ/"
+     ],
+     "answer": 1,
+     "why": "Diphtongue /əʊ/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Quel mot rime avec « now » ?",
+     "options": [
+      "show",
+      "how"
+     ],
+     "answer": 1,
+     "why": "Now et how : /aʊ/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Quel mot contient le son /ʊ/ (court) ?",
+     "options": [
+      "food",
+      "book"
+     ],
+     "answer": 1,
+     "why": "Book /bʊk/ ; food /fuːd/ est long.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-courtes-longues",
+   "title": "Courtes, longues et diphtongues"
+  },
+  {
+   "id": "son-accent-anglais",
+   "title": "Parler avec un accent anglais"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

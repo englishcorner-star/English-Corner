@@ -1,0 +1,201 @@
+{
+ "id": "exo-b1-pp-preterit",
+ "title": "Present perfect ou prétérit ?",
+ "rubric": "practice",
+ "folder": "b1",
+ "group": "Niveau B1",
+ "level": "B1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Prétérit : passé terminé et daté (yesterday, last year, in 2019, ago, when I was…).",
+  "Present perfect : lien avec le présent, bilan, expérience, durée qui continue (ever, never, already, yet, just, since, for, so far)."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I ___ to Spain three times.",
+     "options": [
+      "went",
+      "have been"
+     ],
+     "answer": 1,
+     "why": "Expérience, bilan.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I ___ to Spain in 2019.",
+     "options": [
+      "went",
+      "have been"
+     ],
+     "answer": 0,
+     "why": "Date → prétérit.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ you ever ___ sushi?",
+     "options": [
+      "Did / eat",
+      "Have / eaten"
+     ],
+     "answer": 1,
+     "why": "Ever → present perfect.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "She ___ here since 2020.",
+     "options": [
+      "lived",
+      "has lived"
+     ],
+     "answer": 1,
+     "why": "Since → present perfect.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "When ___ you ___ your licence?",
+     "options": [
+      "did / get",
+      "have / got"
+     ],
+     "answer": 0,
+     "why": "When → prétérit.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I ___ my homework yet.",
+     "options": [
+      "didn't finish",
+      "haven't finished"
+     ],
+     "answer": 1,
+     "why": "Yet → present perfect.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Shakespeare ___ many plays.",
+     "options": [
+      "wrote",
+      "has written"
+     ],
+     "answer": 0,
+     "why": "Personne décédée, période terminée.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I ",
+     "verb": "lose",
+     "after": " my keys! I can't open the door.",
+     "answers": [
+      "have lost",
+      "'ve lost"
+     ],
+     "why": "Conséquence présente.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "We ",
+     "verb": "meet",
+     "after": " last Saturday.",
+     "answers": [
+      "met"
+     ],
+     "why": "Date passée.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "She ",
+     "verb": "just / arrive",
+     "after": ".",
+     "answers": [
+      "has just arrived",
+      "'s just arrived"
+     ],
+     "why": "Just → present perfect.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "How long ",
+     "verb": "you / know",
+     "after": " Tom?",
+     "answers": [
+      "have you known"
+     ],
+     "why": "How long + durée qui continue.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "He ",
+     "verb": "leave",
+     "after": " two hours ago.",
+     "answers": [
+      "left"
+     ],
+     "why": "Ago → prétérit.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "I ",
+     "verb": "never / see",
+     "after": " such a beautiful place.",
+     "answers": [
+      "have never seen",
+      "'ve never seen"
+     ],
+     "why": "Expérience.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "present-perfect",
+   "title": "Le present perfect"
+  },
+  {
+   "id": "preterit",
+   "title": "Le prétérit"
+  }
+ ]
+}

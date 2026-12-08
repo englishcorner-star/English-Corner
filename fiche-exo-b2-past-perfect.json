@@ -1,0 +1,160 @@
+{
+ "id": "exo-b2-past-perfect",
+ "title": "Past perfect ou prétérit ?",
+ "rubric": "practice",
+ "folder": "b2",
+ "group": "Niveau B2",
+ "level": "B2",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Past perfect (had + participe passé) : action antérieure à une autre action passée.",
+  "When I arrived, the film had started (il avait déjà commencé). / When I arrived, the film started (il a commencé à mon arrivée)."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "When we got to the station, the train ___.",
+     "options": [
+      "left",
+      "had left"
+     ],
+     "answer": 1,
+     "why": "Antérieur : déjà parti.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "She ___ never seen the sea before that trip.",
+     "options": [
+      "has",
+      "had"
+     ],
+     "answer": 1,
+     "why": "Expérience avant un moment passé.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "After he ___ his homework, he went out.",
+     "options": [
+      "had finished",
+      "has finished"
+     ],
+     "answer": 0,
+     "why": "Antériorité.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I recognised him because I ___ him before.",
+     "options": [
+      "met",
+      "had met"
+     ],
+     "answer": 1,
+     "why": "Antérieur.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "By the time the police arrived, the thieves ___.",
+     "options": [
+      "escaped",
+      "had escaped"
+     ],
+     "answer": 1,
+     "why": "By the time + past perfect.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "He opened the box and ___ a letter.",
+     "options": [
+      "found",
+      "had found"
+     ],
+     "answer": 0,
+     "why": "Actions successives : prétérit.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I was tired because I ",
+     "verb": "not / sleep",
+     "after": " well.",
+     "answers": [
+      "hadn't slept",
+      "had not slept"
+     ],
+     "why": "Cause antérieure.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "They ",
+     "verb": "already / eat",
+     "after": " when we arrived.",
+     "answers": [
+      "had already eaten"
+     ],
+     "why": "Already + past perfect.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "She told me she ",
+     "verb": "lose",
+     "after": " her phone.",
+     "answers": [
+      "had lost"
+     ],
+     "why": "Discours rapporté.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "We ",
+     "verb": "live",
+     "after": " there for ten years when we decided to move.",
+     "answers": [
+      "had lived",
+      "had been living"
+     ],
+     "why": "Durée avant un moment passé.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "past-perfect",
+   "title": "Le past perfect"
+  }
+ ]
+}

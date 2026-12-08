@@ -1,0 +1,268 @@
+{
+ "id": "modaux-passe",
+ "title": "Les modaux au passé (should have, must have, might have…)",
+ "rubric": "toolbox",
+ "folder": "verbes",
+ "group": "Verbes et structures",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Exprimer un reproche, un regret, une hypothèse ou une déduction sur le passé.",
+ "sub": "Les modaux",
+ "tables": [
+  {
+   "head": [
+    "Structure",
+    "Fonction",
+    "Exemple",
+    "Traduction"
+   ],
+   "rows": [
+    [
+     "should have + participe passé",
+     "reproche / regret",
+     "You should have studied more.",
+     "Tu aurais dû réviser davantage."
+    ],
+    [
+     "shouldn't have + participe passé",
+     "reproche / regret",
+     "I shouldn't have eaten so much.",
+     "Je n'aurais pas dû manger autant."
+    ],
+    [
+     "must have + participe passé",
+     "déduction (presque sûr)",
+     "She must have forgotten.",
+     "Elle a dû oublier."
+    ],
+    [
+     "can't / couldn't have + participe passé",
+     "déduction négative",
+     "He can't have done it alone.",
+     "Il n'a pas pu le faire seul."
+    ],
+    [
+     "might / may have + participe passé",
+     "hypothèse (peut-être)",
+     "They might have got lost.",
+     "Ils se sont peut-être perdus."
+    ],
+    [
+     "could have + participe passé",
+     "possibilité non réalisée",
+     "You could have hurt yourself!",
+     "Tu aurais pu te blesser !"
+    ],
+    [
+     "would have + participe passé",
+     "conditionnel passé",
+     "I would have come if I had known.",
+     "Je serais venu si j'avais su."
+    ],
+    [
+     "needn't have + participe passé",
+     "action faite mais inutile",
+     "You needn't have bought flowers.",
+     "Ce n'était pas la peine d'acheter des fleurs."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Modal + HAVE + participe passé"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "La formule est toujours la même : MODAL + HAVE + PARTICIPE PASSÉ. Jamais had, jamais de -s : She must have gone (pas must has / must had).",
+  "À l'oral, have se réduit : should've, must've, could've. Attention : on n'écrit JAMAIS should of !",
+  "Repère la traduction : « aurait dû » → should have ; « a dû » (déduction) → must have ; « aurait pu » → could have."
+ ],
+ "mistakes": [
+  {
+   "wrong": "You should had called.",
+   "right": "You should have called.",
+   "rule": "Modal + have."
+  },
+  {
+   "wrong": "He must has left.",
+   "right": "He must have left.",
+   "rule": "Pas de -s après un modal."
+  },
+  {
+   "wrong": "I should of known.",
+   "right": "I should have known.",
+   "rule": "Should've ≠ should of."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "The ground is wet. It ___ rained last night.",
+     "options": [
+      "must have",
+      "should have",
+      "can't have"
+     ],
+     "answer": 0,
+     "why": "Déduction quasi certaine.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "You ___ told me! I'm your friend!",
+     "options": [
+      "must have",
+      "should have",
+      "might have"
+     ],
+     "answer": 1,
+     "why": "Reproche.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "She ___ stolen the money: she was with me all day.",
+     "options": [
+      "can't have",
+      "must have",
+      "should have"
+     ],
+     "answer": 0,
+     "why": "Déduction négative.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I'm not sure where Tom is. He ___ gone home.",
+     "options": [
+      "might have",
+      "should have"
+     ],
+     "answer": 0,
+     "why": "Hypothèse.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Be careful! You ___ fallen!",
+     "options": [
+      "could have",
+      "must have"
+     ],
+     "answer": 0,
+     "why": "Possibilité non réalisée.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I failed the test. I ",
+     "verb": "aurais dû, réviser",
+     "after": " more.",
+     "answers": [
+      "should have revised",
+      "should've revised",
+      "should have studied",
+      "should've studied",
+      "should have worked",
+      "should've worked"
+     ],
+     "why": "Regret : should have + participe passé.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "The lights are off. They ",
+     "verb": "ont dû, sortir",
+     "after": " .",
+     "answers": [
+      "must have gone out",
+      "must've gone out",
+      "must have left",
+      "must've left"
+     ],
+     "why": "Déduction : must have + participe passé.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "She",
+      "must",
+      "had",
+      "missed the bus."
+     ],
+     "error": 2,
+     "fix": "She must have missed the bus.",
+     "why": "Modal + have.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Ton ami a raté un examen important. Écris-lui un message : fais quelques reproches gentils, puis propose des hypothèses sur ce qui a pu se passer.",
+   "min": 40,
+   "max": 90,
+   "criteria": [
+    "J'utilise should have / shouldn't have.",
+    "J'utilise au moins 2 modaux de déduction ou d'hypothèse au passé.",
+    "Je n'écris ni « should of » ni « must had »."
+   ],
+   "toolbox": [
+    "should have",
+    "shouldn't have",
+    "must have",
+    "might have",
+    "can't have"
+   ],
+   "model": "Hi Sam, I'm sorry about the exam. You should have revised with us last weekend, and you shouldn't have stayed up so late on Sunday! But it can't have been only your fault: the questions must have been really difficult, and you might have been stressed. Don't worry, you'll do better next time."
+  }
+ ],
+ "related": [
+  {
+   "id": "modaux",
+   "title": "Les modaux : toutes les fonctions"
+  },
+  {
+   "id": "regrets",
+   "title": "Exprimer des regrets"
+  },
+  {
+   "id": "conditionnels",
+   "title": "Les conditionnels"
+  }
+ ]
+}

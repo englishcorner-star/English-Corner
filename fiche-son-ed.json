@@ -1,0 +1,162 @@
+{
+ "id": "son-ed",
+ "title": "Le -ED du prétérit : 3 prononciations",
+ "rubric": "sound",
+ "folder": "consonnes",
+ "group": "Les consonnes et groupes de lettres",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "Le -ED des verbes réguliers se prononce de 3 façons : /t/, /d/ ou /ɪd/. Et jamais « èd » ! C'est une règle à connaître absolument.",
+ "tables": [
+  {
+   "head": [
+    "Le verbe se termine par le son…",
+    "-ED se prononce",
+    "Exemples (clique pour écouter)"
+   ],
+   "rows": [
+    [
+     "/t/ ou /d/",
+     "/ɪd/ — on ajoute une syllabe",
+     "wanted /ˈwɒntɪd/, needed /ˈniːdɪd/, visited /ˈvɪzɪtɪd/, decided /dɪˈsaɪdɪd/, started /ˈstɑːtɪd/"
+    ],
+    [
+     "un son SOURD : /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, /θ/",
+     "/t/",
+     "stopped /stɒpt/, worked /wɜːkt/, laughed /lɑːft/, kissed /kɪst/, washed /wɒʃt/, watched /wɒtʃt/"
+    ],
+    [
+     "un son SONORE : voyelle, /b/, /ɡ/, /v/, /z/, /m/, /n/, /l/, /r/, /dʒ/…",
+     "/d/",
+     "played /pleɪd/, lived /lɪvd/, cleaned /kliːnd/, called /kɔːld/, opened /ˈəʊpənd/, changed /tʃeɪndʒd/"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "La règle des 3 sons",
+   "say": [
+    2
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Seuls les verbes en T ou D gagnent une syllabe : want → wan-ted. Pour TOUS les autres, -ED ne fait qu'un petit son collé au verbe : worked = « workt » (une seule syllabe !).",
+  "Le test de la gorge : pose ta main sur ta gorge et dis le dernier son du verbe. Ça vibre (play, live) ? → /d/. Ça ne vibre pas, juste un souffle (work, stop, wash) ? → /t/.",
+  "C'est le SON final qui compte, pas la lettre : laugh se termine par le son /f/ → laughed /lɑːft/ ; fax → faxed /fækst/.",
+  "Quelques ADJECTIFS gardent /ɪd/ : naked /ˈneɪkɪd/, wicked, beloved, learned (savant), aged (âgé), crooked."
+ ],
+ "tipTitle": "Comment savoir quel son choisir",
+ "mistakes": [
+  {
+   "wrong": "worked = « work-èd »",
+   "right": "worked = « workt » /wɜːkt/",
+   "rule": "Pas de syllabe en plus sauf après T ou D."
+  },
+  {
+   "wrong": "played = « play-èd »",
+   "right": "played = /pleɪd/",
+   "rule": "Une seule syllabe."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "« Worked » se prononce…",
+     "options": [
+      "/wɜːkt/ (1 syllabe)",
+      "/ˈwɜːkɪd/ (2 syllabes)"
+     ],
+     "answer": 0,
+     "why": "K est sourd → /t/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Played » se prononce avec…",
+     "options": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "answer": 1,
+     "why": "Voyelle → /d/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Wanted » se prononce avec…",
+     "options": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "answer": 2,
+     "why": "Verbe en T → /ɪd/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Watched » se prononce avec…",
+     "options": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "answer": 0,
+     "why": "/tʃ/ est sourd → /t/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Needed » se prononce avec…",
+     "options": [
+      "/d/",
+      "/ɪd/"
+     ],
+     "answer": 1,
+     "why": "Verbe en D → /ɪd/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Laughed » se prononce avec…",
+     "options": [
+      "/t/",
+      "/d/"
+     ],
+     "answer": 0,
+     "why": "Laugh finit par le son /f/, sourd → /t/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-s-final",
+   "title": "Le -S final"
+  },
+  {
+   "id": "preterit",
+   "title": "Le prétérit (grammaire)"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

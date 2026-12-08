@@ -1,26 +1,454 @@
 {
-  "status": "a_valider",
-  "note": "Banque de démarrage (20 mots). Rotation automatique : un mot par jour, dans l'ordre de la liste.",
-  "words": [
-    {"word":"curious","level":"A2","pos":"adjective","ipa":"/ˈkjʊəriəs/","fr":"curieux, curieuse","def":"Qui a envie d'apprendre, de découvrir ou de comprendre quelque chose.","ex":"She is curious about other cultures.","exFr":"Elle s'intéresse aux autres cultures.","extra":{"type":"Synonyme","value":"interested"}},
-    {"word":"borrow","level":"A2","pos":"verb","ipa":"/ˈbɒrəʊ/","fr":"emprunter","def":"Prendre quelque chose à quelqu'un pour un temps, avec l'intention de le rendre.","ex":"Can I borrow your charger for ten minutes?","exFr":"Je peux t'emprunter ton chargeur dix minutes ?","extra":{"type":"Attention","value":"lend = prêter (I lend, you borrow)"}},
-    {"word":"neighbour","level":"A1","pos":"noun","ipa":"/ˈneɪbə/","fr":"voisin, voisine","def":"Personne qui habite à côté de chez toi.","ex":"Our neighbour waters the plants when we are away.","exFr":"Notre voisin arrose les plantes quand nous sommes absents.","extra":{"type":"Orthographe américaine","value":"neighbor"}},
-    {"word":"reliable","level":"B1","pos":"adjective","ipa":"/rɪˈlaɪəbl/","fr":"fiable","def":"En qui ou en quoi on peut avoir confiance.","ex":"Is this website a reliable source of information?","exFr":"Ce site est-il une source d'information fiable ?","extra":{"type":"Contraire","value":"unreliable"}},
-    {"word":"actually","level":"B1","pos":"adverb","ipa":"/ˈæktʃuəli/","fr":"en fait, en réalité","def":"Sert à corriger une idée ou à apporter une précision inattendue.","ex":"I thought the film was American, but it's actually British.","exFr":"Je pensais que le film était américain, mais en fait il est britannique.","extra":{"type":"Faux ami","value":"actuellement = currently, nowadays"}},
-    {"word":"breathtaking","level":"B2","pos":"adjective","ipa":"/ˈbreθteɪkɪŋ/","fr":"à couper le souffle","def":"Si beau ou si impressionnant qu'on en reste sans voix.","ex":"The view from the top of the cliff was breathtaking.","exFr":"La vue depuis le haut de la falaise était à couper le souffle.","extra":{"type":"Break the word down","value":"breath (souffle) + taking (qui prend)"}},
-    {"word":"busy","level":"A1","pos":"adjective","ipa":"/ˈbɪzi/","fr":"occupé","def":"Qui a beaucoup de choses à faire.","ex":"Sorry, I can't talk now, I'm busy.","exFr":"Désolé, je ne peux pas parler maintenant, je suis occupé.","extra":{"type":"Prononciation","value":"le u se prononce comme le i de « bizz »"}},
-    {"word":"achieve","level":"B1","pos":"verb","ipa":"/əˈtʃiːv/","fr":"atteindre, réaliser","def":"Réussir à obtenir un résultat grâce à ses efforts.","ex":"She worked hard to achieve her dream of studying abroad.","exFr":"Elle a beaucoup travaillé pour réaliser son rêve d'étudier à l'étranger.","extra":{"type":"Famille","value":"an achievement = une réussite"}},
-    {"word":"homesick","level":"B1","pos":"adjective","ipa":"/ˈhəʊmsɪk/","fr":"qui a le mal du pays","def":"Triste parce que sa maison, sa famille ou son pays nous manquent.","ex":"During her first weeks in Dublin, Léa felt homesick.","exFr":"Pendant ses premières semaines à Dublin, Léa a eu le mal du pays.","extra":{"type":"Break the word down","value":"home (maison) + sick (malade)"}},
-    {"word":"enjoy","level":"A2","pos":"verb","ipa":"/ɪnˈdʒɔɪ/","fr":"aimer, apprécier","def":"Prendre plaisir à quelque chose.","ex":"I really enjoy reading on the train.","exFr":"J'aime vraiment lire dans le train.","extra":{"type":"Construction","value":"enjoy + verbe en -ING"}},
-    {"word":"widespread","level":"B2","pos":"adjective","ipa":"/ˈwaɪdspred/","fr":"répandu, généralisé","def":"Présent dans beaucoup d'endroits ou chez beaucoup de personnes.","ex":"Fake news is widespread on social media.","exFr":"Les fausses informations sont très répandues sur les réseaux sociaux.","extra":{"type":"Break the word down","value":"wide (large) + spread (répandu)"}},
-    {"word":"skill","level":"A2","pos":"noun","ipa":"/skɪl/","fr":"compétence, savoir-faire","def":"Capacité à bien faire quelque chose, acquise par la pratique.","ex":"Listening is an important skill in a job interview.","exFr":"Savoir écouter est une compétence importante en entretien d'embauche.","extra":{"type":"Famille","value":"skilled / skilful = habile"}},
-    {"word":"although","level":"B1","pos":"conjunction","ipa":"/ɔːlˈðəʊ/","fr":"bien que, même si","def":"Introduit une concession : un fait qui pourrait empêcher l'autre, mais ne l'empêche pas.","ex":"Although it was raining, we went for a walk.","exFr":"Même s'il pleuvait, nous sommes allés nous promener.","extra":{"type":"Synonyme","value":"even though"}},
-    {"word":"library","level":"A1","pos":"noun","ipa":"/ˈlaɪbrəri/","fr":"bibliothèque","def":"Lieu où l'on peut lire et emprunter des livres.","ex":"I'm going to the library to study for my test.","exFr":"Je vais à la bibliothèque pour réviser mon contrôle.","extra":{"type":"Faux ami","value":"une librairie = a bookshop"}},
-    {"word":"outcome","level":"B2","pos":"noun","ipa":"/ˈaʊtkʌm/","fr":"résultat, issue","def":"Ce qui se produit à la fin d'une action, d'un processus ou d'un événement.","ex":"Nobody could predict the outcome of the vote.","exFr":"Personne ne pouvait prévoir l'issue du vote.","extra":{"type":"Synonyme","value":"result"}},
-    {"word":"shy","level":"A1","pos":"adjective","ipa":"/ʃaɪ/","fr":"timide","def":"Qui n'ose pas facilement parler ou aller vers les autres.","ex":"He's a bit shy, so he rarely speaks in class.","exFr":"Il est un peu timide, alors il parle rarement en classe.","extra":{"type":"Contraire","value":"outgoing = sociable"}},
-    {"word":"challenge","level":"B1","pos":"noun","ipa":"/ˈtʃælɪndʒ/","fr":"défi","def":"Tâche difficile qui demande des efforts et qui permet de progresser.","ex":"Speaking in front of the class is a real challenge for me.","exFr":"Parler devant la classe est un vrai défi pour moi.","extra":{"type":"Aussi un verbe","value":"to challenge = mettre au défi, remettre en question"}},
-    {"word":"trustworthy","level":"B2","pos":"adjective","ipa":"/ˈtrʌstwɜːði/","fr":"digne de confiance","def":"À qui on peut faire confiance sans hésiter.","ex":"A good friend is someone trustworthy.","exFr":"Un bon ami est quelqu'un de confiance.","extra":{"type":"Break the word down","value":"trust (confiance) + worthy (digne de)"}},
-    {"word":"tired","level":"A1","pos":"adjective","ipa":"/ˈtaɪəd/","fr":"fatigué","def":"Qui a besoin de se reposer.","ex":"I'm tired after the football match.","exFr":"Je suis fatigué après le match de foot.","extra":{"type":"Plus fort","value":"exhausted = épuisé"}},
-    {"word":"meanwhile","level":"B2","pos":"adverb","ipa":"/ˈmiːnwaɪl/","fr":"pendant ce temps","def":"Indique que deux actions se passent en même temps, ou entre deux moments.","ex":"Tom cooked dinner. Meanwhile, his sister set the table.","exFr":"Tom a préparé le dîner. Pendant ce temps, sa sœur a mis la table.","extra":{"type":"Connecteur","value":"chronologie"}}
-  ]
+ "status": "a_valider",
+ "note": "Banque de démarrage (20 mots). Rotation automatique : un mot par jour, dans l'ordre de la liste.",
+ "words": [
+  {
+   "word": "curious",
+   "level": "A2",
+   "pos": "adjective",
+   "ipa": "/ˈkjʊəriəs/",
+   "fr": "curieux, curieuse",
+   "def": "Qui a envie d'apprendre, de découvrir ou de comprendre quelque chose.",
+   "ex": "She is curious about other cultures.",
+   "exFr": "Elle s'intéresse aux autres cultures.",
+   "extra": {
+    "type": "Synonyme",
+    "value": "interested"
+   }
+  },
+  {
+   "word": "borrow",
+   "level": "A2",
+   "pos": "verb",
+   "ipa": "/ˈbɒrəʊ/",
+   "fr": "emprunter",
+   "def": "Prendre quelque chose à quelqu'un pour un temps, avec l'intention de le rendre.",
+   "ex": "Can I borrow your charger for ten minutes?",
+   "exFr": "Je peux t'emprunter ton chargeur dix minutes ?",
+   "extra": {
+    "type": "Attention",
+    "value": "lend = prêter (I lend, you borrow)"
+   }
+  },
+  {
+   "word": "give up",
+   "level": "B1",
+   "pos": "phrasal verb",
+   "ipa": "/ɡɪv ˈʌp/",
+   "fr": "abandonner, arrêter",
+   "def": "Arrêter d'essayer, renoncer à quelque chose.",
+   "ex": "Don't give up: you're almost there!",
+   "exFr": "N'abandonne pas : tu y es presque !",
+   "extra": {
+    "type": "Phrasal verb",
+    "value": "give up + V-ING : He gave up smoking."
+   }
+  },
+  {
+   "word": "neighbour",
+   "level": "A1",
+   "pos": "noun",
+   "ipa": "/ˈneɪbə/",
+   "fr": "voisin, voisine",
+   "def": "Personne qui habite à côté de chez toi.",
+   "ex": "Our neighbour waters the plants when we are away.",
+   "exFr": "Notre voisin arrose les plantes quand nous sommes absents.",
+   "extra": {
+    "type": "Orthographe américaine",
+    "value": "neighbor"
+   }
+  },
+  {
+   "word": "reliable",
+   "level": "B1",
+   "pos": "adjective",
+   "ipa": "/rɪˈlaɪəbl/",
+   "fr": "fiable",
+   "def": "En qui ou en quoi on peut avoir confiance.",
+   "ex": "Is this website a reliable source of information?",
+   "exFr": "Ce site est-il une source d'information fiable ?",
+   "extra": {
+    "type": "Contraire",
+    "value": "unreliable"
+   }
+  },
+  {
+   "word": "look forward to",
+   "level": "B1",
+   "pos": "phrasal verb",
+   "ipa": "/lʊk ˈfɔːwəd tə/",
+   "fr": "avoir hâte de",
+   "def": "Être impatient qu'une chose agréable arrive.",
+   "ex": "I'm looking forward to the holidays.",
+   "exFr": "J'ai hâte d'être en vacances.",
+   "extra": {
+    "type": "Construction",
+    "value": "look forward to + V-ING : I look forward to seeing you."
+   }
+  },
+  {
+   "word": "actually",
+   "level": "B1",
+   "pos": "adverb",
+   "ipa": "/ˈæktʃuəli/",
+   "fr": "en fait, en réalité",
+   "def": "Sert à corriger une idée ou à apporter une précision inattendue.",
+   "ex": "I thought the film was American, but it's actually British.",
+   "exFr": "Je pensais que le film était américain, mais en fait il est britannique.",
+   "extra": {
+    "type": "Faux ami",
+    "value": "actuellement = currently, nowadays"
+   }
+  },
+  {
+   "word": "breathtaking",
+   "level": "B2",
+   "pos": "adjective",
+   "ipa": "/ˈbreθteɪkɪŋ/",
+   "fr": "à couper le souffle",
+   "def": "Si beau ou si impressionnant qu'on en reste sans voix.",
+   "ex": "The view from the top of the cliff was breathtaking.",
+   "exFr": "La vue depuis le haut de la falaise était à couper le souffle.",
+   "extra": {
+    "type": "Break the word down",
+    "value": "breath (souffle) + taking (qui prend)"
+   }
+  },
+  {
+   "word": "find out",
+   "level": "A2",
+   "pos": "phrasal verb",
+   "ipa": "/faɪnd ˈaʊt/",
+   "fr": "découvrir, apprendre",
+   "def": "Obtenir une information qu'on ne connaissait pas.",
+   "ex": "She found out the truth about her family.",
+   "exFr": "Elle a découvert la vérité sur sa famille.",
+   "extra": {
+    "type": "Phrasal verb",
+    "value": "find out = découvrir une information ; find = trouver un objet."
+   }
+  },
+  {
+   "word": "busy",
+   "level": "A1",
+   "pos": "adjective",
+   "ipa": "/ˈbɪzi/",
+   "fr": "occupé",
+   "def": "Qui a beaucoup de choses à faire.",
+   "ex": "Sorry, I can't talk now, I'm busy.",
+   "exFr": "Désolé, je ne peux pas parler maintenant, je suis occupé.",
+   "extra": {
+    "type": "Prononciation",
+    "value": "le u se prononce comme le i de « bizz »"
+   }
+  },
+  {
+   "word": "achieve",
+   "level": "B1",
+   "pos": "verb",
+   "ipa": "/əˈtʃiːv/",
+   "fr": "atteindre, réaliser",
+   "def": "Réussir à obtenir un résultat grâce à ses efforts.",
+   "ex": "She worked hard to achieve her dream of studying abroad.",
+   "exFr": "Elle a beaucoup travaillé pour réaliser son rêve d'étudier à l'étranger.",
+   "extra": {
+    "type": "Famille",
+    "value": "an achievement = une réussite"
+   }
+  },
+  {
+   "word": "get on with",
+   "level": "B1",
+   "pos": "phrasal verb",
+   "ipa": "/ɡet ˈɒn wɪð/",
+   "fr": "bien s'entendre avec",
+   "def": "Avoir une bonne relation avec quelqu'un.",
+   "ex": "I get on really well with my sister.",
+   "exFr": "Je m'entends très bien avec ma sœur.",
+   "extra": {
+    "type": "Contraire",
+    "value": "not get on with / fall out with (se brouiller avec)"
+   }
+  },
+  {
+   "word": "homesick",
+   "level": "B1",
+   "pos": "adjective",
+   "ipa": "/ˈhəʊmsɪk/",
+   "fr": "qui a le mal du pays",
+   "def": "Triste parce que sa maison, sa famille ou son pays nous manquent.",
+   "ex": "During her first weeks in Dublin, Léa felt homesick.",
+   "exFr": "Pendant ses premières semaines à Dublin, Léa a eu le mal du pays.",
+   "extra": {
+    "type": "Break the word down",
+    "value": "home (maison) + sick (malade)"
+   }
+  },
+  {
+   "word": "enjoy",
+   "level": "A2",
+   "pos": "verb",
+   "ipa": "/ɪnˈdʒɔɪ/",
+   "fr": "aimer, apprécier",
+   "def": "Prendre plaisir à quelque chose.",
+   "ex": "I really enjoy reading on the train.",
+   "exFr": "J'aime vraiment lire dans le train.",
+   "extra": {
+    "type": "Construction",
+    "value": "enjoy + verbe en -ING"
+   }
+  },
+  {
+   "word": "look after",
+   "level": "A2",
+   "pos": "phrasal verb",
+   "ipa": "/lʊk ˈɑːftə/",
+   "fr": "s'occuper de",
+   "def": "Prendre soin de quelqu'un ou de quelque chose.",
+   "ex": "Can you look after my cat this weekend?",
+   "exFr": "Peux-tu t'occuper de mon chat ce week-end ?",
+   "extra": {
+    "type": "Attention",
+    "value": "look for = chercher ; look after = s'occuper de"
+   }
+  },
+  {
+   "word": "widespread",
+   "level": "B2",
+   "pos": "adjective",
+   "ipa": "/ˈwaɪdspred/",
+   "fr": "répandu, généralisé",
+   "def": "Présent dans beaucoup d'endroits ou chez beaucoup de personnes.",
+   "ex": "Fake news is widespread on social media.",
+   "exFr": "Les fausses informations sont très répandues sur les réseaux sociaux.",
+   "extra": {
+    "type": "Break the word down",
+    "value": "wide (large) + spread (répandu)"
+   }
+  },
+  {
+   "word": "skill",
+   "level": "A2",
+   "pos": "noun",
+   "ipa": "/skɪl/",
+   "fr": "compétence, savoir-faire",
+   "def": "Capacité à bien faire quelque chose, acquise par la pratique.",
+   "ex": "Listening is an important skill in a job interview.",
+   "exFr": "Savoir écouter est une compétence importante en entretien d'embauche.",
+   "extra": {
+    "type": "Famille",
+    "value": "skilled / skilful = habile"
+   }
+  },
+  {
+   "word": "come up with",
+   "level": "B2",
+   "pos": "phrasal verb",
+   "ipa": "/kʌm ˈʌp wɪð/",
+   "fr": "trouver (une idée)",
+   "def": "Imaginer ou proposer une idée, une solution.",
+   "ex": "She came up with a brilliant idea.",
+   "exFr": "Elle a eu une idée brillante.",
+   "extra": {
+    "type": "Phrasal verb",
+    "value": "come up with an idea / a solution / a plan"
+   }
+  },
+  {
+   "word": "although",
+   "level": "B1",
+   "pos": "conjunction",
+   "ipa": "/ɔːlˈðəʊ/",
+   "fr": "bien que, même si",
+   "def": "Introduit une concession : un fait qui pourrait empêcher l'autre, mais ne l'empêche pas.",
+   "ex": "Although it was raining, we went for a walk.",
+   "exFr": "Même s'il pleuvait, nous sommes allés nous promener.",
+   "extra": {
+    "type": "Synonyme",
+    "value": "even though"
+   }
+  },
+  {
+   "word": "library",
+   "level": "A1",
+   "pos": "noun",
+   "ipa": "/ˈlaɪbrəri/",
+   "fr": "bibliothèque",
+   "def": "Lieu où l'on peut lire et emprunter des livres.",
+   "ex": "I'm going to the library to study for my test.",
+   "exFr": "Je vais à la bibliothèque pour réviser mon contrôle.",
+   "extra": {
+    "type": "Faux ami",
+    "value": "une librairie = a bookshop"
+   }
+  },
+  {
+   "word": "run out of",
+   "level": "B1",
+   "pos": "phrasal verb",
+   "ipa": "/rʌn ˈaʊt əv/",
+   "fr": "manquer de, ne plus avoir",
+   "def": "Ne plus avoir de quelque chose parce qu'on a tout utilisé.",
+   "ex": "We've run out of milk.",
+   "exFr": "Nous n'avons plus de lait.",
+   "extra": {
+    "type": "Phrasal verb",
+    "value": "run out of time = manquer de temps"
+   }
+  },
+  {
+   "word": "outcome",
+   "level": "B2",
+   "pos": "noun",
+   "ipa": "/ˈaʊtkʌm/",
+   "fr": "résultat, issue",
+   "def": "Ce qui se produit à la fin d'une action, d'un processus ou d'un événement.",
+   "ex": "Nobody could predict the outcome of the vote.",
+   "exFr": "Personne ne pouvait prévoir l'issue du vote.",
+   "extra": {
+    "type": "Synonyme",
+    "value": "result"
+   }
+  },
+  {
+   "word": "shy",
+   "level": "A1",
+   "pos": "adjective",
+   "ipa": "/ʃaɪ/",
+   "fr": "timide",
+   "def": "Qui n'ose pas facilement parler ou aller vers les autres.",
+   "ex": "He's a bit shy, so he rarely speaks in class.",
+   "exFr": "Il est un peu timide, alors il parle rarement en classe.",
+   "extra": {
+    "type": "Contraire",
+    "value": "outgoing = sociable"
+   }
+  },
+  {
+   "word": "turn down",
+   "level": "B1",
+   "pos": "phrasal verb",
+   "ipa": "/tɜːn ˈdaʊn/",
+   "fr": "refuser ; baisser",
+   "def": "Refuser une offre, ou baisser le volume.",
+   "ex": "He turned down the job offer.",
+   "exFr": "Il a refusé l'offre d'emploi.",
+   "extra": {
+    "type": "Contraire",
+    "value": "turn up = monter le son ; accept = accepter"
+   }
+  },
+  {
+   "word": "challenge",
+   "level": "B1",
+   "pos": "noun",
+   "ipa": "/ˈtʃælɪndʒ/",
+   "fr": "défi",
+   "def": "Tâche difficile qui demande des efforts et qui permet de progresser.",
+   "ex": "Speaking in front of the class is a real challenge for me.",
+   "exFr": "Parler devant la classe est un vrai défi pour moi.",
+   "extra": {
+    "type": "Aussi un verbe",
+    "value": "to challenge = mettre au défi, remettre en question"
+   }
+  },
+  {
+   "word": "trustworthy",
+   "level": "B2",
+   "pos": "adjective",
+   "ipa": "/ˈtrʌstwɜːði/",
+   "fr": "digne de confiance",
+   "def": "À qui on peut faire confiance sans hésiter.",
+   "ex": "A good friend is someone trustworthy.",
+   "exFr": "Un bon ami est quelqu'un de confiance.",
+   "extra": {
+    "type": "Break the word down",
+    "value": "trust (confiance) + worthy (digne de)"
+   }
+  },
+  {
+   "word": "grow up",
+   "level": "A2",
+   "pos": "phrasal verb",
+   "ipa": "/ɡrəʊ ˈʌp/",
+   "fr": "grandir",
+   "def": "Devenir adulte, passer son enfance quelque part.",
+   "ex": "I grew up in a small village.",
+   "exFr": "J'ai grandi dans un petit village.",
+   "extra": {
+    "type": "Famille",
+    "value": "a grown-up = un adulte"
+   }
+  },
+  {
+   "word": "tired",
+   "level": "A1",
+   "pos": "adjective",
+   "ipa": "/ˈtaɪəd/",
+   "fr": "fatigué",
+   "def": "Qui a besoin de se reposer.",
+   "ex": "I'm tired after the football match.",
+   "exFr": "Je suis fatigué après le match de foot.",
+   "extra": {
+    "type": "Plus fort",
+    "value": "exhausted = épuisé"
+   }
+  },
+  {
+   "word": "meanwhile",
+   "level": "B2",
+   "pos": "adverb",
+   "ipa": "/ˈmiːnwaɪl/",
+   "fr": "pendant ce temps",
+   "def": "Indique que deux actions se passent en même temps, ou entre deux moments.",
+   "ex": "Tom cooked dinner. Meanwhile, his sister set the table.",
+   "exFr": "Tom a préparé le dîner. Pendant ce temps, sa sœur a mis la table.",
+   "extra": {
+    "type": "Connecteur",
+    "value": "chronologie"
+   }
+  },
+  {
+   "word": "hang out",
+   "level": "A2",
+   "pos": "phrasal verb",
+   "ipa": "/hæŋ ˈaʊt/",
+   "fr": "traîner, passer du temps",
+   "def": "Passer du temps avec des amis, sans activité précise.",
+   "ex": "We usually hang out at the park after school.",
+   "exFr": "D'habitude, on traîne au parc après les cours.",
+   "extra": {
+    "type": "Registre",
+    "value": "familier, très courant chez les ados"
+   }
+  },
+  {
+   "word": "set up",
+   "level": "B1",
+   "pos": "phrasal verb",
+   "ipa": "/set ˈʌp/",
+   "fr": "créer, monter, installer",
+   "def": "Créer une entreprise, une association, ou installer un équipement.",
+   "ex": "They set up a charity to help homeless people.",
+   "exFr": "Ils ont créé une association pour aider les sans-abri.",
+   "extra": {
+    "type": "Famille",
+    "value": "a set-up = une organisation, une installation"
+   }
+  },
+  {
+   "word": "carry on",
+   "level": "B1",
+   "pos": "phrasal verb",
+   "ipa": "/ˈkæri ɒn/",
+   "fr": "continuer",
+   "def": "Continuer à faire quelque chose.",
+   "ex": "Carry on reading, I'll be back in a minute.",
+   "exFr": "Continue à lire, je reviens dans une minute.",
+   "extra": {
+    "type": "Synonyme",
+    "value": "go on, keep (+ V-ING)"
+   }
+  }
+ ]
 }

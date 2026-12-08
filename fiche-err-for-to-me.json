@@ -1,0 +1,110 @@
+{
+ "id": "err-for-to-me",
+ "title": "For me ou to me ?",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A2",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 5 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "To me, coffee is essential in the morning."
+    ],
+    [
+     "✓ Juste",
+     "For me, coffee is essential in the morning. / To me, she looks tired."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "For me, this exercise is too hard. (mon expérience)"
+    ],
+    [
+     "To me, it sounds like a good idea. (mon impression)"
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "For me = personnellement, selon mes besoins ou mon expérience. To me = à mes yeux, il me semble (une perception, une impression). Pour donner une opinion argumentée, in my opinion reste la valeur sûre.",
+  "Pour donner ton opinion dans une copie, préfère In my opinion ou I think : c'est toujours juste.",
+  "For me = pour moi, selon mon expérience ou mes besoins (This is too hard for me).",
+  "To me = à mes yeux, d'après ce que je perçois (To me, it sounds strange)."
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___, she doesn't look very happy today.",
+     "options": [
+      "For me",
+      "To me"
+     ],
+     "answer": 1,
+     "why": "Une perception (il me semble) : to me.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "This bag is too heavy ___ .",
+     "options": [
+      "for me",
+      "to me"
+     ],
+     "answer": 0,
+     "why": "Selon mes capacités : for me.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "___, the most important thing is honesty.",
+     "options": [
+      "In my opinion",
+      "For me in my opinion"
+     ],
+     "answer": 0,
+     "why": "In my opinion : la formule la plus sûre pour donner son avis.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "For me = personnellement, selon mes besoins ou mon expérience. To me = à mes yeux, il me semble (une perception, une impression). Pour donner une opinion argumentée, in my opinion reste la valeur sûre."
+}

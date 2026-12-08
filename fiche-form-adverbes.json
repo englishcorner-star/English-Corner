@@ -1,0 +1,238 @@
+{
+ "id": "form-adverbes",
+ "title": "Former des adverbes (quick → quickly)",
+ "rubric": "toolbox",
+ "folder": "formation",
+ "group": "Formation des mots",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Fabriquer un adverbe de manière à partir d'un adjectif, et connaître les exceptions.",
+ "sub": "Les adverbes",
+ "tables": [
+  {
+   "head": [
+    "Règle",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "adjectif + -ly",
+     "quick → quickly, slow → slowly, careful → carefully, sad → sadly"
+    ],
+    [
+     "-y → -ily",
+     "happy → happily, easy → easily, angry → angrily"
+    ],
+    [
+     "-le → -ly",
+     "possible → possibly, gentle → gently, terrible → terribly"
+    ],
+    [
+     "-ic → -ically",
+     "basic → basically, dramatic → dramatically (exception : public → publicly)"
+    ],
+    [
+     "-ll → -lly",
+     "full → fully"
+    ],
+    [
+     "-ue → -uly",
+     "true → truly"
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Les règles"
+  },
+  {
+   "head": [
+    "Adjectif",
+    "Adverbe",
+    "Attention"
+   ],
+   "rows": [
+    [
+     "good",
+     "well",
+     "She sings well."
+    ],
+    [
+     "fast",
+     "fast",
+     "He runs fast."
+    ],
+    [
+     "hard",
+     "hard",
+     "She works hard. (hardly = à peine !)"
+    ],
+    [
+     "late",
+     "late",
+     "He arrived late. (lately = récemment)"
+    ],
+    [
+     "early",
+     "early",
+     "I get up early."
+    ],
+    [
+     "friendly, lovely, lonely, silly",
+     "in a friendly way",
+     "pas d'adverbe en -ly : déjà en -ly !"
+    ]
+   ],
+   "en": [
+    0,
+    1,
+    2
+   ],
+   "title": "Les exceptions"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "L'adjectif décrit un NOM (a quick runner) ; l'adverbe décrit un VERBE (he runs quickly).",
+  "Good → well ! He is a good player / He plays well.",
+  "Après les verbes d'état (be, seem, look, feel, smell, taste, sound), on met un ADJECTIF : You look tired / This smells good."
+ ],
+ "mistakes": [
+  {
+   "wrong": "He speaks English very good.",
+   "right": "He speaks English very well.",
+   "rule": "Good → well."
+  },
+  {
+   "wrong": "Drive careful!",
+   "right": "Drive carefully!",
+   "rule": "Adverbe après un verbe d'action."
+  },
+  {
+   "wrong": "She works hardly.",
+   "right": "She works hard.",
+   "rule": "Hardly = à peine."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "She answered ___ .",
+     "options": [
+      "polite",
+      "politely"
+     ],
+     "answer": 1,
+     "why": "Verbe + adverbe.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "You dance very ___ !",
+     "options": [
+      "good",
+      "well"
+     ],
+     "answer": 1,
+     "why": "Adverbe de good : well.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "This soup tastes ___ .",
+     "options": [
+      "delicious",
+      "deliciously"
+     ],
+     "answer": 0,
+     "why": "Verbe d'état + adjectif.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "L'adverbe de « easy » :",
+     "options": [
+      "easyly",
+      "easily"
+     ],
+     "answer": 1,
+     "why": "-y → -ily.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "Please speak more ",
+     "verb": "slow → adverbe",
+     "after": " .",
+     "answers": [
+      "slowly"
+     ],
+     "why": "Slow → slowly.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "She ",
+     "verb": "happy → adverbe",
+     "after": " accepted the job.",
+     "answers": [
+      "happily"
+     ],
+     "why": "Happy → happily.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "He",
+      "drives",
+      "very fastly",
+      "on the motorway."
+     ],
+     "error": 2,
+     "fix": "He drives very fast on the motorway.",
+     "why": "Fast est à la fois adjectif et adverbe.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "adverbes-frequence",
+   "title": "Les adverbes de fréquence"
+  },
+  {
+   "id": "form-adjectifs",
+   "title": "Former des adjectifs"
+  }
+ ]
+}

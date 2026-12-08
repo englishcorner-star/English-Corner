@@ -1,0 +1,167 @@
+{
+ "id": "preferences",
+ "title": "Exprimer ses préférences",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Dire ce que l'on préfère et comparer deux options.",
+ "sub": "Exprimer ses goûts et ses sentiments",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "I prefer X to Y",
+     "je préfère X à Y",
+     "I prefer tea to coffee."
+    ],
+    [
+     "I prefer + V-ING + to + V-ING",
+     "je préfère faire… plutôt que",
+     "I prefer reading to watching TV."
+    ],
+    [
+     "I'd rather + base verbale (than…)",
+     "je préférerais",
+     "I'd rather stay in than go out."
+    ],
+    [
+     "I'd prefer to…",
+     "je préférerais",
+     "I'd prefer to travel by train."
+    ],
+    [
+     "My favourite… is…",
+     "mon … préféré est",
+     "My favourite season is autumn."
+    ],
+    [
+     "… is more my thing",
+     "c'est plus mon truc",
+     "Rock is more my thing."
+    ],
+    [
+     "If I had the choice, I would…",
+     "si j'avais le choix",
+     "If I had the choice, I would live by the sea."
+    ],
+    [
+     "Personally, I would choose…",
+     "personnellement, je choisirais",
+     "Personally, I would choose the beach."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Prefer = préférence générale ; would rather / would prefer = préférence dans une situation précise.",
+  "Prefer X TO Y (et non than) ; would rather X THAN Y.",
+  "Justifie toujours ta préférence : because…, as…"
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I prefer cats ___ dogs.",
+     "options": [
+      "than",
+      "to"
+     ],
+     "answer": 1,
+     "why": "Prefer X to Y.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I'd rather ___ at home tonight.",
+     "options": [
+      "stay",
+      "to stay"
+     ],
+     "answer": 0,
+     "why": "Would rather + base verbale.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I'd rather walk ___ take the bus.",
+     "options": [
+      "than",
+      "to"
+     ],
+     "answer": 0,
+     "why": "Would rather X than Y.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I prefer ",
+     "verb": "nager",
+     "after": " to running.",
+     "answers": [
+      "swimming"
+     ],
+     "why": "Prefer + V-ING.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Ville ou campagne ? Explique où tu préfères vivre, et pourquoi.",
+   "min": 40,
+   "max": 100,
+   "criteria": [
+    "J'utilise au moins 3 expressions de préférence.",
+    "Je justifie mes choix."
+   ],
+   "toolbox": [
+    "I prefer… to…",
+    "I'd rather… than…",
+    "If I had the choice…"
+   ],
+   "model": "I prefer the city to the countryside. There are more things to do, and I'd rather go to the cinema than walk in a field! However, if I had the choice, I would live in a small town near a big city, because it is calmer and cheaper."
+  }
+ ],
+ "related": [
+  {
+   "id": "would-rather",
+   "title": "Would rather / had better"
+  },
+  {
+   "id": "gouts",
+   "title": "Exprimer ses goûts"
+  }
+ ]
+}

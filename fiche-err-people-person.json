@@ -1,0 +1,137 @@
+{
+ "id": "err-people-person",
+ "title": "People ou person ?",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 2 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "There are many persons in the room. / People is nice here."
+    ],
+    [
+     "✓ Juste",
+     "There are many people in the room. / People are nice here."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "one person, two people"
+    ],
+    [
+     "Young people are…"
+    ],
+    [
+     "The people of Ireland (= le peuple irlandais)"
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "A person = une personne (singulier). People = des gens, des personnes : c'est un pluriel, donc are, were, have… Persons existe mais reste très formel (textes officiels).",
+  "Pense « people = des gens » : c'est déjà un pluriel, comme children.",
+  "Pour une seule personne : a person / one person. Pour plusieurs : people.",
+  "Vérifie le verbe : people + are / were / have."
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Most ___ in my class like music.",
+     "options": [
+      "person",
+      "people"
+     ],
+     "answer": 1,
+     "why": "Pluriel : people.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "People ___ very friendly in Dublin.",
+     "options": [
+      "is",
+      "are"
+     ],
+     "answer": 1,
+     "why": "People est pluriel : are.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "How many",
+      "persons",
+      "came",
+      "to the party?"
+     ],
+     "error": 1,
+     "fix": "How many people came to the party?",
+     "why": "Plusieurs personnes : people.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    },
+    {
+     "tokens": [
+      "People",
+      "is",
+      "worried about",
+      "climate change."
+     ],
+     "error": 1,
+     "fix": "People are worried about climate change.",
+     "why": "People est pluriel : are.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "A person = une personne (singulier). People = des gens, des personnes : c'est un pluriel, donc are, were, have… Persons existe mais reste très formel (textes officiels)."
+}

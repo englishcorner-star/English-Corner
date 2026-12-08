@@ -1,0 +1,197 @@
+{
+ "id": "suffixes",
+ "title": "Les suffixes (-ness, -ful, -less, -able…) : vue d'ensemble",
+ "rubric": "toolbox",
+ "folder": "formation",
+ "group": "Formation des mots",
+ "level": "A2–B2",
+ "status": "a_valider",
+ "goal": "Reconnaître immédiatement la nature d'un mot (nom, adjectif, verbe, adverbe) grâce à sa terminaison.",
+ "sub": "Préfixes et suffixes",
+ "tables": [
+  {
+   "head": [
+    "Le mot est…",
+    "Suffixes typiques",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "un NOM",
+     "-ness, -ity, -ment, -tion / -sion, -ance / -ence, -er / -or, -ist, -ism, -ship, -hood, -dom",
+     "kindness, equality, government, decision, childhood, freedom"
+    ],
+    [
+     "un ADJECTIF",
+     "-ful, -less, -able / -ible, -ous, -al, -ive, -y, -ic, -ish",
+     "careful, careless, washable, famous, cultural, creative, sunny"
+    ],
+    [
+     "un VERBE",
+     "-ise / -ize, -en, -ify, -ate",
+     "modernise, widen, simplify, activate"
+    ],
+    [
+     "un ADVERBE",
+     "-ly",
+     "quickly, happily, carefully"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Un suffixe = une nature de mot"
+  },
+  {
+   "head": [
+    "Mot de base",
+    "Nom",
+    "Adjectif",
+    "Adverbe"
+   ],
+   "rows": [
+    [
+     "care",
+     "care",
+     "careful / careless",
+     "carefully / carelessly"
+    ],
+    [
+     "hope",
+     "hope",
+     "hopeful / hopeless",
+     "hopefully / hopelessly"
+    ],
+    [
+     "use",
+     "use / usefulness",
+     "useful / useless",
+     "usefully"
+    ],
+    [
+     "comfort",
+     "comfort",
+     "comfortable / uncomfortable",
+     "comfortably"
+    ]
+   ],
+   "en": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "title": "Un mot, plusieurs suffixes"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "Devant un mot inconnu, cherche le radical (le mot de base) puis le suffixe : care-less-ness = le fait de manquer de soin.",
+  "On peut empiler les suffixes : hope → hopeless → hopelessly → hopelessness.",
+  "-able = « qu'on peut » : drinkable (qu'on peut boire), readable (lisible)."
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "« Carelessness » est :",
+     "options": [
+      "un nom",
+      "un adjectif",
+      "un adverbe"
+     ],
+     "answer": 0,
+     "why": "-ness = nom.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Comfortable » est :",
+     "options": [
+      "un verbe",
+      "un adjectif"
+     ],
+     "answer": 1,
+     "why": "-able = adjectif.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Simplify » est :",
+     "options": [
+      "un verbe",
+      "un nom"
+     ],
+     "answer": 0,
+     "why": "-ify = verbe.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Qu'on peut laver :",
+     "options": [
+      "washful",
+      "washable"
+     ],
+     "answer": 1,
+     "why": "-able.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "This water is not ",
+     "verb": "drink → qu'on peut boire",
+     "after": " .",
+     "answers": [
+      "drinkable"
+     ],
+     "why": "Drink + -able.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "He answered ",
+     "verb": "hope → plein d'espoir, adverbe",
+     "after": " .",
+     "answers": [
+      "hopefully"
+     ],
+     "why": "Hopeful + -ly.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "form-noms",
+   "title": "Former des noms"
+  },
+  {
+   "id": "form-adjectifs",
+   "title": "Former des adjectifs"
+  },
+  {
+   "id": "prefixes",
+   "title": "Les préfixes"
+  }
+ ]
+}

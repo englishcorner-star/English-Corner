@@ -1,0 +1,226 @@
+{
+ "id": "genitif",
+ "title": "Le génitif 's (le cas possessif)",
+ "rubric": "toolbox",
+ "folder": "noms",
+ "group": "Noms, déterminants et adjectifs",
+ "level": "A1–A2",
+ "status": "a_valider",
+ "goal": "Exprimer la possession ou le lien entre une personne et une chose : le livre de Tom = Tom's book.",
+ "sub": "Déterminants et quantifieurs",
+ "tables": [
+  {
+   "head": [
+    "Possesseur",
+    "Règle",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Nom singulier",
+     "+ 's",
+     "Tom's bike / my mother's car"
+    ],
+    [
+     "Nom pluriel en -s",
+     "+ ' seulement",
+     "my parents' house / the students' books"
+    ],
+    [
+     "Pluriel irrégulier",
+     "+ 's",
+     "the children's toys / women's rights"
+    ],
+    [
+     "Nom terminé par -s (singulier)",
+     "+ 's (ou ')",
+     "James's phone / James' phone"
+    ],
+    [
+     "Deux possesseurs ensemble",
+     "'s sur le dernier",
+     "Tom and Ann's flat (leur appartement commun)"
+    ],
+    [
+     "Lieux",
+     "'s seul = chez",
+     "at my aunt's / at the doctor's"
+    ],
+    [
+     "Temps",
+     "'s pour les durées et dates",
+     "today's news / a week's holiday"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Former le génitif"
+  },
+  {
+   "head": [
+    "Avec 's",
+    "Avec of"
+   ],
+   "rows": [
+    [
+     "personnes, animaux : my sister's room",
+     "objets, choses : the end of the film / the door of the car"
+    ],
+    [
+     "pays, organisations : France's capital",
+     "the name of the street"
+    ]
+   ],
+   "en": [
+    0,
+    1
+   ],
+   "title": "'s ou of ?"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "L'ordre est inversé par rapport au français : le possesseur d'abord, puis l'objet. La chambre de ma sœur → my sister's room.",
+  "Pas d'article devant l'objet possédé : Tom's book (jamais the Tom's book).",
+  "Ne confonds pas avec 's = is ou has : She's tired (= she is)."
+ ],
+ "mistakes": [
+  {
+   "wrong": "The book of Tom",
+   "right": "Tom's book",
+   "rule": "Pour une personne : génitif 's."
+  },
+  {
+   "wrong": "The Tom's car",
+   "right": "Tom's car",
+   "rule": "Pas de the devant."
+  },
+  {
+   "wrong": "My parents's house",
+   "right": "My parents' house",
+   "rule": "Pluriel en -s : apostrophe seule."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Le vélo de mon frère = ",
+     "options": [
+      "my brother's bike",
+      "the bike my brother's"
+     ],
+     "answer": 0,
+     "why": "Possesseur + 's + objet.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "La maison de mes grands-parents = ",
+     "options": [
+      "my grandparents's house",
+      "my grandparents' house"
+     ],
+     "answer": 1,
+     "why": "Pluriel en -s : '.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Les jouets des enfants = ",
+     "options": [
+      "the children's toys",
+      "the childrens' toys"
+     ],
+     "answer": 0,
+     "why": "Pluriel irrégulier : 's.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "La fin de l'histoire = ",
+     "options": [
+      "the story's end",
+      "the end of the story"
+     ],
+     "answer": 1,
+     "why": "Chose : of est plus naturel.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "This is ",
+     "verb": "le chien de Sarah",
+     "after": " .",
+     "answers": [
+      "Sarah's dog"
+     ],
+     "why": "Sarah's + dog.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "I'm going to the ",
+     "verb": "chez le dentiste",
+     "after": " .",
+     "answers": [
+      "dentist's"
+     ],
+     "why": "Chez = 's.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "The",
+      "teacher's",
+      "of my brother",
+      "is nice."
+     ],
+     "error": 2,
+     "fix": "My brother's teacher is nice.",
+     "why": "Génitif : my brother's teacher.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "rappel-pronoms",
+   "title": "Les pronoms et possessifs"
+  },
+  {
+   "id": "determinants",
+   "title": "Les déterminants"
+  }
+ ]
+}

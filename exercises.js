@@ -147,6 +147,7 @@ window.Exercises = (() => {
       const firsts = [...res.values()].filter(Boolean).length;
       bar.textContent = `${res.size} / ${total} terminé${res.size > 1 ? 's' : ''} · ${firsts} réussi${firsts > 1 ? 's' : ''} du premier coup, sans indice`;
       if (res.size === total) {
+        if (ex.onDone) ex.onDone(firsts, total);
         bar.insertAdjacentHTML('beforeend', ` <button type="button" class="again">Recommencer</button>`);
         bar.querySelector('.again').onclick = () => { container.innerHTML = ''; render(ex, container, key); };
       }

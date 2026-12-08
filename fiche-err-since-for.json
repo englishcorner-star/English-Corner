@@ -1,0 +1,108 @@
+{
+ "id": "err-since-for",
+ "title": "Depuis : since ou for ?",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A2",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 16 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "I live here since three years. / I have lived here for 2020."
+    ],
+    [
+     "✓ Juste",
+     "I have lived here for three years. / I have lived here since 2020."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "for ages"
+    ],
+    [
+     "since I was a child"
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "For + une durée (three years, two weeks). Since + un point de départ (2020, Monday, last summer). Et avec « depuis », on utilise le present perfect, pas le présent.",
+  "Durée (combien de temps ?) → for : for two hours, for ages.",
+  "Point de départ (depuis quand ?) → since : since Monday, since 2020, since I was a child.",
+  "Et n'oublie pas le present perfect : I have lived, I have known…"
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "We have known each other ___ ten years.",
+     "options": [
+      "since",
+      "for"
+     ],
+     "answer": 1,
+     "why": "Ten years est une durée : for.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "She",
+      "has been",
+      "here",
+      "since two hours."
+     ],
+     "error": 3,
+     "fix": "She has been here for two hours.",
+     "why": "Two hours = durée : for.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "For + une durée (three years, two weeks). Since + un point de départ (2020, Monday, last summer). Et avec « depuis », on utilise le present perfect, pas le présent."
+}

@@ -1,0 +1,132 @@
+{
+ "id": "err-make-do",
+ "title": "Make ou do ?",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A2",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 10 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "I have to make my homework. / She does a cake."
+    ],
+    [
+     "✓ Juste",
+     "I have to do my homework. / She makes a cake."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "do an exercise, do your best"
+    ],
+    [
+     "make friends, make money, make a phone call"
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "Do : une activité, une tâche, un travail (do homework, do sport, do the shopping). Make : fabriquer, créer, produire (make a cake, make a mistake, make noise, make a decision).",
+  "Do = faire une activité, une tâche (do homework, do the shopping, do sport, do a job).",
+  "Make = fabriquer, créer, provoquer (make a cake, make noise, make a mistake, make a decision).",
+  "En cas de doute, apprends les expressions par cœur : ce sont souvent des « blocs »."
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Everyone can ___ a mistake.",
+     "options": [
+      "do",
+      "make"
+     ],
+     "answer": 1,
+     "why": "Make a mistake (expression fixe).",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "I ___ the washing-up every evening.",
+     "options": [
+      "do",
+      "make"
+     ],
+     "answer": 0,
+     "why": "Une tâche ménagère : do.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "She ___ a decision.",
+     "options": [
+      "did",
+      "made"
+     ],
+     "answer": 1,
+     "why": "Make a decision.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "Can you",
+      "do",
+      "less noise,",
+      "please?"
+     ],
+     "error": 1,
+     "fix": "Can you make less noise, please?",
+     "why": "Make noise.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "Do : une activité, une tâche, un travail (do homework, do sport, do the shopping). Make : fabriquer, créer, produire (make a cake, make a mistake, make noise, make a decision)."
+}

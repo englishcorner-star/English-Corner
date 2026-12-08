@@ -27,18 +27,17 @@ window.EC = (() => {
   const RUBRICS = [
     {id:'toolbox',  name:'Language Toolbox',   fr:'Grammaire et syntaxe',             tag:'Understand how English works.',       href:'toolbox.html'},
     {id:'vocab',    name:'Vocabulary',         fr:'Vocabulaire',                      tag:'Find the right words.',               href:'vocab.html'},
-    {id:'sound',    name:'Sound & Speak',      fr:'Phonologie et prononciation',      tag:'Speak clearly. Speak confidently.'},
+    {id:'sound',    name:'Sound & Speak',      fr:'Phonologie et prononciation',      tag:'Speak clearly. Speak confidently.', href:'sound.html'},
     {id:'strat',    name:'Learning Strategies',fr:'Méthodologie',                     tag:'Learn how to learn.',                 href:'strategies.html'},
-    {id:'practice', name:'Practice Zone',      fr:'Exercices et entraînements',       tag:'Practise. Make mistakes. Improve.'},
-    {id:'level',    name:'Level Up',           fr:'Niveaux et attendus',              tag:"Know where you are. Know where you're going."},
+    {id:'practice', name:'Practice Zone',      fr:'Textes et exercices par niveau',   tag:'Practise. Make mistakes. Improve.',   href:'practice.html'},
     {id:'play',     name:'English Playground', fr:'Jeux et activités interactives',   tag:'Play your way to better English.'},
-    {id:'extra',    name:'Extra Challenges',   fr:'Travaux facultatifs',              tag:'Go further. Challenge yourself.'}
+    {id:'extra',    name:'Extra Challenges',   fr:'Expression écrite',                tag:'Go further. Challenge yourself.',     href:'extra.html'}
   ];
 
   const LOGO = `<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="11" fill="var(--toolbox)"/><path d="M13 12h9M13 12v16h9M13 20h7" stroke="var(--toolbox-ink)" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M30 13a7 7 0 1 0 0 14" stroke="var(--vocab-ink)" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>`;
 
   function header(current) {
-    const links = [['index.html','Accueil'],['toolbox.html','Language Toolbox'],['vocab.html','Vocabulary'],['strategies.html','Strategy Lab'],['index.html#archive','Word of the Day']];
+    const links = [['index.html','Accueil'],['toolbox.html','Language Toolbox'],['vocab.html','Vocabulary'],['strategies.html','Strategy Lab'],['daily.html','Révision du jour'],['index.html#archive','Word of the Day']];
     return `<header class="top"><div class="wrap">
       <a class="logo" href="index.html">${LOGO}<span>The English Corner</span></a>
       <nav class="nav" aria-label="Navigation principale">${links.map(([h,t]) => `<a href="${h}"${h===current?' aria-current="page"':''}>${t}</a>`).join('')}</nav>
@@ -48,11 +47,13 @@ window.EC = (() => {
     return `<footer class="foot"><div class="wrap">
       <span><strong>The English Corner</strong> — Small steps, big progress.</span>
       <span>Explications en français · exemples en anglais · de A1 à B2+</span>
+      <label style="font-size:14px;display:flex;gap:6px;align-items:center">Voix anglaise : <select id="voicesel" style="min-height:34px;padding:2px 8px;font-size:14px;max-width:260px"></select></label>
     </div></footer>`;
   }
   function frame(current) {
     document.body.insertAdjacentHTML('afterbegin', header(current));
     document.body.insertAdjacentHTML('beforeend', footer());
+    voicePicker();
   }
 
   async function data(path) {
@@ -72,15 +73,61 @@ window.EC = (() => {
   const dayIndex = d => Math.round((d - new Date(d.getFullYear(), 0, 1)) / 864e5) + d.getFullYear() * 366;
   const fmtDate = d => d.toLocaleDateString('fr-FR', {weekday:'long', day:'numeric', month:'long'});
 
-  // Prononciation par la synthèse vocale du navigateur (en attendant des audios enregistrés)
-  function speak(text) {
+  // Prononciation : TOUJOURS une voix anglaise (britannique ou américaine), jamais la voix française de l'appareil
+  let VOICES = [];
+  const loadVoices = () => { try { VOICES = speechSynthesis.getVoices(); } catch { VOICES = []; } };
+  const voicesReady = new Promise(res => {
+    loadVoices(); if (VOICES.length) return res();
+    try { speechSynthesis.addEventListener('voiceschanged', () => { loadVoices(); if (VOICES.length) res(); }); } catch {}
+    setTimeout(() => { loadVoices(); res(); }, 2500);
+  });
+  const englishVoices = () => VOICES.filter(v => /^en([-_]|$)/i.test(v.lang));
+  function voiceScore(v) {
+    let sc = 0, accent = store.get('accent', 'GB');
+    if (new RegExp('en[-_]' + accent, 'i').test(v.lang)) sc += 20; else if (/en[-_](GB|US)/i.test(v.lang)) sc += 10;
+    if (/natural|neural|online|premium|enhanced|google/i.test(v.name)) sc += 5;
+    if (/daniel|serena|kate|libby|sonia|ryan|thomas|samantha|ava|aria|jenny|guy|martha|arthur/i.test(v.name)) sc += 2;
+    return sc;
+  }
+  function bestVoice() {
+    const wanted = store.get('voice', '');
+    const en = englishVoices();
+    return en.find(v => v.name === wanted) || en.sort((a, b) => voiceScore(b) - voiceScore(a))[0] || null;
+  }
+  function noVoiceHelp() {
+    if (document.getElementById('novoice')) return;
+    document.body.insertAdjacentHTML('beforeend', `<div id="novoice" role="alert" style="position:fixed;left:16px;right:16px;bottom:16px;max-width:560px;margin:0 auto;z-index:50;background:var(--paper);border:2px solid var(--sound-ink);border-radius:20px;padding:16px 18px;box-shadow:var(--shadow);font-size:15px">
+      <b>Aucune voix anglaise n'est installée sur cet appareil.</b> Pour entendre un vrai accent anglais, ajoute une voix anglaise :<br>
+      · <b>Windows</b> : Paramètres › Heure et langue › Voix › Ajouter des voix › English (United Kingdom)<br>
+      · <b>Mac / iPhone / iPad</b> : Réglages › Accessibilité › Contenu énoncé › Voix › English<br>
+      · <b>Android</b> : Paramètres › Synthèse vocale › Moteur Google › Installer les données vocales › English<br>
+      Ou utilise <b>Chrome</b>, qui propose des voix anglaises intégrées.
+      <button type="button" style="display:block;margin-top:10px" onclick="this.parentNode.remove()">Compris</button></div>`);
+  }
+  // Renvoie une promesse résolue à la fin de la lecture
+  async function speak(text, rate) {
     try {
-      const u = new SpeechSynthesisUtterance(text);
-      u.lang = 'en-GB'; u.rate = .9;
-      const v = speechSynthesis.getVoices().find(v => /en-GB/i.test(v.lang)) || speechSynthesis.getVoices().find(v => /^en/i.test(v.lang));
-      if (v) u.voice = v;
-      speechSynthesis.cancel(); speechSynthesis.speak(u);
+      await voicesReady;
+      const v = bestVoice();
+      if (!v) { noVoiceHelp(); return; }
+      return await new Promise(res => {
+        const u = new SpeechSynthesisUtterance(text);
+        u.voice = v; u.lang = v.lang; u.rate = rate || .9;
+        let done = false; const end = () => { if (!done) { done = true; res(); } };
+        u.onend = end; u.onerror = end; setTimeout(end, 4000 + text.length * 150);
+        speechSynthesis.cancel(); speechSynthesis.speak(u);
+      });
     } catch {}
+  }
+  // Choix de la voix (pied de page)
+  async function voicePicker() {
+    await voicesReady;
+    const sel = document.getElementById('voicesel'); if (!sel) return;
+    const en = englishVoices().sort((a, b) => voiceScore(b) - voiceScore(a));
+    if (!en.length) { sel.parentNode.hidden = true; return; }
+    const cur = bestVoice();
+    sel.innerHTML = en.map(v => `<option value="${esc(v.name)}"${cur && v.name === cur.name ? ' selected' : ''}>${esc(v.name.replace(/Microsoft |Google |Online \(Natural\) - /g, ''))} (${/GB/i.test(v.lang) ? 'britannique' : /US/i.test(v.lang) ? 'américain' : v.lang})</option>`).join('');
+    sel.onchange = () => { store.set('voice', sel.value); const v = en.find(x => x.name === sel.value); if (v) store.set('accent', /US/i.test(v.lang) ? 'US' : 'GB'); speak('Hello! This is my English accent.'); };
   }
 
   // Fond décoratif : quelques halos pastel + icônes flottantes, placés de façon fixe (pas d'aléatoire au chargement)

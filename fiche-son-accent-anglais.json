@@ -1,0 +1,151 @@
+{
+ "id": "son-accent-anglais",
+ "title": "Parler avec un accent anglais : les 10 réflexes",
+ "rubric": "sound",
+ "folder": "accent-anglais",
+ "group": "Parler avec un accent anglais",
+ "level": "A1–B2",
+ "status": "a_valider",
+ "goal": "Les 10 erreurs qui font « accent français »… et comment les corriger pour être compris et sonner plus naturel.",
+ "tables": [
+  {
+   "head": [
+    "Réflexe",
+    "À la française ✗",
+    "À l'anglaise ✓"
+   ],
+   "rows": [
+    [
+     "1. Pas de voyelles nasales : on entend le N",
+     "important = « im-por-TAN » (nasal)",
+     "important /ɪmˈpɔːtnt/ (on prononce le N)"
+    ],
+    [
+     "2. Le H s'entend (on souffle)",
+     "« appy », « ouse »",
+     "happy, house"
+    ],
+    [
+     "3. Le TH entre les dents",
+     "« ze », « sink »",
+     "the, think"
+    ],
+    [
+     "4. L'accent tonique n'est pas sur la dernière syllabe",
+     "« hamburGER », « informaTION »",
+     "HAMburger, inforMAtion"
+    ],
+    [
+     "5. Les syllabes faibles deviennent des schwas",
+     "« ba-na-na » (3 a pleins)",
+     "banana /bəˈnɑːnə/"
+    ],
+    [
+     "6. Les diphtongues glissent",
+     "« go » comme en français, « day » = « dé »",
+     "go /ɡəʊ/, day /deɪ/"
+    ],
+    [
+     "7. Voyelles longues ≠ courtes",
+     "ship = sheep",
+     "ship /ʃɪp/, sheep /ʃiːp/"
+    ],
+    [
+     "8. Le R anglais (sans racler la gorge)",
+     "R roulé ou raclé",
+     "red, very, sorry"
+    ],
+    [
+     "9. -ED et lettres muettes",
+     "« work-èd », « wal-k » avec le L",
+     "worked /wɜːkt/, walk /wɔːk/"
+    ],
+    [
+     "10. On relie les mots (linking)",
+     "« an / apple » séparé",
+     "an_apple /ənˈæpl/"
+    ]
+   ],
+   "en": [
+    1,
+    2
+   ],
+   "title": "Les 10 réflexes",
+   "say": [
+    2
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Personne ne te demande d'être un acteur britannique ! Le but est d'être COMPRIS facilement. Les points les plus importants pour cela : l'accent tonique (4), le TH (3), le H (2) et les voyelles longues/courtes (7).",
+  "Imite ! Choisis une courte phrase d'une série ou d'une chanson, écoute-la plusieurs fois, et répète-la en copiant la mélodie, comme un perroquet (c'est la technique du « shadowing »).",
+  "Enregistre-toi et compare avec le modèle dans « S'entraîner à prononcer » : on entend beaucoup mieux ses erreurs en se réécoutant.",
+  "Méfie-toi des mots transparents (qui ressemblent au français) : ce sont eux qu'on francise le plus. Voir la fiche « Les mots pièges »."
+ ],
+ "tipTitle": "Les conseils pour progresser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "« Important » se prononce…",
+     "options": [
+      "avec un « an » nasal comme en français",
+      "en prononçant le N : /ɪmˈpɔːtnt/"
+     ],
+     "answer": 1,
+     "why": "Pas de nasales en anglais.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Où est l'accent dans « hamburger » ?",
+     "options": [
+      "HAM-bur-ger",
+      "ham-bur-GER"
+     ],
+     "answer": 0,
+     "why": "Pas sur la dernière syllabe !",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "La meilleure méthode pour améliorer son accent :",
+     "options": [
+      "lire beaucoup en silence",
+      "écouter, imiter, s'enregistrer, comparer"
+     ],
+     "answer": 1,
+     "why": "Le shadowing et l'enregistrement.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-mots-pieges",
+   "title": "Les mots pièges"
+  },
+  {
+   "id": "son-th",
+   "title": "Le TH"
+  },
+  {
+   "id": "son-accent-mots",
+   "title": "L'accent tonique"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

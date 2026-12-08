@@ -1,0 +1,170 @@
+{
+ "id": "exo-b1-past-cont",
+ "title": "Prétérit ou past BE + ING ?",
+ "rubric": "practice",
+ "folder": "b1",
+ "group": "Niveau B1",
+ "level": "B1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Past BE + ING : action en cours dans le passé, décor. Prétérit : action ponctuelle, événements qui se suivent.",
+  "Action longue interrompue : I was cooking (BE + ING) when the phone rang (prétérit)."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I ___ TV when the lights went out.",
+     "options": [
+      "watched",
+      "was watching"
+     ],
+     "answer": 1,
+     "why": "Action longue interrompue.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "When he arrived, we ___ dinner.",
+     "options": [
+      "had",
+      "were having"
+     ],
+     "answer": 1,
+     "why": "En cours.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "She opened the door, ___ the light and sat down.",
+     "options": [
+      "turned on",
+      "was turning on"
+     ],
+     "answer": 0,
+     "why": "Actions successives.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "While I ___, I hurt my knee.",
+     "options": [
+      "was running",
+      "ran"
+     ],
+     "answer": 0,
+     "why": "While + action longue.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "It ___ when we left the house.",
+     "options": [
+      "was raining",
+      "rained"
+     ],
+     "answer": 0,
+     "why": "Décor.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "What ___ at 8 last night?",
+     "options": [
+      "did you do",
+      "were you doing"
+     ],
+     "answer": 1,
+     "why": "Moment précis : en cours.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "The sun ",
+     "verb": "shine",
+     "after": " and the birds were singing.",
+     "answers": [
+      "was shining"
+     ],
+     "why": "Décor.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "I ",
+     "verb": "meet",
+     "after": " my best friend while I was living in Bordeaux.",
+     "answers": [
+      "met"
+     ],
+     "why": "Événement ponctuel.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "They ",
+     "verb": "play",
+     "after": " football when it started to rain.",
+     "answers": [
+      "were playing"
+     ],
+     "why": "Action longue.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "He ",
+     "verb": "fall",
+     "after": " while he was skiing.",
+     "answers": [
+      "fell"
+     ],
+     "why": "Action courte.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "What ",
+     "verb": "you / do",
+     "after": " when I called you?",
+     "answers": [
+      "were you doing"
+     ],
+     "why": "En cours.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "past-be-ing",
+   "title": "Le past BE + ING"
+  }
+ ]
+}

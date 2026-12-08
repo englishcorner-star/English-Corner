@@ -27,20 +27,52 @@
     "title": "Quand l'utiliser ?",
     "intro": "Le past perfect a toujours besoin d'un repère dans le passé : il exprime ce qui s'était passé avant.",
     "rows": [
-      {"situation": "Une action antérieure à une autre action passée", "example": "When I got to the station, the train had left.", "why": "Le train est parti avant mon arrivée."},
-      {"situation": "Une expérience jusqu'à un moment du passé", "example": "She had never seen the sea before that trip.", "why": "Bilan jusqu'à ce voyage (c'est le present perfect « reculé » dans le passé)."},
-      {"situation": "La cause d'une situation passée", "example": "He was exhausted because he had worked all night.", "why": "Le travail de nuit explique la fatigue et s'est passé avant."},
-      {"situation": "Un regret ou un passé irréel (avec if / wish)", "example": "If I had known, I would have come. / I wish I had listened.", "why": "Ce qui ne s'est pas produit dans le passé."}
+      {
+        "situation": "Une action antérieure à une autre action passée",
+        "example": "When I got to the station, the train had left.",
+        "why": "Le train est parti avant mon arrivée."
+      },
+      {
+        "situation": "Une expérience jusqu'à un moment du passé",
+        "example": "She had never seen the sea before that trip.",
+        "why": "Bilan jusqu'à ce voyage (c'est le present perfect « reculé » dans le passé)."
+      },
+      {
+        "situation": "La cause d'une situation passée",
+        "example": "He was exhausted because he had worked all night.",
+        "why": "Le travail de nuit explique la fatigue et s'est passé avant."
+      },
+      {
+        "situation": "Un regret ou un passé irréel (avec if / wish)",
+        "example": "If I had known, I would have come. / I wish I had listened.",
+        "why": "Ce qui ne s'est pas produit dans le passé."
+      }
     ]
   },
   "build": {
     "title": "Comment le construire ?",
     "rule": "HAD + participe passé, à toutes les personnes.",
     "rows": [
-      {"form": "Affirmative", "pattern": "Sujet + had ('d) + participe passé", "example": "They'd finished dinner."},
-      {"form": "Négative", "pattern": "Sujet + hadn't + participe passé", "example": "I hadn't understood the question."},
-      {"form": "Question", "pattern": "Had + sujet + participe passé ?", "example": "Had you ever met her before?"},
-      {"form": "Forme en -ING", "pattern": "had been + V-ING (insiste sur la durée)", "example": "She had been waiting for an hour when he arrived."}
+      {
+        "form": "Affirmative",
+        "pattern": "Sujet + had ('d) + participe passé",
+        "example": "They'd finished dinner."
+      },
+      {
+        "form": "Négative",
+        "pattern": "Sujet + hadn't + participe passé",
+        "example": "I hadn't understood the question."
+      },
+      {
+        "form": "Question",
+        "pattern": "Had + sujet + participe passé ?",
+        "example": "Had you ever met her before?"
+      },
+      {
+        "form": "Forme en -ING",
+        "pattern": "had been + V-ING (insiste sur la durée)",
+        "example": "She had been waiting for an hour when he arrived."
+      }
     ],
     "notes": [
       "Attention : I'd peut être I had (I'd left) ou I would (I'd leave). Regarde le verbe qui suit.",
@@ -51,60 +83,279 @@
     "title": "Prétérit ou past perfect ?",
     "intro": "Dans un récit, le prétérit fait avancer l'histoire ; le past perfect fait un retour en arrière.",
     "cols": [
-      {"label": "Prétérit", "idea": "Les actions dans l'ordre du récit", "markers": ["then", "next", "after that", "suddenly", "when + prétérit"]},
-      {"label": "Past perfect", "idea": "Retour en arrière, avant le récit", "markers": ["already", "never… before", "by the time", "earlier", "because + had"]}
+      {
+        "label": "Prétérit",
+        "idea": "Les actions dans l'ordre du récit",
+        "markers": [
+          "then",
+          "next",
+          "after that",
+          "suddenly",
+          "when + prétérit"
+        ]
+      },
+      {
+        "label": "Past perfect",
+        "idea": "Retour en arrière, avant le récit",
+        "markers": [
+          "already",
+          "never… before",
+          "by the time",
+          "earlier",
+          "because + had"
+        ]
+      }
     ],
     "trap": "Le français utilise ici le plus-que-parfait (« j'avais vu »), qui correspond bien au past perfect. Mais ne l'utilise pas sans repère passé : I had visited London ✗ si aucun autre événement passé n'est mentionné.",
     "variant": "À l'oral, beaucoup d'anglophones simplifient et utilisent le prétérit quand l'ordre est évident. À l'écrit soigné, le past perfect est attendu."
   },
   "mistakes": [
-    {"wrong": "When I arrived, the film started.", "right": "When I arrived, the film had started.", "rule": "Si le film avait commencé avant mon arrivée : had started. (When I arrived, the film started = il a commencé au moment où je suis arrivé.)"},
-    {"wrong": "She had went home.", "right": "She had gone home.", "rule": "Participe passé : go – went – gone."},
-    {"wrong": "I never had seen snow before.", "right": "I had never seen snow before.", "rule": "Never se place entre had et le participe passé."},
-    {"wrong": "Did you had finished?", "right": "Had you finished?", "rule": "Question : had + sujet + participe passé, sans did."}
+    {
+      "wrong": "When I arrived, the film started.",
+      "right": "When I arrived, the film had started.",
+      "rule": "Si le film avait commencé avant mon arrivée : had started. (When I arrived, the film started = il a commencé au moment où je suis arrivé.)"
+    },
+    {
+      "wrong": "She had went home.",
+      "right": "She had gone home.",
+      "rule": "Participe passé : go – went – gone."
+    },
+    {
+      "wrong": "I never had seen snow before.",
+      "right": "I had never seen snow before.",
+      "rule": "Never se place entre had et le participe passé."
+    },
+    {
+      "wrong": "Did you had finished?",
+      "right": "Had you finished?",
+      "rule": "Question : had + sujet + participe passé, sans did."
+    }
   ],
   "exercises": [
     {
-      "step": "Recognise", "title": "Quelle action s'est produite en premier ?", "type": "mcq",
+      "step": "Recognise",
+      "title": "Quelle action s'est produite en premier ?",
+      "type": "mcq",
       "items": [
-        {"q": "When the police arrived, the thief had escaped. Qui a agi en premier ?", "options": ["la police", "le voleur"], "answer": 1, "hints": ["Repère had + participe passé."], "why": "Had escaped = antérieur : le voleur s'est échappé avant l'arrivée de la police."},
-        {"q": "By the time we got there, the shop ___ .", "options": ["closed", "had closed"], "answer": 1, "hints": ["By the time = au moment où (et avant)."], "why": "La fermeture est antérieure à notre arrivée : had closed."},
-        {"q": "She was nervous because she ___ on a plane before.", "options": ["had never been", "never was"], "answer": 0, "hints": ["Expérience jusqu'à ce moment du passé."], "why": "Bilan jusqu'à un moment passé : had never been."},
-        {"q": "I ___ my homework, so I went out with my friends.", "options": ["had finished", "have finished"], "answer": 0, "hints": ["Le récit est au passé (went)."], "why": "Récit au passé, action antérieure : had finished."},
-        {"q": "He opened the box and ___ a letter inside.", "options": ["found", "had found"], "answer": 0, "hints": ["Les actions se suivent-elles dans l'ordre ?"], "why": "Actions successives dans l'ordre : prétérit (found)."}
+        {
+          "q": "When the police arrived, the thief had escaped. Qui a agi en premier ?",
+          "options": [
+            "la police",
+            "le voleur"
+          ],
+          "answer": 1,
+          "hints": [
+            "Repère had + participe passé."
+          ],
+          "why": "Had escaped = antérieur : le voleur s'est échappé avant l'arrivée de la police."
+        },
+        {
+          "q": "By the time we got there, the shop ___ .",
+          "options": [
+            "closed",
+            "had closed"
+          ],
+          "answer": 1,
+          "hints": [
+            "By the time = au moment où (et avant)."
+          ],
+          "why": "La fermeture est antérieure à notre arrivée : had closed."
+        },
+        {
+          "q": "She was nervous because she ___ on a plane before.",
+          "options": [
+            "had never been",
+            "never was"
+          ],
+          "answer": 0,
+          "hints": [
+            "Expérience jusqu'à ce moment du passé."
+          ],
+          "why": "Bilan jusqu'à un moment passé : had never been."
+        },
+        {
+          "q": "I ___ my homework, so I went out with my friends.",
+          "options": [
+            "had finished",
+            "have finished"
+          ],
+          "answer": 0,
+          "hints": [
+            "Le récit est au passé (went)."
+          ],
+          "why": "Récit au passé, action antérieure : had finished."
+        },
+        {
+          "q": "He opened the box and ___ a letter inside.",
+          "options": [
+            "found",
+            "had found"
+          ],
+          "answer": 0,
+          "hints": [
+            "Les actions se suivent-elles dans l'ordre ?"
+          ],
+          "why": "Actions successives dans l'ordre : prétérit (found)."
+        }
       ]
     },
     {
-      "step": "Apply", "title": "Conjugue au past perfect", "type": "gap",
+      "step": "Apply",
+      "title": "Conjugue au past perfect",
+      "type": "gap",
       "items": [
-        {"before": "When I logged in, someone", "verb": "change", "after": "my password.", "answers": ["had changed", "'d changed"], "hints": ["Le changement a eu lieu avant."], "why": "Had + participe passé : had changed."},
-        {"before": "They", "verb": "never / meet", "after": "a celebrity before.", "answers": ["had never met", "'d never met"], "hints": ["Never entre had et le participe.", "meet – met – met"], "why": "Had never met."},
-        {"before": "", "verb": "question : you / finish", "after": "your essay when the bell rang?", "answers": ["Had you finished"], "hints": ["Question : Had + sujet + participe passé."], "why": "Had you finished…?"},
-        {"before": "She couldn't pay because she", "verb": "lose", "after": "her wallet.", "answers": ["had lost", "'d lost"], "hints": ["Cause antérieure.", "lose – lost – lost"], "why": "Cause antérieure : had lost."},
-        {"before": "We", "verb": "not / book", "after": "a table, so we waited outside.", "answers": ["hadn't booked", "had not booked"], "hints": ["Négation : hadn't + participe passé."], "why": "Hadn't booked."}
+        {
+          "before": "When I logged in, someone",
+          "verb": "change",
+          "after": "my password.",
+          "answers": [
+            "had changed",
+            "'d changed"
+          ],
+          "hints": [
+            "Le changement a eu lieu avant."
+          ],
+          "why": "Had + participe passé : had changed."
+        },
+        {
+          "before": "They",
+          "verb": "never / meet",
+          "after": "a celebrity before.",
+          "answers": [
+            "had never met",
+            "'d never met"
+          ],
+          "hints": [
+            "Never entre had et le participe.",
+            "meet – met – met"
+          ],
+          "why": "Had never met."
+        },
+        {
+          "before": "",
+          "verb": "question : you / finish",
+          "after": "your essay when the bell rang?",
+          "answers": [
+            "Had you finished"
+          ],
+          "hints": [
+            "Question : Had + sujet + participe passé."
+          ],
+          "why": "Had you finished…?"
+        },
+        {
+          "before": "She couldn't pay because she",
+          "verb": "lose",
+          "after": "her wallet.",
+          "answers": [
+            "had lost",
+            "'d lost"
+          ],
+          "hints": [
+            "Cause antérieure.",
+            "lose – lost – lost"
+          ],
+          "why": "Cause antérieure : had lost."
+        },
+        {
+          "before": "We",
+          "verb": "not / book",
+          "after": "a table, so we waited outside.",
+          "answers": [
+            "hadn't booked",
+            "had not booked"
+          ],
+          "hints": [
+            "Négation : hadn't + participe passé."
+          ],
+          "why": "Hadn't booked."
+        }
       ]
     },
     {
-      "step": "Correct", "title": "Grammar Detective", "type": "detective",
+      "step": "Correct",
+      "title": "Grammar Detective",
+      "type": "detective",
       "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
       "items": [
-        {"tokens": ["When we arrived,", "everyone", "had went", "home."], "error": 2, "fix": "When we arrived, everyone had gone home.", "hints": ["Participe passé de go ?"], "why": "Had gone."},
-        {"tokens": ["I", "never had", "eaten", "sushi before that day."], "error": 1, "fix": "I had never eaten sushi before that day.", "hints": ["Place de never."], "why": "Had never eaten."},
-        {"tokens": ["Did", "she", "had left", "before you arrived?"], "error": 0, "fix": "Had she left before you arrived?", "hints": ["Faut-il did ?"], "why": "Question au past perfect : Had she left…?"},
-        {"tokens": ["He", "was hungry", "because he", "has not eaten all day."], "error": 3, "fix": "He was hungry because he hadn't eaten all day.", "hints": ["Le récit est au passé."], "why": "Récit au passé : hadn't eaten."}
+        {
+          "tokens": [
+            "When we arrived,",
+            "everyone",
+            "had went",
+            "home."
+          ],
+          "error": 2,
+          "fix": "When we arrived, everyone had gone home.",
+          "hints": [
+            "Participe passé de go ?"
+          ],
+          "why": "Had gone."
+        },
+        {
+          "tokens": [
+            "I",
+            "never had",
+            "eaten",
+            "sushi before that day."
+          ],
+          "error": 1,
+          "fix": "I had never eaten sushi before that day.",
+          "hints": [
+            "Place de never."
+          ],
+          "why": "Had never eaten."
+        },
+        {
+          "tokens": [
+            "Did",
+            "she",
+            "had left",
+            "before you arrived?"
+          ],
+          "error": 0,
+          "fix": "Had she left before you arrived?",
+          "hints": [
+            "Faut-il did ?"
+          ],
+          "why": "Question au past perfect : Had she left…?"
+        },
+        {
+          "tokens": [
+            "He",
+            "was hungry",
+            "because he",
+            "has not eaten all day."
+          ],
+          "error": 3,
+          "fix": "He was hungry because he hadn't eaten all day.",
+          "hints": [
+            "Le récit est au passé."
+          ],
+          "why": "Récit au passé : hadn't eaten."
+        }
       ]
     },
     {
-      "step": "Reuse", "title": "À toi de raconter", "type": "write",
+      "step": "Reuse",
+      "title": "À toi de raconter",
+      "type": "write",
       "task": "Raconte en 60 à 80 mots un jour où tout est allé de travers (un train raté, un oubli, une mauvaise surprise…). Utilise le prétérit pour l'histoire et le past perfect pour les retours en arrière.",
-      "min": 60, "max": 80,
+      "min": 60,
+      "max": 80,
       "criteria": [
         "Mon récit est au prétérit.",
         "J'ai utilisé au moins trois verbes au past perfect.",
         "J'ai utilisé already, never… before ou by the time.",
         "J'ai vérifié les participes passés irréguliers."
       ],
-      "toolbox": ["When I arrived,…had already…", "I realised that I had forgotten…", "I had never… before", "By the time…", "because I had…"],
+      "toolbox": [
+        "When I arrived,…had already…",
+        "I realised that I had forgotten…",
+        "I had never… before",
+        "By the time…",
+        "because I had…"
+      ],
       "model": "Last winter, I had planned a trip to Lyon with my best friend. When I arrived at the station, I realised that I had forgotten my ticket at home. By the time I came back with it, the train had already left. I had never felt so stupid before! Luckily, my friend had waited for me, and we took the next train two hours later."
     }
   ],
@@ -115,7 +366,15 @@
     "Je distingue prétérit (récit) et past perfect (retour en arrière)."
   ],
   "related": [
-    {"id": "preterit", "title": "Le prétérit"},
-    {"id": "conditionnels", "title": "Les if-clauses"}
-  ]
+    {
+      "id": "preterit",
+      "title": "Le prétérit"
+    },
+    {
+      "id": "conditionnels",
+      "title": "Les if-clauses"
+    }
+  ],
+  "folder": "temps",
+  "sub": "Le passé"
 }

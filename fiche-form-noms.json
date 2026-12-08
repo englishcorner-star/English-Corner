@@ -1,0 +1,214 @@
+{
+ "id": "form-noms",
+ "title": "Former des noms (happy → happiness)",
+ "rubric": "toolbox",
+ "folder": "formation",
+ "group": "Formation des mots",
+ "level": "A2–B2",
+ "status": "a_valider",
+ "goal": "Fabriquer un nom à partir d'un adjectif ou d'un verbe grâce aux suffixes.",
+ "sub": "Les noms",
+ "tables": [
+  {
+   "head": [
+    "Suffixe",
+    "À partir de…",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "-ness",
+     "adjectif",
+     "happy → happiness, kind → kindness, dark → darkness, lonely → loneliness"
+    ],
+    [
+     "-ity",
+     "adjectif",
+     "real → reality, able → ability, equal → equality, diverse → diversity"
+    ],
+    [
+     "-ment",
+     "verbe",
+     "develop → development, move → movement, agree → agreement, govern → government"
+    ],
+    [
+     "-tion / -sion",
+     "verbe",
+     "inform → information, decide → decision, educate → education, pollute → pollution"
+    ],
+    [
+     "-ance / -ence",
+     "verbe ou adjectif",
+     "perform → performance, differ → difference, independent → independence"
+    ],
+    [
+     "-er / -or",
+     "verbe (la personne qui…)",
+     "teach → teacher, play → player, act → actor, visit → visitor"
+    ],
+    [
+     "-ist",
+     "nom (métier, opinion)",
+     "art → artist, science → scientist, tour → tourist, feminism → feminist"
+    ],
+    [
+     "-ism",
+     "nom / adjectif (doctrine)",
+     "racism, capitalism, tourism, journalism"
+    ],
+    [
+     "-ship",
+     "nom (état, relation)",
+     "friend → friendship, leader → leadership, citizen → citizenship"
+    ],
+    [
+     "-hood",
+     "nom (période, état)",
+     "child → childhood, neighbour → neighbourhood"
+    ],
+    [
+     "-dom",
+     "adjectif / nom",
+     "free → freedom, king → kingdom, bored → boredom"
+    ],
+    [
+     "-th",
+     "adjectif",
+     "warm → warmth, strong → strength, long → length, wide → width"
+    ],
+    [
+     "-ee",
+     "verbe (la personne qui subit)",
+     "employ → employee, train → trainee, interview → interviewee"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les suffixes qui forment des noms"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "Repère le suffixe : il t'indique que le mot est un nom, même si tu ne le connais pas (-ness, -ment, -tion, -ity…). Très utile en compréhension écrite !",
+  "Attention aux changements d'orthographe : happy → happiness (y → i), decide → decision.",
+  "-er = celui qui fait (employer, l'employeur) / -ee = celui qui subit (employee, l'employé)."
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Le nom de « kind » :",
+     "options": [
+      "kindment",
+      "kindness",
+      "kindity"
+     ],
+     "answer": 1,
+     "why": "Adjectif + -ness.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le nom de « develop » :",
+     "options": [
+      "development",
+      "developness"
+     ],
+     "answer": 0,
+     "why": "Verbe + -ment.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le nom de « free » :",
+     "options": [
+      "freeness",
+      "freedom"
+     ],
+     "answer": 1,
+     "why": "Free → freedom.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "La personne qui est employée :",
+     "options": [
+      "employer",
+      "employee"
+     ],
+     "answer": 1,
+     "why": "-ee = celui qui subit.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "Money doesn't buy ",
+     "verb": "happy → nom",
+     "after": " .",
+     "answers": [
+      "happiness"
+     ],
+     "why": "Happy → happiness.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "I spent my ",
+     "verb": "child → nom",
+     "after": " in Wales.",
+     "answers": [
+      "childhood"
+     ],
+     "why": "Child → childhood.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "The ",
+     "verb": "pollute → nom",
+     "after": " of the river is a problem.",
+     "answers": [
+      "pollution"
+     ],
+     "why": "Pollute → pollution.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "suffixes",
+   "title": "Les suffixes"
+  },
+  {
+   "id": "familles-mots",
+   "title": "Les familles de mots"
+  },
+  {
+   "id": "orthographe-mots",
+   "title": "Les transformations orthographiques"
+  }
+ ]
+}

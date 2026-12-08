@@ -1,0 +1,216 @@
+{
+ "id": "son-accent-suffixes",
+ "title": "Accent tonique et suffixes : les règles",
+ "rubric": "sound",
+ "folder": "accent",
+ "group": "Accent tonique et rythme",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Trouver la syllabe accentuée d'un mot long grâce à sa terminaison (pollution, electricity, photography…).",
+ "tables": [
+  {
+   "head": [
+    "Terminaison",
+    "Où est l'accent ?",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "-TION, -SION",
+     "sur la syllabe JUSTE AVANT le suffixe",
+     "polLUtion, inforMAtion, eduCAtion, deCIsion, teleVIsion"
+    ],
+    [
+     "-IC, -ICAL, -ICS",
+     "sur la syllabe juste avant",
+     "ecoNOmic, poLItical, scienTIfic, matheMAtics"
+    ],
+    [
+     "-ITY",
+     "sur la syllabe juste avant",
+     "aBIlity, elecTRIcity, uniVERsity, opporTUnity"
+    ],
+    [
+     "-IAN, -IAL, -IOUS, -IENT",
+     "sur la syllabe juste avant",
+     "muSIcian, poliTIcian, esSENtial, deLIcious, efFIcient"
+    ],
+    [
+     "-GRAPHY, -LOGY, -METRY, -NOMY",
+     "sur la syllabe juste avant",
+     "phoTOgraphy, biOlogy, geOmetry, eCOnomy"
+    ],
+    [
+     "-ATE (mots de 3 syllabes et plus)",
+     "sur la 3e syllabe en partant de la fin",
+     "COMmunicate → comMUnicate, CElebrate, apPREciate, conCENtrate"
+    ],
+    [
+     "-EE, -EER, -ESE, -IQUE, -ETTE, -OO, -AIRE",
+     "SUR le suffixe lui-même",
+     "employEE, engiNEER, ChiNESE, uNIQUE, cigaRETTE, kangaROO, questionNAIRE"
+    ],
+    [
+     "-FUL, -LESS, -NESS, -MENT, -ER, -ING, -LY, -ABLE, -ISH, -HOOD",
+     "ne change RIEN : l'accent reste celui du mot de base",
+     "HOPEful, CAREless, HAPpiness, deVElopment, TEAcher, QUICKly"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Les suffixes qui décident de l'accent",
+   "say": [
+    2
+   ]
+  },
+  {
+   "head": [
+    "Mot de base",
+    "Avec suffixe",
+    "Remarque"
+   ],
+   "rows": [
+    [
+     "PHOtograph",
+     "phoTOgraphy, photoGRAPHic",
+     "l'accent se déplace avec le suffixe"
+    ],
+    [
+     "eCOnomy",
+     "ecoNOmic",
+     "-IC : syllabe juste avant"
+    ],
+    [
+     "POlitics",
+     "poLItical, poliTIcian",
+     "-AL et -IAN"
+    ],
+    [
+     "Educate",
+     "eduCAtion",
+     "-TION"
+    ],
+    [
+     "Able",
+     "aBIlity",
+     "-ITY"
+    ]
+   ],
+   "en": [
+    0,
+    1
+   ],
+   "title": "L'accent qui se déplace",
+   "say": [
+    0,
+    1
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "La règle la plus utile : devant -TION, -SION, -IC, -ITY, -IAN, -IOUS, -GRAPHY, -LOGY, l'accent tombe sur la syllabe JUSTE AVANT le suffixe. Pol-LU-tion : on compte une syllabe avant -tion.",
+  "Attention : on entend souvent « 3e syllabe avant la fin » pour ces mots. En réalité, c'est la syllabe juste avant le suffixe ; comme -tion compte pour une syllabe, c'est l'avant-dernière syllabe du mot (pol-LU-tion, infor-MA-tion).",
+  "Les mots d'origine française (-EE, -EER, -ESE, -IQUE, -ETTE) gardent l'accent à la fin, comme en français.",
+  "Il y a des exceptions : en cas de doute, vérifie le signe ˈ dans le dictionnaire."
+ ],
+ "tipTitle": "Les 5 règles à retenir",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Où est l'accent dans « pollution » ?",
+     "options": [
+      "POL-lu-tion",
+      "pol-LU-tion",
+      "pol-lu-TION"
+     ],
+     "answer": 1,
+     "why": "Juste avant -tion.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Où est l'accent dans « electricity » ?",
+     "options": [
+      "e-LEC-tri-ci-ty",
+      "e-lec-TRI-ci-ty"
+     ],
+     "answer": 1,
+     "why": "Juste avant -ity.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Où est l'accent dans « photography » ?",
+     "options": [
+      "PHO-to-gra-phy",
+      "pho-TO-gra-phy"
+     ],
+     "answer": 1,
+     "why": "Juste avant -graphy.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Où est l'accent dans « employee » ?",
+     "options": [
+      "em-PLOY-ee",
+      "em-ploy-EE"
+     ],
+     "answer": 1,
+     "why": "-EE est accentué.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Où est l'accent dans « happiness » ?",
+     "options": [
+      "HAP-pi-ness",
+      "hap-pi-NESS"
+     ],
+     "answer": 0,
+     "why": "-NESS ne change rien : HAPpy → HAPpiness.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Où est l'accent dans « communicate » ?",
+     "options": [
+      "com-MU-ni-cate",
+      "com-mu-ni-CATE"
+     ],
+     "answer": 0,
+     "why": "-ATE : 3e syllabe en partant de la fin.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-accent-mots",
+   "title": "L'accent tonique : les bases"
+  },
+  {
+   "id": "suffixes",
+   "title": "Les suffixes (Language Toolbox)"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": "son-a",
+ "title": "Tous les sons de la lettre A",
+ "rubric": "sound",
+ "folder": "voyelles",
+ "group": "Les voyelles",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "Savoir comment prononcer A selon les lettres qui l'entourent : il a au moins 8 sons différents !",
+ "sub": "La lettre A",
+ "tables": [
+  {
+   "head": [
+    "Son",
+    "Quand ?",
+    "Exemples (clique pour écouter)"
+   ],
+   "rows": [
+    [
+     "/æ/ (a court, bouche ouverte, entre « a » et « è »)",
+     "A + consonne, en fin de syllabe (syllabe fermée)",
+     "cat /kæt/, map /mæp/, black /blæk/, happy /ˈhæpi/"
+    ],
+    [
+     "/eɪ/ (comme « eille » dans « abeille »)",
+     "A + consonne + E muet ; AI, AY ; A en syllabe ouverte",
+     "make /meɪk/, name /neɪm/, rain /reɪn/, day /deɪ/, paper /ˈpeɪpə/"
+    ],
+    [
+     "/ɑː/ (a long, au fond de la bouche)",
+     "AR ; et en anglais britannique, A + SS, ST, TH, FF, NT…",
+     "car /kɑː/, park /pɑːk/, father /ˈfɑːðə/, fast /fɑːst/, class /klɑːs/"
+    ],
+    [
+     "/ɔː/ (o long et ouvert)",
+     "AL, ALL, AW, AU ; WAR",
+     "ball /bɔːl/, talk /tɔːk/, saw /sɔː/, August /ˈɔːɡəst/, warm /wɔːm/"
+    ],
+    [
+     "/ɒ/ (o court et ouvert)",
+     "WA et QUA (W ou QU devant A)",
+     "want /wɒnt/, watch /wɒtʃ/, what /wɒt/, quality /ˈkwɒləti/"
+    ],
+    [
+     "/eə/ (« è » qui glisse vers « eu »)",
+     "ARE, AIR",
+     "care /keə/, share /ʃeə/, hair /heə/, chair /tʃeə/"
+    ],
+    [
+     "/ə/ (schwa, « eu » très bref)",
+     "A dans une syllabe NON accentuée",
+     "about /əˈbaʊt/, banana /bəˈnɑːnə/, sofa /ˈsəʊfə/"
+    ],
+    [
+     "/ɪ/ (i court)",
+     "les terminaisons -AGE et certains -ATE",
+     "village /ˈvɪlɪdʒ/, message /ˈmesɪdʒ/, private /ˈpraɪvət/"
+    ],
+    [
+     "/e/ (« è »)",
+     "quelques exceptions à apprendre par cœur",
+     "many /ˈmeni/, any /ˈeni/, said /sed/"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Les sons de A",
+   "say": [
+    2
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Le réflexe : regarde ce qui SUIT la lettre A. Un E muet après la consonne (make) ? → /eɪ/. Un R (car) ? → /ɑː/. Un L (ball) ? → /ɔː/.",
+  "Un W ou QU juste avant (want, quality) transforme le A en /ɒ/.",
+  "Si la syllabe n'est pas accentuée, A devient presque toujours un schwa /ə/ : banana = /bəˈnɑːnə/.",
+  "Clique sur 🔊 pour écouter les exemples. Répète chaque mot à voix haute, en exagérant le son au début."
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Quel mot contient le son /eɪ/ ?",
+     "options": [
+      "cat",
+      "cake",
+      "car"
+     ],
+     "answer": 1,
+     "why": "A + consonne + E muet → /eɪ/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Quel mot contient le son /ɔː/ ?",
+     "options": [
+      "talk",
+      "tap",
+      "tape"
+     ],
+     "answer": 0,
+     "why": "AL → /ɔː/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Dans « want », le A se prononce…",
+     "options": [
+      "/æ/ comme cat",
+      "/ɒ/ comme hot"
+     ],
+     "answer": 1,
+     "why": "W devant A → /ɒ/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le premier A de « banana » est…",
+     "options": [
+      "/æ/",
+      "/ə/ (schwa)"
+     ],
+     "answer": 1,
+     "why": "Syllabe non accentuée → schwa.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-schwa",
+   "title": "Le schwa"
+  },
+  {
+   "id": "son-courtes-longues",
+   "title": "Courtes, longues et diphtongues"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

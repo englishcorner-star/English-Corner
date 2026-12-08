@@ -1,0 +1,120 @@
+{
+ "id": "err-agree",
+ "title": "I am agree",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 7 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "I am agree with you. / I am not agree."
+    ],
+    [
+     "✓ Juste",
+     "I agree with you. / I don't agree. / I disagree."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "Do you agree?"
+    ],
+    [
+     "She agrees with me."
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "Agree est un verbe qui signifie déjà « être d'accord ». On ne met donc pas am devant.",
+  "Retiens que agree = « être d'accord » : le verbe être est déjà dedans.",
+  "Négation : I don't agree ou I disagree.",
+  "Question : Do you agree?"
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I ___ with your idea.",
+     "options": [
+      "am agree",
+      "agree"
+     ],
+     "answer": 1,
+     "why": "Agree est un verbe : I agree.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "I ___ with you on that.",
+     "options": [
+      "am not agree",
+      "don't agree"
+     ],
+     "answer": 1,
+     "why": "Négation : I don't agree.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "We",
+      "are",
+      "agree",
+      "on this point."
+     ],
+     "error": 1,
+     "fix": "We agree on this point.",
+     "why": "Pas de are devant agree.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "Agree est un verbe qui signifie déjà « être d'accord ». On ne met donc pas am devant."
+}

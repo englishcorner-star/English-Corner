@@ -1,0 +1,229 @@
+{
+ "id": "question-tags",
+ "title": "Les question tags (…, isn't it?)",
+ "rubric": "toolbox",
+ "folder": "phrase",
+ "group": "La phrase",
+ "level": "B1",
+ "status": "a_valider",
+ "goal": "Ajouter une petite question en fin de phrase pour demander confirmation, comme « n'est-ce pas ? » ou « hein ? ».",
+ "sub": "Questions et réponses",
+ "tables": [
+  {
+   "head": [
+    "Phrase",
+    "Tag",
+    "Règle"
+   ],
+   "rows": [
+    [
+     "It's cold,",
+     "isn't it?",
+     "affirmatif → tag négatif"
+    ],
+    [
+     "You aren't tired,",
+     "are you?",
+     "négatif → tag affirmatif"
+    ],
+    [
+     "She likes pizza,",
+     "doesn't she?",
+     "present simple → do / does"
+    ],
+    [
+     "They went home,",
+     "didn't they?",
+     "prétérit → did"
+    ],
+    [
+     "You've finished,",
+     "haven't you?",
+     "même auxiliaire"
+    ],
+    [
+     "He can swim,",
+     "can't he?",
+     "même modal"
+    ],
+    [
+     "I'm right,",
+     "aren't I?",
+     "exception : I am → aren't I"
+    ],
+    [
+     "Let's go,",
+     "shall we?",
+     "exception : let's → shall we"
+    ],
+    [
+     "Close the door,",
+     "will you?",
+     "impératif → will you"
+    ]
+   ],
+   "en": [
+    0,
+    1
+   ],
+   "title": "Comment former le tag"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "Méthode en 3 étapes : 1) repère l'auxiliaire (sinon do / does / did) ; 2) inverse la polarité (+ → – / – → +) ; 3) reprends le sujet avec un pronom.",
+  "Le sujet est toujours un pronom dans le tag : Tom is late, isn't HE?",
+  "Intonation montante = vraie question ; descendante = on attend simplement que l'autre confirme."
+ ],
+ "mistakes": [
+  {
+   "wrong": "She likes tea, isn't it?",
+   "right": "She likes tea, doesn't she?",
+   "rule": "On reprend l'auxiliaire et le sujet de la phrase."
+  },
+  {
+   "wrong": "You are French, are you?",
+   "right": "You are French, aren't you?",
+   "rule": "Phrase affirmative → tag négatif."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "You play the guitar, ___?",
+     "options": [
+      "don't you",
+      "aren't you",
+      "do you"
+     ],
+     "answer": 0,
+     "why": "Present simple affirmatif → don't you.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "She hasn't called, ___?",
+     "options": [
+      "hasn't she",
+      "has she",
+      "did she"
+     ],
+     "answer": 1,
+     "why": "Négatif → tag affirmatif avec has.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "They will come, ___?",
+     "options": [
+      "won't they",
+      "will they",
+      "don't they"
+     ],
+     "answer": 0,
+     "why": "Will → won't.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I'm late, ___?",
+     "options": [
+      "amn't I",
+      "aren't I",
+      "isn't I"
+     ],
+     "answer": 1,
+     "why": "Exception : aren't I.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "Paul was at the party, ",
+     "verb": "tag",
+     "after": "?",
+     "answers": [
+      "wasn't he",
+      "was not he"
+     ],
+     "why": "Was → wasn't + he.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "You can't drive, ",
+     "verb": "tag",
+     "after": "?",
+     "answers": [
+      "can you"
+     ],
+     "why": "Négatif → can you.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "Your sister lives in London, ",
+     "verb": "tag",
+     "after": "?",
+     "answers": [
+      "doesn't she",
+      "does not she"
+     ],
+     "why": "Present simple, she → doesn't she.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "We",
+      "met",
+      "last year,",
+      "didn't you?"
+     ],
+     "error": 3,
+     "fix": "We met last year, didn't we?",
+     "why": "Le tag reprend le sujet : we.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "reponses-courtes",
+   "title": "Les réponses courtes"
+  },
+  {
+   "id": "auxiliaires",
+   "title": "Les auxiliaires"
+  }
+ ]
+}

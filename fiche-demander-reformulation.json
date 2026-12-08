@@ -1,0 +1,137 @@
+{
+ "id": "demander-reformulation",
+ "title": "Demander une reformulation ou une répétition",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "A1–A2",
+ "status": "a_valider",
+ "goal": "Faire répéter ou reformuler quand on n'a pas compris, sans paniquer.",
+ "sub": "Interagir",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Sorry? / Pardon?",
+     "pardon ?",
+     "Sorry? I didn't catch that."
+    ],
+    [
+     "Could you repeat that, please?",
+     "pourrais-tu répéter ?",
+     "Could you repeat the question, please?"
+    ],
+    [
+     "Could you speak more slowly, please?",
+     "pourrais-tu parler plus lentement ?",
+     "Could you speak more slowly, please?"
+    ],
+    [
+     "I didn't catch that.",
+     "je n'ai pas saisi",
+     "Sorry, I didn't catch your name."
+    ],
+    [
+     "I'm not sure I understand.",
+     "je ne suis pas sûr de comprendre",
+     "I'm not sure I understand the question."
+    ],
+    [
+     "Could you say that in another way?",
+     "pourrais-tu le dire autrement ?",
+     "Could you say that in another way, please?"
+    ],
+    [
+     "How do you spell that?",
+     "comment ça s'écrit ?",
+     "How do you spell your name?"
+    ],
+    [
+     "What does … mean?",
+     "que veut dire… ?",
+     "What does \"awkward\" mean?"
+    ],
+    [
+     "How do you say … in English?",
+     "comment dit-on… en anglais ?",
+     "How do you say \"tableau\" in English?"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Ne dis jamais « What? » tout seul : c'est impoli. Préfère Sorry? ou Pardon?",
+  "What does it MEAN? (et non What does it means / What it means?).",
+  "Ces phrases sont tes « bouées de sauvetage » à l'oral : apprends-les par cœur !"
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "What does this word ___?",
+     "options": [
+      "mean",
+      "means",
+      "meaning"
+     ],
+     "answer": 0,
+     "why": "Does + base verbale.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "How do you ___ 'pomme' in English?",
+     "options": [
+      "say",
+      "tell",
+      "speak"
+     ],
+     "answer": 0,
+     "why": "How do you say…?",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Sorry, I didn't ___ that.",
+     "options": [
+      "catch",
+      "take",
+      "hear of"
+     ],
+     "answer": 0,
+     "why": "Catch = saisir.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "demander-precisions",
+   "title": "Demander des précisions"
+  },
+  {
+   "id": "politesse",
+   "title": "Exprimer la politesse"
+  }
+ ]
+}

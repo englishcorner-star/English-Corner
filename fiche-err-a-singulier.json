@@ -1,0 +1,123 @@
+{
+ "id": "err-a-singulier",
+ "title": "A + singulier, rien + pluriel",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 3 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "I have a brothers. / She has a blue eyes."
+    ],
+    [
+     "✓ Juste",
+     "I have two brothers. / She has blue eyes."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "a dog → dogs"
+    ],
+    [
+     "an idea → ideas"
+    ],
+    [
+     "There are (some) apples."
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "A / an s'utilise seulement devant un nom singulier dénombrable. Au pluriel, il n'y a pas d'article (ou some) : « des » ne se traduit pas.",
+  "Avant d'écrire a, regarde le nom : s'il finit par -s (pluriel), supprime le a.",
+  "« Des » ne se traduit pas en anglais : I have friends (j'ai des amis).",
+  "Pour dire « quelques », utilise some ou a few."
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "We visited ___ beautiful castles.",
+     "options": [
+      "a",
+      "Ø (rien)"
+     ],
+     "answer": 1,
+     "why": "Castles est pluriel : pas de a.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "She bought ___ new shoes.",
+     "options": [
+      "a",
+      "Ø (rien)"
+     ],
+     "answer": 1,
+     "why": "Shoes est pluriel : pas de a.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "My cousin",
+      "has",
+      "a",
+      "dogs."
+     ],
+     "error": 2,
+     "fix": "My cousin has dogs. / My cousin has a dog.",
+     "why": "A + singulier seulement.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "A / an s'utilise seulement devant un nom singulier dénombrable. Au pluriel, il n'y a pas d'article (ou some) : « des » ne se traduit pas."
+}

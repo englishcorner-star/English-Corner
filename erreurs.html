@@ -34,8 +34,8 @@
 .final{margin-top:40px}
 </style>
 <section class="band ehead" id="ehead"><div class="wrap">
-  <p class="crumb"><a href="toolbox.html">Language Toolbox</a> · Erreurs fréquentes</p>
-  <h1>Les erreurs fréquentes</h1>
+  <p class="crumb"><a href="toolbox.html">Language Toolbox</a> · <a href="toolbox.html#erreurs">Erreurs fréquentes</a></p>
+  <h1>Le grand quiz des erreurs fréquentes</h1>
   <p id="intro"></p>
 </div></section>
 <section class="band"><div class="wrap">
@@ -61,7 +61,7 @@
     grid.innerHTML = d.errors.map((e, i) => `<article class="err" id="${esc(e.id)}"><h3><span class="n">${i + 1}</span>${esc(e.title)}</h3>
       <div class="wr"><p class="x" lang="en"><b>✗</b><span>${esc(e.wrong)}</span></p><p class="v" lang="en"><b>✓</b><span>${esc(e.right)}</span></p></div>
       <p>${esc(e.rule)}</p>${e.more ? `<div class="more">${e.more.map(m => `<span class="chip" lang="en">${esc(m)}</span>`).join('')}</div>` : ''}
-      <div class="ex ex-mcq" data-i="${i}"><p class="small" style="margin:0;font-weight:800">Teste-toi</p></div></article>`).join('');
+      <div class="ex ex-mcq" data-i="${i}"><p class="small" style="margin:0;font-weight:800">Teste-toi</p></div><p style="margin:12px 0 0"><a class="chip" href="fiche.html#err-${esc(e.id)}">Fiche complète : comment ne plus la faire →</a></p></article>`).join('');
     grid.querySelectorAll('.ex').forEach(box => {
       const e = d.errors[+box.dataset.i];
       Exercises.render({type: 'mcq', items: e.quiz.map(q => Object.assign({hints: ['Relis la règle juste au-dessus.']}, q))}, box, 'err:' + e.id);

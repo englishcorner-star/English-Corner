@@ -1,0 +1,126 @@
+{
+ "id": "son-lire-api",
+ "title": "Lire l'alphabet phonétique (API)",
+ "rubric": "sound",
+ "folder": "alphabet",
+ "group": "L'alphabet phonétique",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "Comprendre les transcriptions entre barres obliques /…/ que l'on trouve dans les dictionnaires.",
+ "tables": [
+  {
+   "head": [
+    "Signe",
+    "Ce qu'il veut dire",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "/ … /",
+     "une transcription phonétique : on écrit les SONS, pas les lettres",
+     "cat /kæt/"
+    ],
+    [
+     "ː",
+     "les deux points : la voyelle est LONGUE",
+     "sheep /ʃiːp/ (long) — ship /ʃɪp/ (court)"
+    ],
+    [
+     "ˈ",
+     "l'apostrophe en haut : la syllabe qui suit est ACCENTUÉE",
+     "teacher /ˈtiːtʃə/"
+    ],
+    [
+     "ˌ",
+     "l'apostrophe en bas : accent secondaire, plus faible",
+     "information /ˌɪnfəˈmeɪʃn/"
+    ],
+    [
+     "ə",
+     "le schwa, le son le plus fréquent",
+     "about /əˈbaʊt/"
+    ],
+    [
+     "deux symboles collés",
+     "une diphtongue : deux sons qui glissent l'un vers l'autre",
+     "day /deɪ/, go /ɡəʊ/"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Les signes à connaître",
+   "say": [
+    2
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "L'anglais ne s'écrit pas comme il se prononce : un même son peut s'écrire de 10 façons. L'API, lui, note toujours le même son avec le même symbole.",
+  "Dans un dictionnaire (papier ou en ligne : Cambridge, Oxford Learner's), la transcription suit toujours le mot : prends l'habitude de la regarder.",
+  "Beaucoup de symboles ressemblent à des lettres et se prononcent comme en français : /p/, /b/, /t/, /d/, /m/, /n/, /f/, /v/, /s/, /z/, /l/."
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Que signifie ː dans /siː/ ?",
+     "options": [
+      "la voyelle est longue",
+      "la voyelle est muette"
+     ],
+     "answer": 0,
+     "why": "Les deux points indiquent une voyelle longue.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Dans /ˈtiːtʃə/, quelle syllabe est accentuée ?",
+     "options": [
+      "tea-",
+      "-cher"
+     ],
+     "answer": 0,
+     "why": "L'apostrophe haute est placée avant la syllabe accentuée.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "/kæt/ correspond à…",
+     "options": [
+      "cat",
+      "cut",
+      "cart"
+     ],
+     "answer": 0,
+     "why": "/æ/ = le a de cat.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-schwa",
+   "title": "Le schwa"
+  },
+  {
+   "id": "son-courtes-longues",
+   "title": "Voyelles courtes, longues et diphtongues"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

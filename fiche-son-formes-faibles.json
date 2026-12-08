@@ -1,0 +1,175 @@
+{
+ "id": "son-formes-faibles",
+ "title": "Les formes faibles (a, the, to, of, and, can…)",
+ "rubric": "sound",
+ "folder": "schwa",
+ "group": "Le schwa /ə/",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Comprendre pourquoi les petits mots « disparaissent » à l'oral, et les prononcer avec un schwa pour parler naturellement.",
+ "tables": [
+  {
+   "head": [
+    "Mot",
+    "Forme forte (rare : mot isolé, insistance)",
+    "Forme faible (dans la phrase)",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "a",
+     "/eɪ/",
+     "/ə/",
+     "a cup of tea /ə ˈkʌp əv ˈtiː/"
+    ],
+    [
+     "the",
+     "/ðiː/",
+     "/ðə/",
+     "the bus /ðə ˈbʌs/"
+    ],
+    [
+     "to",
+     "/tuː/",
+     "/tə/",
+     "I want to go /aɪ ˈwɒnt tə ˈɡəʊ/"
+    ],
+    [
+     "of",
+     "/ɒv/",
+     "/əv/",
+     "a lot of time /ə ˈlɒt əv ˈtaɪm/"
+    ],
+    [
+     "and",
+     "/ænd/",
+     "/ən/",
+     "fish and chips /ˈfɪʃ ən ˈtʃɪps/"
+    ],
+    [
+     "for",
+     "/fɔː/",
+     "/fə/",
+     "It's for you. /ɪts fə ˈjuː/"
+    ],
+    [
+     "can",
+     "/kæn/",
+     "/kən/",
+     "I can swim. /aɪ kən ˈswɪm/"
+    ],
+    [
+     "was",
+     "/wɒz/",
+     "/wəz/",
+     "He was late. /hi wəz ˈleɪt/"
+    ],
+    [
+     "were",
+     "/wɜː/",
+     "/wə/",
+     "They were here. /ðeɪ wə ˈhɪə/"
+    ],
+    [
+     "at",
+     "/æt/",
+     "/ət/",
+     "at home /ət ˈhəʊm/"
+    ],
+    [
+     "from",
+     "/frɒm/",
+     "/frəm/",
+     "from London /frəm ˈlʌndən/"
+    ],
+    [
+     "some",
+     "/sʌm/",
+     "/səm/",
+     "some milk /səm ˈmɪlk/"
+    ],
+    [
+     "than",
+     "/ðæn/",
+     "/ðən/",
+     "taller than me /ˈtɔːlə ðən ˈmiː/"
+    ]
+   ],
+   "en": [
+    0,
+    3
+   ],
+   "title": "Les formes faibles les plus fréquentes",
+   "say": [
+    3
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Dans une phrase, les mots importants (noms, verbes, adjectifs) sont accentués ; les petits mots grammaticaux sont réduits avec un schwa. Ex. : I want to GO to the CINema → « aï WONT teu GEOU teu ðeu SI-ne-meu ».",
+  "La forme forte revient en fin de phrase ou quand on insiste : Where are you FROM? /frɒm/ — Yes, I CAN! /kæn/.",
+  "Attention : can /kən/ (affirmatif) et can't /kɑːnt/ (négatif) se distinguent surtout par la voyelle ! I /kən/ swim ≠ I /kɑːnt/ swim."
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Dans « I want to go », « to » se prononce…",
+     "options": [
+      "/tuː/",
+      "/tə/"
+     ],
+     "answer": 1,
+     "why": "Forme faible.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Dans « Where are you from? », « from » se prononce…",
+     "options": [
+      "/frəm/",
+      "/frɒm/"
+     ],
+     "answer": 1,
+     "why": "En fin de phrase : forme forte.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Fish and chips » se dit plutôt…",
+     "options": [
+      "« fish AND chips »",
+      "« fish ən chips »"
+     ],
+     "answer": 1,
+     "why": "And → /ən/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-schwa",
+   "title": "Le schwa"
+  },
+  {
+   "id": "son-rythme",
+   "title": "Le rythme de la phrase"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "err-homophones",
+ "title": "Its / it's, your / you're, their / there / they're",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A2",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 14 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "Your right! / Its raining. / There house is big."
+    ],
+    [
+     "✓ Juste",
+     "You're right! / It's raining. / Their house is big."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "The dog wagged its tail."
+    ],
+    [
+     "They're late because their bus broke down over there."
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "Ils se prononcent pareil mais n'ont pas le même sens. It's = it is ; its = son, sa (chose). You're = you are ; your = ton, ta. They're = they are ; their = leur ; there = là, il y a (there is).",
+  "Remplace mentalement par la forme longue : si it is / you are / they are fonctionne, mets l'apostrophe.",
+  "Sinon, c'est le possessif (its, your, their) ou there (là, il y a).",
+  "Its n'a jamais d'apostrophe quand il veut dire « son, sa »."
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ going to be late!",
+     "options": [
+      "Your",
+      "You're"
+     ],
+     "answer": 1,
+     "why": "You're = you are.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "The company changed ___ name.",
+     "options": [
+      "its",
+      "it's"
+     ],
+     "answer": 0,
+     "why": "Possession : its.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "I left my keys over ___ .",
+     "options": [
+      "their",
+      "there"
+     ],
+     "answer": 1,
+     "why": "Là-bas : there.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "Their",
+      "going",
+      "to win",
+      "the match!"
+     ],
+     "error": 0,
+     "fix": "They're going to win the match!",
+     "why": "They are going… : they're.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "Ils se prononcent pareil mais n'ont pas le même sens. It's = it is ; its = son, sa (chose). You're = you are ; your = ton, ta. They're = they are ; their = leur ; there = là, il y a (there is)."
+}

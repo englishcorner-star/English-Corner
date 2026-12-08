@@ -1,0 +1,181 @@
+{
+ "id": "son-schwa",
+ "title": "Le schwa /ə/ : le son le plus fréquent de l'anglais",
+ "rubric": "sound",
+ "folder": "schwa",
+ "group": "Le schwa /ə/",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "Tout savoir sur le schwa : ce que c'est, comment le faire, où on le trouve et pourquoi il est la clé d'un anglais naturel.",
+ "tables": [
+  {
+   "head": [
+    "Question",
+    "Réponse",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Qu'est-ce que c'est ?",
+     "Un « eu » très bref, très mou, bouche à peine ouverte, sans effort. Le symbole /ə/ s'appelle « schwa ».",
+     "about /əˈbaʊt/"
+    ],
+    [
+     "Pourquoi est-il si important ?",
+     "C'est le son le PLUS fréquent de l'anglais : environ une voyelle sur trois dans une conversation !",
+     "banana /bəˈnɑːnə/ (2 schwas)"
+    ],
+    [
+     "Quelle lettre ?",
+     "N'importe laquelle ! A, E, I, O, U, et même des groupes (ER, OR, OUR, OUS…) peuvent devenir un schwa.",
+     "sofa, taken, pencil, lemon, support"
+    ],
+    [
+     "Où le trouve-t-on ?",
+     "Dans les syllabes NON accentuées, et dans les petits mots grammaticaux prononcés vite.",
+     "teacher /ˈtiːtʃə/, a cup of tea /ə ˈkʌp əv ˈtiː/"
+    ],
+    [
+     "Pourquoi existe-t-il ?",
+     "L'anglais met toute son énergie sur la syllabe accentuée ; les autres syllabes « s'écrasent » et deviennent des schwas. C'est ce qui donne le rythme de l'anglais.",
+     "PHOtograph /ˈfəʊtəɡrɑːf/ — phoTOgraphy /fəˈtɒɡrəfi/"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Le schwa en 5 questions",
+   "say": [
+    2
+   ]
+  },
+  {
+   "head": [
+    "Lettre(s)",
+    "Exemples avec schwa"
+   ],
+   "rows": [
+    [
+     "A",
+     "about /əˈbaʊt/, banana /bəˈnɑːnə/, Canada /ˈkænədə/"
+    ],
+    [
+     "E",
+     "taken /ˈteɪkən/, problem /ˈprɒbləm/, the /ðə/"
+    ],
+    [
+     "I",
+     "pencil /ˈpensl/, possible /ˈpɒsəbl/"
+    ],
+    [
+     "O",
+     "lemon /ˈlemən/, today /təˈdeɪ/, police /pəˈliːs/"
+    ],
+    [
+     "U",
+     "support /səˈpɔːt/, autumn /ˈɔːtəm/"
+    ],
+    [
+     "ER, OR, AR (UK)",
+     "teacher /ˈtiːtʃə/, doctor /ˈdɒktə/, sugar /ˈʃʊɡə/"
+    ],
+    [
+     "OUR, URE, OUS",
+     "colour /ˈkʌlə/, picture /ˈpɪktʃə/, famous /ˈfeɪməs/"
+    ],
+    [
+     "-TION, -SION",
+     "nation /ˈneɪʃən/, television /ˈtelɪvɪʒən/"
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Toutes les voyelles peuvent devenir un schwa",
+   "say": [
+    1
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Les francophones prononcent chaque voyelle « en entier » : « ba-na-na » avec trois « a ». En anglais, seule la syllabe accentuée est pleine : bə-NA-nə.",
+  "Pour faire un schwa : ouvre à peine la bouche, détends tout (langue, lèvres, mâchoire) et fais un tout petit « eu ». C'est le son de quelqu'un qui hésite : « euh… ».",
+  "Le schwa n'est JAMAIS accentué. Si tu sais où est l'accent d'un mot, tu sais où NE PAS mettre de schwa.",
+  "Écoute les terminaisons : -er, -or, -our, -ure se prononcent tous /ə/ en anglais britannique : teacher, doctor, colour, picture."
+ ],
+ "tipTitle": "Comment réussir le schwa",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Le schwa se trouve…",
+     "options": [
+      "dans les syllabes accentuées",
+      "dans les syllabes non accentuées"
+     ],
+     "answer": 1,
+     "why": "Jamais accentué.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Combien de schwas dans « banana » /bəˈnɑːnə/ ?",
+     "options": [
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": 1,
+     "why": "Le 1er et le 3e A.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "La fin de « doctor » se prononce…",
+     "options": [
+      "« or » comme en français",
+      "/ə/ (schwa)"
+     ],
+     "answer": 1,
+     "why": "-OR non accentué → /ə/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le schwa ressemble au son…",
+     "options": [
+      "« a » de « papa »",
+      "« euh » quand on hésite"
+     ],
+     "answer": 1,
+     "why": "Un « eu » bref et détendu.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-formes-faibles",
+   "title": "Les formes faibles"
+  },
+  {
+   "id": "son-accent-mots",
+   "title": "L'accent tonique des mots"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

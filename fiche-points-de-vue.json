@@ -1,0 +1,153 @@
+{
+ "id": "points-de-vue",
+ "title": "Comparer deux points de vue",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Présenter deux opinions opposées de façon équilibrée, puis donner la sienne.",
+ "sub": "Donner son avis et argumenter",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Some people think / believe that…",
+     "certains pensent que",
+     "Some people think that zoos are useful."
+    ],
+    [
+     "Others argue / claim that…",
+     "d'autres affirment que",
+     "Others argue that they are cruel."
+    ],
+    [
+     "According to…",
+     "selon",
+     "According to scientists, …"
+    ],
+    [
+     "Supporters of… / Opponents of…",
+     "les partisans de / les opposants à",
+     "Opponents of the project say it is too expensive."
+    ],
+    [
+     "whereas / while",
+     "tandis que, alors que",
+     "Tom likes the idea, whereas Sue is against it."
+    ],
+    [
+     "On the other hand, …",
+     "d'un autre côté",
+     "On the other hand, it creates jobs."
+    ],
+    [
+     "Both sides agree that…",
+     "les deux camps s'accordent sur",
+     "Both sides agree that something must change."
+    ],
+    [
+     "As for me / Personally, …",
+     "quant à moi",
+     "As for me, I side with the second view."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Structure en 3 temps : point de vue 1 → point de vue 2 → ton avis (justifié).",
+  "Whereas / while relient deux idées opposées dans une même phrase.",
+  "Rapporte les opinions avec des verbes variés : think, believe, argue, claim, point out, insist."
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Some people love winter, ___ others hate it.",
+     "options": [
+      "whereas",
+      "because"
+     ],
+     "answer": 0,
+     "why": "Opposition : whereas.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ the report, pollution is falling.",
+     "options": [
+      "According to",
+      "According"
+     ],
+     "answer": 0,
+     "why": "According to + source.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ of the law say it protects children.",
+     "options": [
+      "Supporters",
+      "Supports"
+     ],
+     "answer": 0,
+     "why": "Supporters.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Faut-il interdire les voitures en centre-ville ? Présente les deux points de vue, puis ton avis.",
+   "min": 50,
+   "max": 110,
+   "criteria": [
+    "Je présente deux points de vue opposés.",
+    "J'utilise whereas ou while.",
+    "Je donne mon avis à la fin."
+   ],
+   "toolbox": [
+    "Some people think…",
+    "Others argue…",
+    "whereas",
+    "As for me…"
+   ],
+   "model": "Some people think that cars should be banned from city centres because they pollute and are noisy. Others argue that it would be difficult for elderly people and shopkeepers. Cyclists are in favour, whereas many drivers are against. As for me, I think we should ban cars but improve public transport first."
+  }
+ ],
+ "related": [
+  {
+   "id": "opinion",
+   "title": "Donner son opinion"
+  },
+  {
+   "id": "opposition-concession",
+   "title": "Opposition et concession"
+  },
+  {
+   "id": "argumenter",
+   "title": "Développer un argument"
+  }
+ ]
+}

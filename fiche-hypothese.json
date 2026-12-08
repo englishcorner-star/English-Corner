@@ -1,0 +1,183 @@
+{
+ "id": "hypothese",
+ "title": "Formuler une hypothèse",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Imaginer, supposer, envisager ce qui pourrait se passer ou ce qui se serait passé.",
+ "sub": "Donner son avis et argumenter",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Maybe / Perhaps…",
+     "peut-être",
+     "Maybe the photo was taken in the 1950s."
+    ],
+    [
+     "It may / might / could be…",
+     "il se peut que ce soit",
+     "It might be a protest."
+    ],
+    [
+     "It is likely / unlikely that…",
+     "il est probable / peu probable que",
+     "It's likely that they are friends."
+    ],
+    [
+     "I suppose / I guess…",
+     "je suppose",
+     "I guess she is the mother."
+    ],
+    [
+     "It looks / seems as if…",
+     "on dirait que",
+     "It looks as if they are waiting for someone."
+    ],
+    [
+     "If + prétérit, … would…",
+     "si… (hypothèse sur le présent)",
+     "If I were rich, I would travel."
+    ],
+    [
+     "If + past perfect, … would have…",
+     "si… (hypothèse sur le passé)",
+     "If he had listened, he would have passed."
+    ],
+    [
+     "Suppose / Imagine (that)…",
+     "imaginons que",
+     "Imagine we had no internet."
+    ],
+    [
+     "What if…?",
+     "et si… ?",
+     "What if robots replaced teachers?"
+    ],
+    [
+     "must / can't be",
+     "sûrement / sûrement pas",
+     "She must be tired. / It can't be true."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Nuance ta certitude : must (presque sûr) > should / probably > may > might / could (peu sûr) > can't (sûrement pas).",
+  "Pour décrire un document, les hypothèses sont précieuses : It might be…, It looks as if… montrent que tu interprètes.",
+  "If + were pour toutes les personnes dans une hypothèse : If I were you…"
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I'm not sure, but this ___ be in London.",
+     "options": [
+      "might",
+      "must"
+     ],
+     "answer": 0,
+     "why": "Pas sûr : might.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ we lived on Mars?",
+     "options": [
+      "What if",
+      "Suppose if"
+     ],
+     "answer": 0,
+     "why": "Et si… ? : What if…?",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "If I ___ a superpower, I would fly.",
+     "options": [
+      "have",
+      "had"
+     ],
+     "answer": 1,
+     "why": "If + prétérit.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "It looks as ",
+     "verb": "si",
+     "after": " it is going to rain.",
+     "answers": [
+      "if",
+      "though"
+     ],
+     "why": "It looks as if…",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Observe une photo de manifestation imaginaire (des jeunes avec des pancartes devant un bâtiment officiel). Formule au moins 4 hypothèses.",
+   "min": 40,
+   "max": 100,
+   "criteria": [
+    "J'utilise au moins 4 expressions d'hypothèse différentes.",
+    "Je nuance ma certitude (must / might / maybe)."
+   ],
+   "toolbox": [
+    "It might be…",
+    "They must be…",
+    "It looks as if…",
+    "Maybe…"
+   ],
+   "model": "The young people in the picture must be students. They might be protesting against climate change, because one of the signs shows a planet. It looks as if they are in front of a parliament. Maybe it is in London, but I am not sure. If I were there, I would join them."
+  }
+ ],
+ "related": [
+  {
+   "id": "conditionnels",
+   "title": "Les conditionnels"
+  },
+  {
+   "id": "modaux",
+   "title": "Les modaux"
+  },
+  {
+   "id": "decrire-image",
+   "title": "Décrire une image"
+  }
+ ]
+}

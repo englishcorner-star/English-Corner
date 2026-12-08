@@ -1,0 +1,238 @@
+{
+ "id": "questions-indirectes",
+ "title": "Les questions indirectes",
+ "rubric": "toolbox",
+ "folder": "phrase",
+ "group": "La phrase",
+ "level": "B1",
+ "status": "a_valider",
+ "goal": "Poser une question de façon polie (Could you tell me where…?) ou rapporter une question, sans se tromper dans l'ordre des mots.",
+ "sub": "Questions et réponses",
+ "tables": [
+  {
+   "head": [
+    "Question directe",
+    "Question indirecte"
+   ],
+   "rows": [
+    [
+     "Where is the station?",
+     "Could you tell me where the station is?"
+    ],
+    [
+     "What time does the film start?",
+     "Do you know what time the film starts?"
+    ],
+    [
+     "Why did she leave?",
+     "I wonder why she left."
+    ],
+    [
+     "Is he coming?",
+     "I don't know if / whether he is coming."
+    ],
+    [
+     "Can you help me?",
+     "He asked me if I could help him."
+    ]
+   ],
+   "en": [
+    0,
+    1
+   ],
+   "title": "Direct → indirect"
+  },
+  {
+   "head": [
+    "Introduction",
+    "Usage"
+   ],
+   "rows": [
+    [
+     "Could you tell me…?",
+     "demander poliment"
+    ],
+    [
+     "Do you know…?",
+     "demander poliment"
+    ],
+    [
+     "I wonder…",
+     "je me demande"
+    ],
+    [
+     "I'd like to know…",
+     "je voudrais savoir"
+    ],
+    [
+     "He / She asked (me)…",
+     "rapporter une question"
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour introduire la question"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "Dans une question indirecte, l'ordre redevient celui d'une phrase normale : sujet + verbe. Pas d'inversion !",
+  "Do / does / did disparaissent : What does he want? → I wonder what he wants.",
+  "Pas de mot interrogatif (question en yes / no) ? Utilise if ou whether.",
+  "Quand on rapporte au passé (He asked…), on recule le temps : is → was, can → could."
+ ],
+ "mistakes": [
+  {
+   "wrong": "Can you tell me where is the station?",
+   "right": "Can you tell me where the station is?",
+   "rule": "Sujet + verbe dans la question indirecte."
+  },
+  {
+   "wrong": "Do you know what time does it open?",
+   "right": "Do you know what time it opens?",
+   "rule": "Le does disparaît."
+  },
+  {
+   "wrong": "I don't know he is coming.",
+   "right": "I don't know if he is coming.",
+   "rule": "Question yes / no : if / whether."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Could you tell me where ___?",
+     "options": [
+      "is the museum",
+      "the museum is"
+     ],
+     "answer": 1,
+     "why": "Sujet + verbe.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Do you know what ___?",
+     "options": [
+      "she wants",
+      "does she want"
+     ],
+     "answer": 0,
+     "why": "Pas de does.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I wonder ___ it will rain tomorrow.",
+     "options": [
+      "if",
+      "that",
+      "what"
+     ],
+     "answer": 0,
+     "why": "Question fermée : if.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "She asked me where I ___.",
+     "options": [
+      "live",
+      "lived"
+     ],
+     "answer": 1,
+     "why": "Rapport au passé : on recule le temps.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "Do you know how much this ",
+     "verb": "coûter",
+     "after": "?",
+     "answers": [
+      "costs"
+     ],
+     "why": "This … costs : sujet + verbe, -s à la 3e personne.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "I'd like to know why you ",
+     "verb": "partir, prétérit",
+     "after": " so early.",
+     "answers": [
+      "left"
+     ],
+     "why": "Why did you leave? → why you left.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "Could you",
+      "tell me",
+      "what time",
+      "does the bus leave?"
+     ],
+     "error": 3,
+     "fix": "Could you tell me what time the bus leaves?",
+     "why": "Pas d'inversion, pas de does.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    },
+    {
+     "tokens": [
+      "He asked me",
+      "where",
+      "was I",
+      "going."
+     ],
+     "error": 2,
+     "fix": "He asked me where I was going.",
+     "why": "Sujet + verbe : I was.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "mots-interrogatifs",
+   "title": "Les mots interrogatifs"
+  },
+  {
+   "id": "politesse",
+   "title": "Exprimer la politesse"
+  }
+ ]
+}

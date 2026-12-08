@@ -1,0 +1,125 @@
+{
+ "id": "son-linking",
+ "title": "Les liaisons et enchaînements (linking)",
+ "rubric": "sound",
+ "folder": "accent-anglais",
+ "group": "Parler avec un accent anglais",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Relier les mots entre eux comme le font les anglophones, pour parler de façon fluide… et mieux comprendre l'oral.",
+ "tables": [
+  {
+   "head": [
+    "Phénomène",
+    "Explication",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Consonne + voyelle",
+     "la consonne finale « saute » sur le mot suivant",
+     "an_apple /əˈnæpl/, turn_off /tɜːˈnɒf/, look_at_it /lʊˈkætɪt/"
+    ],
+    [
+     "Voyelle + voyelle : /w/",
+     "après /uː/, /əʊ/, /aʊ/, on glisse un petit /w/",
+     "go_(w)out, do_(w)it, how_(w)are you"
+    ],
+    [
+     "Voyelle + voyelle : /j/",
+     "après /iː/, /aɪ/, /eɪ/, /ɔɪ/, on glisse un petit /j/",
+     "I_(j)am, the_(j)end, say_(j)it"
+    ],
+    [
+     "R de liaison (UK)",
+     "le R final muet se prononce devant une voyelle",
+     "far_away /fɑːrəˈweɪ/, for_ever, here_it is"
+    ],
+    [
+     "Consonnes qui fusionnent",
+     "T, D + Y deviennent /tʃ/, /dʒ/",
+     "Don't you /ˈdəʊntʃu/, Did you /ˈdɪdʒu/, Would you /ˈwʊdʒu/"
+    ],
+    [
+     "Disparition",
+     "T ou D entre deux consonnes disparaît souvent",
+     "next day /neks deɪ/, last night /lɑːs naɪt/"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Comment les mots se relient",
+   "say": [
+    2
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "L'oral anglais est une chaîne continue : on ne s'arrête pas entre les mots. C'est pour cela qu'il paraît rapide !",
+  "Pour COMPRENDRE l'oral, connaître ces phénomènes aide énormément : « Did you eat? » s'entend « didjou-iit ».",
+  "Tu n'es pas obligé de tout appliquer pour être compris, mais les liaisons consonne + voyelle rendent ton anglais tout de suite plus fluide."
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "« An apple » se dit…",
+     "options": [
+      "« an / apple » bien séparés",
+      "« a-napple »"
+     ],
+     "answer": 1,
+     "why": "Consonne + voyelle se relient.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Did you » à l'oral rapide :",
+     "options": [
+      "« did-you »",
+      "« didjou »"
+     ],
+     "answer": 1,
+     "why": "D + Y → /dʒ/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Far away » en anglais britannique :",
+     "options": [
+      "le R s'entend",
+      "le R reste muet"
+     ],
+     "answer": 0,
+     "why": "R de liaison devant une voyelle.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-rythme",
+   "title": "Le rythme de la phrase"
+  },
+  {
+   "id": "son-formes-faibles",
+   "title": "Les formes faibles"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

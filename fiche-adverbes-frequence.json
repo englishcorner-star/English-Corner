@@ -1,0 +1,240 @@
+{
+ "id": "adverbes-frequence",
+ "title": "Les adverbes de fréquence (always, often, never…)",
+ "rubric": "toolbox",
+ "folder": "noms",
+ "group": "Noms, déterminants et adjectifs",
+ "level": "A1–A2",
+ "status": "a_valider",
+ "goal": "Dire à quelle fréquence on fait quelque chose, et placer l'adverbe au bon endroit.",
+ "sub": "Adjectifs et adverbes",
+ "tables": [
+  {
+   "head": [
+    "Adverbe",
+    "Traduction",
+    "Fréquence"
+   ],
+   "rows": [
+    [
+     "always",
+     "toujours",
+     "100 %"
+    ],
+    [
+     "usually",
+     "d'habitude",
+     "90 %"
+    ],
+    [
+     "often / frequently",
+     "souvent",
+     "70 %"
+    ],
+    [
+     "sometimes",
+     "parfois",
+     "50 %"
+    ],
+    [
+     "occasionally",
+     "de temps en temps",
+     "30 %"
+    ],
+    [
+     "rarely / seldom",
+     "rarement",
+     "10 %"
+    ],
+    [
+     "hardly ever",
+     "presque jamais",
+     "5 %"
+    ],
+    [
+     "never",
+     "jamais",
+     "0 %"
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Du plus fréquent au moins fréquent"
+  },
+  {
+   "head": [
+    "Règle",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Devant le verbe principal",
+     "I often go to the cinema."
+    ],
+    [
+     "Après BE",
+     "She is always late."
+    ],
+    [
+     "Entre l'auxiliaire et le verbe",
+     "I have never been to Japan. / You can usually find me here."
+    ],
+    [
+     "Expressions de fréquence : en fin de phrase",
+     "I play tennis twice a week / every day / once a month."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Où placer l'adverbe ?"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "Retiens : adverbe AVANT le verbe, mais APRÈS be. I always eat / I am always hungry.",
+  "Never est déjà négatif : I never go (et non I don't never go).",
+  "Les expressions (every day, once a week, twice a year) vont à la fin. Sometimes peut aussi aller en début de phrase."
+ ],
+ "mistakes": [
+  {
+   "wrong": "I go always to school by bus.",
+   "right": "I always go to school by bus.",
+   "rule": "Adverbe devant le verbe."
+  },
+  {
+   "wrong": "She always is tired.",
+   "right": "She is always tired.",
+   "rule": "Après be."
+  },
+  {
+   "wrong": "I don't never eat meat.",
+   "right": "I never eat meat.",
+   "rule": "Pas de double négation."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Choisis l'ordre correct.",
+     "options": [
+      "He is often late.",
+      "He often is late."
+     ],
+     "answer": 0,
+     "why": "Après be.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Choisis l'ordre correct.",
+     "options": [
+      "We go usually to the beach.",
+      "We usually go to the beach."
+     ],
+     "answer": 1,
+     "why": "Devant le verbe.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I have ___ seen snow.",
+     "options": [
+      "never",
+      "ever not",
+      "no"
+     ],
+     "answer": 0,
+     "why": "Have + never + participe.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I visit my grandparents ___.",
+     "options": [
+      "once a month",
+      "a month once"
+     ],
+     "answer": 0,
+     "why": "Expression de fréquence à la fin.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "My dad ",
+     "verb": "toujours, cuisiner",
+     "after": " on Sundays.",
+     "answers": [
+      "always cooks"
+     ],
+     "why": "Adverbe + verbe avec -s.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "They are ",
+     "verb": "rarement",
+     "after": " at home.",
+     "answers": [
+      "rarely",
+      "seldom"
+     ],
+     "why": "Après be.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "I",
+      "eat",
+      "sometimes",
+      "pizza on Fridays."
+     ],
+     "error": 2,
+     "fix": "I sometimes eat pizza on Fridays.",
+     "why": "Sometimes se place devant le verbe.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "present-simple-be-ing",
+   "title": "Le present simple"
+  },
+  {
+   "id": "mots-interrogatifs",
+   "title": "How often…?"
+  }
+ ]
+}

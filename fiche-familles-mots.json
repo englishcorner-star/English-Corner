@@ -1,0 +1,241 @@
+{
+ "id": "familles-mots",
+ "title": "Les familles de mots (act, action, active, activity)",
+ "rubric": "toolbox",
+ "folder": "formation",
+ "group": "Formation des mots",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Enrichir son vocabulaire en apprenant les mots par familles : un mot connu en donne quatre !",
+ "sub": "Familles et mots composés",
+ "tables": [
+  {
+   "head": [
+    "Verbe",
+    "Nom(s)",
+    "Adjectif(s)",
+    "Adverbe"
+   ],
+   "rows": [
+    [
+     "act",
+     "action, activity, actor",
+     "active, inactive",
+     "actively"
+    ],
+    [
+     "create",
+     "creation, creativity, creator",
+     "creative",
+     "creatively"
+    ],
+    [
+     "decide",
+     "decision",
+     "decisive",
+     "decisively"
+    ],
+    [
+     "succeed",
+     "success",
+     "successful, unsuccessful",
+     "successfully"
+    ],
+    [
+     "protect",
+     "protection",
+     "protective",
+     "protectively"
+    ],
+    [
+     "educate",
+     "education",
+     "educational",
+     "educationally"
+    ],
+    [
+     "believe",
+     "belief",
+     "believable, unbelievable",
+     "unbelievably"
+    ],
+    [
+     "differ",
+     "difference",
+     "different",
+     "differently"
+    ],
+    [
+     "strengthen",
+     "strength",
+     "strong",
+     "strongly"
+    ],
+    [
+     "employ",
+     "employment, employer, employee",
+     "unemployed",
+     "—"
+    ],
+    [
+     "inform",
+     "information",
+     "informative",
+     "—"
+    ],
+    [
+     "compete",
+     "competition, competitor",
+     "competitive",
+     "competitively"
+    ],
+    [
+     "pollute",
+     "pollution, pollutant",
+     "polluted",
+     "—"
+    ],
+    [
+     "danger / endanger",
+     "danger",
+     "dangerous",
+     "dangerously"
+    ],
+    [
+     "free",
+     "freedom",
+     "free",
+     "freely"
+    ]
+   ],
+   "en": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "title": "Quelques familles de mots"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "Quand tu apprends un mot nouveau, note toute sa famille dans ton cahier de vocabulaire.",
+  "En expression écrite, utiliser plusieurs mots d'une même famille évite les répétitions : success → They succeeded → It was successful.",
+  "Attention à l'accent tonique qui bouge parfois : PHOtograph / phoTOgraphy / photoGRAPHic."
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Le nom de « succeed » :",
+     "options": [
+      "succession",
+      "success"
+     ],
+     "answer": 1,
+     "why": "Succeed → success.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "L'adjectif de « compete » :",
+     "options": [
+      "competitive",
+      "competent"
+     ],
+     "answer": 0,
+     "why": "Compete → competitive.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le nom de « believe » :",
+     "options": [
+      "believe",
+      "belief"
+     ],
+     "answer": 1,
+     "why": "Believe → belief.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "L'adjectif de « create » :",
+     "options": [
+      "creative",
+      "creatful"
+     ],
+     "answer": 0,
+     "why": "Create → creative.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "The concert was a huge ",
+     "verb": "succeed → nom",
+     "after": " .",
+     "answers": [
+      "success"
+     ],
+     "why": "Succeed → success.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "She is very ",
+     "verb": "create → adjectif",
+     "after": " .",
+     "answers": [
+      "creative"
+     ],
+     "why": "Create → creative.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "It was a difficult ",
+     "verb": "decide → nom",
+     "after": " .",
+     "answers": [
+      "decision"
+     ],
+     "why": "Decide → decision.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "form-noms",
+   "title": "Former des noms"
+  },
+  {
+   "id": "suffixes",
+   "title": "Les suffixes"
+  },
+  {
+   "id": "mots-composes",
+   "title": "Les mots composés"
+  }
+ ]
+}

@@ -1,8 +1,203 @@
 {
+ "folders": [
+  {
+   "id": "rappels",
+   "title": "Rappels",
+   "desc": "Les bases à avoir toujours en tête : auxiliaires, pronoms, ordre des mots, verbes irréguliers.",
+   "icon": "bulb",
+   "color": "level",
+   "subs": []
+  },
+  {
+   "id": "erreurs",
+   "title": "Erreurs fréquentes",
+   "desc": "Une fiche par erreur typique des francophones… et comment ne plus jamais la faire.",
+   "icon": "pen",
+   "color": "vocab",
+   "subs": []
+  },
+  {
+   "id": "temps",
+   "title": "Temps et aspects",
+   "desc": "Présent, passé, futur : choisir le bon temps selon ce que tu veux dire.",
+   "icon": "clock",
+   "color": "toolbox",
+   "subs": [
+    "Le présent",
+    "Le passé",
+    "Le futur"
+   ]
+  },
+  {
+   "id": "phrase",
+   "title": "La phrase",
+   "desc": "Questions, réponses, types de phrases et phrases complexes.",
+   "icon": "strat",
+   "color": "sound",
+   "subs": [
+    "Questions et réponses",
+    "Types de phrases",
+    "Phrases complexes"
+   ]
+  },
+  {
+   "id": "noms",
+   "title": "Noms, déterminants et adjectifs",
+   "desc": "Articles, quantifieurs, génitif, adjectifs, adverbes et comparaisons.",
+   "icon": "vocab",
+   "color": "practice",
+   "subs": [
+    "Déterminants et quantifieurs",
+    "Adjectifs et adverbes",
+    "Comparer"
+   ]
+  },
+  {
+   "id": "verbes",
+   "title": "Verbes et structures",
+   "desc": "Modaux, voix passive, conditions, causatives, infinitif, V-ING et phrasal verbs.",
+   "icon": "practice",
+   "color": "strat",
+   "subs": [
+    "Les modaux",
+    "Voix passive et causatives",
+    "Conditions, souhaits et préférences",
+    "Les phrasal verbs"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "title": "Prépositions",
+   "desc": "Lieu, mouvement, temps, durée, moyen, cause : le bon petit mot au bon endroit.",
+   "icon": "compass",
+   "color": "extra",
+   "subs": []
+  },
+  {
+   "id": "connecteurs",
+   "title": "Connecteurs",
+   "desc": "Relier ses idées : ajouter, illustrer, opposer, expliquer, conclure.",
+   "icon": "rescue",
+   "color": "play",
+   "subs": []
+  },
+  {
+   "id": "fonctions",
+   "title": "Fonctions langagières",
+   "desc": "Les expressions pour donner son avis, exprimer ses sentiments, interagir, décrire et raconter.",
+   "icon": "speaker",
+   "color": "sound",
+   "subs": [
+    "Donner son avis et argumenter",
+    "Exprimer ses goûts et ses sentiments",
+    "Interagir",
+    "Décrire et raconter"
+   ]
+  },
+  {
+   "id": "formation",
+   "title": "Formation des mots",
+   "desc": "Comment se fabriquent les mots anglais : préfixes, suffixes, familles, mots composés, contractions.",
+   "icon": "search",
+   "color": "level",
+   "subs": [
+    "Les noms",
+    "Les adjectifs",
+    "Les verbes",
+    "Les adverbes",
+    "Préfixes et suffixes",
+    "Familles et mots composés",
+    "Conversion et orthographe",
+    "Les contractions"
+   ]
+  }
+ ],
  "fiches": [
+  {
+   "id": "auxiliaires",
+   "title": "Rappel : les auxiliaires BE, HAVE, DO",
+   "folder": "rappels",
+   "group": "Rappels",
+   "level": "A1–A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "be",
+    "have",
+    "do",
+    "auxiliaire",
+    "am",
+    "is",
+    "are",
+    "was",
+    "were",
+    "does",
+    "did",
+    "has",
+    "had"
+   ]
+  },
+  {
+   "id": "rappel-phrase",
+   "title": "Rappel : construire une phrase, de la plus simple à la plus complexe",
+   "folder": "rappels",
+   "group": "Rappels",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "ordre des mots",
+    "phrase",
+    "syntaxe",
+    "subordonnée",
+    "relative",
+    "who",
+    "which"
+   ]
+  },
+  {
+   "id": "negation",
+   "title": "Faire une phrase négative",
+   "folder": "rappels",
+   "group": "Rappels",
+   "level": "A1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "négation",
+    "not",
+    "don't",
+    "doesn't",
+    "didn't",
+    "never",
+    "no",
+    "nothing",
+    "nobody"
+   ]
+  },
+  {
+   "id": "pluriel",
+   "title": "Le pluriel des noms",
+   "folder": "rappels",
+   "group": "Rappels",
+   "level": "A1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "pluriel",
+    "-s",
+    "-es",
+    "-ies",
+    "children",
+    "men",
+    "women",
+    "irrégulier"
+   ]
+  },
   {
    "id": "rappel-pronoms",
    "title": "Rappel : les pronoms (I, me, my, mine, myself)",
+   "folder": "rappels",
    "group": "Rappels",
    "level": "A1–A2",
    "ready": true,
@@ -19,25 +214,9 @@
    ]
   },
   {
-   "id": "rappel-phrase",
-   "title": "Rappel : construire une phrase simple et complexe",
-   "group": "Rappels",
-   "level": "A1–B1",
-   "ready": true,
-   "status": "a_valider",
-   "keywords": [
-    "ordre des mots",
-    "phrase",
-    "syntaxe",
-    "subordonnée",
-    "relative",
-    "who",
-    "which"
-   ]
-  },
-  {
    "id": "verbes",
    "title": "Les verbes irréguliers",
+   "folder": "rappels",
    "group": "Rappels",
    "level": "A1–B2",
    "ready": true,
@@ -51,58 +230,407 @@
    "href": "verbes.html"
   },
   {
+   "id": "err-i-majuscule",
+   "title": "I toujours en majuscule",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "I",
+    "majuscule",
+    "je",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-people-person",
+   "title": "People ou person ?",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "people",
+    "person",
+    "persons",
+    "gens",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-a-singulier",
+   "title": "A + singulier, rien + pluriel",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "a",
+    "an",
+    "pluriel",
+    "des",
+    "article",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-a-an",
+   "title": "A ou an ?",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "a",
+    "an",
+    "article",
+    "voyelle",
+    "son",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-for-to-me",
+   "title": "For me ou to me ?",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "for me",
+    "to me",
+    "opinion",
+    "pour moi",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-s-3e-personne",
+   "title": "Le -s de la 3e personne",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "-s",
+    "troisième personne",
+    "he",
+    "she",
+    "it",
+    "present simple",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-agree",
+   "title": "I am agree",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "agree",
+    "être d'accord",
+    "I am agree",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-age",
+   "title": "Dire son âge",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "âge",
+    "years old",
+    "have",
+    "be",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-say-tell",
+   "title": "Say ou tell ?",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "say",
+    "tell",
+    "dire",
+    "raconter",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-make-do",
+   "title": "Make ou do ?",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "make",
+    "do",
+    "faire",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-indenombrables",
+   "title": "Informations, advices, homeworks…",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "information",
+    "advice",
+    "news",
+    "homework",
+    "indénombrable",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-the-general",
+   "title": "« The » pour parler en général",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "the",
+    "article",
+    "général",
+    "Ø",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-adjectifs",
+   "title": "Les adjectifs : place et accord",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "adjectif",
+    "place",
+    "pluriel",
+    "accord",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-homophones",
+   "title": "Its / it's, your / you're, their / there / they're",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "its",
+    "it's",
+    "your",
+    "you're",
+    "their",
+    "there",
+    "they're",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-explain-to",
+   "title": "Explain me, listen music…",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "préposition",
+    "explain",
+    "listen to",
+    "wait for",
+    "depend on",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-since-for",
+   "title": "Depuis : since ou for ?",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "since",
+    "for",
+    "depuis",
+    "present perfect",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-did-ed",
+   "title": "Did + verbe en -ed",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "did",
+    "didn't",
+    "prétérit",
+    "base verbale",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
+   "id": "err-bored-boring",
+   "title": "I am boring / I am bored",
+   "folder": "erreurs",
+   "group": "Erreurs fréquentes",
+   "level": "A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "bored",
+    "boring",
+    "-ed",
+    "-ing",
+    "adjectifs",
+    "erreur",
+    "faute"
+   ]
+  },
+  {
    "id": "erreurs",
-   "title": "Les erreurs fréquentes",
+   "title": "Le grand quiz des erreurs fréquentes",
+   "folder": "erreurs",
    "group": "Erreurs fréquentes",
    "level": "A1–B1",
    "ready": true,
    "status": "a_valider",
    "keywords": [
     "erreurs",
-    "fautes",
-    "people",
-    "person",
-    "a an",
-    "for me",
-    "to me",
-    "I majuscule",
-    "agree",
-    "say tell",
-    "make do"
+    "quiz",
+    "grammar detective"
    ],
    "href": "erreurs.html"
   },
   {
    "id": "present-simple-be-ing",
    "title": "Present simple ou BE + ING ?",
+   "folder": "temps",
    "group": "Temps et aspects",
    "level": "A1–A2",
    "ready": true,
+   "status": "a_valider",
    "keywords": [
     "présent",
     "present continuous",
     "habitudes",
     "action en cours"
    ],
-   "status": "a_valider"
+   "sub": "Le présent"
   },
   {
    "id": "preterit",
    "title": "Le prétérit : raconter au passé",
+   "folder": "temps",
    "group": "Temps et aspects",
    "level": "A2",
    "ready": true,
+   "status": "a_valider",
    "keywords": [
     "past simple",
     "passé",
     "verbes irréguliers",
     "-ed"
    ],
-   "status": "a_valider"
+   "sub": "Le passé"
+  },
+  {
+   "id": "past-be-ing",
+   "title": "Le past BE + ING (I was doing)",
+   "folder": "temps",
+   "group": "Temps et aspects",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "past continuous",
+    "past progressive",
+    "was",
+    "were",
+    "-ing",
+    "when",
+    "while",
+    "imparfait"
+   ],
+   "sub": "Le passé"
+  },
+  {
+   "id": "used-to",
+   "title": "Les habitudes passées : used to et would",
+   "folder": "temps",
+   "group": "Temps et aspects",
+   "level": "B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "used to",
+    "would",
+    "habitude",
+    "autrefois",
+    "be used to",
+    "get used to"
+   ],
+   "sub": "Le passé"
   },
   {
    "id": "present-perfect",
    "title": "Present perfect ou prétérit ?",
+   "folder": "temps",
    "group": "Temps et aspects",
    "level": "A2–B1",
    "ready": true,
@@ -118,11 +646,13 @@
     "already",
     "yet",
     "passé composé"
-   ]
+   ],
+   "sub": "Le passé"
   },
   {
    "id": "past-perfect",
    "title": "Le past perfect : le passé du passé",
+   "folder": "temps",
    "group": "Temps et aspects",
    "level": "B1",
    "ready": true,
@@ -132,11 +662,13 @@
     "had",
     "plus-que-parfait",
     "antériorité"
-   ]
+   ],
+   "sub": "Le passé"
   },
   {
    "id": "futur",
    "title": "Parler du futur : will, be going to, BE + ING",
+   "folder": "temps",
    "group": "Temps et aspects",
    "level": "A2–B1",
    "ready": true,
@@ -147,14 +679,17 @@
     "going to",
     "won't",
     "prédiction"
-   ]
+   ],
+   "sub": "Le futur"
   },
   {
    "id": "questions",
    "title": "Poser une question et faire une négation",
-   "group": "Syntaxe",
+   "folder": "phrase",
+   "group": "La phrase",
    "level": "A1–A2",
    "ready": true,
+   "status": "a_valider",
    "keywords": [
     "question",
     "négation",
@@ -163,12 +698,210 @@
     "does",
     "did"
    ],
-   "status": "a_valider"
+   "sub": "Questions et réponses"
+  },
+  {
+   "id": "mots-interrogatifs",
+   "title": "Les mots interrogatifs (WH- words)",
+   "folder": "phrase",
+   "group": "La phrase",
+   "level": "A1–A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "what",
+    "who",
+    "where",
+    "when",
+    "why",
+    "how",
+    "which",
+    "whose",
+    "how much",
+    "how many",
+    "how long",
+    "how often"
+   ],
+   "sub": "Questions et réponses"
+  },
+  {
+   "id": "questions-indirectes",
+   "title": "Les questions indirectes",
+   "folder": "phrase",
+   "group": "La phrase",
+   "level": "B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "question indirecte",
+    "do you know",
+    "could you tell me",
+    "I wonder",
+    "if",
+    "whether",
+    "discours indirect"
+   ],
+   "sub": "Questions et réponses"
+  },
+  {
+   "id": "question-tags",
+   "title": "Les question tags (…, isn't it?)",
+   "folder": "phrase",
+   "group": "La phrase",
+   "level": "B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "question tag",
+    "isn't it",
+    "don't you",
+    "n'est-ce pas",
+    "tag"
+   ],
+   "sub": "Questions et réponses"
+  },
+  {
+   "id": "reponses-courtes",
+   "title": "Les réponses courtes (Yes, I do / No, I don't)",
+   "folder": "phrase",
+   "group": "La phrase",
+   "level": "A1–A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "short answers",
+    "yes I do",
+    "no I don't",
+    "réponse courte",
+    "so do I",
+    "neither"
+   ],
+   "sub": "Questions et réponses"
+  },
+  {
+   "id": "imperatif",
+   "title": "L'impératif",
+   "folder": "phrase",
+   "group": "La phrase",
+   "level": "A1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "impératif",
+    "ordre",
+    "don't",
+    "let's",
+    "consigne"
+   ],
+   "sub": "Types de phrases"
+  },
+  {
+   "id": "exclamatives",
+   "title": "Les phrases exclamatives (What a…! / How…! / such / so)",
+   "folder": "phrase",
+   "group": "La phrase",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "exclamation",
+    "what a",
+    "how",
+    "such",
+    "so",
+    "quel",
+    "tellement"
+   ],
+   "sub": "Types de phrases"
+  },
+  {
+   "id": "there-is-are",
+   "title": "There is / There are (il y a)",
+   "folder": "phrase",
+   "group": "La phrase",
+   "level": "A1–A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "there is",
+    "there are",
+    "il y a",
+    "there was",
+    "there were",
+    "there will be",
+    "there has been"
+   ],
+   "sub": "Types de phrases"
+  },
+  {
+   "id": "relatives",
+   "title": "Les propositions relatives (who, which, that, whose, what, where)",
+   "folder": "phrase",
+   "group": "La phrase",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "relative",
+    "who",
+    "which",
+    "that",
+    "whose",
+    "what",
+    "where",
+    "when",
+    "pronom relatif",
+    "qui",
+    "que",
+    "dont"
+   ],
+   "sub": "Phrases complexes"
+  },
+  {
+   "id": "infinitif-to",
+   "title": "L'infinitif avec ou sans TO",
+   "folder": "phrase",
+   "group": "La phrase",
+   "level": "B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "infinitif",
+    "to",
+    "base verbale",
+    "want to",
+    "make",
+    "let",
+    "gérondif",
+    "verb patterns"
+   ],
+   "sub": "Phrases complexes"
+  },
+  {
+   "id": "v-ing",
+   "title": "Les verbes en -ING sans BE (eating = en mangeant)",
+   "folder": "phrase",
+   "group": "La phrase",
+   "level": "B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "gérondif",
+    "participe présent",
+    "-ing",
+    "en mangeant",
+    "while",
+    "by",
+    "after",
+    "before"
+   ],
+   "sub": "Phrases complexes"
   },
   {
    "id": "determinants",
    "title": "Les déterminants : a / an, the, Ø, this, that, these, those",
-   "group": "Déterminants et adjectifs",
+   "folder": "noms",
+   "group": "Noms, déterminants et adjectifs",
    "level": "A1–B1",
    "ready": true,
    "status": "a_valider",
@@ -182,14 +915,17 @@
     "these",
     "those",
     "démonstratifs"
-   ]
+   ],
+   "sub": "Déterminants et quantifieurs"
   },
   {
    "id": "quantifieurs",
    "title": "Some, any, much, many : les quantifieurs",
-   "group": "Déterminants et adjectifs",
+   "folder": "noms",
+   "group": "Noms, déterminants et adjectifs",
    "level": "A2",
    "ready": true,
+   "status": "a_valider",
    "keywords": [
     "some",
     "any",
@@ -199,12 +935,53 @@
     "few",
     "little"
    ],
-   "status": "a_valider"
+   "sub": "Déterminants et quantifieurs"
+  },
+  {
+   "id": "distributifs",
+   "title": "Each, every, either, neither, both, all",
+   "folder": "noms",
+   "group": "Noms, déterminants et adjectifs",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "each",
+    "every",
+    "either",
+    "neither",
+    "both",
+    "all",
+    "none",
+    "chaque",
+    "aucun",
+    "les deux",
+    "distributif"
+   ],
+   "sub": "Déterminants et quantifieurs"
+  },
+  {
+   "id": "genitif",
+   "title": "Le génitif 's (le cas possessif)",
+   "folder": "noms",
+   "group": "Noms, déterminants et adjectifs",
+   "level": "A1–A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "'s",
+    "génitif",
+    "possession",
+    "of",
+    "cas possessif"
+   ],
+   "sub": "Déterminants et quantifieurs"
   },
   {
    "id": "adjectifs",
    "title": "Les adjectifs : place, ordre et accords",
-   "group": "Déterminants et adjectifs",
+   "folder": "noms",
+   "group": "Noms, déterminants et adjectifs",
    "level": "A1–B1",
    "ready": true,
    "status": "a_valider",
@@ -215,27 +992,59 @@
     "-ing",
     "bored",
     "boring"
-   ]
+   ],
+   "sub": "Adjectifs et adverbes"
   },
   {
-   "id": "voix-passive",
-   "title": "La voix passive",
-   "group": "Structures",
-   "level": "B1",
+   "id": "adjectifs-ed-ing",
+   "title": "Les adjectifs en -ED et en -ING (bored / boring)",
+   "folder": "noms",
+   "group": "Noms, déterminants et adjectifs",
+   "level": "A2–B1",
    "ready": true,
+   "status": "a_valider",
    "keywords": [
-    "passive",
-    "be + participe passé",
-    "by"
+    "-ed",
+    "-ing",
+    "bored",
+    "boring",
+    "interested",
+    "interesting",
+    "tired",
+    "tiring",
+    "adjectif"
    ],
-   "status": "a_valider"
+   "sub": "Adjectifs et adverbes"
+  },
+  {
+   "id": "adverbes-frequence",
+   "title": "Les adverbes de fréquence (always, often, never…)",
+   "folder": "noms",
+   "group": "Noms, déterminants et adjectifs",
+   "level": "A1–A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "always",
+    "usually",
+    "often",
+    "sometimes",
+    "rarely",
+    "never",
+    "fréquence",
+    "how often",
+    "once a week"
+   ],
+   "sub": "Adjectifs et adverbes"
   },
   {
    "id": "comparatifs",
    "title": "Comparer : comparatifs et superlatifs",
-   "group": "Structures",
+   "folder": "noms",
+   "group": "Noms, déterminants et adjectifs",
    "level": "A2",
    "ready": true,
+   "status": "a_valider",
    "keywords": [
     "comparatif",
     "superlatif",
@@ -243,14 +1052,16 @@
     "the most",
     "as as"
    ],
-   "status": "a_valider"
+   "sub": "Comparer"
   },
   {
    "id": "modaux",
-   "title": "Les modaux : capacité, obligation, conseil, probabilité",
-   "group": "Structures",
-   "level": "A2–B1",
+   "title": "Les modaux : toutes les fonctions",
+   "folder": "verbes",
+   "group": "Verbes et structures",
+   "level": "A2–B2",
    "ready": true,
+   "status": "a_valider",
    "keywords": [
     "can",
     "must",
@@ -259,12 +1070,68 @@
     "might",
     "have to"
    ],
-   "status": "a_valider"
+   "sub": "Les modaux"
+  },
+  {
+   "id": "modaux-passe",
+   "title": "Les modaux au passé (should have, must have, might have…)",
+   "folder": "verbes",
+   "group": "Verbes et structures",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "should have",
+    "must have",
+    "can't have",
+    "might have",
+    "could have",
+    "would have",
+    "reproche",
+    "regret",
+    "déduction"
+   ],
+   "sub": "Les modaux"
+  },
+  {
+   "id": "voix-passive",
+   "title": "La voix passive (à tous les temps)",
+   "folder": "verbes",
+   "group": "Verbes et structures",
+   "level": "B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "passive",
+    "be + participe passé",
+    "by"
+   ],
+   "sub": "Voix passive et causatives"
+  },
+  {
+   "id": "causatives",
+   "title": "Les structures causatives (have / get something done, make / let)",
+   "folder": "verbes",
+   "group": "Verbes et structures",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "causative",
+    "have something done",
+    "get something done",
+    "make",
+    "let",
+    "faire faire",
+    "get someone to"
+   ],
+   "sub": "Voix passive et causatives"
   },
   {
    "id": "conditionnels",
    "title": "Les if-clauses : exprimer une condition",
-   "group": "Structures",
+   "folder": "verbes",
+   "group": "Verbes et structures",
    "level": "B1–B2",
    "ready": true,
    "status": "a_valider",
@@ -274,11 +1141,164 @@
     "unless",
     "would",
     "hypothèse"
+   ],
+   "sub": "Conditions, souhaits et préférences"
+  },
+  {
+   "id": "would-rather",
+   "title": "Would rather, would prefer, had better",
+   "folder": "verbes",
+   "group": "Verbes et structures",
+   "level": "B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "would rather",
+    "I'd rather",
+    "would prefer",
+    "had better",
+    "préférer",
+    "plutôt"
+   ],
+   "sub": "Conditions, souhaits et préférences"
+  },
+  {
+   "id": "phrasal-verbs",
+   "title": "Les phrasal verbs (verbes à particule)",
+   "folder": "verbes",
+   "group": "Verbes et structures",
+   "level": "A2–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "phrasal verbs",
+    "give up",
+    "look for",
+    "get up",
+    "turn off",
+    "particule",
+    "verbe à particule"
+   ],
+   "sub": "Les phrasal verbs"
+  },
+  {
+   "id": "prep-lieu",
+   "title": "Prépositions de lieu, de mouvement et de direction",
+   "folder": "prepositions",
+   "group": "Prépositions",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "in",
+    "on",
+    "at",
+    "into",
+    "onto",
+    "through",
+    "across",
+    "towards",
+    "along",
+    "under",
+    "between",
+    "next to",
+    "lieu",
+    "mouvement",
+    "direction"
+   ]
+  },
+  {
+   "id": "prep-temps",
+   "title": "Prépositions de temps et de durée",
+   "folder": "prepositions",
+   "group": "Prépositions",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "in",
+    "on",
+    "at",
+    "for",
+    "since",
+    "during",
+    "until",
+    "by",
+    "ago",
+    "from to",
+    "temps",
+    "durée"
+   ]
+  },
+  {
+   "id": "prep-moyen-cause",
+   "title": "Prépositions de moyen, de manière et de cause",
+   "folder": "prepositions",
+   "group": "Prépositions",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "by",
+    "with",
+    "on foot",
+    "because of",
+    "due to",
+    "thanks to",
+    "owing to",
+    "moyen",
+    "cause",
+    "transport"
+   ]
+  },
+  {
+   "id": "connecteurs-addition",
+   "title": "Connecteurs d'addition et d'illustration",
+   "folder": "connecteurs",
+   "group": "Connecteurs",
+   "level": "A2–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "furthermore",
+    "moreover",
+    "in addition",
+    "besides",
+    "also",
+    "for example",
+    "for instance",
+    "such as",
+    "like",
+    "addition",
+    "illustration"
+   ]
+  },
+  {
+   "id": "connecteurs-cause",
+   "title": "Connecteurs de cause et de conséquence",
+   "folder": "connecteurs",
+   "group": "Connecteurs",
+   "level": "A2–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "because",
+    "since",
+    "as",
+    "so",
+    "therefore",
+    "as a result",
+    "consequently",
+    "thus",
+    "that is why",
+    "cause",
+    "conséquence"
    ]
   },
   {
    "id": "but",
    "title": "Exprimer le but : to, in order to, so as to, so that",
+   "folder": "connecteurs",
    "group": "Connecteurs",
    "level": "A2–B1",
    "ready": true,
@@ -295,23 +1315,68 @@
   {
    "id": "opposition-concession",
    "title": "Nuancer : however, whereas, although, despite",
+   "folder": "connecteurs",
    "group": "Connecteurs",
    "level": "B1–B2",
    "ready": true,
+   "status": "a_valider",
    "keywords": [
     "connecteurs",
     "opposition",
     "concession",
     "nuancer"
-   ],
-   "status": "a_valider"
+   ]
+  },
+  {
+   "id": "connecteurs-condition",
+   "title": "Connecteurs de condition",
+   "folder": "connecteurs",
+   "group": "Connecteurs",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "if",
+    "unless",
+    "as long as",
+    "provided that",
+    "in case",
+    "otherwise",
+    "even if",
+    "whether",
+    "condition"
+   ]
+  },
+  {
+   "id": "connecteurs-temps",
+   "title": "Connecteurs de temps et de simultanéité",
+   "folder": "connecteurs",
+   "group": "Connecteurs",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "when",
+    "while",
+    "as",
+    "as soon as",
+    "until",
+    "before",
+    "after",
+    "meanwhile",
+    "once",
+    "simultanéité",
+    "temps"
+   ]
   },
   {
    "id": "opinion",
    "title": "Donner et justifier son opinion",
+   "folder": "fonctions",
    "group": "Fonctions langagières",
    "level": "A2–B1",
    "ready": true,
+   "status": "a_valider",
    "keywords": [
     "opinion",
     "agree",
@@ -319,7 +1384,635 @@
     "I think",
     "in my opinion"
    ],
-   "status": "a_valider"
+   "sub": "Donner son avis et argumenter"
+  },
+  {
+   "id": "argumenter",
+   "title": "Développer un argument",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "argument",
+    "argumenter",
+    "firstly",
+    "secondly",
+    "on the one hand",
+    "on the other hand",
+    "essay"
+   ],
+   "sub": "Donner son avis et argumenter"
+  },
+  {
+   "id": "donner-exemple",
+   "title": "Donner un exemple",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "exemple",
+    "for example",
+    "for instance",
+    "such as",
+    "like",
+    "illustrate"
+   ],
+   "sub": "Donner son avis et argumenter"
+  },
+  {
+   "id": "reformuler",
+   "title": "Reformuler une idée",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "reformuler",
+    "in other words",
+    "that is to say",
+    "i.e.",
+    "to put it simply"
+   ],
+   "sub": "Donner son avis et argumenter"
+  },
+  {
+   "id": "points-de-vue",
+   "title": "Comparer deux points de vue",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "point de vue",
+    "some people",
+    "others",
+    "whereas",
+    "while",
+    "on the other hand",
+    "debate"
+   ],
+   "sub": "Donner son avis et argumenter"
+  },
+  {
+   "id": "convaincre",
+   "title": "Convaincre et persuader",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "convaincre",
+    "persuader",
+    "argument",
+    "surely",
+    "clearly",
+    "debate",
+    "débat"
+   ],
+   "sub": "Donner son avis et argumenter"
+  },
+  {
+   "id": "hypothese",
+   "title": "Formuler une hypothèse",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "hypothèse",
+    "if",
+    "suppose",
+    "imagine",
+    "might",
+    "perhaps",
+    "maybe",
+    "probably"
+   ],
+   "sub": "Donner son avis et argumenter"
+  },
+  {
+   "id": "conseil",
+   "title": "Donner un conseil",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "conseil",
+    "advice",
+    "should",
+    "ought to",
+    "had better",
+    "if I were you",
+    "why don't you"
+   ],
+   "sub": "Donner son avis et argumenter"
+  },
+  {
+   "id": "suggestion",
+   "title": "Faire une suggestion",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "suggestion",
+    "let's",
+    "shall we",
+    "how about",
+    "what about",
+    "suggest",
+    "could"
+   ],
+   "sub": "Donner son avis et argumenter"
+  },
+  {
+   "id": "organiser-conclure",
+   "title": "Organiser et conclure son discours",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "A2–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "organiser",
+    "conclure",
+    "firstly",
+    "to begin with",
+    "finally",
+    "to conclude",
+    "in conclusion",
+    "plan"
+   ],
+   "sub": "Donner son avis et argumenter"
+  },
+  {
+   "id": "gouts",
+   "title": "Exprimer ses goûts",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "A1–A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "like",
+    "love",
+    "hate",
+    "enjoy",
+    "keen on",
+    "fond of",
+    "can't stand",
+    "goûts",
+    "aimer"
+   ],
+   "sub": "Exprimer ses goûts et ses sentiments"
+  },
+  {
+   "id": "preferences",
+   "title": "Exprimer ses préférences",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "préférer",
+    "prefer",
+    "would rather",
+    "rather than",
+    "favourite"
+   ],
+   "sub": "Exprimer ses goûts et ses sentiments"
+  },
+  {
+   "id": "emotions",
+   "title": "Exprimer ses émotions",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "émotion",
+    "feel",
+    "happy",
+    "sad",
+    "angry",
+    "worried",
+    "scared",
+    "proud",
+    "sentiment"
+   ],
+   "sub": "Exprimer ses goûts et ses sentiments"
+  },
+  {
+   "id": "souhaits",
+   "title": "Exprimer ses souhaits",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "souhait",
+    "wish",
+    "hope",
+    "would like",
+    "dream",
+    "if only",
+    "espérer"
+   ],
+   "sub": "Exprimer ses goûts et ses sentiments"
+  },
+  {
+   "id": "regrets",
+   "title": "Exprimer des regrets",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "regret",
+    "wish",
+    "should have",
+    "if only",
+    "sorry"
+   ],
+   "sub": "Exprimer ses goûts et ses sentiments"
+  },
+  {
+   "id": "politesse",
+   "title": "Exprimer la politesse",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "politesse",
+    "please",
+    "thank you",
+    "sorry",
+    "excuse me",
+    "could you",
+    "would you mind",
+    "polite"
+   ],
+   "sub": "Interagir"
+  },
+  {
+   "id": "demander-precisions",
+   "title": "Demander des précisions",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "précision",
+    "could you explain",
+    "what do you mean",
+    "clarify",
+    "more details"
+   ],
+   "sub": "Interagir"
+  },
+  {
+   "id": "demander-reformulation",
+   "title": "Demander une reformulation ou une répétition",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "A1–A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "répéter",
+    "pardon",
+    "sorry",
+    "repeat",
+    "slowly",
+    "I don't understand",
+    "reformulation"
+   ],
+   "sub": "Interagir"
+  },
+  {
+   "id": "raconter",
+   "title": "Raconter un événement",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "raconter",
+    "récit",
+    "story",
+    "once",
+    "suddenly",
+    "in the end",
+    "then",
+    "narration"
+   ],
+   "sub": "Décrire et raconter"
+  },
+  {
+   "id": "decrire-image",
+   "title": "Décrire une image (photo, dessin, affiche)",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "image",
+    "photo",
+    "décrire",
+    "in the foreground",
+    "background",
+    "cartoon",
+    "poster",
+    "document"
+   ],
+   "sub": "Décrire et raconter"
+  },
+  {
+   "id": "evolution",
+   "title": "Décrire une évolution",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "évolution",
+    "increase",
+    "decrease",
+    "rise",
+    "fall",
+    "change",
+    "more and more",
+    "graph"
+   ],
+   "sub": "Décrire et raconter"
+  },
+  {
+   "id": "chiffres",
+   "title": "Commenter des chiffres et des statistiques",
+   "folder": "fonctions",
+   "group": "Fonctions langagières",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "chiffres",
+    "statistiques",
+    "percent",
+    "majority",
+    "half",
+    "graph",
+    "survey",
+    "pie chart"
+   ],
+   "sub": "Décrire et raconter"
+  },
+  {
+   "id": "form-noms",
+   "title": "Former des noms (happy → happiness)",
+   "folder": "formation",
+   "group": "Formation des mots",
+   "level": "A2–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "nom",
+    "suffixe",
+    "-ness",
+    "-ment",
+    "-tion",
+    "-ity",
+    "-er",
+    "-ship",
+    "-hood",
+    "happiness",
+    "formation des noms"
+   ],
+   "sub": "Les noms"
+  },
+  {
+   "id": "form-adjectifs",
+   "title": "Former des adjectifs (danger → dangerous)",
+   "folder": "formation",
+   "group": "Formation des mots",
+   "level": "A2–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "adjectif",
+    "suffixe",
+    "-ous",
+    "-ful",
+    "-less",
+    "-able",
+    "-al",
+    "-ive",
+    "-y",
+    "dangerous",
+    "formation des adjectifs"
+   ],
+   "sub": "Les adjectifs"
+  },
+  {
+   "id": "form-verbes",
+   "title": "Former des verbes (modern → modernise)",
+   "folder": "formation",
+   "group": "Formation des mots",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "verbe",
+    "-ise",
+    "-ize",
+    "-en",
+    "-ify",
+    "-ate",
+    "en-",
+    "modernise",
+    "formation des verbes"
+   ],
+   "sub": "Les verbes"
+  },
+  {
+   "id": "form-adverbes",
+   "title": "Former des adverbes (quick → quickly)",
+   "folder": "formation",
+   "group": "Formation des mots",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "adverbe",
+    "-ly",
+    "quickly",
+    "well",
+    "fast",
+    "hard",
+    "formation des adverbes"
+   ],
+   "sub": "Les adverbes"
+  },
+  {
+   "id": "prefixes",
+   "title": "Les préfixes (un-, dis-, mis-, re-, over-…)",
+   "folder": "formation",
+   "group": "Formation des mots",
+   "level": "A2–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "préfixe",
+    "un-",
+    "dis-",
+    "mis-",
+    "re-",
+    "over-",
+    "under-",
+    "in-",
+    "im-",
+    "il-",
+    "ir-",
+    "pre-",
+    "anti-"
+   ],
+   "sub": "Préfixes et suffixes"
+  },
+  {
+   "id": "suffixes",
+   "title": "Les suffixes (-ness, -ful, -less, -able…) : vue d'ensemble",
+   "folder": "formation",
+   "group": "Formation des mots",
+   "level": "A2–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "suffixe",
+    "-ness",
+    "-ful",
+    "-less",
+    "-able",
+    "-tion",
+    "-ly",
+    "-ise",
+    "nature des mots"
+   ],
+   "sub": "Préfixes et suffixes"
+  },
+  {
+   "id": "familles-mots",
+   "title": "Les familles de mots (act, action, active, activity)",
+   "folder": "formation",
+   "group": "Formation des mots",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "famille de mots",
+    "word family",
+    "act",
+    "action",
+    "active",
+    "activity",
+    "vocabulaire"
+   ],
+   "sub": "Familles et mots composés"
+  },
+  {
+   "id": "mots-composes",
+   "title": "Les mots composés (greenhouse, workplace)",
+   "folder": "formation",
+   "group": "Formation des mots",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "mots composés",
+    "compound",
+    "greenhouse",
+    "workplace",
+    "nom composé"
+   ],
+   "sub": "Familles et mots composés"
+  },
+  {
+   "id": "conversion",
+   "title": "La conversion (an email → to email)",
+   "folder": "formation",
+   "group": "Formation des mots",
+   "level": "B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "conversion",
+    "nom verbe",
+    "to email",
+    "to google",
+    "to text"
+   ],
+   "sub": "Conversion et orthographe"
+  },
+  {
+   "id": "orthographe-mots",
+   "title": "Les transformations orthographiques (lonely → loneliness)",
+   "folder": "formation",
+   "group": "Formation des mots",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "orthographe",
+    "spelling",
+    "y en i",
+    "doublement",
+    "e muet",
+    "loneliness",
+    "-ing",
+    "-ed"
+   ],
+   "sub": "Conversion et orthographe"
+  },
+  {
+   "id": "contractions",
+   "title": "Toutes les contractions (I'm, don't, won't…)",
+   "folder": "formation",
+   "group": "Formation des mots",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "contraction",
+    "I'm",
+    "don't",
+    "won't",
+    "can't",
+    "it's",
+    "'d",
+    "'ll",
+    "'ve",
+    "forme contractée"
+   ],
+   "sub": "Les contractions"
   }
  ]
 }

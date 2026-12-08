@@ -1,0 +1,369 @@
+{
+ "id": "phrasal-verbs",
+ "title": "Les phrasal verbs (verbes à particule)",
+ "rubric": "toolbox",
+ "folder": "verbes",
+ "group": "Verbes et structures",
+ "level": "A2–B2",
+ "status": "a_valider",
+ "goal": "Comprendre ces verbes très fréquents à l'oral, dont le sens change avec la petite particule (up, out, off…).",
+ "sub": "Les phrasal verbs",
+ "tables": [
+  {
+   "head": [
+    "Particule",
+    "Idée générale",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "up",
+     "vers le haut, complètement, jusqu'au bout",
+     "get up, stand up, give up, eat up, grow up"
+    ],
+    [
+     "down",
+     "vers le bas, diminuer, noter",
+     "sit down, calm down, slow down, write down"
+    ],
+    [
+     "out",
+     "dehors, disparaître, découvrir",
+     "go out, find out, run out of, work out"
+    ],
+    [
+     "off",
+     "éteindre, partir, se détacher",
+     "turn off, take off, set off, show off"
+    ],
+    [
+     "on",
+     "allumer, continuer",
+     "turn on, go on, carry on, put on"
+    ],
+    [
+     "back",
+     "retour",
+     "come back, give back, call back"
+    ],
+    [
+     "away",
+     "s'éloigner",
+     "go away, run away, throw away"
+    ],
+    [
+     "over",
+     "par-dessus, examiner, terminer",
+     "get over, think over, take over"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les particules ont souvent un sens"
+  },
+  {
+   "head": [
+    "Phrasal verb",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "get up",
+     "se lever",
+     "I get up at 7."
+    ],
+    [
+     "wake up",
+     "se réveiller",
+     "Wake up, it's late!"
+    ],
+    [
+     "give up",
+     "abandonner, arrêter",
+     "Don't give up!"
+    ],
+    [
+     "look for",
+     "chercher",
+     "I'm looking for my keys."
+    ],
+    [
+     "look after",
+     "s'occuper de",
+     "She looks after her little brother."
+    ],
+    [
+     "look forward to",
+     "avoir hâte de",
+     "I look forward to seeing you."
+    ],
+    [
+     "find out",
+     "découvrir, apprendre",
+     "I found out the truth."
+    ],
+    [
+     "turn on / off",
+     "allumer / éteindre",
+     "Turn off the light."
+    ],
+    [
+     "put on",
+     "mettre (un vêtement)",
+     "Put on your coat."
+    ],
+    [
+     "take off",
+     "enlever ; décoller",
+     "Take off your shoes. / The plane took off."
+    ],
+    [
+     "pick up",
+     "ramasser ; aller chercher",
+     "I'll pick you up at 6."
+    ],
+    [
+     "grow up",
+     "grandir",
+     "I grew up in Brittany."
+    ],
+    [
+     "get on with",
+     "bien s'entendre avec",
+     "I get on well with my sister."
+    ],
+    [
+     "run out of",
+     "manquer de, ne plus avoir",
+     "We've run out of milk."
+    ],
+    [
+     "come up with",
+     "trouver (une idée)",
+     "She came up with a great idea."
+    ],
+    [
+     "carry on",
+     "continuer",
+     "Carry on reading."
+    ],
+    [
+     "set up",
+     "créer, monter",
+     "They set up a company."
+    ],
+    [
+     "break down",
+     "tomber en panne",
+     "The car broke down."
+    ],
+    [
+     "make up",
+     "inventer ; se réconcilier",
+     "He made up an excuse."
+    ],
+    [
+     "turn down",
+     "refuser ; baisser",
+     "She turned down the offer."
+    ],
+    [
+     "bring up",
+     "élever ; aborder un sujet",
+     "She was brought up by her aunt."
+    ],
+    [
+     "figure out",
+     "comprendre, trouver",
+     "I can't figure out this exercise."
+    ],
+    [
+     "hang out",
+     "traîner, passer du temps",
+     "We hang out at the park."
+    ],
+    [
+     "catch up",
+     "rattraper (son retard)",
+     "I need to catch up on my homework."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les 24 phrasal verbs les plus utiles"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "Apprends-les comme du vocabulaire, en bloc, avec un exemple : « give up = abandonner : Don't give up! ».",
+  "Avec un pronom, il se place AU MILIEU : Turn it off (et non Turn off it). Avec un nom, les deux sont possibles : Turn off the TV / Turn the TV off.",
+  "Si une préposition suit le verbe, le verbe d'après prend -ing : I look forward to hearing from you.",
+  "Retrouve un phrasal verb chaque semaine dans le Word of the Day !"
+ ],
+ "mistakes": [
+  {
+   "wrong": "Turn off it.",
+   "right": "Turn it off.",
+   "rule": "Pronom au milieu."
+  },
+  {
+   "wrong": "I look for to see you.",
+   "right": "I look forward to seeing you.",
+   "rule": "Look forward to + V-ING."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Never ___ ! You can do it!",
+     "options": [
+      "give up",
+      "give out",
+      "give back"
+     ],
+     "answer": 0,
+     "why": "Abandonner : give up.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Can you ___ my cat while I'm away?",
+     "options": [
+      "look for",
+      "look after",
+      "look up"
+     ],
+     "answer": 1,
+     "why": "S'occuper de : look after.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "We've ___ sugar. Can you buy some?",
+     "options": [
+      "run out of",
+      "run away",
+      "run over"
+     ],
+     "answer": 0,
+     "why": "Ne plus avoir : run out of.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Your music is too loud. Please turn ___ .",
+     "options": [
+      "it down",
+      "down it"
+     ],
+     "answer": 0,
+     "why": "Pronom au milieu.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I ___ in a small village near the sea.",
+     "options": [
+      "grew up",
+      "grew out",
+      "grew on"
+     ],
+     "answer": 0,
+     "why": "Grandir : grow up.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I ",
+     "verb": "se lever, présent",
+     "after": " at 6:30 every morning.",
+     "answers": [
+      "get up"
+     ],
+     "why": "Se lever : get up.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "Did you ",
+     "verb": "découvrir, base verbale",
+     "after": " who sent the letter?",
+     "answers": [
+      "find out"
+     ],
+     "why": "Découvrir : find out.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "Please ",
+     "verb": "enlever",
+     "after": " your shoes.",
+     "answers": [
+      "take off"
+     ],
+     "why": "Enlever : take off.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "It's dark,",
+      "can you",
+      "turn on it,",
+      "please?"
+     ],
+     "error": 2,
+     "fix": "It's dark, can you turn it on, please?",
+     "why": "Pronom au milieu : turn it on.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "infinitif-to",
+   "title": "L'infinitif avec ou sans TO"
+  },
+  {
+   "id": "v-ing",
+   "title": "Les verbes en -ING"
+  }
+ ]
+}

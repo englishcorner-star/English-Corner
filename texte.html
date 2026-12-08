@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Texte — Practice Zone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<style>
+.head{background:var(--practice);color:var(--practice-ink)}
+.crumb{font-size:15px;font-weight:700;margin-bottom:14px}.crumb a{color:inherit}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
+@media(max-width:960px){.layout{grid-template-columns:minmax(0,1fr)}}
+.txt{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:clamp(20px,4vw,36px);box-shadow:var(--shadow)}
+.txt p{font-size:19px;line-height:1.75;margin:0 0 1em}
+.txt p:last-child{margin:0}
+.gl{position:sticky;top:90px;padding:20px 22px}
+.gl dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:0}
+.gl dt{font-weight:800}.gl dd{margin:0;color:var(--muted)}
+.qs{counter-reset:q;display:grid;gap:14px;margin-top:10px}
+.q{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:18px 20px}
+.q .qt{font-weight:700;font-size:18px;margin:0 0 10px;display:flex;gap:10px}
+.q .qt::before{counter-increment:q;content:counter(q);flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--practice);color:var(--practice-ink);font-weight:800}
+.q textarea{min-height:70px}
+.q details{margin-top:10px}
+.q summary{display:inline-flex;gap:8px;align-items:center;cursor:pointer;font-weight:800;padding:8px 16px;border-radius:999px;border:2px solid var(--practice-ink);color:var(--practice-ink);list-style:none}
+.q summary::-webkit-details-marker{display:none}
+.q details[open] summary{background:var(--practice)}
+.q .ans{margin:10px 0 0;padding:12px 16px;border-radius:14px;background:var(--ok-bg)}
+.nav2{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:26px}
+</style>
+<section class="band head" id="head"><div class="wrap" id="hw"><p>Chargement…</p></div></section>
+<section class="band"><div class="wrap" id="view"></div></section>
+</main>
+<script src="site.js"></script>
+<script>
+{
+  const {esc, icon, frame, data, store, speak, deco} = EC;
+  frame('practice.html');
+  deco(document.getElementById('head'), ['practice', 'vocab', 'check', 'bulb', 'practice', 'pen']);
+  const hw = document.getElementById('hw'), view = document.getElementById('view');
+  let stop = false;
+  async function readAll(ps) { stop = false; for (const p of ps) { if (stop) break; await speak(p, .9); } }
+  function draw(T) {
+    const t = T.find(x => x.id === location.hash.slice(1));
+    if (!t) { hw.innerHTML = '<h1>Texte introuvable</h1>'; view.innerHTML = '<p><a class="btn" href="practice.html">Retour à la Practice Zone</a></p>'; return; }
+    document.title = t.title + ' — Practice Zone';
+    const lv = t.level.toLowerCase(), same = T.filter(x => x.level === t.level), i = same.indexOf(t);
+    hw.innerHTML = `<p class="crumb"><a href="practice.html">Practice Zone</a> · <a href="practice.html#${lv}">Niveau ${esc(t.level)}</a> · Textes</p>
+      <h1 lang="en">${esc(t.title)}</h1><p style="display:flex;gap:8px;flex-wrap:wrap;margin:.6em 0 0"><span class="chip">${esc(t.level)}</span><span class="chip">${esc(t.theme)}</span><span class="chip">${esc(t.axis)}</span><span class="chip">${t.words} mots</span>${t.status === 'a_valider' ? '<span class="chip" style="background:var(--hint-bg)">Version de travail</span>' : ''}</p>`;
+    view.innerHTML = `<div class="layout"><div>
+      <h2>1. Lis le texte</h2>
+      <p style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="primary" id="listen">${icon('speaker')} Écouter le texte</button><button type="button" id="stop">Arrêter</button></p>
+      <article class="txt" lang="en">${t.text.map(p => `<p>${esc(p)}</p>`).join('')}</article>
+      <h2 style="margin-top:34px">2. Réponds aux questions</h2>
+      <p class="muted">Écris ta réponse (en anglais), puis clique sur « Voir la correction » pour vérifier. Les réponses aux questions personnelles sont des exemples.</p>
+      <div class="qs">${t.questions.map((q, k) => `<div class="q"><p class="qt" lang="en">${esc(q.q)}</p><textarea aria-label="Ta réponse à la question ${k + 1}" data-k="${k}" placeholder="Ta réponse…"></textarea>
+        <details data-k="${k}"><summary>${icon('check')} Voir la correction</summary><p class="ans" lang="en">${esc(q.a)}</p></details></div>`).join('')}</div>
+      <div class="nav2">${i > 0 ? `<a class="btn" href="#${esc(same[i - 1].id)}">← ${esc(same[i - 1].title)}</a>` : '<span></span>'}${i < same.length - 1 ? `<a class="btn primary" href="#${esc(same[i + 1].id)}">${esc(same[i + 1].title)} →</a>` : `<a class="btn primary" href="practice.html#${lv}/grammaire">Exercices de grammaire ${esc(t.level)} →</a>`}</div>
+      </div><aside class="card gl"><h3 style="margin-top:0">${icon('vocab')} Vocabulaire utile</h3><dl>${t.glossary.map(([e, f]) => `<dt lang="en">${esc(e)}</dt><dd>${esc(f)}</dd>`).join('')}</dl></aside></div>`;
+    document.getElementById('listen').onclick = () => readAll(t.text);
+    document.getElementById('stop').onclick = () => { stop = true; try { speechSynthesis.cancel(); } catch {} };
+    const key = 'text:' + t.id, saved = store.get(key, {});
+    view.querySelectorAll('textarea').forEach(a => { a.value = saved[a.dataset.k] || ''; a.oninput = () => { const s = store.get(key, {}); s[a.dataset.k] = a.value; store.set(key, s); }; });
+    view.querySelectorAll('details').forEach(d => d.addEventListener('toggle', () => {
+      if ([...view.querySelectorAll('details')].every(x => x.open)) { const done = new Set(store.get('texts:done', [])); done.add(t.id); store.set('texts:done', [...done]); }
+    }));
+    window.scrollTo({top: 0});
+  }
+  data('practice-texts.json').then(d => { draw(d.texts); window.addEventListener('hashchange', () => { stop = true; try { speechSynthesis.cancel(); } catch {} draw(d.texts); }); })
+    .catch(() => hw.innerHTML = '<h1>Le texte n\'a pas pu être chargé.</h1>');
+}
+</script>
+</body>
+</html>

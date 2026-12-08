@@ -1,477 +1,478 @@
 {
- "id": "rappel-pronoms",
- "title": "Rappel : les pronoms (I, me, my, mine, myself)",
- "rubric": "toolbox",
- "group": "Rappels",
- "level": "A1–A2",
- "status": "a_valider",
- "goal": "Retrouver d'un coup d'œil tous les pronoms et leurs dérivés : qui fait l'action, qui la reçoit, à qui appartient quoi.",
- "learn": [
-  "Connaître les cinq familles : sujet, complément, adjectif possessif, pronom possessif, réfléchi.",
-  "Choisir his ou her selon le possesseur, pas selon l'objet.",
-  "Ne pas confondre its et it's.",
-  "Utiliser les pronoms réfléchis à bon escient."
- ],
- "observe": {
-  "intro": "Tom raconte sa journée à sa correspondante :",
-  "text": [
-   "My sister and I went to the cinema with our cousin.",
-   "She paid for my ticket, so I bought her popcorn.",
-   "The film was great, but its ending made us cry!",
-   "Our cousin forgot his jacket. Is this one yours or his?",
-   "I'll make dinner myself tonight to thank them."
+  "id": "rappel-pronoms",
+  "title": "Rappel : les pronoms (I, me, my, mine, myself)",
+  "rubric": "toolbox",
+  "group": "Rappels",
+  "level": "A1–A2",
+  "status": "a_valider",
+  "goal": "Retrouver d'un coup d'œil tous les pronoms et leurs dérivés : qui fait l'action, qui la reçoit, à qui appartient quoi.",
+  "learn": [
+    "Connaître les cinq familles : sujet, complément, adjectif possessif, pronom possessif, réfléchi.",
+    "Choisir his ou her selon le possesseur, pas selon l'objet.",
+    "Ne pas confondre its et it's.",
+    "Utiliser les pronoms réfléchis à bon escient."
   ],
-  "question": "Repère les pronoms : lesquels font l'action ? Lesquels la reçoivent ? Lesquels indiquent une possession ?",
-  "answer": "Font l'action (sujets) : I, she. Reçoivent l'action (compléments) : her, us, them. Possession devant un nom (adjectifs possessifs) : my, our, her, its, his. Possession seule, sans nom (pronoms possessifs) : yours, his. Réfléchi : myself (moi-même)."
- },
- "tablesTitle": "Le tableau des pronoms",
- "tables": [
-  {
-   "intro": "Chaque ligne correspond à une personne. Chaque colonne correspond à un rôle dans la phrase.",
-   "head": [
-    "Personne",
-    "Sujet",
-    "Complément",
-    "Adjectif possessif (+ nom)",
-    "Pronom possessif (seul)",
-    "Réfléchi"
-   ],
-   "en": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "rows": [
-    [
-     "je",
-     "I",
-     "me",
-     "my",
-     "mine",
-     "myself"
+  "observe": {
+    "intro": "Tom raconte sa journée à sa correspondante :",
+    "text": [
+      "My sister and I went to the cinema with our cousin.",
+      "She paid for my ticket, so I bought her popcorn.",
+      "The film was great, but its ending made us cry!",
+      "Our cousin forgot his jacket. Is this one yours or his?",
+      "I'll make dinner myself tonight to thank them."
     ],
-    [
-     "tu",
-     "you",
-     "you",
-     "your",
-     "yours",
-     "yourself"
-    ],
-    [
-     "il (personne)",
-     "he",
-     "him",
-     "his",
-     "his",
-     "himself"
-    ],
-    [
-     "elle (personne)",
-     "she",
-     "her",
-     "her",
-     "hers",
-     "herself"
-    ],
-    [
-     "il / elle (chose, animal)",
-     "it",
-     "it",
-     "its",
-     "—",
-     "itself"
-    ],
-    [
-     "nous",
-     "we",
-     "us",
-     "our",
-     "ours",
-     "ourselves"
-    ],
-    [
-     "vous",
-     "you",
-     "you",
-     "your",
-     "yours",
-     "yourselves"
-    ],
-    [
-     "ils / elles",
-     "they",
-     "them",
-     "their",
-     "theirs",
-     "themselves"
-    ]
-   ]
+    "question": "Repère les pronoms : lesquels font l'action ? Lesquels la reçoivent ? Lesquels indiquent une possession ?",
+    "answer": "Font l'action (sujets) : I, she. Reçoivent l'action (compléments) : her, us, them. Possession devant un nom (adjectifs possessifs) : my, our, her, its, his. Possession seule, sans nom (pronoms possessifs) : yours, his. Réfléchi : myself (moi-même)."
   },
-  {
-   "title": "Un exemple par colonne",
-   "head": [
-    "Rôle",
-    "Exemple",
-    "Traduction"
-   ],
-   "en": [
-    1
-   ],
-   "rows": [
-    [
-     "Sujet",
-     "She plays the violin.",
-     "Elle joue du violon."
-    ],
-    [
-     "Complément",
-     "I called her yesterday.",
-     "Je l'ai appelée hier."
-    ],
-    [
-     "Adjectif possessif",
-     "Her violin is very old.",
-     "Son violon (à elle) est très vieux."
-    ],
-    [
-     "Pronom possessif",
-     "This violin is hers.",
-     "Ce violon est le sien (à elle)."
-    ],
-    [
-     "Réfléchi",
-     "She taught herself to play.",
-     "Elle a appris à jouer toute seule."
-    ]
-   ]
-  }
- ],
- "build": {
-  "title": "Les règles à retenir",
-  "rows": [
-   {
-    "form": "Sujet",
-    "pattern": "Avant le verbe : il fait l'action",
-    "example": "They live in Leeds."
-   },
-   {
-    "form": "Complément",
-    "pattern": "Après le verbe ou une préposition",
-    "example": "Listen to them. / Come with us."
-   },
-   {
-    "form": "Adjectif possessif",
-    "pattern": "Toujours suivi d'un nom, invariable",
-    "example": "their friends, their friend"
-   },
-   {
-    "form": "Pronom possessif",
-    "pattern": "Remplace « adjectif possessif + nom », jamais suivi d'un nom",
-    "example": "Is this your bag? — No, it's hers."
-   },
-   {
-    "form": "Réfléchi",
-    "pattern": "Le sujet fait l'action sur lui-même, ou insiste (moi-même)",
-    "example": "He hurt himself. / We did it ourselves."
-   }
+  "tablesTitle": "Le tableau des pronoms",
+  "tables": [
+    {
+      "intro": "Chaque ligne correspond à une personne. Chaque colonne correspond à un rôle dans la phrase.",
+      "head": [
+        "Personne",
+        "Sujet",
+        "Complément",
+        "Adjectif possessif (+ nom)",
+        "Pronom possessif (seul)",
+        "Réfléchi"
+      ],
+      "en": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rows": [
+        [
+          "je",
+          "I",
+          "me",
+          "my",
+          "mine",
+          "myself"
+        ],
+        [
+          "tu",
+          "you",
+          "you",
+          "your",
+          "yours",
+          "yourself"
+        ],
+        [
+          "il (personne)",
+          "he",
+          "him",
+          "his",
+          "his",
+          "himself"
+        ],
+        [
+          "elle (personne)",
+          "she",
+          "her",
+          "her",
+          "hers",
+          "herself"
+        ],
+        [
+          "il / elle (chose, animal)",
+          "it",
+          "it",
+          "its",
+          "—",
+          "itself"
+        ],
+        [
+          "nous",
+          "we",
+          "us",
+          "our",
+          "ours",
+          "ourselves"
+        ],
+        [
+          "vous",
+          "you",
+          "you",
+          "your",
+          "yours",
+          "yourselves"
+        ],
+        [
+          "ils / elles",
+          "they",
+          "them",
+          "their",
+          "theirs",
+          "themselves"
+        ]
+      ]
+    },
+    {
+      "title": "Un exemple par colonne",
+      "head": [
+        "Rôle",
+        "Exemple",
+        "Traduction"
+      ],
+      "en": [
+        1
+      ],
+      "rows": [
+        [
+          "Sujet",
+          "She plays the violin.",
+          "Elle joue du violon."
+        ],
+        [
+          "Complément",
+          "I called her yesterday.",
+          "Je l'ai appelée hier."
+        ],
+        [
+          "Adjectif possessif",
+          "Her violin is very old.",
+          "Son violon (à elle) est très vieux."
+        ],
+        [
+          "Pronom possessif",
+          "This violin is hers.",
+          "Ce violon est le sien (à elle)."
+        ],
+        [
+          "Réfléchi",
+          "She taught herself to play.",
+          "Elle a appris à jouer toute seule."
+        ]
+      ]
+    }
   ],
-  "notes": [
-   "His ou her dépend du possesseur : Tom and his mother (Tom est le possesseur, donc his, même si la mère est une femme).",
-   "Its (sans apostrophe) = son, sa pour une chose ; it's = it is ou it has.",
-   "Le pronom I s'écrit toujours en majuscule, même au milieu d'une phrase."
-  ]
- },
- "compare": {
-  "title": "Adjectif possessif ou pronom possessif ?",
-  "intro": "Les deux expriment la possession. La différence : le nom est-il là ou non ?",
-  "cols": [
-   {
-    "label": "Adjectif possessif",
-    "idea": "+ un nom",
-    "markers": [
-     "my phone",
-     "your idea",
-     "our school",
-     "their house"
+  "build": {
+    "title": "Les règles à retenir",
+    "rows": [
+      {
+        "form": "Sujet",
+        "pattern": "Avant le verbe : il fait l'action",
+        "example": "They live in Leeds."
+      },
+      {
+        "form": "Complément",
+        "pattern": "Après le verbe ou une préposition",
+        "example": "Listen to them. / Come with us."
+      },
+      {
+        "form": "Adjectif possessif",
+        "pattern": "Toujours suivi d'un nom, invariable",
+        "example": "their friends, their friend"
+      },
+      {
+        "form": "Pronom possessif",
+        "pattern": "Remplace « adjectif possessif + nom », jamais suivi d'un nom",
+        "example": "Is this your bag? — No, it's hers."
+      },
+      {
+        "form": "Réfléchi",
+        "pattern": "Le sujet fait l'action sur lui-même, ou insiste (moi-même)",
+        "example": "He hurt himself. / We did it ourselves."
+      }
+    ],
+    "notes": [
+      "His ou her dépend du possesseur : Tom and his mother (Tom est le possesseur, donc his, même si la mère est une femme).",
+      "Its (sans apostrophe) = son, sa pour une chose ; it's = it is ou it has.",
+      "Le pronom I s'écrit toujours en majuscule, même au milieu d'une phrase."
     ]
-   },
-   {
-    "label": "Pronom possessif",
-    "idea": "seul, sans nom",
-    "markers": [
-     "It's mine.",
-     "The idea is yours.",
-     "The school is ours.",
-     "It's theirs."
-    ]
-   }
+  },
+  "compare": {
+    "title": "Adjectif possessif ou pronom possessif ?",
+    "intro": "Les deux expriment la possession. La différence : le nom est-il là ou non ?",
+    "cols": [
+      {
+        "label": "Adjectif possessif",
+        "idea": "+ un nom",
+        "markers": [
+          "my phone",
+          "your idea",
+          "our school",
+          "their house"
+        ]
+      },
+      {
+        "label": "Pronom possessif",
+        "idea": "seul, sans nom",
+        "markers": [
+          "It's mine.",
+          "The idea is yours.",
+          "The school is ours.",
+          "It's theirs."
+        ]
+      }
+    ],
+    "trap": "En français, « son, sa, ses » s'accordent avec l'objet possédé. En anglais, his / her s'accordent avec le possesseur : Emma and her brother, Tom and his sister.",
+    "variant": "Pour une personne dont on ne connaît pas le genre, ou qui ne se reconnaît ni comme homme ni comme femme, l'anglais utilise souvent they / their au singulier : Someone left their bag."
+  },
+  "mistakes": [
+    {
+      "wrong": "Emma is talking to his brother.",
+      "right": "Emma is talking to her brother.",
+      "rule": "Le possesseur est Emma (une femme) : her."
+    },
+    {
+      "wrong": "The dog is eating it's food.",
+      "right": "The dog is eating its food.",
+      "rule": "Its = son (chose, animal). It's = it is."
+    },
+    {
+      "wrong": "This book is my.",
+      "right": "This book is mine.",
+      "rule": "Sans nom après, il faut le pronom possessif : mine."
+    },
+    {
+      "wrong": "Me and my friend went to the park.",
+      "right": "My friend and I went to the park.",
+      "rule": "En position sujet : I (et par politesse, on se cite en dernier)."
+    }
   ],
-  "trap": "En français, « son, sa, ses » s'accordent avec l'objet possédé. En anglais, his / her s'accordent avec le possesseur : Emma and her brother, Tom and his sister.",
-  "variant": "Pour une personne dont on ne connaît pas le genre, ou qui ne se reconnaît ni comme homme ni comme femme, l'anglais utilise souvent they / their au singulier : Someone left their bag."
- },
- "mistakes": [
-  {
-   "wrong": "Emma is talking to his brother.",
-   "right": "Emma is talking to her brother.",
-   "rule": "Le possesseur est Emma (une femme) : her."
-  },
-  {
-   "wrong": "The dog is eating it's food.",
-   "right": "The dog is eating its food.",
-   "rule": "Its = son (chose, animal). It's = it is."
-  },
-  {
-   "wrong": "This book is my.",
-   "right": "This book is mine.",
-   "rule": "Sans nom après, il faut le pronom possessif : mine."
-  },
-  {
-   "wrong": "Me and my friend went to the park.",
-   "right": "My friend and I went to the park.",
-   "rule": "En position sujet : I (et par politesse, on se cite en dernier)."
-  }
- ],
- "exercises": [
-  {
-   "step": "Recognise",
-   "title": "Choisis le bon pronom",
-   "type": "mcq",
-   "items": [
+  "exercises": [
     {
-     "q": "Paul and ___ sister live in Glasgow.",
-     "options": [
-      "his",
-      "her"
-     ],
-     "answer": 0,
-     "hints": [
-      "Qui est le possesseur ?"
-     ],
-     "why": "Le possesseur est Paul : his."
+      "step": "Recognise",
+      "title": "Choisis le bon pronom",
+      "type": "mcq",
+      "items": [
+        {
+          "q": "Paul and ___ sister live in Glasgow.",
+          "options": [
+            "his",
+            "her"
+          ],
+          "answer": 0,
+          "hints": [
+            "Qui est le possesseur ?"
+          ],
+          "why": "Le possesseur est Paul : his."
+        },
+        {
+          "q": "Can you help ___ with this exercise?",
+          "options": [
+            "I",
+            "me"
+          ],
+          "answer": 1,
+          "hints": [
+            "Le pronom est-il sujet ou complément ?"
+          ],
+          "why": "Après le verbe help, complément : me."
+        },
+        {
+          "q": "That isn't my phone. Mine is black. Is it ___ ?",
+          "options": [
+            "your",
+            "yours"
+          ],
+          "answer": 1,
+          "hints": [
+            "Y a-t-il un nom après ?"
+          ],
+          "why": "Pas de nom après : pronom possessif yours."
+        },
+        {
+          "q": "The company changed ___ logo last year.",
+          "options": [
+            "its",
+            "it's"
+          ],
+          "answer": 0,
+          "hints": [
+            "It's = it is…"
+          ],
+          "why": "Possession d'une chose : its (sans apostrophe)."
+        },
+        {
+          "q": "They organised the whole party ___ .",
+          "options": [
+            "themself",
+            "themselves"
+          ],
+          "answer": 1,
+          "hints": [
+            "They est pluriel."
+          ],
+          "why": "They → themselves."
+        }
+      ]
     },
     {
-     "q": "Can you help ___ with this exercise?",
-     "options": [
-      "I",
-      "me"
-     ],
-     "answer": 1,
-     "hints": [
-      "Le pronom est-il sujet ou complément ?"
-     ],
-     "why": "Après le verbe help, complément : me."
+      "step": "Apply",
+      "title": "Complète avec le bon pronom",
+      "type": "gap",
+      "intro": "La personne et le rôle sont indiqués entre parenthèses.",
+      "items": [
+        {
+          "before": "I don't know Sarah. Do you know",
+          "verb": "elle, complément",
+          "after": "?",
+          "answers": [
+            "her"
+          ],
+          "hints": [
+            "Complément de know, au féminin."
+          ],
+          "why": "Complément féminin : her."
+        },
+        {
+          "before": "We love",
+          "verb": "nous, adj. possessif",
+          "after": "new teacher.",
+          "answers": [
+            "our"
+          ],
+          "hints": [
+            "Suivi d'un nom : adjectif possessif."
+          ],
+          "why": "Adjectif possessif de we : our."
+        },
+        {
+          "before": "These seats aren't ours, they're",
+          "verb": "eux, pronom possessif",
+          "after": ".",
+          "answers": [
+            "theirs"
+          ],
+          "hints": [
+            "Pas de nom après."
+          ],
+          "why": "Pronom possessif de they : theirs."
+        },
+        {
+          "before": "Be careful with the knife, you might cut",
+          "verb": "toi, réfléchi",
+          "after": "!",
+          "answers": [
+            "yourself"
+          ],
+          "hints": [
+            "L'action revient sur le sujet you (singulier)."
+          ],
+          "why": "Réfléchi de you (singulier) : yourself."
+        },
+        {
+          "before": "My parents are strict, but I love",
+          "verb": "eux, complément",
+          "after": ".",
+          "answers": [
+            "them"
+          ],
+          "hints": [
+            "Complément pluriel."
+          ],
+          "why": "Complément de they : them."
+        }
+      ]
     },
     {
-     "q": "That isn't my phone. Mine is black. Is it ___ ?",
-     "options": [
-      "your",
-      "yours"
-     ],
-     "answer": 1,
-     "hints": [
-      "Y a-t-il un nom après ?"
-     ],
-     "why": "Pas de nom après : pronom possessif yours."
+      "step": "Correct",
+      "title": "Grammar Detective",
+      "type": "detective",
+      "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+      "items": [
+        {
+          "tokens": [
+            "Lucy",
+            "lost",
+            "his",
+            "keys."
+          ],
+          "error": 2,
+          "fix": "Lucy lost her keys.",
+          "hints": [
+            "Qui est le possesseur ?"
+          ],
+          "why": "Lucy est une femme : her."
+        },
+        {
+          "tokens": [
+            "The cat",
+            "is licking",
+            "it's",
+            "paws."
+          ],
+          "error": 2,
+          "fix": "The cat is licking its paws.",
+          "hints": [
+            "It's = ?"
+          ],
+          "why": "Possession : its, sans apostrophe."
+        },
+        {
+          "tokens": [
+            "This",
+            "bike",
+            "is",
+            "my."
+          ],
+          "error": 3,
+          "fix": "This bike is mine.",
+          "hints": [
+            "Y a-t-il un nom après le possessif ?"
+          ],
+          "why": "Sans nom après : mine."
+        },
+        {
+          "tokens": [
+            "My brother and",
+            "me",
+            "are twins."
+          ],
+          "error": 1,
+          "fix": "My brother and I are twins.",
+          "hints": [
+            "Le pronom fait partie du sujet."
+          ],
+          "why": "Dans le sujet : I."
+        }
+      ]
     },
     {
-     "q": "The company changed ___ logo last year.",
-     "options": [
-      "its",
-      "it's"
-     ],
-     "answer": 0,
-     "hints": [
-      "It's = it is…"
-     ],
-     "why": "Possession d'une chose : its (sans apostrophe)."
-    },
-    {
-     "q": "They organised the whole party ___ .",
-     "options": [
-      "themself",
-      "themselves"
-     ],
-     "answer": 1,
-     "hints": [
-      "They est pluriel."
-     ],
-     "why": "They → themselves."
+      "step": "Reuse",
+      "title": "À toi d'écrire",
+      "type": "write",
+      "task": "Présente ta famille ou tes amis proches en 40 à 60 mots : ce qu'ils font, ce qui leur appartient, ce que vous faites ensemble.",
+      "min": 40,
+      "max": 60,
+      "criteria": [
+        "J'ai utilisé au moins trois sujets différents (I, he, she, we, they…).",
+        "J'ai utilisé his et her correctement (selon le possesseur).",
+        "J'ai utilisé au moins un pronom possessif (mine, hers, theirs…).",
+        "J'ai écrit I en majuscule partout."
+      ],
+      "toolbox": [
+        "My brother and I…",
+        "His favourite…",
+        "Her room is…",
+        "Ours is…",
+        "We often… together",
+        "by ourselves"
+      ],
+      "model": "My brother and I share a room. His side is always tidy, but mine is a mess! My sister has her own room, and she never lends us her laptop. My parents work a lot, so we often cook dinner ourselves. Our grandparents live next door, and their garden is bigger than ours."
     }
-   ]
-  },
-  {
-   "step": "Apply",
-   "title": "Complète avec le bon pronom",
-   "type": "gap",
-   "intro": "La personne et le rôle sont indiqués entre parenthèses.",
-   "items": [
+  ],
+  "checklist": [
+    "Je connais les cinq familles de pronoms.",
+    "J'accorde his / her avec le possesseur.",
+    "Je ne confonds plus its et it's.",
+    "J'écris toujours I en majuscule."
+  ],
+  "related": [
     {
-     "before": "I don't know Sarah. Do you know",
-     "verb": "elle, complément",
-     "after": "?",
-     "answers": [
-      "her"
-     ],
-     "hints": [
-      "Complément de know, au féminin."
-     ],
-     "why": "Complément féminin : her."
+      "id": "erreurs",
+      "title": "Erreurs fréquentes",
+      "href": "erreurs.html"
     },
     {
-     "before": "We love",
-     "verb": "nous, adj. possessif",
-     "after": "new teacher.",
-     "answers": [
-      "our"
-     ],
-     "hints": [
-      "Suivi d'un nom : adjectif possessif."
-     ],
-     "why": "Adjectif possessif de we : our."
-    },
-    {
-     "before": "These seats aren't ours, they're",
-     "verb": "eux, pronom possessif",
-     "after": ".",
-     "answers": [
-      "theirs"
-     ],
-     "hints": [
-      "Pas de nom après."
-     ],
-     "why": "Pronom possessif de they : theirs."
-    },
-    {
-     "before": "Be careful with the knife, you might cut",
-     "verb": "toi, réfléchi",
-     "after": "!",
-     "answers": [
-      "yourself"
-     ],
-     "hints": [
-      "L'action revient sur le sujet you (singulier)."
-     ],
-     "why": "Réfléchi de you (singulier) : yourself."
-    },
-    {
-     "before": "My parents are strict, but I love",
-     "verb": "eux, complément",
-     "after": ".",
-     "answers": [
-      "them"
-     ],
-     "hints": [
-      "Complément pluriel."
-     ],
-     "why": "Complément de they : them."
+      "id": "rappel-phrase",
+      "title": "Rappel : construire une phrase"
     }
-   ]
-  },
-  {
-   "step": "Correct",
-   "title": "Grammar Detective",
-   "type": "detective",
-   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
-   "items": [
-    {
-     "tokens": [
-      "Lucy",
-      "lost",
-      "his",
-      "keys."
-     ],
-     "error": 2,
-     "fix": "Lucy lost her keys.",
-     "hints": [
-      "Qui est le possesseur ?"
-     ],
-     "why": "Lucy est une femme : her."
-    },
-    {
-     "tokens": [
-      "The cat",
-      "is licking",
-      "it's",
-      "paws."
-     ],
-     "error": 2,
-     "fix": "The cat is licking its paws.",
-     "hints": [
-      "It's = ?"
-     ],
-     "why": "Possession : its, sans apostrophe."
-    },
-    {
-     "tokens": [
-      "This",
-      "bike",
-      "is",
-      "my."
-     ],
-     "error": 3,
-     "fix": "This bike is mine.",
-     "hints": [
-      "Y a-t-il un nom après le possessif ?"
-     ],
-     "why": "Sans nom après : mine."
-    },
-    {
-     "tokens": [
-      "My brother and",
-      "me",
-      "are twins."
-     ],
-     "error": 1,
-     "fix": "My brother and I are twins.",
-     "hints": [
-      "Le pronom fait partie du sujet."
-     ],
-     "why": "Dans le sujet : I."
-    }
-   ]
-  },
-  {
-   "step": "Reuse",
-   "title": "À toi d'écrire",
-   "type": "write",
-   "task": "Présente ta famille ou tes amis proches en 40 à 60 mots : ce qu'ils font, ce qui leur appartient, ce que vous faites ensemble.",
-   "min": 40,
-   "max": 60,
-   "criteria": [
-    "J'ai utilisé au moins trois sujets différents (I, he, she, we, they…).",
-    "J'ai utilisé his et her correctement (selon le possesseur).",
-    "J'ai utilisé au moins un pronom possessif (mine, hers, theirs…).",
-    "J'ai écrit I en majuscule partout."
-   ],
-   "toolbox": [
-    "My brother and I…",
-    "His favourite…",
-    "Her room is…",
-    "Ours is…",
-    "We often… together",
-    "by ourselves"
-   ],
-   "model": "My brother and I share a room. His side is always tidy, but mine is a mess! My sister has her own room, and she never lends us her laptop. My parents work a lot, so we often cook dinner ourselves. Our grandparents live next door, and their garden is bigger than ours."
-  }
- ],
- "checklist": [
-  "Je connais les cinq familles de pronoms.",
-  "J'accorde his / her avec le possesseur.",
-  "Je ne confonds plus its et it's.",
-  "J'écris toujours I en majuscule."
- ],
- "related": [
-  {
-   "id": "erreurs",
-   "title": "Erreurs fréquentes",
-   "href": "erreurs.html"
-  },
-  {
-   "id": "rappel-phrase",
-   "title": "Rappel : construire une phrase"
-  }
- ]
+  ],
+  "folder": "rappels"
 }

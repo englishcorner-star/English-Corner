@@ -1,0 +1,174 @@
+{
+ "id": "exo-a2-there-some",
+ "title": "There is / there are, some / any",
+ "rubric": "practice",
+ "folder": "a2",
+ "group": "Niveau A2",
+ "level": "A2",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "There is + singulier / indénombrable ; there are + pluriel.",
+  "Some : phrases affirmatives. Any : questions et négations."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ a cat in the garden.",
+     "options": [
+      "There is",
+      "There are"
+     ],
+     "answer": 0,
+     "why": "Singulier.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ any students in the room?",
+     "options": [
+      "Is there",
+      "Are there"
+     ],
+     "answer": 1,
+     "why": "Pluriel.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "There isn't ___ milk.",
+     "options": [
+      "some",
+      "any"
+     ],
+     "answer": 1,
+     "why": "Négation : any.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I bought ___ apples.",
+     "options": [
+      "some",
+      "any"
+     ],
+     "answer": 0,
+     "why": "Affirmatif : some.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Are there ___ shops near here?",
+     "options": [
+      "some",
+      "any"
+     ],
+     "answer": 1,
+     "why": "Question : any.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ a lot of people at the concert last night.",
+     "options": [
+      "There was",
+      "There were"
+     ],
+     "answer": 1,
+     "why": "Pluriel au passé.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "",
+     "verb": "il y a",
+     "after": " two bedrooms in my flat.",
+     "answers": [
+      "There are"
+     ],
+     "why": "Pluriel.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "We don't have ",
+     "verb": "de",
+     "after": " bread.",
+     "answers": [
+      "any"
+     ],
+     "why": "Négation.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "Would you like ",
+     "verb": "du",
+     "after": " tea?",
+     "answers": [
+      "some"
+     ],
+     "why": "Proposition : some.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "il y avait",
+     "after": " a storm yesterday.",
+     "answers": [
+      "There was"
+     ],
+     "why": "Singulier au passé.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "Is there ",
+     "verb": "du",
+     "after": " sugar in this cake?",
+     "answers": [
+      "any"
+     ],
+     "why": "Question : any.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "there-is-are",
+   "title": "There is / there are"
+  },
+  {
+   "id": "quantifieurs",
+   "title": "Les quantifieurs"
+  }
+ ]
+}

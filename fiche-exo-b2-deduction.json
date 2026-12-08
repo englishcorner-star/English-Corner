@@ -1,0 +1,164 @@
+{
+ "id": "exo-b2-deduction",
+ "title": "Les modaux de déduction (présent et passé)",
+ "rubric": "practice",
+ "folder": "b2",
+ "group": "Niveau B2",
+ "level": "B2",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Présent : must (sûrement), might / may / could (peut-être), can't (sûrement pas) + base verbale.",
+  "Passé : must have / might have / can't have + participe passé."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "He has a Ferrari. He ___ be rich.",
+     "options": [
+      "must",
+      "can't"
+     ],
+     "answer": 0,
+     "why": "Déduction sûre.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "She ___ be at home: I saw her in town five minutes ago.",
+     "options": [
+      "must",
+      "can't"
+     ],
+     "answer": 1,
+     "why": "Impossible.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I'm not sure where Paul is. He ___ be at the gym.",
+     "options": [
+      "might",
+      "must"
+     ],
+     "answer": 0,
+     "why": "Incertitude.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "The ground is wet. It ___ rained.",
+     "options": [
+      "must have",
+      "can't have"
+     ],
+     "answer": 0,
+     "why": "Déduction passée.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "He ___ stolen the money: he was abroad.",
+     "options": [
+      "must have",
+      "can't have"
+     ],
+     "answer": 1,
+     "why": "Impossible au passé.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "They're late. They ___ missed the train.",
+     "options": [
+      "might have",
+      "should"
+     ],
+     "answer": 0,
+     "why": "Hypothèse passée.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "You ",
+     "verb": "sûrement, être",
+     "after": " tired after such a long trip.",
+     "answers": [
+      "must be"
+     ],
+     "why": "Must + be.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "She didn't answer. She ",
+     "verb": "peut-être, ne pas entendre",
+     "after": " the phone.",
+     "answers": [
+      "might not have heard",
+      "may not have heard"
+     ],
+     "why": "Might not have + participe.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "That ",
+     "verb": "sûrement pas, être",
+     "after": " true!",
+     "answers": [
+      "can't be",
+      "cannot be"
+     ],
+     "why": "Can't + be.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "The door is open. Someone ",
+     "verb": "sûrement, oublier",
+     "after": " to lock it.",
+     "answers": [
+      "must have forgotten"
+     ],
+     "why": "Must have + participe.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "modaux",
+   "title": "Les modaux"
+  },
+  {
+   "id": "modaux-passe",
+   "title": "Les modaux au passé"
+  }
+ ]
+}

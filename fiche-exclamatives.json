@@ -1,0 +1,209 @@
+{
+ "id": "exclamatives",
+ "title": "Les phrases exclamatives (What a…! / How…! / such / so)",
+ "rubric": "toolbox",
+ "folder": "phrase",
+ "group": "La phrase",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Exprimer la surprise, l'admiration ou l'indignation : Quel beau film ! C'est tellement drôle !",
+ "sub": "Types de phrases",
+ "tables": [
+  {
+   "head": [
+    "Structure",
+    "S'emploie avec…",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "What a / an + (adj.) + nom singulier",
+     "nom dénombrable singulier",
+     "What a beautiful day!"
+    ],
+    [
+     "What + (adj.) + nom pluriel ou indénombrable",
+     "pluriel / indénombrable",
+     "What lovely flowers! / What awful weather!"
+    ],
+    [
+     "How + adjectif / adverbe",
+     "adjectif seul",
+     "How kind! / How fast he runs!"
+    ],
+    [
+     "so + adjectif / adverbe",
+     "adjectif seul",
+     "She is so funny!"
+    ],
+    [
+     "such a / an + (adj.) + nom singulier",
+     "nom singulier",
+     "It was such a good film!"
+    ],
+    [
+     "such + (adj.) + nom pluriel / indénombrable",
+     "pluriel / indénombrable",
+     "They are such nice people!"
+    ],
+    [
+     "so … that / such … that",
+     "conséquence",
+     "It was so cold that we stayed home."
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Les structures exclamatives"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "Y a-t-il un nom ? → what (a) / such (a). Seulement un adjectif ? → how / so.",
+  "N'oublie pas le a / an devant un nom singulier : What A nice idea! / such AN amazing trip.",
+  "Jamais de a avec un indénombrable : What bad weather! (et non What a bad weather!)."
+ ],
+ "mistakes": [
+  {
+   "wrong": "What beautiful day!",
+   "right": "What a beautiful day!",
+   "rule": "Nom singulier : what a."
+  },
+  {
+   "wrong": "It's such interesting!",
+   "right": "It's so interesting!",
+   "rule": "Adjectif seul : so."
+  },
+  {
+   "wrong": "What a bad weather!",
+   "right": "What bad weather!",
+   "rule": "Weather est indénombrable : pas de a."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ a great idea!",
+     "options": [
+      "How",
+      "What",
+      "So"
+     ],
+     "answer": 1,
+     "why": "Nom singulier : what a.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "The film was ___ boring!",
+     "options": [
+      "such",
+      "so",
+      "what"
+     ],
+     "answer": 1,
+     "why": "Adjectif seul : so.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "They are ___ good friends!",
+     "options": [
+      "such",
+      "so",
+      "such a"
+     ],
+     "answer": 0,
+     "why": "Nom pluriel : such.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ strange!",
+     "options": [
+      "How",
+      "What a",
+      "Such"
+     ],
+     "answer": 0,
+     "why": "Adjectif seul : how.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "It was ",
+     "verb": "un tel / si",
+     "after": " amazing concert!",
+     "answers": [
+      "such an"
+     ],
+     "why": "Nom singulier commençant par une voyelle : such an.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "Quel",
+     "after": " wonderful news!",
+     "answers": [
+      "What"
+     ],
+     "why": "News est indénombrable : what, sans a.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "She is",
+      "such",
+      "kind",
+      "with everyone!"
+     ],
+     "error": 1,
+     "fix": "She is so kind with everyone!",
+     "why": "Kind est un adjectif seul : so.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "emotions",
+   "title": "Exprimer ses émotions"
+  },
+  {
+   "id": "adjectifs",
+   "title": "Les adjectifs"
+  }
+ ]
+}

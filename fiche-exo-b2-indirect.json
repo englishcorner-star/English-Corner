@@ -1,0 +1,159 @@
+{
+ "id": "exo-b2-indirect",
+ "title": "Le discours indirect",
+ "rubric": "practice",
+ "folder": "b2",
+ "group": "Niveau B2",
+ "level": "B2",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "On recule les temps : present → prétérit, present perfect / prétérit → past perfect, will → would, can → could.",
+  "On adapte les pronoms et les repères de temps (tomorrow → the next day, here → there).",
+  "Questions : ordre sujet + verbe, if pour les questions fermées."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "« I'm tired. » → She said she ___ tired.",
+     "options": [
+      "is",
+      "was"
+     ],
+     "answer": 1,
+     "why": "Present → prétérit.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "« I will help you. » → He said he ___ help me.",
+     "options": [
+      "will",
+      "would"
+     ],
+     "answer": 1,
+     "why": "Will → would.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "« I have finished. » → She told me she ___ finished.",
+     "options": [
+      "has",
+      "had"
+     ],
+     "answer": 1,
+     "why": "Present perfect → past perfect.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "« Where do you live? » → He asked me where I ___.",
+     "options": [
+      "lived",
+      "did I live"
+     ],
+     "answer": 0,
+     "why": "Ordre sujet + verbe.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "« Are you coming? » → She asked ___ I was coming.",
+     "options": [
+      "that",
+      "if"
+     ],
+     "answer": 1,
+     "why": "Question fermée : if.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "He told ___ he was busy.",
+     "options": [
+      "me that",
+      "that"
+     ],
+     "answer": 0,
+     "why": "Tell + personne.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "« I can swim. » → He said he ",
+     "verb": "pouvoir",
+     "after": " swim.",
+     "answers": [
+      "could"
+     ],
+     "why": "Can → could.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "« We saw the film. » → They said they ",
+     "verb": "see",
+     "after": " the film.",
+     "answers": [
+      "had seen"
+     ],
+     "why": "Prétérit → past perfect.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "« Don't be late! » → Mum told me ",
+     "verb": "ne pas être",
+     "after": " late.",
+     "answers": [
+      "not to be"
+     ],
+     "why": "Ordre négatif : not to.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "« What time is it? » → She asked what time ",
+     "verb": "c'était",
+     "after": ".",
+     "answers": [
+      "it was"
+     ],
+     "why": "Sujet + verbe.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "questions-indirectes",
+   "title": "Les questions indirectes"
+  }
+ ]
+}

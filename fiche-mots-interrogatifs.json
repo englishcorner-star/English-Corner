@@ -1,0 +1,374 @@
+{
+ "id": "mots-interrogatifs",
+ "title": "Les mots interrogatifs (WH- words)",
+ "rubric": "toolbox",
+ "folder": "phrase",
+ "group": "La phrase",
+ "level": "A1–A2",
+ "status": "a_valider",
+ "goal": "Demander qui, quoi, où, quand, pourquoi, comment, combien… avec le bon mot et le bon ordre.",
+ "sub": "Questions et réponses",
+ "tables": [
+  {
+   "head": [
+    "Mot",
+    "Sens",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "What",
+     "que, quoi, quel",
+     "What do you want?"
+    ],
+    [
+     "Who",
+     "qui",
+     "Who is your teacher?"
+    ],
+    [
+     "Whom",
+     "qui (complément, soutenu)",
+     "Whom did you meet?"
+    ],
+    [
+     "Whose",
+     "à qui, de qui",
+     "Whose bag is this?"
+    ],
+    [
+     "Which",
+     "lequel, quel (choix limité)",
+     "Which colour do you prefer, red or blue?"
+    ],
+    [
+     "Where",
+     "où",
+     "Where do you live?"
+    ],
+    [
+     "When",
+     "quand",
+     "When does the film start?"
+    ],
+    [
+     "Why",
+     "pourquoi",
+     "Why are you late?"
+    ],
+    [
+     "How",
+     "comment",
+     "How do you go to school?"
+    ],
+    [
+     "How much",
+     "combien (indénombrable, prix)",
+     "How much is it? / How much water?"
+    ],
+    [
+     "How many",
+     "combien (dénombrable)",
+     "How many brothers have you got?"
+    ],
+    [
+     "How old",
+     "quel âge",
+     "How old are you?"
+    ],
+    [
+     "How long",
+     "combien de temps",
+     "How long does it take?"
+    ],
+    [
+     "How often",
+     "à quelle fréquence",
+     "How often do you play tennis?"
+    ],
+    [
+     "How far",
+     "à quelle distance",
+     "How far is the station?"
+    ],
+    [
+     "What time",
+     "à quelle heure",
+     "What time is it?"
+    ],
+    [
+     "What … like?",
+     "comment est… ? (description)",
+     "What is your town like?"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les mots interrogatifs"
+  },
+  {
+   "head": [
+    "Mot interrogatif",
+    "Auxiliaire",
+    "Sujet",
+    "Verbe",
+    "Complément"
+   ],
+   "rows": [
+    [
+     "Where",
+     "do",
+     "you",
+     "live",
+     "?"
+    ],
+    [
+     "What",
+     "did",
+     "she",
+     "say",
+     "?"
+    ],
+    [
+     "Why",
+     "are",
+     "they",
+     "laughing",
+     "?"
+    ],
+    [
+     "How long",
+     "have",
+     "you",
+     "known",
+     "him?"
+    ]
+   ],
+   "en": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "title": "L'ordre des mots : WH- + auxiliaire + sujet + verbe"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "Retiens la formule QASV : Question word + Auxiliaire + Sujet + Verbe.",
+  "Quand who / what est le SUJET, pas d'auxiliaire : Who called you? (quelqu'un t'a appelé) / What happened?",
+  "What ou which ? What = choix ouvert ; which = choix parmi quelques possibilités.",
+  "Comment est-il ? = What is he like? (et non How is he?, qui veut dire « comment va-t-il ? »)."
+ ],
+ "mistakes": [
+  {
+   "wrong": "Where you live?",
+   "right": "Where do you live?",
+   "rule": "Il faut un auxiliaire entre le mot interrogatif et le sujet."
+  },
+  {
+   "wrong": "Who did call you?",
+   "right": "Who called you?",
+   "rule": "Who sujet : pas d'auxiliaire."
+  },
+  {
+   "wrong": "How many money?",
+   "right": "How much money?",
+   "rule": "Money est indénombrable : how much."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ is your birthday? — In May.",
+     "options": [
+      "Where",
+      "When",
+      "Why"
+     ],
+     "answer": 1,
+     "why": "Une date : when.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ pens have you got?",
+     "options": [
+      "How much",
+      "How many"
+     ],
+     "answer": 1,
+     "why": "Pens est dénombrable.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ is this phone? — It's Tom's.",
+     "options": [
+      "Who",
+      "Whose",
+      "Which"
+     ],
+     "answer": 1,
+     "why": "Appartenance : whose.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ do you go to the gym? — Twice a week.",
+     "options": [
+      "How often",
+      "How long",
+      "How far"
+     ],
+     "answer": 0,
+     "why": "Fréquence : how often.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "What is your sister ___? — She's funny and kind.",
+     "options": [
+      "like",
+      "as",
+      "how"
+     ],
+     "answer": 0,
+     "why": "Description : What … like?",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "",
+     "verb": "Pourquoi",
+     "after": " are you crying?",
+     "answers": [
+      "Why",
+      "why"
+     ],
+     "why": "Pourquoi = why.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "Combien de temps",
+     "after": " does the journey take?",
+     "answers": [
+      "How long",
+      "how long"
+     ],
+     "why": "Durée = how long.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "Lequel",
+     "after": " bus goes to the centre, the 12 or the 15?",
+     "answers": [
+      "Which",
+      "which"
+     ],
+     "why": "Choix limité : which.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "Where",
+      "your parents",
+      "work?"
+     ],
+     "error": 1,
+     "fix": "Where do your parents work?",
+     "why": "Il manque l'auxiliaire do.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    },
+    {
+     "tokens": [
+      "Who",
+      "did",
+      "break",
+      "the window?"
+     ],
+     "error": 1,
+     "fix": "Who broke the window?",
+     "why": "Who est sujet : pas de did.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Tu vas interviewer un(e) nouvel(le) élève anglophone. Écris 6 questions différentes, chacune avec un mot interrogatif différent.",
+   "min": 25,
+   "max": 70,
+   "criteria": [
+    "J'utilise 6 mots interrogatifs différents.",
+    "Chaque question a un auxiliaire (sauf who / what sujets).",
+    "Mes questions finissent par un point d'interrogation."
+   ],
+   "toolbox": [
+    "Where",
+    "When",
+    "Why",
+    "How often",
+    "What … like?",
+    "Which"
+   ],
+   "model": "Where do you come from? When did you arrive in France? Why did your family move here? How often do you speak French at home? What is your old school like? Which subjects do you prefer?"
+  }
+ ],
+ "related": [
+  {
+   "id": "questions",
+   "title": "Poser des questions"
+  },
+  {
+   "id": "questions-indirectes",
+   "title": "Les questions indirectes"
+  },
+  {
+   "id": "auxiliaires",
+   "title": "Les auxiliaires"
+  }
+ ]
+}

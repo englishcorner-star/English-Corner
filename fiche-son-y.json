@@ -1,0 +1,117 @@
+{
+ "id": "son-y",
+ "title": "Tous les sons de la lettre Y",
+ "rubric": "sound",
+ "folder": "voyelles",
+ "group": "Les voyelles",
+ "level": "A1–A2",
+ "status": "a_valider",
+ "goal": "Y est tantôt une consonne, tantôt une voyelle : 4 sons à connaître.",
+ "sub": "La lettre Y",
+ "tables": [
+  {
+   "head": [
+    "Son",
+    "Quand ?",
+    "Exemples (clique pour écouter)"
+   ],
+   "rows": [
+    [
+     "/j/ (comme « y » dans « yaourt »)",
+     "Y au début d'un mot ou d'une syllabe : c'est une consonne",
+     "yes /jes/, you /juː/, year /jɪə/, yellow /ˈjeləʊ/, beyond /bɪˈjɒnd/"
+    ],
+    [
+     "/aɪ/ (« aïe »)",
+     "Y en fin de mot court ou accentué ; Y + consonne + E",
+     "my /maɪ/, by /baɪ/, why /waɪ/, cry /kraɪ/, July /dʒuˈlaɪ/, type /taɪp/, style /staɪl/"
+    ],
+    [
+     "/i/ (i bref)",
+     "Y en fin de mot de 2 syllabes ou plus, non accentué",
+     "happy /ˈhæpi/, city /ˈsɪti/, family /ˈfæməli/, very /ˈveri/"
+    ],
+    [
+     "/ɪ/ (i court)",
+     "Y au milieu d'un mot (souvent d'origine grecque)",
+     "gym /dʒɪm/, myth /mɪθ/, system /ˈsɪstəm/, typical /ˈtɪpɪkl/"
+    ],
+    [
+     "dans un groupe",
+     "AY /eɪ/, EY /eɪ/ ou /iː/, OY /ɔɪ/",
+     "day /deɪ/, they /ðeɪ/, key /kiː/, money /ˈmʌni/, boy /bɔɪ/"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Les sons de Y",
+   "say": [
+    2
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "En fin de mot : mot court (my, why, try) → /aɪ/ ; mot long non accentué (happy, funny) → /i/.",
+  "Comparer type /taɪp/ et typical /ˈtɪpɪkl/ : le même Y change de son !",
+  "Clique sur 🔊 pour écouter les exemples. Répète chaque mot à voix haute, en exagérant le son au début."
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Le Y de « happy » se prononce…",
+     "options": [
+      "/aɪ/",
+      "/i/"
+     ],
+     "answer": 1,
+     "why": "Fin de mot long → /i/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le Y de « why » se prononce…",
+     "options": [
+      "/aɪ/",
+      "/i/"
+     ],
+     "answer": 0,
+     "why": "Mot court → /aɪ/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Dans « yes », Y est…",
+     "options": [
+      "une voyelle",
+      "une consonne /j/"
+     ],
+     "answer": 1,
+     "why": "Début de mot → /j/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-i",
+   "title": "La lettre I"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

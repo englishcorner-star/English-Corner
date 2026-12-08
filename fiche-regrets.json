@@ -1,0 +1,163 @@
+{
+ "id": "regrets",
+ "title": "Exprimer des regrets",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Regretter ce qu'on a fait, ou pas fait.",
+ "sub": "Exprimer ses goûts et ses sentiments",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "I wish I had + participe passé",
+     "je regrette de ne pas avoir / j'aurais aimé",
+     "I wish I had studied more."
+    ],
+    [
+     "If only I hadn't…",
+     "si seulement je n'avais pas",
+     "If only I hadn't said that!"
+    ],
+    [
+     "I should have / shouldn't have…",
+     "j'aurais dû / je n'aurais pas dû",
+     "I shouldn't have lied."
+    ],
+    [
+     "I regret + V-ING",
+     "je regrette de",
+     "I regret leaving so early."
+    ],
+    [
+     "I'm sorry I…",
+     "je suis désolé de",
+     "I'm sorry I forgot your birthday."
+    ],
+    [
+     "It's a pity / a shame (that)…",
+     "c'est dommage que",
+     "It's a shame you couldn't come."
+    ],
+    [
+     "Looking back, …",
+     "avec le recul",
+     "Looking back, I made the wrong choice."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Regret sur le passé : I wish / If only + PAST PERFECT (had done).",
+  "Regret sur le présent : I wish + PRÉTÉRIT (I wish I was taller).",
+  "Regret + V-ING = regretter d'avoir fait."
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I wish I ___ to the party yesterday.",
+     "options": [
+      "went",
+      "had gone"
+     ],
+     "answer": 1,
+     "why": "Regret passé : past perfect.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I ___ have shouted at him. I'm sorry.",
+     "options": [
+      "should",
+      "shouldn't"
+     ],
+     "answer": 1,
+     "why": "Je n'aurais pas dû.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I regret ___ my old bike.",
+     "options": [
+      "selling",
+      "to sell"
+     ],
+     "answer": 0,
+     "why": "Regret + V-ING.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "If only I ",
+     "verb": "avoir écouté",
+     "after": " my parents!",
+     "answers": [
+      "had listened to",
+      "had listened"
+     ],
+     "why": "If only + past perfect.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Pense à une décision que tu regrettes. Explique ce que tu aurais dû faire.",
+   "min": 40,
+   "max": 100,
+   "criteria": [
+    "J'utilise au moins 3 structures de regret.",
+    "J'emploie le past perfect après wish / if only."
+   ],
+   "toolbox": [
+    "I wish I had…",
+    "I should have…",
+    "If only…"
+   ],
+   "model": "Last year, I chose not to go on the school trip to Scotland because I was shy. Looking back, it was a mistake. I wish I had gone with my friends: they had an amazing time. I should have been braver. If only I could go back in time!"
+  }
+ ],
+ "related": [
+  {
+   "id": "souhaits",
+   "title": "Exprimer ses souhaits"
+  },
+  {
+   "id": "modaux-passe",
+   "title": "Les modaux au passé"
+  }
+ ]
+}

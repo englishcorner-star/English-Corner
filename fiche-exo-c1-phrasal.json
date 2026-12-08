@@ -1,0 +1,158 @@
+{
+ "id": "exo-c1-phrasal",
+ "title": "Phrasal verbs et expressions idiomatiques",
+ "rubric": "practice",
+ "folder": "c1",
+ "group": "Niveau C1",
+ "level": "C1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Les phrasal verbs sont essentiels à un niveau avancé : ils remplacent souvent un verbe d'origine latine (cancel → call off, tolerate → put up with).",
+  "Avec un pronom complément, la particule se place après : call it off."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "The match was ___ because of the storm. (annulé)",
+     "options": [
+      "called off",
+      "called up"
+     ],
+     "answer": 0,
+     "why": "Call off = cancel.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I can't ___ this noise any longer. (supporter)",
+     "options": [
+      "put up with",
+      "put off"
+     ],
+     "answer": 0,
+     "why": "Put up with = tolerate.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Don't ___ until tomorrow what you can do today. (remettre)",
+     "options": [
+      "put off",
+      "put on"
+     ],
+     "answer": 0,
+     "why": "Put off = postpone.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "She ___ her mother: same eyes, same smile. (ressemble à)",
+     "options": [
+      "takes after",
+      "takes over"
+     ],
+     "answer": 0,
+     "why": "Take after = resemble.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "We need to ___ a solution quickly. (trouver)",
+     "options": [
+      "come up with",
+      "come across"
+     ],
+     "answer": 0,
+     "why": "Come up with = find.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "The company was ___ by a larger group. (racheté)",
+     "options": [
+      "taken over",
+      "taken after"
+     ],
+     "answer": 0,
+     "why": "Take over = buy, control.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "He finally ",
+     "verb": "abandonner, prétérit",
+     "after": " smoking.",
+     "answers": [
+      "gave up"
+     ],
+     "why": "Give up.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "I ",
+     "verb": "tomber sur, prétérit",
+     "after": " an old photo while tidying.",
+     "answers": [
+      "came across"
+     ],
+     "why": "Come across = trouver par hasard.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "Can you ",
+     "verb": "s'occuper de",
+     "after": " my plants?",
+     "answers": [
+      "look after"
+     ],
+     "why": "Look after.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "The meeting was cancelled. They ",
+     "verb": "l'ont annulée",
+     "after": ".",
+     "answers": [
+      "called it off"
+     ],
+     "why": "Pronom au milieu.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "phrasal-verbs",
+   "title": "Les phrasal verbs"
+  }
+ ]
+}

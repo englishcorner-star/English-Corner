@@ -1,0 +1,283 @@
+{
+ "id": "prep-moyen-cause",
+ "title": "Prépositions de moyen, de manière et de cause",
+ "rubric": "toolbox",
+ "folder": "prepositions",
+ "group": "Prépositions",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Dire comment on fait quelque chose (by, with, on foot…) et pourquoi (because of, due to, thanks to…).",
+ "tables": [
+  {
+   "head": [
+    "Préposition",
+    "Sens",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "by + moyen de transport",
+     "en",
+     "by car / by bus / by train / by plane / by bike"
+    ],
+    [
+     "on foot",
+     "à pied",
+     "I go to school on foot."
+    ],
+    [
+     "in / on + article + véhicule",
+     "dans / à bord de",
+     "in my car / on the bus / on the train"
+    ],
+    [
+     "by + V-ING",
+     "en (faisant)",
+     "You learn by practising."
+    ],
+    [
+     "with",
+     "avec (un instrument)",
+     "He cut it with a knife."
+    ],
+    [
+     "without",
+     "sans",
+     "She left without a word."
+    ],
+    [
+     "by + moyen de communication",
+     "par",
+     "by email / by phone / by post"
+    ],
+    [
+     "by + agent (passif)",
+     "par",
+     "written by Shakespeare"
+    ],
+    [
+     "like",
+     "comme (ressemblance)",
+     "He sings like a professional."
+    ],
+    [
+     "as",
+     "en tant que",
+     "She works as a nurse."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Le moyen et la manière"
+  },
+  {
+   "head": [
+    "Préposition",
+    "Sens",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "because of",
+     "à cause de",
+     "The match was cancelled because of the rain."
+    ],
+    [
+     "due to",
+     "en raison de, dû à",
+     "The delay was due to a strike."
+    ],
+    [
+     "owing to",
+     "en raison de (soutenu)",
+     "Owing to bad weather, the flight was delayed."
+    ],
+    [
+     "thanks to",
+     "grâce à",
+     "I passed thanks to your help."
+    ],
+    [
+     "out of",
+     "par (sentiment, motivation)",
+     "He did it out of curiosity."
+    ],
+    [
+     "for",
+     "pour (raison)",
+     "She was punished for lying."
+    ],
+    [
+     "from",
+     "de (cause physique)",
+     "He died from his injuries."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "La cause"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "Because + phrase (sujet + verbe) / because of + nom : because it rained / because of the rain.",
+  "By + transport, SANS article : by car. Avec un article ou un possessif, on change : in my car, on the train.",
+  "Like (comme, ressemblance) ≠ as (en tant que, fonction) : He works as a waiter / He eats like a pig.",
+  "Thanks to = cause positive ; because of = cause neutre ou négative."
+ ],
+ "mistakes": [
+  {
+   "wrong": "by foot",
+   "right": "on foot",
+   "rule": "À pied : on foot."
+  },
+  {
+   "wrong": "because the rain",
+   "right": "because of the rain",
+   "rule": "Because of + nom."
+  },
+  {
+   "wrong": "She works like a teacher.",
+   "right": "She works as a teacher.",
+   "rule": "Fonction : as."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I usually go to work ___ train.",
+     "options": [
+      "by",
+      "with",
+      "in"
+     ],
+     "answer": 0,
+     "why": "By + transport.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "The flight was cancelled ___ the storm.",
+     "options": [
+      "because",
+      "because of"
+     ],
+     "answer": 1,
+     "why": "Devant un nom : because of.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I got the job ___ my English.",
+     "options": [
+      "thanks to",
+      "because"
+     ],
+     "answer": 0,
+     "why": "Cause positive + nom.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "You can pay ___ card.",
+     "options": [
+      "by",
+      "with the"
+     ],
+     "answer": 0,
+     "why": "By card.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "He worked ___ a waiter last summer.",
+     "options": [
+      "like",
+      "as"
+     ],
+     "answer": 1,
+     "why": "Fonction : as.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "Send it to me ",
+     "verb": "par",
+     "after": " email.",
+     "answers": [
+      "by"
+     ],
+     "why": "By email.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "We walked there ",
+     "verb": "à pied",
+     "after": " .",
+     "answers": [
+      "on foot"
+     ],
+     "why": "On foot.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "The school",
+      "was closed",
+      "because",
+      "the snow."
+     ],
+     "error": 2,
+     "fix": "The school was closed because of the snow.",
+     "why": "Devant un nom : because of.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "connecteurs-cause",
+   "title": "Cause et conséquence"
+  },
+  {
+   "id": "voix-passive",
+   "title": "La voix passive"
+  }
+ ]
+}

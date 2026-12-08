@@ -1,0 +1,159 @@
+{
+ "id": "raconter",
+ "title": "Raconter un événement",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Raconter une histoire ou un souvenir de façon vivante et ordonnée.",
+ "sub": "Décrire et raconter",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Once / One day, …",
+     "un jour",
+     "One day, I found a wallet."
+    ],
+    [
+     "It all started when…",
+     "tout a commencé quand",
+     "It all started when my phone rang."
+    ],
+    [
+     "At first, …",
+     "au début",
+     "At first, I didn't notice anything."
+    ],
+    [
+     "Then / After that / Later, …",
+     "ensuite / après / plus tard",
+     "Then we went home."
+    ],
+    [
+     "Suddenly / All of a sudden, …",
+     "soudain",
+     "Suddenly, the lights went out."
+    ],
+    [
+     "Meanwhile, …",
+     "pendant ce temps",
+     "Meanwhile, my brother was asleep."
+    ],
+    [
+     "As soon as…",
+     "dès que",
+     "As soon as I arrived, it started to rain."
+    ],
+    [
+     "In the end / Eventually, …",
+     "finalement",
+     "In the end, everything was fine."
+    ],
+    [
+     "I will never forget…",
+     "je n'oublierai jamais",
+     "I will never forget that day."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Le récit se fait au PRÉTÉRIT ; le décor au past BE + ING (It was raining, people were waiting).",
+  "Pour une action antérieure, past perfect : When I arrived, the film had started.",
+  "Les connecteurs de temps rendent ton récit clair. Varie-les !",
+  "Eventually = finalement (au bout du compte) ; actually = en fait (faux ami)."
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___, a dog ran into the classroom!",
+     "options": [
+      "Suddenly",
+      "Actually"
+     ],
+     "answer": 0,
+     "why": "Soudain.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "When I got home, my parents ___ dinner.",
+     "options": [
+      "had already eaten",
+      "have already eaten"
+     ],
+     "answer": 0,
+     "why": "Antériorité : past perfect.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "It ___ when we left the house.",
+     "options": [
+      "was snowing",
+      "snowed always"
+     ],
+     "answer": 0,
+     "why": "Décor : past BE + ING.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Raconte un souvenir de vacances inoubliable.",
+   "min": 40,
+   "max": 100,
+   "criteria": [
+    "J'utilise le prétérit et le past BE + ING.",
+    "J'utilise au moins 4 connecteurs de temps.",
+    "Mon récit a une fin."
+   ],
+   "toolbox": [
+    "One day…",
+    "At first…",
+    "Suddenly…",
+    "In the end…"
+   ],
+   "model": "Last summer, we were camping in Brittany. One day, we decided to go kayaking. At first, everything was perfect: the sun was shining and the sea was calm. Suddenly, the wind started to blow and my kayak turned over! A fisherman helped me. In the end, we laughed a lot, and I will never forget that day."
+  }
+ ],
+ "related": [
+  {
+   "id": "past-be-ing",
+   "title": "Le past BE + ING"
+  },
+  {
+   "id": "preterit",
+   "title": "Le prétérit"
+  },
+  {
+   "id": "connecteurs-temps",
+   "title": "Connecteurs de temps"
+  }
+ ]
+}

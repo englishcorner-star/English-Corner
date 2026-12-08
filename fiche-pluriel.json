@@ -1,0 +1,282 @@
+{
+ "id": "pluriel",
+ "title": "Le pluriel des noms",
+ "rubric": "toolbox",
+ "folder": "rappels",
+ "group": "Rappels",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Mettre un nom au pluriel sans se tromper : -s, -es, -ies, -ves… et les pluriels irréguliers.",
+ "tables": [
+  {
+   "head": [
+    "Le nom se termine par…",
+    "Pluriel",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "la plupart des noms",
+     "+ S",
+     "a book → books, a car → cars, a day → days"
+    ],
+    [
+     "-S, -SS, -SH, -CH, -X, -Z",
+     "+ ES",
+     "a bus → buses, a glass → glasses, a dish → dishes, a watch → watches, a box → boxes"
+    ],
+    [
+     "consonne + Y",
+     "Y → IES",
+     "a city → cities, a baby → babies, a party → parties"
+    ],
+    [
+     "voyelle + Y",
+     "+ S",
+     "a boy → boys, a key → keys, a toy → toys"
+    ],
+    [
+     "-F, -FE",
+     "souvent → VES",
+     "a leaf → leaves, a knife → knives, a wife → wives, a half → halves (mais roofs, chefs)"
+    ],
+    [
+     "consonne + O",
+     "souvent + ES",
+     "a tomato → tomatoes, a potato → potatoes, a hero → heroes (mais photos, pianos)"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Les règles du pluriel"
+  },
+  {
+   "head": [
+    "Singulier",
+    "Pluriel",
+    "Traduction"
+   ],
+   "rows": [
+    [
+     "a man",
+     "men",
+     "homme(s)"
+    ],
+    [
+     "a woman",
+     "women",
+     "femme(s)"
+    ],
+    [
+     "a child",
+     "children",
+     "enfant(s)"
+    ],
+    [
+     "a person",
+     "people",
+     "personne(s), gens"
+    ],
+    [
+     "a foot",
+     "feet",
+     "pied(s)"
+    ],
+    [
+     "a tooth",
+     "teeth",
+     "dent(s)"
+    ],
+    [
+     "a mouse",
+     "mice",
+     "souris"
+    ],
+    [
+     "a fish",
+     "fish",
+     "poisson(s) (invariable)"
+    ],
+    [
+     "a sheep",
+     "sheep",
+     "mouton(s) (invariable)"
+    ]
+   ],
+   "en": [
+    0,
+    1
+   ],
+   "title": "Les pluriels irréguliers à connaître par cœur"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "Les adjectifs ne prennent JAMAIS de -s : two big dogs (et non bigs dogs).",
+  "Certains noms n'ont pas de pluriel (indénombrables) : information, advice, news, homework, furniture.",
+  "Certains noms sont toujours au pluriel : jeans, trousers, glasses, scissors, clothes.",
+  "Le -S du pluriel se prononce /s/, /z/ ou /ɪz/ : voir la fiche « Le -S final » dans Sound & Speak."
+ ],
+ "mistakes": [
+  {
+   "wrong": "two childs",
+   "right": "two children",
+   "rule": "Pluriel irrégulier."
+  },
+  {
+   "wrong": "three citys",
+   "right": "three cities",
+   "rule": "Consonne + Y → IES."
+  },
+  {
+   "wrong": "some informations",
+   "right": "some information",
+   "rule": "Indénombrable."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Le pluriel de « box » :",
+     "options": [
+      "boxs",
+      "boxes"
+     ],
+     "answer": 1,
+     "why": "-X → + ES.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le pluriel de « baby » :",
+     "options": [
+      "babys",
+      "babies"
+     ],
+     "answer": 1,
+     "why": "Consonne + Y → IES.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le pluriel de « woman » :",
+     "options": [
+      "womans",
+      "women"
+     ],
+     "answer": 1,
+     "why": "Irrégulier.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le pluriel de « key » :",
+     "options": [
+      "keys",
+      "keies"
+     ],
+     "answer": 0,
+     "why": "Voyelle + Y → + S.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le pluriel de « knife » :",
+     "options": [
+      "knifes",
+      "knives"
+     ],
+     "answer": 1,
+     "why": "-FE → VES.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I have two ",
+     "verb": "child",
+     "after": ".",
+     "answers": [
+      "children"
+     ],
+     "why": "Child → children.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "We bought some ",
+     "verb": "tomato",
+     "after": ".",
+     "answers": [
+      "tomatoes"
+     ],
+     "why": "Consonne + O → + ES.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "There are many ",
+     "verb": "party",
+     "after": " this weekend.",
+     "answers": [
+      "parties"
+     ],
+     "why": "Y → IES.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "My",
+      "foots",
+      "are cold."
+     ],
+     "error": 1,
+     "fix": "My feet are cold.",
+     "why": "Foot → feet.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "err-a-singulier",
+   "title": "A + singulier, rien + pluriel"
+  },
+  {
+   "id": "err-indenombrables",
+   "title": "Les indénombrables"
+  }
+ ]
+}

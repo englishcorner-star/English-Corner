@@ -1,0 +1,134 @@
+{
+ "id": "demander-precisions",
+ "title": "Demander des précisions",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Obtenir plus d'informations quand quelque chose n'est pas clair.",
+ "sub": "Interagir",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "What do you mean by…?",
+     "qu'entends-tu par… ?",
+     "What do you mean by \"soon\"?"
+    ],
+    [
+     "Could you explain…?",
+     "pourrais-tu expliquer… ?",
+     "Could you explain how it works?"
+    ],
+    [
+     "Could you be more specific?",
+     "pourrais-tu être plus précis ?",
+     "Could you be more specific about the dates?"
+    ],
+    [
+     "Can you give me an example?",
+     "peux-tu me donner un exemple ?",
+     "Can you give me an example, please?"
+    ],
+    [
+     "What exactly…?",
+     "que… exactement ?",
+     "What exactly happened?"
+    ],
+    [
+     "Do you mean that…?",
+     "tu veux dire que… ?",
+     "Do you mean that we can leave?"
+    ],
+    [
+     "Could you tell me more about…?",
+     "pourrais-tu m'en dire plus sur… ?",
+     "Could you tell me more about the job?"
+    ],
+    [
+     "Just to be clear, …",
+     "pour être sûr de bien comprendre",
+     "Just to be clear, the test is on Monday?"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Demander des précisions montre que tu écoutes : c'est très valorisé en interaction orale.",
+  "Utilise could pour rester poli.",
+  "Reformule pour vérifier : So, if I understand correctly, …"
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "What do you ___ by that?",
+     "options": [
+      "mean",
+      "want say",
+      "say"
+     ],
+     "answer": 0,
+     "why": "What do you mean?",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Could you be more ___?",
+     "options": [
+      "specific",
+      "precisely"
+     ],
+     "answer": 0,
+     "why": "Be more specific.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Could you tell me more ___ it?",
+     "options": [
+      "about",
+      "of"
+     ],
+     "answer": 0,
+     "why": "Tell me more about.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "demander-reformulation",
+   "title": "Demander une reformulation"
+  },
+  {
+   "id": "questions-indirectes",
+   "title": "Les questions indirectes"
+  },
+  {
+   "id": "politesse",
+   "title": "Exprimer la politesse"
+  }
+ ]
+}

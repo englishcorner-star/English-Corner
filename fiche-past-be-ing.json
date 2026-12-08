@@ -1,0 +1,253 @@
+{
+ "id": "past-be-ing",
+ "title": "Le past BE + ING (I was doing)",
+ "rubric": "toolbox",
+ "folder": "temps",
+ "group": "Temps et aspects",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Décrire une action en cours à un moment du passé, poser le décor d'un récit, ou dire ce qu'on faisait quand quelque chose est arrivé.",
+ "sub": "Le passé",
+ "learn": [
+  "Former le past BE + ING.",
+  "L'utiliser pour une action en cours dans le passé.",
+  "Le combiner avec le prétérit (when / while)."
+ ],
+ "tables": [
+  {
+   "head": [
+    "Forme",
+    "Construction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Affirmatif",
+     "sujet + was / were + V-ING",
+     "I was reading. / They were playing."
+    ],
+    [
+     "Négatif",
+     "sujet + wasn't / weren't + V-ING",
+     "She wasn't listening."
+    ],
+    [
+     "Question",
+     "Was / Were + sujet + V-ING ?",
+     "What were you doing at 8?"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Construction"
+  },
+  {
+   "head": [
+    "Situation",
+    "Exemple",
+    "Pourquoi ?"
+   ],
+   "rows": [
+    [
+     "Action en cours à un moment précis",
+     "At 9 pm, I was watching TV.",
+     "on « zoome » sur l'action en déroulement"
+    ],
+    [
+     "Action interrompue",
+     "I was having a shower when the phone rang.",
+     "action longue (BE + ING) + action courte (prétérit)"
+    ],
+    [
+     "Deux actions simultanées",
+     "While I was cooking, he was setting the table.",
+     "deux actions longues en parallèle"
+    ],
+    [
+     "Décor d'un récit",
+     "The sun was shining and birds were singing.",
+     "on plante le décor avant les événements"
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Quand l'utiliser ?"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "Pense « imparfait de déroulement » : je faisais, j'étais en train de faire → was / were + V-ING.",
+  "Action longue = BE + ING ; action courte qui l'interrompt = prétérit. When + action courte, while + action longue.",
+  "Les verbes d'état (know, like, want, believe…) ne se mettent pas à la forme BE + ING : I knew (pas I was knowing)."
+ ],
+ "mistakes": [
+  {
+   "wrong": "I was watch TV.",
+   "right": "I was watching TV.",
+   "rule": "N'oublie pas -ing."
+  },
+  {
+   "wrong": "They was playing.",
+   "right": "They were playing.",
+   "rule": "They → were."
+  },
+  {
+   "wrong": "When I was arriving, he left.",
+   "right": "When I arrived, he was leaving.",
+   "rule": "L'action courte se met au prétérit."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "What ___ you doing at midnight?",
+     "options": [
+      "was",
+      "were",
+      "did"
+     ],
+     "answer": 1,
+     "why": "You → were.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I ___ my homework when you called.",
+     "options": [
+      "did",
+      "was doing",
+      "do"
+     ],
+     "answer": 1,
+     "why": "Action en cours, interrompue.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ she was sleeping, someone knocked.",
+     "options": [
+      "While",
+      "During",
+      "For"
+     ],
+     "answer": 0,
+     "why": "While + action longue.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "He ___ the answer.",
+     "options": [
+      "was knowing",
+      "knew"
+     ],
+     "answer": 1,
+     "why": "Know est un verbe d'état.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "At 7 o'clock, we ",
+     "verb": "dîner",
+     "after": ".",
+     "answers": [
+      "were having dinner",
+      "were eating dinner",
+      "were eating"
+     ],
+     "why": "Action en cours : were + V-ING.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "She was walking home when it ",
+     "verb": "commencer, prétérit",
+     "after": " to rain.",
+     "answers": [
+      "started",
+      "began"
+     ],
+     "why": "Action courte : prétérit.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "While",
+      "I",
+      "was walked",
+      "to school, I saw a fox."
+     ],
+     "error": 2,
+     "fix": "While I was walking to school, I saw a fox.",
+     "why": "Was + V-ING.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Raconte le début d'une histoire mystérieuse : plante le décor (ce qui se passait), puis fais survenir un événement.",
+   "min": 40,
+   "max": 90,
+   "criteria": [
+    "J'utilise au moins 3 verbes au past BE + ING pour le décor.",
+    "J'utilise when ou while.",
+    "L'événement soudain est au prétérit."
+   ],
+   "toolbox": [
+    "was / were + V-ING",
+    "when",
+    "while",
+    "suddenly"
+   ],
+   "model": "It was a cold night in November. The wind was blowing and the rain was falling on the old house. I was reading in my bedroom while my parents were watching a film downstairs. Suddenly, all the lights went out and someone knocked at the door."
+  }
+ ],
+ "related": [
+  {
+   "id": "preterit",
+   "title": "Le prétérit"
+  },
+  {
+   "id": "used-to",
+   "title": "Used to / would"
+  },
+  {
+   "id": "raconter",
+   "title": "Raconter un événement"
+  }
+ ]
+}

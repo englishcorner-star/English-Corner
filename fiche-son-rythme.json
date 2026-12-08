@@ -1,0 +1,118 @@
+{
+ "id": "son-rythme",
+ "title": "Le rythme et l'intonation de la phrase",
+ "rubric": "sound",
+ "folder": "accent",
+ "group": "Accent tonique et rythme",
+ "level": "A2–B2",
+ "status": "a_valider",
+ "goal": "Faire « danser » ta phrase comme un anglophone : accentuer les mots importants, réduire les autres, et monter ou descendre la voix au bon moment.",
+ "tables": [
+  {
+   "head": [
+    "Règle",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "On accentue les mots « pleins » : noms, verbes principaux, adjectifs, adverbes, mots interrogatifs, négations.",
+     "I WANT to BUY a NEW CAR."
+    ],
+    [
+     "On réduit les mots grammaticaux : articles, prépositions, pronoms, auxiliaires (avec un schwa).",
+     "I want tə buy ə new car."
+    ],
+    [
+     "Le temps entre deux accents reste à peu près le même : plus il y a de petits mots, plus on les prononce vite.",
+     "CATS EAT FISH. / The CATS have EAten the FISH."
+    ],
+    [
+     "Déplacer l'accent change le sens de la phrase.",
+     "I didn't TAKE your bike (je l'ai emprunté) / I didn't take YOUR bike (j'ai pris un autre)."
+    ],
+    [
+     "Intonation DESCENDANTE ↘ : affirmations, ordres, questions avec WH-.",
+     "I live in Paris. ↘ / Where do you live? ↘"
+    ],
+    [
+     "Intonation MONTANTE ↗ : questions fermées (yes / no), surprise, liste pas finie.",
+     "Do you like it? ↗ / Really? ↗"
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Le rythme et la mélodie",
+   "say": [
+    1
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Le français est « syllabique » : chaque syllabe a la même durée (ta-ta-ta-ta). L'anglais est « accentuel » : il saute d'accent en accent (TA-ta-ta-TA-ta-TA). C'est pour ça qu'on a l'impression que les anglophones « avalent » des mots.",
+  "Entraîne-toi en tapant dans tes mains sur chaque mot accentué, puis glisse les petits mots entre les tapes.",
+  "Une question en WH- (Where, What, Why…) DESCEND à la fin. Beaucoup de francophones la font monter, à tort."
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Dans « I want to buy a car », quels mots sont accentués ?",
+     "options": [
+      "want, buy, car",
+      "I, to, a"
+     ],
+     "answer": 0,
+     "why": "Les mots pleins.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Where do you live? » : à la fin, la voix…",
+     "options": [
+      "monte",
+      "descend"
+     ],
+     "answer": 1,
+     "why": "Question WH- → descendante.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Do you like jazz? » : à la fin, la voix…",
+     "options": [
+      "monte",
+      "descend"
+     ],
+     "answer": 0,
+     "why": "Question fermée → montante.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-formes-faibles",
+   "title": "Les formes faibles"
+  },
+  {
+   "id": "son-linking",
+   "title": "Les liaisons"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

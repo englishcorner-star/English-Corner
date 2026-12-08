@@ -1,0 +1,175 @@
+{
+ "id": "gouts",
+ "title": "Exprimer ses goûts",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "A1–A2",
+ "status": "a_valider",
+ "goal": "Dire ce qu'on aime, adore, déteste… avec des nuances.",
+ "sub": "Exprimer ses goûts et ses sentiments",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "I love / I adore…",
+     "j'adore",
+     "I love music."
+    ],
+    [
+     "I'm really into…",
+     "je suis à fond dans",
+     "I'm really into manga."
+    ],
+    [
+     "I'm keen on / fond of…",
+     "j'aime bien, je suis fan de",
+     "I'm keen on photography."
+    ],
+    [
+     "I like / I enjoy…",
+     "j'aime / j'apprécie",
+     "I enjoy cooking."
+    ],
+    [
+     "I don't mind…",
+     "ça ne me dérange pas",
+     "I don't mind doing the dishes."
+    ],
+    [
+     "I'm not very keen on…",
+     "je n'aime pas trop",
+     "I'm not very keen on sport."
+    ],
+    [
+     "I don't like / dislike…",
+     "je n'aime pas",
+     "I don't like horror films."
+    ],
+    [
+     "I hate / I can't stand…",
+     "je déteste / je ne supporte pas",
+     "I can't stand waiting."
+    ],
+    [
+     "… is not my cup of tea",
+     "ce n'est pas mon truc",
+     "Opera is not my cup of tea."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Après love, like, hate, enjoy, don't mind, can't stand : V-ING (I enjoy reading).",
+  "Keen on, fond of, into sont suivis d'un nom ou de V-ING.",
+  "Évite de répéter I like : varie avec les nuances du tableau."
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I can't stand ___ up early.",
+     "options": [
+      "get",
+      "getting",
+      "to getting"
+     ],
+     "answer": 1,
+     "why": "Can't stand + V-ING.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "She's very keen ___ dancing.",
+     "options": [
+      "of",
+      "on",
+      "in"
+     ],
+     "answer": 1,
+     "why": "Keen on.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Jazz is not my cup ___ tea.",
+     "options": [
+      "of",
+      "for"
+     ],
+     "answer": 0,
+     "why": "Not my cup of tea.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I really enjoy ",
+     "verb": "voyager",
+     "after": " .",
+     "answers": [
+      "travelling",
+      "traveling"
+     ],
+     "why": "Enjoy + V-ING.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Présente tes goûts : 2 choses que tu adores, 1 qui t'est égale, 2 que tu détestes.",
+   "min": 40,
+   "max": 100,
+   "criteria": [
+    "J'utilise au moins 5 expressions différentes.",
+    "Je mets V-ING après les verbes de goût."
+   ],
+   "toolbox": [
+    "I'm really into…",
+    "I don't mind…",
+    "I can't stand…"
+   ],
+   "model": "I'm really into video games and I love cooking with my dad. I don't mind doing the housework, it's not a big deal. However, I can't stand getting up early on Saturdays, and shopping is definitely not my cup of tea."
+  }
+ ],
+ "related": [
+  {
+   "id": "preferences",
+   "title": "Exprimer ses préférences"
+  },
+  {
+   "id": "infinitif-to",
+   "title": "Infinitif ou V-ING"
+  }
+ ]
+}

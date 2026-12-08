@@ -1,0 +1,133 @@
+{
+ "id": "son-sh-ch",
+ "title": "SH, CH, TCH, J, -TION : les sons chuintants",
+ "rubric": "sound",
+ "folder": "consonnes",
+ "group": "Les consonnes et groupes de lettres",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Savoir quand on entend /ʃ/ (she), /tʃ/ (cheese), /ʒ/ (television) ou /dʒ/ (jam), et les pièges du CH.",
+ "tables": [
+  {
+   "head": [
+    "Son",
+    "Quand ?",
+    "Exemples (clique pour écouter)"
+   ],
+   "rows": [
+    [
+     "/ʃ/ (comme « ch » dans « chat »)",
+     "SH ; -TION, -SSION, -CIAL, -CIOUS ; SU dans sure, sugar ; CH dans les mots d'origine française",
+     "she /ʃiː/, fish /fɪʃ/, nation /ˈneɪʃn/, mission /ˈmɪʃn/, special /ˈspeʃl/, sure /ʃɔː/, chef /ʃef/, machine /məˈʃiːn/"
+    ],
+    [
+     "/tʃ/ (« tch »)",
+     "CH ; TCH ; -TURE ; T + U",
+     "cheese /tʃiːz/, child /tʃaɪld/, watch /wɒtʃ/, kitchen /ˈkɪtʃɪn/, picture /ˈpɪktʃə/, future /ˈfjuːtʃə/, natural /ˈnætʃrəl/"
+    ],
+    [
+     "/k/",
+     "CH dans les mots d'origine grecque",
+     "school /skuːl/, chemistry /ˈkemɪstri/, character /ˈkærəktə/, stomach /ˈstʌmək/, Christmas /ˈkrɪsməs/"
+    ],
+    [
+     "/ʒ/ (comme « j » dans « jour »)",
+     "-SION après une voyelle ; -SURE ; -SUAL ; -GE final (mots français)",
+     "television /ˈtelɪvɪʒn/, decision /dɪˈsɪʒn/, measure /ˈmeʒə/, usual /ˈjuːʒuəl/, garage /ˈɡærɑːʒ/"
+    ],
+    [
+     "/dʒ/ (« dj »)",
+     "J ; G + E, I, Y ; -DGE ; -GE final",
+     "jam /dʒæm/, job /dʒɒb/, giant /ˈdʒaɪənt/, gym /dʒɪm/, bridge /brɪdʒ/, age /eɪdʒ/, change /tʃeɪndʒ/"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Les sons chuintants",
+   "say": [
+    2
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Le J anglais n'est JAMAIS le « j » de « jour » : c'est « dj ». Jam = « djam », John = « djonn ».",
+  "-TION se prononce /ʃn/ : « cheunn » très court. Information = « in-feu-MÉ-cheunn ».",
+  "CH = « tch » dans 9 cas sur 10. Mais méfie-toi des mots scientifiques (/k/ : school, chemistry, technology) et des mots français (/ʃ/ : chef, champagne, parachute).",
+  "Clique sur 🔊 pour écouter les exemples. Répète chaque mot à voix haute, en exagérant le son au début."
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "« Jam » commence par…",
+     "options": [
+      "/ʒ/ comme « jour »",
+      "/dʒ/ « dj »"
+     ],
+     "answer": 1,
+     "why": "J = /dʒ/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le CH de « school » se prononce…",
+     "options": [
+      "/tʃ/",
+      "/k/"
+     ],
+     "answer": 1,
+     "why": "Mot d'origine grecque → /k/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Picture » se prononce…",
+     "options": [
+      "/ˈpɪktʃə/",
+      "/ˈpɪktjʊə/"
+     ],
+     "answer": 0,
+     "why": "-TURE → /tʃə/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le SI de « television » se prononce…",
+     "options": [
+      "/ʒ/",
+      "/s/"
+     ],
+     "answer": 0,
+     "why": "-SION après voyelle → /ʒ/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-muettes",
+   "title": "Lettres muettes"
+  },
+  {
+   "id": "son-th",
+   "title": "Le TH"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

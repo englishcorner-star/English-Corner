@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le tableau des 44 sons de l'anglais — The English Corner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<style>
+.head{background:var(--sound);color:var(--sound-ink)}
+.head p{font-size:19px;max-width:64ch;margin:.4em 0 0}
+.crumb{font-size:15px;font-weight:700;margin-bottom:14px}.crumb a{color:inherit}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:26px;align-items:start}
+@media(max-width:960px){.layout{grid-template-columns:minmax(0,1fr)}}
+.grp h2{font-size:22px;margin:26px 0 12px}.grp:first-child h2{margin-top:0}
+.keys{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px}
+.key{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 6px 10px;border-radius:18px;border:1px solid var(--line);background:var(--paper);min-height:0;font-weight:400;box-shadow:var(--shadow)}
+.key .s{font-family:'Charis SIL','Doulos SIL','Gentium Plus','Lucida Sans Unicode','Segoe UI',serif;font-size:30px;font-weight:600;line-height:1.1}
+.key .w{font-size:14px;color:var(--muted)}
+.key.on{background:var(--sound);border-color:var(--sound-ink);color:var(--sound-ink)}
+.key.on .w{color:inherit}
+.g-vc .key{border-top:5px solid var(--toolbox)}.g-vl .key{border-top:5px solid var(--vocab)}.g-dp .key{border-top:5px solid var(--level)}.g-co .key{border-top:5px solid var(--strat)}
+.card.det{position:sticky;top:90px;padding:24px;border-radius:28px}
+.det .big{font-family:'Charis SIL','Doulos SIL','Gentium Plus','Lucida Sans Unicode','Segoe UI',serif;font-size:72px;line-height:1;margin:0;color:var(--sound-ink)}
+.det .word{font-family:Fraunces,serif;font-size:36px;margin:10px 0 0}
+.det .word mark{background:var(--sound);color:var(--sound-ink);border-radius:6px;padding:0 3px}
+.det .ipa{font-size:22px;color:var(--muted);margin:2px 0 12px}
+.det .play{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.det dl{margin:14px 0 0;display:grid;gap:10px}
+.det dt{font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.det dd{margin:0}
+.more{display:flex;gap:8px;flex-wrap:wrap}
+.more button{min-height:36px;padding:4px 12px;font-size:15px;border-color:var(--line)}
+</style>
+<section class="band head" id="head"><div class="wrap">
+  <p class="crumb"><a href="sound.html">Sound & Speak</a> · L'alphabet phonétique</p>
+  <h1>Les 44 sons de l'anglais</h1>
+  <p>Clique sur un symbole : tu entends le son dans un mot, d'abord lentement puis normalement. Tu vois aussi comment ce son s'écrit et comment le faire. Prononciation britannique.</p>
+</div></section>
+<section class="band"><div class="wrap layout">
+  <div id="grid"><p class="muted">Chargement…</p></div>
+  <aside class="card det" id="det" aria-live="polite"><p class="muted" style="margin:0">Clique sur un symbole pour l'écouter.</p></aside>
+</div></section>
+</main>
+<script src="site.js"></script>
+<script>
+{
+  const {esc, icon, frame, data, speak, deco} = EC;
+  frame('sound.html');
+  deco(document.getElementById('head'), ['sound', 'speaker', 'bulb', 'sound', 'check', 'speaker']);
+  const G = {'Voyelles courtes': 'vc', 'Voyelles longues': 'vl', 'Diphtongues': 'dp', 'Consonnes': 'co'};
+  const INTRO = {'Voyelles courtes': 'Brèves et détendues.', 'Voyelles longues': 'Le signe ː indique une voyelle longue.', 'Diphtongues': 'Deux sons qui glissent l\'un vers l\'autre.', 'Consonnes': 'Les sons en couleur n\'existent pas en français.'};
+  let S = [];
+  const slow = async w => { await speak(w, .55); await new Promise(r => setTimeout(r, 350)); await speak(w, .9); };
+  function show(i) {
+    const s = S[i];
+    document.querySelectorAll('.key').forEach(k => k.classList.toggle('on', +k.dataset.i === i));
+    const word = esc(s.mark).replace('[', '<mark>').replace(']', '</mark>');
+    document.getElementById('det').innerHTML = `<p class="big">/${esc(s.sym)}/</p>
+      <p class="word" lang="en">${word}</p><p class="ipa">${esc(s.ipa)}</p>
+      <div class="play"><button type="button" class="primary" id="p1">${icon('speaker')} Écouter (lent puis normal)</button><button type="button" id="p2">Normal</button></div>
+      <dl><dt>Comment le faire</dt><dd>${esc(s.fr)}</dd>
+      <dt>Comment il s'écrit</dt><dd lang="en">${esc(s.spell)}</dd>
+      <dt>D'autres mots avec ce son</dt><dd class="more">${s.more.map(m => `<button type="button" lang="en" data-w="${esc(m)}">${icon('speaker')} ${esc(m)}</button>`).join('')}</dd></dl>`;
+    document.getElementById('p1').onclick = () => slow(s.word);
+    document.getElementById('p2').onclick = () => speak(s.word);
+    document.querySelectorAll('.more button').forEach(b => b.onclick = () => speak(b.dataset.w, .8));
+    slow(s.word);
+    if (innerWidth < 960) document.getElementById('det').scrollIntoView({behavior: 'smooth', block: 'start'});
+  }
+  data('phonemes.json').then(d => {
+    S = d.sounds;
+    const groups = [...new Set(S.map(s => s.group))];
+    document.getElementById('grid').innerHTML = groups.map(g => `<div class="grp g-${G[g]}"><h2>${esc(g)}</h2><p class="muted small" style="margin:-6px 0 12px">${esc(INTRO[g])}</p><div class="keys">
+      ${S.map((s, i) => s.group === g ? `<button type="button" class="key" data-i="${i}" aria-label="Son ${esc(s.sym)} comme dans ${esc(s.word)}"${/n'existe pas/.test(s.fr) ? ' style="background:var(--level)"' : ''}><span class="s">${esc(s.sym)}</span><span class="w" lang="en">${esc(s.word)}</span></button>` : '').join('')}</div></div>`).join('');
+    document.getElementById('grid').addEventListener('click', e => { const b = e.target.closest('.key'); if (b) show(+b.dataset.i); });
+  }).catch(() => document.getElementById('grid').innerHTML = '<p>Le tableau n\'a pas pu être chargé.</p>');
+}
+</script>
+</body>
+</html>

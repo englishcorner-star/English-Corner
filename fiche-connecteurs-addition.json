@@ -1,0 +1,261 @@
+{
+ "id": "connecteurs-addition",
+ "title": "Connecteurs d'addition et d'illustration",
+ "rubric": "toolbox",
+ "folder": "connecteurs",
+ "group": "Connecteurs",
+ "level": "A2–B2",
+ "status": "a_valider",
+ "goal": "Ajouter une idée (furthermore, moreover) et donner un exemple (for example, for instance, such as).",
+ "tables": [
+  {
+   "head": [
+    "Connecteur",
+    "Traduction",
+    "Registre",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "and / also / too",
+     "et / aussi",
+     "courant",
+     "She is clever and funny. / I also like jazz. / I like jazz too."
+    ],
+    [
+     "as well as",
+     "ainsi que",
+     "courant",
+     "He speaks Spanish as well as English."
+    ],
+    [
+     "in addition (to)",
+     "en plus (de)",
+     "neutre",
+     "In addition, the town has a cinema."
+    ],
+    [
+     "what is more",
+     "qui plus est",
+     "neutre",
+     "What's more, it's free!"
+    ],
+    [
+     "besides",
+     "d'ailleurs, en plus",
+     "neutre",
+     "Besides, it's too late."
+    ],
+    [
+     "furthermore",
+     "de plus, en outre",
+     "soutenu (écrit)",
+     "Furthermore, the project is cheap."
+    ],
+    [
+     "moreover",
+     "de plus, par ailleurs",
+     "soutenu (écrit)",
+     "Moreover, many experts agree."
+    ],
+    [
+     "not only … but also",
+     "non seulement … mais aussi",
+     "neutre",
+     "It is not only cheap but also healthy."
+    ]
+   ],
+   "en": [
+    0,
+    3
+   ],
+   "title": "Ajouter une idée"
+  },
+  {
+   "head": [
+    "Connecteur",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "for example / for instance",
+     "par exemple",
+     "Some animals, for example / for instance bees, are in danger."
+    ],
+    [
+     "such as",
+     "tel(le)s que, comme",
+     "sports such as rugby and hockey"
+    ],
+    [
+     "like",
+     "comme (oral)",
+     "fruit like apples and pears"
+    ],
+    [
+     "e.g.",
+     "ex. (écrit, abréviation)",
+     "citrus fruits (e.g. lemons)"
+    ],
+    [
+     "in particular / especially",
+     "en particulier, surtout",
+     "I love music, especially jazz."
+    ],
+    [
+     "to illustrate this",
+     "pour illustrer cela",
+     "To illustrate this, let's look at the figures."
+    ],
+    [
+     "namely",
+     "à savoir",
+     "two countries, namely Wales and Scotland"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Donner un exemple"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "À l'écrit, varie tes connecteurs : au lieu de répéter and… and…, utilise in addition, furthermore, moreover.",
+  "Furthermore et moreover se placent en début de phrase, suivis d'une virgule.",
+  "Such as introduit une liste dans la phrase (sans virgule après) ; for example peut lancer une nouvelle phrase."
+ ],
+ "mistakes": [
+  {
+   "wrong": "Moreover of that, …",
+   "right": "Moreover, … / In addition to that, …",
+   "rule": "Moreover s'emploie seul."
+  },
+  {
+   "wrong": "For exemple",
+   "right": "For example",
+   "rule": "Orthographe : example."
+  },
+  {
+   "wrong": "Sports such like rugby",
+   "right": "Sports such as rugby",
+   "rule": "Such as."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "The hotel is cheap. ___, it is close to the beach.",
+     "options": [
+      "Moreover",
+      "However",
+      "Therefore"
+     ],
+     "answer": 0,
+     "why": "Ajout : moreover.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I enjoy outdoor activities ___ hiking and climbing.",
+     "options": [
+      "such as",
+      "for instance,"
+     ],
+     "answer": 0,
+     "why": "Liste dans la phrase : such as.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "She plays ___ the piano ___ the violin.",
+     "options": [
+      "not only / but also",
+      "both / or"
+     ],
+     "answer": 0,
+     "why": "Not only … but also.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Many countries, ___ Canada, have two official languages.",
+     "options": [
+      "for instance",
+      "moreover"
+     ],
+     "answer": 0,
+     "why": "Exemple : for instance.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "The film was too long. ",
+     "verb": "De plus",
+     "after": ", the actors were bad.",
+     "answers": [
+      "Moreover",
+      "Furthermore",
+      "In addition",
+      "What's more",
+      "Besides"
+     ],
+     "why": "Ajout : moreover / furthermore / in addition.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "Social media",
+      "has advantages,",
+      "for exemple,",
+      "staying in touch."
+     ],
+     "error": 2,
+     "fix": "for example,",
+     "why": "Orthographe : example.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "argumenter",
+   "title": "Développer un argument"
+  },
+  {
+   "id": "donner-exemple",
+   "title": "Donner un exemple"
+  }
+ ]
+}

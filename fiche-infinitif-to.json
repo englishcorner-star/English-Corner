@@ -1,0 +1,295 @@
+{
+ "id": "infinitif-to",
+ "title": "L'infinitif avec ou sans TO",
+ "rubric": "toolbox",
+ "folder": "phrase",
+ "group": "La phrase",
+ "level": "B1",
+ "status": "a_valider",
+ "goal": "Savoir si un verbe est suivi de to + base verbale, de la base verbale seule, ou de V-ING.",
+ "sub": "Phrases complexes",
+ "tables": [
+  {
+   "head": [
+    "Construction",
+    "Après…",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "to + base verbale",
+     "want, would like, decide, hope, plan, promise, refuse, learn, need, agree, manage, expect, seem, afford",
+     "I want to travel. / She decided to leave."
+    ],
+    [
+     "to + base verbale",
+     "un adjectif (easy, difficult, happy…)",
+     "It's easy to understand."
+    ],
+    [
+     "to + base verbale",
+     "le but (pour)",
+     "I went to the shop to buy milk."
+    ],
+    [
+     "to + base verbale",
+     "un mot interrogatif",
+     "I don't know what to say."
+    ],
+    [
+     "base verbale seule",
+     "les modaux (can, must, should, will…)",
+     "You must listen."
+    ],
+    [
+     "base verbale seule",
+     "make, let (+ personne)",
+     "She made me laugh. / Let me help."
+    ],
+    [
+     "base verbale seule",
+     "had better, would rather, why not",
+     "You'd better go. / Why not ask him?"
+    ],
+    [
+     "V-ING",
+     "like, love, hate, enjoy, mind, avoid, finish, stop, keep, can't stand, look forward to",
+     "I enjoy reading. / I look forward to seeing you."
+    ],
+    [
+     "V-ING",
+     "une préposition",
+     "She's good at drawing. / Thanks for helping."
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Le bon verbe après un verbe"
+  },
+  {
+   "head": [
+    "Verbe",
+    "+ to",
+    "+ V-ING"
+   ],
+   "rows": [
+    [
+     "stop",
+     "He stopped to smoke. (s'est arrêté pour fumer)",
+     "He stopped smoking. (a arrêté de fumer)"
+    ],
+    [
+     "remember",
+     "Remember to call him. (penser à faire)",
+     "I remember calling him. (se souvenir d'avoir fait)"
+    ],
+    [
+     "try",
+     "Try to sleep. (essayer, faire un effort)",
+     "Try drinking tea. (essayer, tester une solution)"
+    ]
+   ],
+   "en": [
+    1,
+    2
+   ],
+   "title": "Attention : le sens change !"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "Après un modal : jamais de to (sauf ought to, have to, need to).",
+  "Après une préposition (at, for, of, about, without…) : toujours V-ING. Et to dans look forward to est une préposition : I look forward TO SEEING you.",
+  "Fais ta liste personnelle : à chaque nouveau verbe, note s'il est suivi de to ou de -ing."
+ ],
+ "mistakes": [
+  {
+   "wrong": "I want go home.",
+   "right": "I want to go home.",
+   "rule": "Want + to."
+  },
+  {
+   "wrong": "She made me to cry.",
+   "right": "She made me cry.",
+   "rule": "Make + personne + base verbale."
+  },
+  {
+   "wrong": "You must to work.",
+   "right": "You must work.",
+   "rule": "Modal + base verbale."
+  },
+  {
+   "wrong": "I enjoy to swim.",
+   "right": "I enjoy swimming.",
+   "rule": "Enjoy + V-ING."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I hope ___ you soon.",
+     "options": [
+      "see",
+      "to see",
+      "seeing"
+     ],
+     "answer": 1,
+     "why": "Hope + to.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "My parents let me ___ out late.",
+     "options": [
+      "go",
+      "to go",
+      "going"
+     ],
+     "answer": 0,
+     "why": "Let + base verbale.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "She's interested in ___ medicine.",
+     "options": [
+      "study",
+      "to study",
+      "studying"
+     ],
+     "answer": 2,
+     "why": "Après une préposition : V-ING.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Don't forget ___ the lights.",
+     "options": [
+      "to turn off",
+      "turning off"
+     ],
+     "answer": 0,
+     "why": "Penser à faire : forget / remember to.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "He can't afford ___ a new car.",
+     "options": [
+      "buy",
+      "to buy",
+      "buying"
+     ],
+     "answer": 1,
+     "why": "Afford + to.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I'm looking forward to ",
+     "verb": "voir",
+     "after": " you.",
+     "answers": [
+      "seeing"
+     ],
+     "why": "Look forward to + V-ING.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "The teacher made us ",
+     "verb": "réécrire",
+     "after": " the essay.",
+     "answers": [
+      "rewrite"
+     ],
+     "why": "Make + base verbale.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "We decided ",
+     "verb": "rester",
+     "after": " at home.",
+     "answers": [
+      "to stay"
+     ],
+     "why": "Decide + to.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "You",
+      "should",
+      "to revise",
+      "more."
+     ],
+     "error": 2,
+     "fix": "You should revise more.",
+     "why": "Après should : pas de to.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    },
+    {
+     "tokens": [
+      "Thank you",
+      "for",
+      "help",
+      "me."
+     ],
+     "error": 2,
+     "fix": "Thank you for helping me.",
+     "why": "Après for : V-ING.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "v-ing",
+   "title": "Les verbes en -ING sans BE"
+  },
+  {
+   "id": "modaux",
+   "title": "Les modaux"
+  },
+  {
+   "id": "causatives",
+   "title": "Les structures causatives"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "id": "exo-a2-articles",
+ "title": "A, an, the ou rien (Ø) ?",
+ "rubric": "practice",
+ "folder": "a2",
+ "group": "Niveau A2",
+ "level": "A2",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "A / an : une chose parmi d'autres (an devant un son voyelle). The : une chose précise, déjà connue.",
+  "Ø (rien) : en général, avec un pluriel ou un indénombrable (I love music, Dogs are friendly)."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I saw ___ elephant at the zoo.",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 1,
+     "why": "Son voyelle.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ moon is beautiful tonight.",
+     "options": [
+      "A",
+      "The"
+     ],
+     "answer": 1,
+     "why": "Unique : the.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I love ___ music.",
+     "options": [
+      "the",
+      "Ø"
+     ],
+     "answer": 1,
+     "why": "En général.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "She is ___ university student.",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 0,
+     "why": "University commence par le son « you ».",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Can you close ___ door, please?",
+     "options": [
+      "a",
+      "the"
+     ],
+     "answer": 1,
+     "why": "Porte précise.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ cats are independent.",
+     "options": [
+      "The",
+      "Ø"
+     ],
+     "answer": 1,
+     "why": "Les chats en général.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I waited for ",
+     "verb": "un(e)",
+     "after": " hour.",
+     "answers": [
+      "an"
+     ],
+     "why": "H muet.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "He plays ",
+     "verb": "article ?",
+     "after": " piano very well.",
+     "answers": [
+      "the"
+     ],
+     "why": "Instrument : the.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "Can you pass me ",
+     "verb": "article ?",
+     "after": " salt, please?",
+     "answers": [
+      "the"
+     ],
+     "why": "Objet précis, sur la table : the.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "My mother is ",
+     "verb": "un(e)",
+     "after": " engineer.",
+     "answers": [
+      "an"
+     ],
+     "why": "Son voyelle.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "I had ",
+     "verb": "un(e)",
+     "after": " sandwich for lunch.",
+     "answers": [
+      "a"
+     ],
+     "why": "Son consonne.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "determinants",
+   "title": "Les déterminants"
+  },
+  {
+   "id": "err-a-an",
+   "title": "A ou an ?"
+  }
+ ]
+}

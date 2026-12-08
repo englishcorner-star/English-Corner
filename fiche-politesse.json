@@ -1,0 +1,195 @@
+{
+ "id": "politesse",
+ "title": "Exprimer la politesse",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "Demander, remercier, s'excuser, refuser… poliment, comme un anglophone.",
+ "sub": "Interagir",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Could you…, please?",
+     "pourriez-vous… ?",
+     "Could you open the window, please?"
+    ],
+    [
+     "Would you mind + V-ING?",
+     "cela vous dérangerait-il de… ?",
+     "Would you mind closing the door?"
+    ],
+    [
+     "May I…?",
+     "puis-je… ?",
+     "May I come in?"
+    ],
+    [
+     "I'd like…",
+     "je voudrais",
+     "I'd like a coffee, please."
+    ],
+    [
+     "Excuse me, …",
+     "excusez-moi (pour attirer l'attention)",
+     "Excuse me, where is the station?"
+    ],
+    [
+     "I'm sorry / I apologise for…",
+     "je suis désolé / je m'excuse de",
+     "I apologise for being late."
+    ],
+    [
+     "Thank you so much / Thanks a lot",
+     "merci beaucoup",
+     "Thank you so much for your help."
+    ],
+    [
+     "You're welcome / No problem",
+     "je vous en prie / de rien",
+     "You're welcome!"
+    ],
+    [
+     "I'm afraid…",
+     "je crains que / malheureusement",
+     "I'm afraid I can't come."
+    ],
+    [
+     "Thank you, but…",
+     "merci, mais…",
+     "Thank you, but I already have plans."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Les anglophones utilisent please, thank you et sorry beaucoup plus souvent que nous !",
+  "Plus la demande est longue, plus elle est polie : Give me… < Can you give me…? < Could you give me…? < Would you mind giving me…?",
+  "Pour refuser poliment, commence par I'm afraid… ou Thank you, but…",
+  "Excuse me = pour attirer l'attention / avant de déranger ; Sorry = après avoir dérangé."
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Would you mind ___ the music down?",
+     "options": [
+      "turn",
+      "turning",
+      "to turn"
+     ],
+     "answer": 1,
+     "why": "Would you mind + V-ING.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ me, could you help me?",
+     "options": [
+      "Excuse",
+      "Sorry"
+     ],
+     "answer": 0,
+     "why": "Attirer l'attention : excuse me.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Which is the most polite?",
+     "options": [
+      "I want a glass of water.",
+      "Could I have a glass of water, please?"
+     ],
+     "answer": 1,
+     "why": "Could I have…, please?",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ I can't help you.",
+     "options": [
+      "I'm afraid",
+      "I fear"
+     ],
+     "answer": 0,
+     "why": "Refus poli : I'm afraid.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I ",
+     "verb": "m'excuse",
+     "after": " for the delay.",
+     "answers": [
+      "apologise",
+      "apologize",
+      "am sorry",
+      "'m sorry"
+     ],
+     "why": "I apologise for…",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Tu loges dans une famille anglaise. Écris 4 phrases polies : une demande, un remerciement, une excuse, un refus.",
+   "min": 30,
+   "max": 80,
+   "criteria": [
+    "J'utilise 4 formules de politesse différentes.",
+    "Mes demandes utilisent could / would."
+   ],
+   "toolbox": [
+    "Could you…?",
+    "Would you mind…?",
+    "I'm afraid…",
+    "Thank you so much"
+   ],
+   "model": "Could you show me how the shower works, please? Thank you so much for the delicious dinner. I'm sorry I came back late last night. I'm afraid I can't come to the barbecue on Sunday, because I have a school trip."
+  }
+ ],
+ "related": [
+  {
+   "id": "questions-indirectes",
+   "title": "Les questions indirectes"
+  },
+  {
+   "id": "modaux",
+   "title": "Les modaux : demande polie"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "err-explain-to",
+ "title": "Explain me, listen music…",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A2",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 15 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "Can you explain me this rule? / I listen music."
+    ],
+    [
+     "✓ Juste",
+     "Can you explain this rule to me? / I listen to music."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "Wait for me!"
+    ],
+    [
+     "It depends on the weather."
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "Certains verbes demandent une préposition, contrairement au français : explain something to someone, listen to, wait for, look at, depend on, ask for.",
+  "Apprends ces verbes avec leur préposition, en bloc : listen to, wait for, look at, depend on, ask for, explain sth to sb, belong to, pay for.",
+  "Explain me ✗ : on explique quelque chose À quelqu'un → explain it to me.",
+  "Fais-toi une liste dans ton cahier et complète-la au fil de l'année."
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I'm waiting ___ the bus.",
+     "options": [
+      "Ø (rien)",
+      "for"
+     ],
+     "answer": 1,
+     "why": "Wait for.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "This bag belongs ___ my brother.",
+     "options": [
+      "at",
+      "to"
+     ],
+     "answer": 1,
+     "why": "Belong to.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "Can you",
+      "explain me",
+      "the rules?"
+     ],
+     "error": 1,
+     "fix": "Can you explain the rules to me?",
+     "why": "Explain something to someone.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "Certains verbes demandent une préposition, contrairement au français : explain something to someone, listen to, wait for, look at, depend on, ask for."
+}

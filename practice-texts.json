@@ -1,0 +1,1013 @@
+{
+ "status": "a_valider",
+ "texts": [
+  {
+   "id": "a2-dublin",
+   "level": "A2",
+   "title": "Sami's First Week in Dublin",
+   "theme": "Changer de vie",
+   "axis": "Seconde — Défis et transitions",
+   "text": [
+    "My name is Sami and I am fifteen. Last month, my family moved from Lyon to Dublin because my mum found a new job at a hospital there.",
+    "The first day at my new school was difficult. Everybody spoke very fast and I didn't understand the jokes. At lunch, I sat alone in the canteen and ate my sandwich quickly.",
+    "But on Wednesday, a boy called Liam asked me to play football with his friends after school. I'm not a great player, but they didn't care. We laughed a lot!",
+    "Now, I walk to school with Liam every morning. My English is getting better and I know the names of all the streets near my house. I still miss my grandparents in France, so I call them every Sunday.",
+    "Dublin is rainy, but it is a friendly city. I think I'm going to like it here."
+   ],
+   "glossary": [
+    [
+     "moved",
+     "a déménagé"
+    ],
+    [
+     "canteen",
+     "cantine"
+    ],
+    [
+     "didn't care",
+     "s'en fichaient"
+    ],
+    [
+     "is getting better",
+     "s'améliore"
+    ],
+    [
+     "miss",
+     "manquer à quelqu'un"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Why did Sami's family move to Dublin?",
+     "a": "Because his mother found a new job in a hospital in Dublin."
+    },
+    {
+     "q": "Why was the first day difficult? Give two reasons.",
+     "a": "People spoke very fast, he didn't understand the jokes, and he ate alone at lunch."
+    },
+    {
+     "q": "What happened on Wednesday?",
+     "a": "Liam invited him to play football with his friends after school."
+    },
+    {
+     "q": "True or false? Sami is a very good football player. Justify.",
+     "a": "False: « I'm not a great player »."
+    },
+    {
+     "q": "How does Sami feel about Dublin now? Quote the text.",
+     "a": "He feels positive: « it is a friendly city. I think I'm going to like it here. »"
+    }
+   ],
+   "words": 146,
+   "status": "a_valider"
+  },
+  {
+   "id": "a2-grandma",
+   "level": "A2",
+   "title": "Grandma's Kitchen",
+   "theme": "Famille et générations",
+   "axis": "Seconde — Vivre entre générations",
+   "text": [
+    "Every Saturday, I go to my grandmother's house. She lives in a small village near the sea, about twenty minutes from my town.",
+    "My grandma is seventy-four, but she is very active. She swims in the sea in summer and she goes to a yoga class on Tuesdays. She also loves cooking.",
+    "When I arrive, we always cook together. She teaches me old family recipes: apple cake, fish soup and her famous pancakes. She never uses a recipe book because everything is in her head! So I write the recipes in a notebook for the future.",
+    "In return, I help her with her new smartphone. Last week, I showed her how to send photos to my cousins in Canada. She was so happy!",
+    "I love these Saturdays. I learn a lot from her, and she learns a lot from me."
+   ],
+   "glossary": [
+    [
+     "village",
+     "village"
+    ],
+    [
+     "active",
+     "dynamique"
+    ],
+    [
+     "recipe",
+     "recette"
+    ],
+    [
+     "in return",
+     "en échange"
+    ],
+    [
+     "showed",
+     "ai montré"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Where does the grandmother live?",
+     "a": "In a small village near the sea, about twenty minutes from the narrator's town."
+    },
+    {
+     "q": "Find two examples which show that she is active.",
+     "a": "She swims in the sea in summer and goes to a yoga class on Tuesdays."
+    },
+    {
+     "q": "Why does the narrator write the recipes in a notebook?",
+     "a": "Because the grandmother never uses a recipe book: everything is in her head. He / She wants to keep them for the future."
+    },
+    {
+     "q": "What does the narrator teach the grandmother?",
+     "a": "How to use her new smartphone, for example how to send photos to the cousins in Canada."
+    },
+    {
+     "q": "Explain the last sentence in your own words.",
+     "a": "They both learn from each other: the grandmother teaches cooking, the grandchild teaches technology."
+    }
+   ],
+   "words": 141,
+   "status": "a_valider"
+  },
+  {
+   "id": "a2-market",
+   "level": "A2",
+   "title": "The Saturday Market",
+   "theme": "Vie quotidienne",
+   "axis": "Thème libre",
+   "text": [
+    "In my town, there is a big market every Saturday morning. It opens at seven o'clock and closes at one.",
+    "You can find everything there: fruit and vegetables, cheese, bread, flowers, old books and even second-hand clothes. My favourite stall sells hot crêpes. The man is from Brittany and he makes them in front of you.",
+    "I usually go with my dad. He buys vegetables for the week and I look at the old comics. Last Saturday, I found a comic from 1985 for only two pounds!",
+    "The market is very noisy. People talk, laugh and shout prices: « Three apples for a pound! ». There are also musicians who play the guitar near the fountain.",
+    "For me, the market is better than the supermarket. The food is fresher and you can talk to the people who grow it."
+   ],
+   "glossary": [
+    [
+     "stall",
+     "stand"
+    ],
+    [
+     "second-hand",
+     "d'occasion"
+    ],
+    [
+     "noisy",
+     "bruyant"
+    ],
+    [
+     "shout",
+     "crier"
+    ],
+    [
+     "grow",
+     "cultiver"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "When is the market open?",
+     "a": "Every Saturday morning, from seven o'clock to one o'clock."
+    },
+    {
+     "q": "Name four things you can buy at the market.",
+     "a": "For example: fruit, vegetables, cheese, bread, flowers, old books, second-hand clothes."
+    },
+    {
+     "q": "What did the narrator find last Saturday?",
+     "a": "A comic from 1985 for only two pounds."
+    },
+    {
+     "q": "Is the market quiet? Justify with the text.",
+     "a": "No, it is very noisy: people talk, laugh and shout prices, and there are musicians."
+    },
+    {
+     "q": "Why does the narrator prefer the market to the supermarket?",
+     "a": "Because the food is fresher and you can talk to the people who grow it."
+    }
+   ],
+   "words": 138,
+   "status": "a_valider"
+  },
+  {
+   "id": "a2-biscuit",
+   "level": "A2",
+   "title": "A Dog Called Biscuit",
+   "theme": "Animaux et bénévolat",
+   "axis": "Thème libre",
+   "text": [
+    "Last year, I started volunteering at an animal shelter near my school. I go there every Wednesday afternoon.",
+    "At the shelter, there are about thirty dogs and twenty cats. They don't have a family, so volunteers take care of them. I clean the cages, I give the dogs water and I take them for walks in the park.",
+    "My favourite dog is called Biscuit. He is small and brown, with one white ear. When he arrived, he was very scared and he didn't want to eat. Every week, I sat next to him and talked to him quietly.",
+    "After two months, Biscuit started to wag his tail when he saw me. Then, in March, a nice old couple adopted him. I was a bit sad, but mostly happy for him.",
+    "Volunteering is hard work, but it makes me feel useful."
+   ],
+   "glossary": [
+    [
+     "volunteering",
+     "faire du bénévolat"
+    ],
+    [
+     "shelter",
+     "refuge"
+    ],
+    [
+     "take care of",
+     "s'occuper de"
+    ],
+    [
+     "scared",
+     "apeuré"
+    ],
+    [
+     "wag his tail",
+     "remuer la queue"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Where and when does the narrator volunteer?",
+     "a": "At an animal shelter near the school, every Wednesday afternoon."
+    },
+    {
+     "q": "What does the narrator do at the shelter? Give three actions.",
+     "a": "Cleans the cages, gives water to the dogs, takes them for walks."
+    },
+    {
+     "q": "Describe Biscuit.",
+     "a": "He is small and brown, with one white ear."
+    },
+    {
+     "q": "How did Biscuit change? Explain.",
+     "a": "At first he was scared and didn't eat; after two months he wagged his tail when he saw the narrator."
+    },
+    {
+     "q": "How did the narrator feel when Biscuit was adopted?",
+     "a": "A bit sad, but mostly happy for him."
+    }
+   ],
+   "words": 140,
+   "status": "a_valider"
+  },
+  {
+   "id": "b1-phone",
+   "level": "B1",
+   "title": "Seven Days Without a Phone",
+   "theme": "Écrans et réseaux sociaux",
+   "axis": "Terminale — Citoyenneté et mondes virtuels",
+   "text": [
+    "When our teacher suggested a « digital detox » week, most of my class laughed. Seven days without a smartphone? Impossible! But in the end, twelve of us agreed to try, and I was one of them.",
+    "The first two days were the hardest. I kept reaching into my pocket for a phone that wasn't there, and I felt strangely anxious, as if I was missing something important. I also realised how often I used my phone for simple things, like checking the time or the bus timetable. I had to buy a cheap watch!",
+    "By Wednesday, however, something changed. On the bus, instead of scrolling, I looked out of the window and actually noticed my neighbourhood. I finished a novel that I had started months before. In the evenings, I talked more with my parents, who were surprised – and, I think, quite pleased.",
+    "Not everything was positive. I missed a birthday invitation because it was only sent on a group chat, and I felt a bit left out at school when my friends discussed a video I hadn't seen.",
+    "When I switched my phone back on, I had 347 notifications. Surprisingly, almost none of them were important. I haven't given up my phone, of course, but I now turn off notifications in the evening and I leave it in the kitchen at night. Sometimes, less really is more."
+   ],
+   "glossary": [
+    [
+     "to reach into",
+     "mettre la main dans"
+    ],
+    [
+     "anxious",
+     "anxieux"
+    ],
+    [
+     "to scroll",
+     "faire défiler"
+    ],
+    [
+     "to notice",
+     "remarquer"
+    ],
+    [
+     "left out",
+     "mis à l'écart"
+    ],
+    [
+     "to give up",
+     "abandonner"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "What was the « digital detox » challenge, and how did the class react at first?",
+     "a": "Spending seven days without a smartphone. Most students laughed; only twelve agreed to try."
+    },
+    {
+     "q": "Why were the first days difficult? Give two elements.",
+     "a": "The narrator kept looking for the phone, felt anxious, and needed it for simple things like the time or the bus timetable."
+    },
+    {
+     "q": "What positive changes happened from Wednesday?",
+     "a": "The narrator looked out of the window on the bus, finished a novel and talked more with the parents."
+    },
+    {
+     "q": "What were the negative consequences of the challenge?",
+     "a": "The narrator missed a birthday invitation sent on a group chat and felt left out when friends talked about a video."
+    },
+    {
+     "q": "What did the narrator learn? Explain « less really is more ».",
+     "a": "Most notifications were not important. Using the phone less brings more: more attention, more time, more conversations. The narrator now turns off notifications in the evening and leaves the phone in the kitchen at night."
+    }
+   ],
+   "words": 226,
+   "status": "a_valider"
+  },
+  {
+   "id": "b1-trees",
+   "level": "B1",
+   "title": "The Class That Planted a Forest",
+   "theme": "Environnement",
+   "axis": "Première — L'être humain et la nature",
+   "text": [
+    "Three years ago, the students of a secondary school in a small town in Wales decided to do something about climate change. Instead of just making posters, they wanted to take action. Their idea was simple: plant one tree for every student in the school – about six hundred trees.",
+    "The first problem was finding land. The students wrote letters to local farmers and the town council. Most of them never answered, but one farmer, Mr Hughes, offered them a field that he no longer used. « I was impressed by their determination, » he explained.",
+    "The second problem was money. Young trees are not expensive, but six hundred of them are! The students organised cake sales, a sponsored run and a concert. In four months, they raised enough money to buy the trees and the tools.",
+    "On a cold Saturday in November, more than two hundred students, parents and teachers came to the field with spades. It rained all day, but by the evening, every tree was in the ground.",
+    "Today, the young forest is growing well. Students visit it every term to measure the trees and count the birds and insects that now live there. « It's our forest, » says Megan, sixteen. « When I'm old, I'll bring my grandchildren here and tell them we planted it. »"
+   ],
+   "glossary": [
+    [
+     "to take action",
+     "agir"
+    ],
+    [
+     "council",
+     "conseil municipal"
+    ],
+    [
+     "determination",
+     "détermination"
+    ],
+    [
+     "to raise money",
+     "collecter de l'argent"
+    ],
+    [
+     "spade",
+     "bêche"
+    ],
+    [
+     "term",
+     "trimestre"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "What was the students' idea, and why did they choose it?",
+     "a": "To plant one tree for every student (about 600 trees), because they wanted to act against climate change, not just make posters."
+    },
+    {
+     "q": "How did they find land?",
+     "a": "They wrote to farmers and the town council; a farmer, Mr Hughes, offered them a field he no longer used."
+    },
+    {
+     "q": "How did they raise money? Give three examples.",
+     "a": "Cake sales, a sponsored run and a concert."
+    },
+    {
+     "q": "True or false? The weather was nice on the planting day. Justify.",
+     "a": "False: « It rained all day » on a cold Saturday in November."
+    },
+    {
+     "q": "What does Megan's quotation show about the students' feelings?",
+     "a": "They are proud and feel the forest belongs to them; it is a long-term project they want to pass on to future generations."
+    }
+   ],
+   "words": 214,
+   "status": "a_valider"
+  },
+  {
+   "id": "b1-streetart",
+   "level": "B1",
+   "title": "Walls That Talk",
+   "theme": "Art de rue",
+   "axis": "Seconde — Créer et recréer / Première — Art et pouvoir",
+   "text": [
+    "Twenty years ago, many people saw graffiti as vandalism: ugly tags that made a city look dirty and dangerous. Today, in many British cities, street art has become a tourist attraction. Guided tours take visitors through colourful neighbourhoods, and some murals are even protected by the local council.",
+    "What changed? First, the art itself. Many street artists now create huge, detailed paintings that take days to finish. Some of them deal with serious subjects such as poverty, war, or the environment. « A wall is the biggest canvas you can find, and everybody can see it, » explains Jade, a young artist who painted a giant bee on a car park to talk about the disappearance of insects.",
+    "Second, cities realised that street art could bring life back to forgotten areas. Empty factories and grey walls became open-air galleries, and new cafés and shops opened nearby.",
+    "However, not everyone is happy. Some residents complain that their neighbourhood has become too popular and too expensive. Others think that when street art is organised and paid for by cities, it loses its rebellious spirit. « Street art was born illegal, » says one old graffiti writer. « Now it's just decoration. »",
+    "So, is street art still a form of protest, or has it become part of the system? Perhaps it can be both."
+   ],
+   "glossary": [
+    [
+     "vandalism",
+     "vandalisme"
+    ],
+    [
+     "mural",
+     "peinture murale"
+    ],
+    [
+     "to deal with",
+     "traiter de"
+    ],
+    [
+     "canvas",
+     "toile"
+    ],
+    [
+     "to complain",
+     "se plaindre"
+    ],
+    [
+     "rebellious",
+     "rebelle"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "How has the image of graffiti changed in twenty years?",
+     "a": "Before, it was seen as vandalism; today it is a tourist attraction, with guided tours and protected murals."
+    },
+    {
+     "q": "What does Jade mean when she says « A wall is the biggest canvas you can find »?",
+     "a": "Walls are huge and public: everybody can see the work, so it is a powerful way to send a message."
+    },
+    {
+     "q": "How can street art help forgotten areas?",
+     "a": "It transforms empty factories and grey walls into open-air galleries, which attracts people, cafés and shops."
+    },
+    {
+     "q": "Give the two criticisms mentioned in the text.",
+     "a": "Some residents say the area has become too popular and expensive; others think official street art loses its rebellious spirit."
+    },
+    {
+     "q": "What is the writer's conclusion? Do you agree? (Réponse personnelle)",
+     "a": "The writer thinks street art can be both protest and part of the system. Your opinion must be justified."
+    }
+   ],
+   "words": 218,
+   "status": "a_valider"
+  },
+  {
+   "id": "b1-canada",
+   "level": "B1",
+   "title": "My Year in Canada",
+   "theme": "Échange scolaire",
+   "axis": "Seconde — Les pays du Commonwealth",
+   "text": [
+    "Last year, I spent ten months in Canada as an exchange student. I lived with the Martin family in a town in Ontario and went to the local high school.",
+    "The first thing that surprised me was the cold. In January, the temperature sometimes went down to minus twenty-five degrees! But Canadians don't stay at home in winter: they go skating on frozen lakes, play ice hockey and go cross-country skiing. By February, I could skate without falling – well, almost.",
+    "School was very different from France. Classes finished at three o'clock, and then everybody did a club or a sport. I joined the drama club and we performed a musical in May. Teachers were less formal, and we called some of them by their first names.",
+    "I also discovered how diverse Canada is. In my class, there were students whose families came from India, China, Jamaica and the Philippines. I learnt that many Indigenous peoples lived in Canada long before the Europeans arrived, and that the country is still working to recognise their history and rights. And, of course, I was able to practise my French with students from Quebec!",
+    "When I came back to France, I was more independent and much more confident in English. I still talk to my host family every month. Canada is now my second home."
+   ],
+   "glossary": [
+    [
+     "exchange student",
+     "élève en échange"
+    ],
+    [
+     "frozen",
+     "gelé"
+    ],
+    [
+     "drama club",
+     "club de théâtre"
+    ],
+    [
+     "diverse",
+     "varié, divers"
+    ],
+    [
+     "Indigenous peoples",
+     "peuples autochtones"
+    ],
+    [
+     "host family",
+     "famille d'accueil"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Where did the narrator live during the exchange?",
+     "a": "With the Martin family, in a town in Ontario, Canada."
+    },
+    {
+     "q": "How do Canadians spend the winter, according to the text?",
+     "a": "They go skating on frozen lakes, play ice hockey and go cross-country skiing."
+    },
+    {
+     "q": "Give three differences between Canadian and French schools.",
+     "a": "Classes finish at 3 pm, everyone does a club or sport after school, teachers are less formal (some called by first names)."
+    },
+    {
+     "q": "What shows that Canada is a diverse country? Give two examples.",
+     "a": "Students' families came from India, China, Jamaica and the Philippines; Indigenous peoples; French-speaking students from Quebec."
+    },
+    {
+     "q": "How did the exchange change the narrator?",
+     "a": "The narrator became more independent and more confident in English, and considers Canada a second home."
+    }
+   ],
+   "words": 223,
+   "status": "a_valider"
+  },
+  {
+   "id": "b2-homework",
+   "level": "B2",
+   "title": "Should Homework Be Banned?",
+   "theme": "École",
+   "axis": "Débat",
+   "text": [
+    "Ask any teenager whether homework should be abolished and you will probably get an enthusiastic « yes ». Yet the question deserves a more careful answer, because the debate among educators is far from settled.",
+    "Supporters of homework argue that it reinforces what has been learnt in class. Practising a skill alone, without a teacher's help, forces students to identify what they have really understood. Homework is also said to teach organisation, self-discipline and time management – qualities that will be essential at university and in the workplace.",
+    "Critics, on the other hand, point out that the benefits of homework are far from guaranteed, especially for younger pupils, and that too much of it can be counterproductive. Hours of exercises in the evening may lead to stress, lack of sleep and less time for sport, family life or simply rest. Moreover, homework can increase inequality: a student with a quiet bedroom, a computer and educated parents is in a much better position than one who shares a small flat with four siblings and has nobody to ask for help.",
+    "Some schools have tried a middle way. Instead of daily exercises, they ask students to read for twenty minutes every evening, or to prepare short projects over several weeks. Others have introduced « homework clubs » where pupils can work at school, with a teacher available, before going home.",
+    "Perhaps the real question is not whether homework should exist, but what kind of homework is worth doing. A meaningless worksheet copied from a friend on the bus helps nobody. A well-designed task, adapted to the student's level and clearly linked to the lesson, can make a real difference."
+   ],
+   "glossary": [
+    [
+     "to abolish",
+     "supprimer"
+    ],
+    [
+     "settled",
+     "tranché"
+    ],
+    [
+     "self-discipline",
+     "autodiscipline"
+    ],
+    [
+     "counterproductive",
+     "contre-productif"
+    ],
+    [
+     "siblings",
+     "frères et sœurs"
+    ],
+    [
+     "worksheet",
+     "fiche d'exercices"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "According to the first paragraph, why does the question deserve « a more careful answer »?",
+     "a": "Because teachers and education specialists still disagree: the debate is not settled."
+    },
+    {
+     "q": "What are the arguments in favour of homework?",
+     "a": "It reinforces learning, shows what students have really understood, and develops organisation, self-discipline and time management."
+    },
+    {
+     "q": "Explain how homework can « increase inequality ».",
+     "a": "Students do not all have the same conditions at home: some have a quiet room, a computer and parents who can help; others share a small flat and have nobody to ask."
+    },
+    {
+     "q": "What alternatives have some schools introduced?",
+     "a": "Reading for twenty minutes every evening, long-term projects over several weeks, and homework clubs at school with a teacher available."
+    },
+    {
+     "q": "What is the author's final position? Use your own words.",
+     "a": "The author is not for or against homework in general: what matters is its quality. Homework is useful only if it is meaningful, adapted to the student and linked to the lesson."
+    }
+   ],
+   "words": 274,
+   "status": "a_valider"
+  },
+  {
+   "id": "b2-museums",
+   "level": "B2",
+   "title": "Whose Treasures Are They?",
+   "theme": "Musées et patrimoine",
+   "axis": "Seconde — Le passé dans le présent / Terminale — Territoire et mémoire",
+   "text": [
+    "Walk through the galleries of any major European museum and you will see objects from every corner of the world: sculptures, masks, jewellery, manuscripts. For generations, visitors admired them without asking a simple question: how did they get here?",
+    "The answer is often uncomfortable. While some objects were bought or exchanged fairly, many others were taken during the colonial period, sometimes as the result of military expeditions. In recent years, a growing number of countries have formally asked for the return of these objects, which they consider part of their national identity and memory.",
+    "Museums have traditionally given several reasons for keeping them. They argue that their collections allow millions of people to discover the cultures of the world in one place, and that the objects are well protected and studied by experts. Some also fear that if they return one object, they will have to empty entire galleries.",
+    "However, attitudes are changing. Several European institutions have already returned objects to the countries they came from, or have started to work with them on long-term loans and shared research. Supporters of restitution insist that it is a question of justice: young people in these countries should be able to see their own heritage without travelling thousands of kilometres and paying for a visa.",
+    "The debate raises a broader issue: who has the right to tell the story of the past? A museum is not just a building full of old things. It is a place where a society decides what it remembers, and how."
+   ],
+   "glossary": [
+    [
+     "galleries",
+     "salles (de musée)"
+    ],
+    [
+     "colonial period",
+     "période coloniale"
+    ],
+    [
+     "to formally ask for",
+     "demander officiellement"
+    ],
+    [
+     "loan",
+     "prêt"
+    ],
+    [
+     "restitution",
+     "restitution"
+    ],
+    [
+     "heritage",
+     "patrimoine"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "What simple question did visitors not ask for a long time?",
+     "a": "How the objects arrived in the museum, i.e. where they came from and how they were obtained."
+    },
+    {
+     "q": "Why is the answer « often uncomfortable »?",
+     "a": "Because many objects were taken during colonisation, sometimes after military expeditions, not bought fairly."
+    },
+    {
+     "q": "Sum up the museums' arguments for keeping the objects.",
+     "a": "Millions of people can discover world cultures in one place; the objects are protected and studied by experts; they fear having to empty whole galleries."
+    },
+    {
+     "q": "What solutions are mentioned in the fourth paragraph?",
+     "a": "Returning objects, long-term loans and shared research with the countries of origin."
+    },
+    {
+     "q": "Explain the last sentence: « It is a place where a society decides what it remembers, and how. »",
+     "a": "A museum chooses what to show and how to present it, so it shapes collective memory and the way history is told."
+    }
+   ],
+   "words": 255,
+   "status": "a_valider"
+  },
+  {
+   "id": "b2-fashion",
+   "level": "B2",
+   "title": "The Real Price of a Five-Pound T-shirt",
+   "theme": "Consommation",
+   "axis": "Première — L'être humain et la nature",
+   "text": [
+    "It has never been so easy to update your wardrobe. A few clicks, a few pounds, and a new outfit arrives at your door two days later. This is the world of « fast fashion »: clothes designed, produced and sold at high speed and low prices, inspired by the latest trends.",
+    "For consumers, the advantages seem obvious. Young people with limited budgets can follow fashion without spending a fortune. But behind the low price tag lies a much higher cost, paid by others – and by the planet.",
+    "The environmental impact is considerable. Producing clothes requires enormous quantities of water and energy, and many cheap garments are made from synthetic fibres derived from oil. When they are washed, they release tiny plastic particles that end up in rivers and oceans. Worse, because they are cheap and quickly out of fashion, many clothes are worn only a handful of times before being thrown away.",
+    "The human cost is just as worrying. To keep prices low, much production takes place in countries where wages are very low and working conditions can be dangerous. Workers, many of them women, may work long hours for barely enough money to live on.",
+    "Change is possible, though. Second-hand shopping has become popular among young people, thanks to apps and vintage shops. Others prefer to repair, swap or rent their clothes. Some brands now promise more transparency about where and how their products are made. As consumers, we may not be able to change the industry overnight, but every purchase is, in a way, a vote."
+   ],
+   "glossary": [
+    [
+     "wardrobe",
+     "garde-robe"
+    ],
+    [
+     "price tag",
+     "étiquette de prix"
+    ],
+    [
+     "garment",
+     "vêtement"
+    ],
+    [
+     "to release",
+     "libérer, rejeter"
+    ],
+    [
+     "wages",
+     "salaires"
+    ],
+    [
+     "to swap",
+     "échanger"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Define « fast fashion » using the text.",
+     "a": "Clothes that are designed, produced and sold very quickly and cheaply, following the latest trends."
+    },
+    {
+     "q": "Why is fast fashion attractive for young people?",
+     "a": "They can follow fashion with a limited budget, without spending a fortune."
+    },
+    {
+     "q": "List three environmental problems caused by fast fashion.",
+     "a": "Huge use of water and energy; synthetic fibres from oil releasing plastic particles into rivers and oceans; clothes thrown away after being worn only a few times."
+    },
+    {
+     "q": "What does the text say about the people who make the clothes?",
+     "a": "They often work in countries with very low wages and sometimes dangerous conditions, many are women, working long hours for very little money."
+    },
+    {
+     "q": "Explain the metaphor « every purchase is, in a way, a vote ».",
+     "a": "By choosing what we buy, we support some practices and reject others: our consumer choices can influence the industry."
+    }
+   ],
+   "words": 258,
+   "status": "a_valider"
+  },
+  {
+   "id": "b2-ai",
+   "level": "B2",
+   "title": "When Machines Write",
+   "theme": "Intelligence artificielle",
+   "axis": "Première — Innovations scientifiques et responsabilité",
+   "text": [
+    "A few years ago, the idea that a computer could write a convincing essay, a poem or a song seemed like science fiction. Today, AI tools can produce texts in seconds on almost any subject. For students, the temptation is obvious. For teachers, writers and artists, the questions are just as urgent.",
+    "Enthusiasts see these tools as powerful assistants. They can help someone find ideas, correct mistakes, translate a document or summarise a long report. For people with learning difficulties, or for those writing in a foreign language, they can make communication easier and more accessible.",
+    "Critics, however, raise several concerns. The first is honesty: if a student submits a text written by a machine, what does the mark really measure? The second concerns reliability. AI tools can produce sentences that sound perfectly correct but contain invented facts, and users do not always check. Finally, many artists and authors worry that their work has been used, without their permission, to train these systems – and that they may now be replaced by them.",
+    "Schools are reacting in different ways. Some have banned AI tools completely; others prefer to teach students how to use them responsibly, for example by asking them to explain how they used the tool, or to criticise a text produced by a machine.",
+    "One thing seems certain: writing is not only a way of producing text, it is a way of thinking. If we let machines write for us all the time, we may lose more than we gain. The challenge is to use these tools to think better – not to stop thinking."
+   ],
+   "glossary": [
+    [
+     "convincing",
+     "convaincant"
+    ],
+    [
+     "temptation",
+     "tentation"
+    ],
+    [
+     "to summarise",
+     "résumer"
+    ],
+    [
+     "reliability",
+     "fiabilité"
+    ],
+    [
+     "to train (a system)",
+     "entraîner"
+    ],
+    [
+     "to ban",
+     "interdire"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "How has the situation changed in a few years?",
+     "a": "What seemed like science fiction is now real: AI tools can write texts on almost any subject in seconds."
+    },
+    {
+     "q": "What are the advantages of AI writing tools according to enthusiasts?",
+     "a": "Finding ideas, correcting mistakes, translating, summarising; making communication easier for people with learning difficulties or writing in a foreign language."
+    },
+    {
+     "q": "Explain the three concerns raised by critics.",
+     "a": "Honesty (a mark no longer measures the student's work); reliability (invented facts that sound correct); artists' rights (their work used without permission, risk of being replaced)."
+    },
+    {
+     "q": "How are schools reacting?",
+     "a": "Some ban AI tools; others teach responsible use, for instance asking students to explain how they used the tool or to criticise an AI text."
+    },
+    {
+     "q": "What does the author mean by « writing is a way of thinking »? Do you agree? (Réponse personnelle)",
+     "a": "Writing helps us organise and develop our ideas; if machines write for us, we may lose this ability. Your opinion must be justified."
+    }
+   ],
+   "words": 265,
+   "status": "a_valider"
+  },
+  {
+   "id": "c1-multitasking",
+   "level": "C1",
+   "title": "The Myth of Multitasking",
+   "theme": "Cerveau et attention",
+   "axis": "Thème libre",
+   "text": [
+    "Many of us take pride in our ability to do several things at once. We answer messages while listening to a lecture, check social media while writing an essay, or follow a series while chatting with friends. Multitasking, we tell ourselves, is simply the way modern life works – and young people, raised with screens, are supposedly experts at it.",
+    "Cognitive scientists, however, tend to tell a rather different story. What we call multitasking is, in most cases, not doing two things simultaneously but switching rapidly between them. Each switch comes at a cost: the brain needs a fraction of a second to refocus, to remember where it was and what it was trying to do. Repeated dozens of times an hour, these small delays add up, and the overall result is often slower and less accurate work than if the tasks had been done one after the other.",
+    "There is also a subtler price to pay. Deep understanding – of a difficult text, a mathematical problem or a complex argument – requires sustained concentration. Constant interruptions keep us on the surface of things. We may feel busy and productive, yet retain surprisingly little of what we have read or heard.",
+    "Ironically, studies have suggested that people who multitask the most are not necessarily better at it; if anything, they may find it harder to filter out irrelevant information. The habit of responding instantly to every notification can, over time, make it more difficult to resist distraction at all.",
+    "None of this means that technology is the enemy. Rather, it suggests that attention is a limited resource worth protecting. Turning off notifications, working in focused blocks of time and resisting the urge to check one's phone are not old-fashioned habits: they are, increasingly, a competitive advantage. In an age of constant distraction, the ability to concentrate may well be one of the rarest – and most valuable – skills of all."
+   ],
+   "glossary": [
+    [
+     "to take pride in",
+     "être fier de"
+    ],
+    [
+     "cognitive scientists",
+     "spécialistes des sciences cognitives"
+    ],
+    [
+     "to switch",
+     "passer d'une chose à l'autre"
+    ],
+    [
+     "to add up",
+     "s'accumuler"
+    ],
+    [
+     "sustained",
+     "soutenu, prolongé"
+    ],
+    [
+     "to filter out",
+     "filtrer, écarter"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "What common belief about young people does the author question in the first paragraph?",
+     "a": "The belief that young people, having grown up with screens, are naturally good at multitasking."
+    },
+    {
+     "q": "According to cognitive scientists, what is multitasking really, and why is it inefficient?",
+     "a": "It is fast switching between tasks rather than doing them at the same time; each switch costs time to refocus, so work becomes slower and less accurate."
+    },
+    {
+     "q": "What is the « subtler price » mentioned in the third paragraph?",
+     "a": "Constant interruptions prevent deep understanding: we stay on the surface and retain little, even though we feel productive."
+    },
+    {
+     "q": "Why is the fourth paragraph described as « ironic »?",
+     "a": "One would expect heavy multitaskers to be the best at it, but they may actually be worse at filtering out irrelevant information."
+    },
+    {
+     "q": "Explain why the ability to concentrate is called « a competitive advantage ».",
+     "a": "Because concentration is becoming rare in a world full of distractions, those who can focus will understand better and work more efficiently than others."
+    }
+   ],
+   "words": 317,
+   "status": "a_valider"
+  },
+  {
+   "id": "c1-moon",
+   "level": "C1",
+   "title": "Who Owns the Moon?",
+   "theme": "Espace et droit",
+   "axis": "Première — Innovations scientifiques et responsabilité",
+   "text": [
+    "For most of human history, the question of who owns the Moon would have sounded absurd. It was a distant light in the sky, the subject of myths and poems rather than property disputes. Yet as space agencies and private companies plan to return to the lunar surface – and, eventually, to extract its resources – the question has become surprisingly serious.",
+    "The legal starting point is the Outer Space Treaty of 1967, signed during the Cold War. It states that outer space, including the Moon, cannot be claimed by any nation, and that its exploration should benefit all countries. At the time, the main concern was to prevent the Moon from becoming a military base. The treaty's authors could hardly have imagined commercial mining operations.",
+    "This is precisely where the ambiguity lies. While no country may claim the Moon itself, the treaty says little about the resources that might be taken from it. Some states have since passed national laws allowing their companies to own and sell what they extract – water ice, for instance, which could be turned into drinking water, oxygen or rocket fuel. Critics argue that this amounts to appropriation through the back door: you may not own the land, but you may own everything you dig out of it.",
+    "Supporters of commercial exploitation reply that without the prospect of profit, private investors will never finance the enormously expensive missions required. In their view, clear property rights over resources would encourage innovation and ultimately benefit humanity as a whole. Opponents fear a new form of colonisation, in which a handful of wealthy nations and corporations seize the most valuable sites – the few areas near the poles where ice is thought to exist – before others even have the means to get there.",
+    "Behind these legal arguments lies a philosophical one. Should space be treated as a new frontier to be conquered, or as a shared heritage to be preserved? The answer we give will say a great deal about the kind of civilisation we hope to take with us beyond the Earth."
+   ],
+   "glossary": [
+    [
+     "property dispute",
+     "litige de propriété"
+    ],
+    [
+     "treaty",
+     "traité"
+    ],
+    [
+     "to claim",
+     "revendiquer"
+    ],
+    [
+     "mining",
+     "exploitation minière"
+    ],
+    [
+     "through the back door",
+     "de façon détournée"
+    ],
+    [
+     "to seize",
+     "s'emparer de"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Why has the question of who owns the Moon « become surprisingly serious »?",
+     "a": "Because space agencies and private companies plan to return to the Moon and possibly extract its resources."
+    },
+    {
+     "q": "What does the 1967 Outer Space Treaty state, and what was its original purpose?",
+     "a": "No nation can claim outer space or the Moon, and exploration should benefit all countries; it mainly aimed to stop the Moon becoming a military base."
+    },
+    {
+     "q": "Where does « the ambiguity » lie, according to the third paragraph?",
+     "a": "The treaty forbids owning the Moon but says little about owning resources extracted from it; some national laws now allow companies to own them."
+    },
+    {
+     "q": "Compare the arguments of supporters and opponents of commercial exploitation.",
+     "a": "Supporters: profit is needed to finance missions, property rights encourage innovation and benefit humanity. Opponents: risk of a new colonisation where rich nations and companies grab the best sites, especially the polar areas with ice."
+    },
+    {
+     "q": "Rephrase the final question in your own words and explain why the author calls it « philosophical ».",
+     "a": "Should we conquer space for profit or protect it as something belonging to everyone? It is philosophical because it concerns values and the kind of society we want to be, not only the law."
+    }
+   ],
+   "words": 341,
+   "status": "a_valider"
+  },
+  {
+   "id": "c1-nations",
+   "level": "C1",
+   "title": "One Kingdom, Four Nations",
+   "theme": "Le Royaume-Uni",
+   "axis": "Terminale — Le Royaume-Uni et ses nations",
+   "text": [
+    "To many foreigners, « England » and « Britain » mean much the same thing. To a Scot, a Welsh speaker or someone from Belfast, the confusion can be irritating – and revealing. The United Kingdom is, after all, a union of four nations, each with its own history, identity and, increasingly, its own political institutions.",
+    "For centuries, power was concentrated in London. This began to change at the end of the 1990s, when, following referendums, Scotland and Wales voted to create their own parliaments, and Northern Ireland gained an assembly as part of its peace process. This transfer of powers, known as devolution, gave these nations control over areas such as education, health and, in some cases, taxation. Westminster, however, retained authority over defence, foreign policy and the constitution.",
+    "Devolution was intended by many to strengthen the union by giving each nation a voice. Its effects have been more complex. In Scotland, the independence movement grew stronger, leading to a referendum in 2014 in which a majority voted to remain in the UK – a debate which has not disappeared since. In Wales, the revival of the Welsh language, now taught in schools and visible on road signs, has become a powerful symbol of national pride. Northern Ireland, meanwhile, remains shaped by the legacy of decades of conflict and by its unique relationship with the Republic of Ireland.",
+    "England is in a curious position. It is by far the largest nation, yet it has no parliament of its own, and English identity is often discussed less than Scottish or Welsh identity. Some argue that English national feeling has been overshadowed precisely because England was long equated with Britain itself.",
+    "The future shape of the union is uncertain. For some, the UK is a successful partnership that allows diverse nations to share institutions while keeping their own identities. For others, it is an arrangement that has outlived its purpose. Either way, understanding the United Kingdom means resisting the temptation to see it as a single, uniform country."
+   ],
+   "glossary": [
+    [
+     "revealing",
+     "révélateur"
+    ],
+    [
+     "devolution",
+     "dévolution (transfert de pouvoirs)"
+    ],
+    [
+     "to retain",
+     "conserver"
+    ],
+    [
+     "revival",
+     "renouveau"
+    ],
+    [
+     "legacy",
+     "héritage"
+    ],
+    [
+     "to outlive one's purpose",
+     "ne plus avoir de raison d'être"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Why can confusing « England » and « Britain » be « irritating – and revealing »?",
+     "a": "It annoys people from Scotland, Wales or Northern Ireland because it ignores their identity; it reveals that the UK is often seen only through England."
+    },
+    {
+     "q": "What is devolution? Give two examples of devolved powers and two powers kept by Westminster.",
+     "a": "A transfer of powers from London to Scotland, Wales and Northern Ireland. Devolved: education, health (sometimes taxation). Kept: defence, foreign policy, the constitution."
+    },
+    {
+     "q": "Why does the author say that the effects of devolution « have been more complex »?",
+     "a": "It was meant to strengthen the union, but it also encouraged the Scottish independence movement and national identities."
+    },
+    {
+     "q": "What is « curious » about England's position?",
+     "a": "It is the largest nation but has no parliament of its own, and English identity is discussed less, perhaps because England was long confused with Britain."
+    },
+    {
+     "q": "What two views of the UK's future are presented? Which one seems more convincing to you? (Réponse personnelle)",
+     "a": "A successful partnership of diverse nations vs an arrangement that no longer has a purpose. Your opinion must be justified."
+    }
+   ],
+   "words": 330,
+   "status": "a_valider"
+  },
+  {
+   "id": "c1-attention",
+   "level": "C1",
+   "title": "The Attention Economy",
+   "theme": "Numérique",
+   "axis": "Terminale — Citoyenneté et mondes virtuels / Enjeux et formes de la communication",
+   "text": [
+    "« If you are not paying for the product, you are the product. » The phrase has become something of a cliché, yet it captures an essential feature of the digital world. Most of the apps we use every day are free, but they are far from charitable. Their business model rests on a single, precious resource: our attention.",
+    "The logic is straightforward. The more time users spend on a platform, the more advertisements they see and the more data they generate about their tastes, habits and opinions. This data, in turn, allows advertising to be targeted with remarkable precision. Attention has therefore become a commodity, bought and sold like oil or wheat.",
+    "To capture it, designers draw on insights from psychology. Infinite scrolling removes natural stopping points; notifications create a sense of urgency; « likes » offer small, unpredictable rewards that keep us coming back. Recommendation algorithms learn what holds our gaze and serve us more of it – which, critics argue, often means content that provokes strong emotions such as outrage or fear.",
+    "The consequences extend well beyond wasted time. Some researchers and commentators worry about the effects on young people's well-being, on our capacity for concentration, and on democratic debate itself. When each user sees a personalised feed, the shared space in which citizens confront different viewpoints may begin to fragment into separate bubbles.",
+    "Responses are emerging on several fronts. Regulators in various countries have begun to demand more transparency about how algorithms work, especially where minors are concerned. Some designers advocate « humane technology » that respects users' time rather than exploiting it. And individuals are learning to reclaim their attention: switching off notifications, setting limits, or simply choosing, consciously, where to look. In an economy that profits from distraction, paying attention may be a quietly radical act."
+   ],
+   "glossary": [
+    [
+     "charitable",
+     "désintéressé, caritatif"
+    ],
+    [
+     "straightforward",
+     "simple, évident"
+    ],
+    [
+     "commodity",
+     "marchandise, matière première"
+    ],
+    [
+     "outrage",
+     "indignation"
+    ],
+    [
+     "to fragment",
+     "se fragmenter"
+    ],
+    [
+     "to reclaim",
+     "récupérer, reprendre"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Explain the quotation « If you are not paying for the product, you are the product » in the context of the text.",
+     "a": "Free apps make money from users themselves: their attention and data are sold to advertisers."
+    },
+    {
+     "q": "Why is attention compared to oil or wheat?",
+     "a": "Because it has become a commodity, a resource that is bought and sold for profit."
+    },
+    {
+     "q": "Give three techniques used to capture users' attention and explain how one of them works.",
+     "a": "Infinite scrolling (no stopping point), notifications (urgency), likes (unpredictable rewards), algorithms (showing more of what holds our gaze, often emotional content)."
+    },
+    {
+     "q": "What risk for democracy does the fourth paragraph mention?",
+     "a": "Personalised feeds may divide citizens into separate bubbles, so they no longer share a common space to confront different opinions."
+    },
+    {
+     "q": "Why does the author call paying attention « a quietly radical act »?",
+     "a": "Because in a system designed to distract us, choosing consciously where to focus resists the economic model; it is a discreet but powerful form of resistance."
+    }
+   ],
+   "words": 296,
+   "status": "a_valider"
+  }
+ ]
+}

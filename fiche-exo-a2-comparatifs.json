@@ -1,0 +1,170 @@
+{
+ "id": "exo-a2-comparatifs",
+ "title": "Comparatifs et superlatifs",
+ "rubric": "practice",
+ "folder": "a2",
+ "group": "Niveau A2",
+ "level": "A2",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Adjectif court : -ER / THE -EST (tall → taller → the tallest). Adjectif long : MORE / THE MOST (more interesting).",
+  "Irréguliers : good → better → the best ; bad → worse → the worst ; far → further → the furthest."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Paris is ___ than Lyon.",
+     "options": [
+      "bigger",
+      "more big"
+     ],
+     "answer": 0,
+     "why": "Adjectif court.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "This book is ___ than the film.",
+     "options": [
+      "interestinger",
+      "more interesting"
+     ],
+     "answer": 1,
+     "why": "Adjectif long.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "She is the ___ student in the class.",
+     "options": [
+      "better",
+      "best"
+     ],
+     "answer": 1,
+     "why": "Superlatif : the best.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Today is ___ than yesterday.",
+     "options": [
+      "hotter",
+      "hoter"
+     ],
+     "answer": 0,
+     "why": "Doublement : hotter.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "It's the ___ day of my life!",
+     "options": [
+      "worse",
+      "worst"
+     ],
+     "answer": 1,
+     "why": "Superlatif de bad.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "My bag is as heavy ___ yours.",
+     "options": [
+      "as",
+      "than"
+     ],
+     "answer": 0,
+     "why": "Égalité : as … as.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "A plane is ",
+     "verb": "fast",
+     "after": " than a train.",
+     "answers": [
+      "faster"
+     ],
+     "why": "Fast → faster.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "Mount Everest is the ",
+     "verb": "high",
+     "after": " mountain in the world.",
+     "answers": [
+      "highest"
+     ],
+     "why": "The + -EST.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "This exercise is ",
+     "verb": "easy",
+     "after": " than the last one.",
+     "answers": [
+      "easier"
+     ],
+     "why": "Y → IER.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "It's the ",
+     "verb": "expensive",
+     "after": " hotel in town.",
+     "answers": [
+      "most expensive"
+     ],
+     "why": "The most + adjectif long.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "His English is ",
+     "verb": "good",
+     "after": " than mine.",
+     "answers": [
+      "better"
+     ],
+     "why": "Good → better.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "comparatifs",
+   "title": "Les comparatifs"
+  }
+ ]
+}

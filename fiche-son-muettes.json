@@ -1,0 +1,170 @@
+{
+ "id": "son-muettes",
+ "title": "Les lettres muettes (et le mystère du GH)",
+ "rubric": "sound",
+ "folder": "consonnes",
+ "group": "Les consonnes et groupes de lettres",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Ne plus prononcer les lettres qui ne s'entendent pas : le K de know, le B de climb, le L de walk…",
+ "tables": [
+  {
+   "head": [
+    "Lettre muette",
+    "Quand ?",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "K",
+     "KN en début de mot",
+     "know /nəʊ/, knife /naɪf/, knee /niː/, knock /nɒk/"
+    ],
+    [
+     "W",
+     "WR en début de mot ; who, whole, answer, two",
+     "write /raɪt/, wrong /rɒŋ/, who /huː/, answer /ˈɑːnsə/"
+    ],
+    [
+     "B",
+     "MB en fin de mot ; BT",
+     "climb /klaɪm/, comb /kəʊm/, thumb /θʌm/, doubt /daʊt/, debt /det/"
+    ],
+    [
+     "L",
+     "ALK, ALF, OULD, ALM",
+     "walk /wɔːk/, talk /tɔːk/, half /hɑːf/, could /kʊd/, should /ʃʊd/, calm /kɑːm/"
+    ],
+    [
+     "T",
+     "STEN, STLE, often",
+     "listen /ˈlɪsn/, castle /ˈkɑːsl/, whistle /ˈwɪsl/, Christmas /ˈkrɪsməs/"
+    ],
+    [
+     "D",
+     "Wednesday, handsome, sandwich",
+     "Wednesday /ˈwenzdeɪ/, handsome /ˈhænsəm/"
+    ],
+    [
+     "P",
+     "PS, PN en début de mot ; cupboard, receipt",
+     "psychology /saɪˈkɒlədʒi/, cupboard /ˈkʌbəd/, receipt /rɪˈsiːt/"
+    ],
+    [
+     "S",
+     "island, aisle",
+     "island /ˈaɪlənd/"
+    ],
+    [
+     "H",
+     "voir la fiche H",
+     "hour /ˈaʊə/, honest /ˈɒnɪst/"
+    ],
+    [
+     "U",
+     "GU",
+     "guitar /ɡɪˈtɑː/, guess /ɡes/, build /bɪld/"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les lettres qui ne se prononcent pas",
+   "say": [
+    2
+   ]
+  },
+  {
+   "head": [
+    "GH se prononce…",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "muet (IGH, OUGH, AUGH)",
+     "night /naɪt/, light /laɪt/, daughter /ˈdɔːtə/, thought /θɔːt/, through /θruː/, though /ðəʊ/"
+    ],
+    [
+     "/f/",
+     "laugh /lɑːf/, enough /ɪˈnʌf/, tough /tʌf/, cough /kɒf/"
+    ],
+    [
+     "/ɡ/ (en début de mot)",
+     "ghost /ɡəʊst/, spaghetti /spəˈɡeti/"
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Le casse-tête du GH",
+   "say": [
+    1
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Ces lettres étaient prononcées il y a des siècles ; l'orthographe n'a pas suivi l'évolution de la langue. On les garde… sans les dire !",
+  "OUGH est la combinaison la plus imprévisible de l'anglais : through, though, thought, tough, cough, bough ont tous un son différent. Apprends-les mot par mot.",
+  "Clique sur 🔊 pour écouter les exemples. Répète chaque mot à voix haute, en exagérant le son au début."
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Dans « know », quelle lettre est muette ?",
+     "options": [
+      "K",
+      "N",
+      "W"
+     ],
+     "answer": 0,
+     "why": "KN → K muet.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Walk » se prononce…",
+     "options": [
+      "avec le L",
+      "sans le L : /wɔːk/"
+     ],
+     "answer": 1,
+     "why": "ALK → L muet.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Enough » se termine par le son…",
+     "options": [
+      "/f/",
+      "muet"
+     ],
+     "answer": 0,
+     "why": "Enough /ɪˈnʌf/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-mots-pieges",
+   "title": "Les mots pièges"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

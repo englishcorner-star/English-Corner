@@ -1,0 +1,276 @@
+{
+ "levels": [
+  {
+   "id": "a2",
+   "level": "A2",
+   "title": "Niveau A2",
+   "desc": "Textes courts sur la vie quotidienne, la famille, l'école. Grammaire de base.",
+   "texts": [
+    {
+     "id": "a2-dublin",
+     "title": "Sami's First Week in Dublin",
+     "theme": "Changer de vie",
+     "axis": "Seconde — Défis et transitions",
+     "words": 146
+    },
+    {
+     "id": "a2-grandma",
+     "title": "Grandma's Kitchen",
+     "theme": "Famille et générations",
+     "axis": "Seconde — Vivre entre générations",
+     "words": 141
+    },
+    {
+     "id": "a2-market",
+     "title": "The Saturday Market",
+     "theme": "Vie quotidienne",
+     "axis": "Thème libre",
+     "words": 138
+    },
+    {
+     "id": "a2-biscuit",
+     "title": "A Dog Called Biscuit",
+     "theme": "Animaux et bénévolat",
+     "axis": "Thème libre",
+     "words": 140
+    }
+   ],
+   "exos": [
+    {
+     "id": "exo-a2-present",
+     "title": "Present simple ou présent BE + ING ?",
+     "n": 11
+    },
+    {
+     "id": "exo-a2-preterit",
+     "title": "Le prétérit : verbes réguliers et irréguliers",
+     "n": 11
+    },
+    {
+     "id": "exo-a2-there-some",
+     "title": "There is / there are, some / any",
+     "n": 11
+    },
+    {
+     "id": "exo-a2-comparatifs",
+     "title": "Comparatifs et superlatifs",
+     "n": 11
+    },
+    {
+     "id": "exo-a2-can-must",
+     "title": "Can, must, have to, mustn't, don't have to",
+     "n": 11
+    },
+    {
+     "id": "exo-a2-articles",
+     "title": "A, an, the ou rien (Ø) ?",
+     "n": 11
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "level": "B1",
+   "title": "Niveau B1",
+   "desc": "Textes plus longs, récits et témoignages. Les temps du passé, le futur, les conditionnels.",
+   "texts": [
+    {
+     "id": "b1-phone",
+     "title": "Seven Days Without a Phone",
+     "theme": "Écrans et réseaux sociaux",
+     "axis": "Terminale — Citoyenneté et mondes virtuels",
+     "words": 226
+    },
+    {
+     "id": "b1-trees",
+     "title": "The Class That Planted a Forest",
+     "theme": "Environnement",
+     "axis": "Première — L'être humain et la nature",
+     "words": 214
+    },
+    {
+     "id": "b1-streetart",
+     "title": "Walls That Talk",
+     "theme": "Art de rue",
+     "axis": "Seconde — Créer et recréer / Première — Art et pouvoir",
+     "words": 218
+    },
+    {
+     "id": "b1-canada",
+     "title": "My Year in Canada",
+     "theme": "Échange scolaire",
+     "axis": "Seconde — Les pays du Commonwealth",
+     "words": 223
+    }
+   ],
+   "exos": [
+    {
+     "id": "exo-b1-pp-preterit",
+     "title": "Present perfect ou prétérit ?",
+     "n": 13
+    },
+    {
+     "id": "exo-b1-futur",
+     "title": "Will, be going to ou présent BE + ING ?",
+     "n": 11
+    },
+    {
+     "id": "exo-b1-past-cont",
+     "title": "Prétérit ou past BE + ING ?",
+     "n": 11
+    },
+    {
+     "id": "exo-b1-conditionnels",
+     "title": "Les conditionnels 0, 1 et 2",
+     "n": 11
+    },
+    {
+     "id": "exo-b1-used-to",
+     "title": "Used to, would, be used to",
+     "n": 9
+    },
+    {
+     "id": "exo-b1-relatives",
+     "title": "Les pronoms relatifs",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "level": "B2",
+   "title": "Niveau B2",
+   "desc": "Articles et débats de société. Passif, modaux de déduction, discours indirect.",
+   "texts": [
+    {
+     "id": "b2-homework",
+     "title": "Should Homework Be Banned?",
+     "theme": "École",
+     "axis": "Débat",
+     "words": 274
+    },
+    {
+     "id": "b2-museums",
+     "title": "Whose Treasures Are They?",
+     "theme": "Musées et patrimoine",
+     "axis": "Seconde — Le passé dans le présent / Terminale — Territoire et mémoire",
+     "words": 255
+    },
+    {
+     "id": "b2-fashion",
+     "title": "The Real Price of a Five-Pound T-shirt",
+     "theme": "Consommation",
+     "axis": "Première — L'être humain et la nature",
+     "words": 258
+    },
+    {
+     "id": "b2-ai",
+     "title": "When Machines Write",
+     "theme": "Intelligence artificielle",
+     "axis": "Première — Innovations scientifiques et responsabilité",
+     "words": 265
+    }
+   ],
+   "exos": [
+    {
+     "id": "exo-b2-past-perfect",
+     "title": "Past perfect ou prétérit ?",
+     "n": 10
+    },
+    {
+     "id": "exo-b2-passif",
+     "title": "La voix passive à tous les temps",
+     "n": 12
+    },
+    {
+     "id": "exo-b2-deduction",
+     "title": "Les modaux de déduction (présent et passé)",
+     "n": 10
+    },
+    {
+     "id": "exo-b2-cond3-wish",
+     "title": "Conditionnel 3, conditionnels mixtes et wish",
+     "n": 10
+    },
+    {
+     "id": "exo-b2-indirect",
+     "title": "Le discours indirect",
+     "n": 10
+    },
+    {
+     "id": "exo-b2-to-ing",
+     "title": "Infinitif ou V-ING ?",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "level": "C1",
+   "title": "Niveau C1",
+   "desc": "Textes argumentatifs complexes. Inversion, mise en relief, style soutenu.",
+   "texts": [
+    {
+     "id": "c1-multitasking",
+     "title": "The Myth of Multitasking",
+     "theme": "Cerveau et attention",
+     "axis": "Thème libre",
+     "words": 317
+    },
+    {
+     "id": "c1-moon",
+     "title": "Who Owns the Moon?",
+     "theme": "Espace et droit",
+     "axis": "Première — Innovations scientifiques et responsabilité",
+     "words": 341
+    },
+    {
+     "id": "c1-nations",
+     "title": "One Kingdom, Four Nations",
+     "theme": "Le Royaume-Uni",
+     "axis": "Terminale — Le Royaume-Uni et ses nations",
+     "words": 330
+    },
+    {
+     "id": "c1-attention",
+     "title": "The Attention Economy",
+     "theme": "Numérique",
+     "axis": "Terminale — Citoyenneté et mondes virtuels / Enjeux et formes de la communication",
+     "words": 296
+    }
+   ],
+   "exos": [
+    {
+     "id": "exo-c1-inversion",
+     "title": "L'inversion après une expression négative",
+     "n": 10
+    },
+    {
+     "id": "exo-c1-cleft",
+     "title": "La mise en relief (cleft sentences)",
+     "n": 10
+    },
+    {
+     "id": "exo-c1-subjonctif",
+     "title": "It's time, would rather, as if, suggest that",
+     "n": 10
+    },
+    {
+     "id": "exo-c1-participes",
+     "title": "Les propositions participiales",
+     "n": 10
+    },
+    {
+     "id": "exo-c1-connecteurs",
+     "title": "Connecteurs avancés",
+     "n": 10
+    },
+    {
+     "id": "exo-c1-phrasal",
+     "title": "Phrasal verbs et expressions idiomatiques",
+     "n": 10
+    }
+   ]
+  }
+ ]
+}

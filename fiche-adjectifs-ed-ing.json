@@ -1,0 +1,260 @@
+{
+ "id": "adjectifs-ed-ing",
+ "title": "Les adjectifs en -ED et en -ING (bored / boring)",
+ "rubric": "toolbox",
+ "folder": "noms",
+ "group": "Noms, déterminants et adjectifs",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Ne plus confondre ce que l'on ressent (-ED) et ce qui provoque ce sentiment (-ING).",
+ "sub": "Adjectifs et adverbes",
+ "tables": [
+  {
+   "head": [
+    "-ED : ce que je ressens",
+    "-ING : ce qui provoque le sentiment",
+    "Traduction"
+   ],
+   "rows": [
+    [
+     "bored",
+     "boring",
+     "qui s'ennuie / ennuyeux"
+    ],
+    [
+     "interested",
+     "interesting",
+     "intéressé / intéressant"
+    ],
+    [
+     "tired",
+     "tiring",
+     "fatigué / fatigant"
+    ],
+    [
+     "excited",
+     "exciting",
+     "enthousiaste / passionnant"
+    ],
+    [
+     "surprised",
+     "surprising",
+     "surpris / surprenant"
+    ],
+    [
+     "amazed",
+     "amazing",
+     "émerveillé / incroyable"
+    ],
+    [
+     "frightened",
+     "frightening",
+     "effrayé / effrayant"
+    ],
+    [
+     "confused",
+     "confusing",
+     "perdu, embrouillé / déroutant"
+    ],
+    [
+     "disappointed",
+     "disappointing",
+     "déçu / décevant"
+    ],
+    [
+     "embarrassed",
+     "embarrassing",
+     "gêné / gênant"
+    ],
+    [
+     "worried",
+     "worrying",
+     "inquiet / inquiétant"
+    ],
+    [
+     "annoyed",
+     "annoying",
+     "agacé / agaçant"
+    ],
+    [
+     "relaxed",
+     "relaxing",
+     "détendu / reposant"
+    ],
+    [
+     "shocked",
+     "shocking",
+     "choqué / choquant"
+    ],
+    [
+     "satisfied",
+     "satisfying",
+     "satisfait / satisfaisant"
+    ],
+    [
+     "depressed",
+     "depressing",
+     "déprimé / déprimant"
+    ],
+    [
+     "fascinated",
+     "fascinating",
+     "fasciné / fascinant"
+    ],
+    [
+     "terrified",
+     "terrifying",
+     "terrifié / terrifiant"
+    ]
+   ],
+   "en": [
+    0,
+    1
+   ],
+   "title": "Les paires les plus utiles"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "Pose-toi la question : est-ce que je parle de ce que ressent quelqu'un (-ED) ou de la cause (-ING) ?",
+  "Attention : I'm boring = je suis ennuyeux (les autres s'ennuient avec moi !). I'm bored = je m'ennuie.",
+  "Les prépositions habituelles : interested in, bored with / of, excited about, worried about, surprised at / by, disappointed with."
+ ],
+ "mistakes": [
+  {
+   "wrong": "I'm interesting in history.",
+   "right": "I'm interested in history.",
+   "rule": "Ce que je ressens : -ED."
+  },
+  {
+   "wrong": "The film was bored.",
+   "right": "The film was boring.",
+   "rule": "Le film provoque l'ennui : -ING."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "This exercise is really ___.",
+     "options": [
+      "confused",
+      "confusing"
+     ],
+     "answer": 1,
+     "why": "L'exercice provoque la confusion.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "We were ___ by the news.",
+     "options": [
+      "shocked",
+      "shocking"
+     ],
+     "answer": 0,
+     "why": "Ce que nous ressentons.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "It was a ___ day. I need to sleep!",
+     "options": [
+      "tired",
+      "tiring"
+     ],
+     "answer": 1,
+     "why": "La journée fatigue.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "She felt ___ when she fell in front of everyone.",
+     "options": [
+      "embarrassed",
+      "embarrassing"
+     ],
+     "answer": 0,
+     "why": "Ce qu'elle ressent.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I'm really ",
+     "verb": "excit-",
+     "after": " about the holidays!",
+     "answers": [
+      "excited"
+     ],
+     "why": "Ce que je ressens : -ED.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "His results are ",
+     "verb": "décevant",
+     "after": ".",
+     "answers": [
+      "disappointing"
+     ],
+     "why": "Les résultats provoquent la déception : -ING.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "My brother",
+      "is",
+      "very interesting",
+      "in cars."
+     ],
+     "error": 2,
+     "fix": "My brother is very interested in cars.",
+     "why": "Ce qu'il ressent : interested in.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "err-bored-boring",
+   "title": "Erreur fréquente : bored / boring"
+  },
+  {
+   "id": "adjectifs",
+   "title": "Les adjectifs"
+  },
+  {
+   "id": "emotions",
+   "title": "Exprimer ses émotions"
+  }
+ ]
+}

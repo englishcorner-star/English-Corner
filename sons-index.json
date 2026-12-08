@@ -1,0 +1,681 @@
+{
+ "folders": [
+  {
+   "id": "alphabet",
+   "title": "L'alphabet phonétique",
+   "desc": "Les 44 sons de l'anglais : clique sur un symbole pour l'entendre dans un mot.",
+   "icon": "sound",
+   "color": "sound",
+   "subs": []
+  },
+  {
+   "id": "voyelles",
+   "title": "Les voyelles",
+   "desc": "A, E, I, O, U, Y : tous les sons de chaque voyelle, et dans quels cas les entendre.",
+   "icon": "speaker",
+   "color": "toolbox",
+   "subs": [
+    "La lettre A",
+    "La lettre E",
+    "La lettre I",
+    "La lettre O",
+    "La lettre U",
+    "La lettre Y",
+    "Courtes, longues et diphtongues"
+   ]
+  },
+  {
+   "id": "consonnes",
+   "title": "Les consonnes et groupes de lettres",
+   "desc": "SH, CH, TCH, le -ED du prétérit, le -S final, le H, les lettres muettes…",
+   "icon": "pen",
+   "color": "vocab",
+   "subs": []
+  },
+  {
+   "id": "th",
+   "title": "Le TH",
+   "desc": "Le son qui n'existe pas en français : /θ/ et /ð/, comment les faire et quand les utiliser.",
+   "icon": "bulb",
+   "color": "level",
+   "subs": []
+  },
+  {
+   "id": "schwa",
+   "title": "Le schwa /ə/",
+   "desc": "Le son le plus fréquent de l'anglais : le petit « eu » qui change tout.",
+   "icon": "search",
+   "color": "play",
+   "subs": []
+  },
+  {
+   "id": "accent",
+   "title": "Accent tonique et rythme",
+   "desc": "Quelle syllabe accentuer ? Les règles des suffixes, le rythme et l'intonation de la phrase.",
+   "icon": "level",
+   "color": "practice",
+   "subs": []
+  },
+  {
+   "id": "accent-anglais",
+   "title": "Parler avec un accent anglais",
+   "desc": "Les 10 réflexes pour ne plus parler anglais « à la française ».",
+   "icon": "extra",
+   "color": "extra",
+   "subs": []
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "desc": "Écoute le modèle, enregistre-toi, compare. Des mots isolés et des phrases entières.",
+   "icon": "practice",
+   "color": "strat",
+   "subs": []
+  }
+ ],
+ "fiches": [
+  {
+   "id": "tableau-api",
+   "title": "Le tableau des 44 sons de l'anglais",
+   "folder": "alphabet",
+   "group": "L'alphabet phonétique",
+   "level": "A1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "alphabet phonétique",
+    "API",
+    "IPA",
+    "symboles",
+    "transcription"
+   ],
+   "href": "phonetique.html"
+  },
+  {
+   "id": "son-lire-api",
+   "title": "Lire l'alphabet phonétique (API)",
+   "folder": "alphabet",
+   "group": "L'alphabet phonétique",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "API",
+    "IPA",
+    "transcription",
+    "dictionnaire",
+    "ː",
+    "ˈ"
+   ]
+  },
+  {
+   "id": "son-a",
+   "title": "Tous les sons de la lettre A",
+   "folder": "voyelles",
+   "group": "Les voyelles",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "a",
+    "cat",
+    "make",
+    "car",
+    "ball",
+    "want",
+    "voyelle",
+    "æ",
+    "eɪ",
+    "ɑː"
+   ],
+   "sub": "La lettre A"
+  },
+  {
+   "id": "son-e",
+   "title": "Tous les sons de la lettre E",
+   "folder": "voyelles",
+   "group": "Les voyelles",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "e",
+    "bed",
+    "see",
+    "her",
+    "head",
+    "e muet",
+    "iː",
+    "ɜː"
+   ],
+   "sub": "La lettre E"
+  },
+  {
+   "id": "son-i",
+   "title": "Tous les sons de la lettre I",
+   "folder": "voyelles",
+   "group": "Les voyelles",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "i",
+    "sit",
+    "time",
+    "night",
+    "bird",
+    "police",
+    "ɪ",
+    "aɪ"
+   ],
+   "sub": "La lettre I"
+  },
+  {
+   "id": "son-o",
+   "title": "Tous les sons de la lettre O",
+   "folder": "voyelles",
+   "group": "Les voyelles",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "o",
+    "hot",
+    "home",
+    "love",
+    "food",
+    "book",
+    "house",
+    "boy",
+    "əʊ",
+    "ʌ"
+   ],
+   "sub": "La lettre O"
+  },
+  {
+   "id": "son-u",
+   "title": "Tous les sons de la lettre U",
+   "folder": "voyelles",
+   "group": "Les voyelles",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "u",
+    "cup",
+    "use",
+    "rule",
+    "put",
+    "turn",
+    "ʌ",
+    "juː"
+   ],
+   "sub": "La lettre U"
+  },
+  {
+   "id": "son-y",
+   "title": "Tous les sons de la lettre Y",
+   "folder": "voyelles",
+   "group": "Les voyelles",
+   "level": "A1–A2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "y",
+    "yes",
+    "my",
+    "happy",
+    "gym",
+    "aɪ",
+    "j"
+   ],
+   "sub": "La lettre Y"
+  },
+  {
+   "id": "son-courtes-longues",
+   "title": "Voyelles courtes, longues et diphtongues",
+   "folder": "voyelles",
+   "group": "Les voyelles",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "voyelle longue",
+    "voyelle courte",
+    "diphtongue",
+    "ship",
+    "sheep",
+    "paires minimales"
+   ],
+   "sub": "Courtes, longues et diphtongues"
+  },
+  {
+   "id": "son-ed",
+   "title": "Le -ED du prétérit : 3 prononciations",
+   "folder": "consonnes",
+   "group": "Les consonnes et groupes de lettres",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "-ed",
+    "prétérit",
+    "participe passé",
+    "t",
+    "d",
+    "ɪd",
+    "worked",
+    "played",
+    "wanted"
+   ]
+  },
+  {
+   "id": "son-s-final",
+   "title": "Le -S final : 3 prononciations",
+   "folder": "consonnes",
+   "group": "Les consonnes et groupes de lettres",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "-s",
+    "pluriel",
+    "troisième personne",
+    "s",
+    "z",
+    "ɪz",
+    "cats",
+    "dogs",
+    "buses"
+   ]
+  },
+  {
+   "id": "son-sh-ch",
+   "title": "SH, CH, TCH, J, -TION : les sons chuintants",
+   "folder": "consonnes",
+   "group": "Les consonnes et groupes de lettres",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "sh",
+    "ch",
+    "tch",
+    "tion",
+    "j",
+    "ʃ",
+    "tʃ",
+    "ʒ",
+    "dʒ"
+   ]
+  },
+  {
+   "id": "son-h-r-w",
+   "title": "Le H, le R, le W et le -NG",
+   "folder": "consonnes",
+   "group": "Les consonnes et groupes de lettres",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "h",
+    "h aspiré",
+    "r",
+    "w",
+    "ng",
+    "ŋ",
+    "hello",
+    "hour"
+   ]
+  },
+  {
+   "id": "son-muettes",
+   "title": "Les lettres muettes (et le mystère du GH)",
+   "folder": "consonnes",
+   "group": "Les consonnes et groupes de lettres",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "lettres muettes",
+    "silent letters",
+    "kn",
+    "wr",
+    "mb",
+    "gh",
+    "know",
+    "climb",
+    "walk"
+   ]
+  },
+  {
+   "id": "son-th",
+   "title": "Le TH : /θ/ et /ð/",
+   "folder": "th",
+   "group": "Le TH",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "th",
+    "θ",
+    "ð",
+    "think",
+    "this",
+    "the",
+    "three",
+    "mother"
+   ]
+  },
+  {
+   "id": "son-schwa",
+   "title": "Le schwa /ə/ : le son le plus fréquent de l'anglais",
+   "folder": "schwa",
+   "group": "Le schwa /ə/",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "schwa",
+    "ə",
+    "syllabe non accentuée",
+    "voyelle réduite",
+    "eu"
+   ]
+  },
+  {
+   "id": "son-formes-faibles",
+   "title": "Les formes faibles (a, the, to, of, and, can…)",
+   "folder": "schwa",
+   "group": "Le schwa /ə/",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "formes faibles",
+    "weak forms",
+    "schwa",
+    "to",
+    "of",
+    "and",
+    "can",
+    "was",
+    "were"
+   ]
+  },
+  {
+   "id": "son-accent-mots",
+   "title": "L'accent tonique des mots : les bases",
+   "folder": "accent",
+   "group": "Accent tonique et rythme",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "accent tonique",
+    "word stress",
+    "syllabe",
+    "accentuation"
+   ]
+  },
+  {
+   "id": "son-accent-suffixes",
+   "title": "Accent tonique et suffixes : les règles",
+   "folder": "accent",
+   "group": "Accent tonique et rythme",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "accent",
+    "suffixe",
+    "-tion",
+    "-ity",
+    "-ic",
+    "-graphy",
+    "-logy",
+    "stress"
+   ]
+  },
+  {
+   "id": "son-rythme",
+   "title": "Le rythme et l'intonation de la phrase",
+   "folder": "accent",
+   "group": "Accent tonique et rythme",
+   "level": "A2–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "rythme",
+    "intonation",
+    "accent de phrase",
+    "sentence stress",
+    "question"
+   ]
+  },
+  {
+   "id": "son-accent-anglais",
+   "title": "Parler avec un accent anglais : les 10 réflexes",
+   "folder": "accent-anglais",
+   "group": "Parler avec un accent anglais",
+   "level": "A1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "accent",
+    "accent français",
+    "prononciation",
+    "french accent",
+    "parler comme un anglais"
+   ]
+  },
+  {
+   "id": "son-mots-pieges",
+   "title": "Les mots pièges (que tout le monde prononce mal)",
+   "folder": "accent-anglais",
+   "group": "Parler avec un accent anglais",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "mots pièges",
+    "mots transparents",
+    "prononciation",
+    "comfortable",
+    "Wednesday",
+    "hotel"
+   ]
+  },
+  {
+   "id": "son-linking",
+   "title": "Les liaisons et enchaînements (linking)",
+   "folder": "accent-anglais",
+   "group": "Parler avec un accent anglais",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "linking",
+    "liaison",
+    "enchaînement",
+    "connected speech",
+    "gonna",
+    "wanna"
+   ]
+  },
+  {
+   "id": "prat-voyelles",
+   "title": "Voyelles courtes et longues",
+   "folder": "pratique",
+   "group": "S'entraîner à prononcer",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "entraînement",
+    "prononciation",
+    "s'enregistrer",
+    "ship",
+    "sheep",
+    "voyelles"
+   ],
+   "href": "pratique.html#voyelles"
+  },
+  {
+   "id": "prat-diphtongues",
+   "title": "Les diphtongues",
+   "folder": "pratique",
+   "group": "S'entraîner à prononcer",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "entraînement",
+    "prononciation",
+    "s'enregistrer",
+    "diphtongue",
+    "go",
+    "day"
+   ],
+   "href": "pratique.html#diphtongues"
+  },
+  {
+   "id": "prat-th",
+   "title": "Le TH",
+   "folder": "pratique",
+   "group": "S'entraîner à prononcer",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "entraînement",
+    "prononciation",
+    "s'enregistrer",
+    "th",
+    "think",
+    "the"
+   ],
+   "href": "pratique.html#th"
+  },
+  {
+   "id": "prat-ed",
+   "title": "Le -ED du prétérit",
+   "folder": "pratique",
+   "group": "S'entraîner à prononcer",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "entraînement",
+    "prononciation",
+    "s'enregistrer",
+    "-ed",
+    "prétérit"
+   ],
+   "href": "pratique.html#ed"
+  },
+  {
+   "id": "prat-h-r",
+   "title": "Le H et le R",
+   "folder": "pratique",
+   "group": "S'entraîner à prononcer",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "entraînement",
+    "prononciation",
+    "s'enregistrer",
+    "h",
+    "r",
+    "aspiré"
+   ],
+   "href": "pratique.html#h-r"
+  },
+  {
+   "id": "prat-schwa",
+   "title": "Le schwa et les formes faibles",
+   "folder": "pratique",
+   "group": "S'entraîner à prononcer",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "entraînement",
+    "prononciation",
+    "s'enregistrer",
+    "schwa",
+    "formes faibles"
+   ],
+   "href": "pratique.html#schwa"
+  },
+  {
+   "id": "prat-accent",
+   "title": "L'accent tonique",
+   "folder": "pratique",
+   "group": "S'entraîner à prononcer",
+   "level": "A2–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "entraînement",
+    "prononciation",
+    "s'enregistrer",
+    "accent tonique",
+    "stress"
+   ],
+   "href": "pratique.html#accent"
+  },
+  {
+   "id": "prat-pieges",
+   "title": "Les mots pièges",
+   "folder": "pratique",
+   "group": "S'entraîner à prononcer",
+   "level": "A2–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "entraînement",
+    "prononciation",
+    "s'enregistrer",
+    "mots pièges"
+   ],
+   "href": "pratique.html#pieges"
+  },
+  {
+   "id": "prat-phrases",
+   "title": "Phrases du quotidien",
+   "folder": "pratique",
+   "group": "S'entraîner à prononcer",
+   "level": "A1–B1",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "entraînement",
+    "prononciation",
+    "s'enregistrer",
+    "phrases",
+    "quotidien",
+    "conversation"
+   ],
+   "href": "pratique.html#phrases"
+  },
+  {
+   "id": "prat-virelangues",
+   "title": "Virelangues (tongue twisters)",
+   "folder": "pratique",
+   "group": "S'entraîner à prononcer",
+   "level": "B1–B2",
+   "ready": true,
+   "status": "a_valider",
+   "keywords": [
+    "entraînement",
+    "prononciation",
+    "s'enregistrer",
+    "virelangues",
+    "tongue twisters"
+   ],
+   "href": "pratique.html#virelangues"
+  }
+ ]
+}

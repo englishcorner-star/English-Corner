@@ -1,0 +1,176 @@
+{
+ "id": "exo-b1-conditionnels",
+ "title": "Les conditionnels 0, 1 et 2",
+ "rubric": "practice",
+ "folder": "b1",
+ "group": "Niveau B1",
+ "level": "B1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Type 0 : If + présent, présent (vérité générale). Type 1 : If + présent, will (réel, possible).",
+  "Type 2 : If + prétérit, would + base verbale (irréel, imaginaire). If I were…"
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "If you heat ice, it ___.",
+     "options": [
+      "melts",
+      "would melt"
+     ],
+     "answer": 0,
+     "why": "Vérité générale.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "If it rains tomorrow, we ___ at home.",
+     "options": [
+      "stay",
+      "will stay",
+      "would stay"
+     ],
+     "answer": 1,
+     "why": "Possible : type 1.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "If I ___ rich, I would travel the world.",
+     "options": [
+      "am",
+      "were",
+      "will be"
+     ],
+     "answer": 1,
+     "why": "Irréel : were.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "If she studied more, she ___ better marks.",
+     "options": [
+      "will get",
+      "would get"
+     ],
+     "answer": 1,
+     "why": "Type 2.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I'll call you if I ___ time.",
+     "options": [
+      "have",
+      "will have"
+     ],
+     "answer": 0,
+     "why": "Pas de will après if.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "What would you do if you ___ the lottery?",
+     "options": [
+      "win",
+      "won"
+     ],
+     "answer": 1,
+     "why": "Type 2 : prétérit.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "If you ",
+     "verb": "mix",
+     "after": " red and blue, you get purple.",
+     "answers": [
+      "mix"
+     ],
+     "why": "Type 0.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "If I ",
+     "verb": "be",
+     "after": " you, I would apologise.",
+     "answers": [
+      "were",
+      "was"
+     ],
+     "why": "Type 2.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "If we ",
+     "verb": "not / hurry",
+     "after": ", we'll miss the bus.",
+     "answers": [
+      "don't hurry",
+      "do not hurry"
+     ],
+     "why": "Type 1.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "She ",
+     "verb": "be",
+     "after": " happy if you came.",
+     "answers": [
+      "would be",
+      "'d be"
+     ],
+     "why": "Type 2.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "If I had a car, I ",
+     "verb": "drive",
+     "after": " to school.",
+     "answers": [
+      "would drive",
+      "'d drive"
+     ],
+     "why": "Type 2.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "conditionnels",
+   "title": "Les conditionnels"
+  }
+ ]
+}

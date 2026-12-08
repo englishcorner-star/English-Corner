@@ -1,0 +1,265 @@
+{
+ "id": "used-to",
+ "title": "Les habitudes passées : used to et would",
+ "rubric": "toolbox",
+ "folder": "temps",
+ "group": "Temps et aspects",
+ "level": "B1",
+ "status": "a_valider",
+ "goal": "Parler de ce qu'on faisait régulièrement autrefois et qui n'est plus vrai aujourd'hui.",
+ "sub": "Le passé",
+ "tables": [
+  {
+   "head": [
+    "Forme",
+    "Construction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Affirmatif",
+     "used to + base verbale",
+     "I used to live in Lyon."
+    ],
+    [
+     "Négatif",
+     "didn't use to + base verbale",
+     "She didn't use to like coffee."
+    ],
+    [
+     "Question",
+     "Did + sujet + use to + base verbale ?",
+     "Did you use to play football?"
+    ],
+    [
+     "Would",
+     "would + base verbale (action répétée)",
+     "Every summer, we would go to the beach."
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Construction"
+  },
+  {
+   "head": [
+    "",
+    "used to",
+    "would"
+   ],
+   "rows": [
+    [
+     "Action répétée",
+     "✓ We used to go camping.",
+     "✓ We would go camping."
+    ],
+    [
+     "État (be, have, live, like, know…)",
+     "✓ I used to have long hair.",
+     "✗ I would have long hair."
+    ]
+   ],
+   "en": [
+    1,
+    2
+   ],
+   "title": "Used to ou would ?"
+  },
+  {
+   "head": [
+    "Structure",
+    "Sens",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "used to + base verbale",
+     "autrefois (habitude passée)",
+     "I used to get up late."
+    ],
+    [
+     "be used to + V-ING",
+     "être habitué à",
+     "I'm used to getting up early."
+    ],
+    [
+     "get used to + V-ING",
+     "s'habituer à",
+     "You'll get used to living here."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Ne pas confondre"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "Used to = « avant, je… (mais plus maintenant) ». C'est souvent la traduction de l'imparfait d'habitude.",
+  "Would ne marche que pour des actions répétées, jamais pour des états ; on l'emploie surtout dans les récits de souvenirs.",
+  "Dans la négation et la question, used devient use : didn't use to / did you use to."
+ ],
+ "mistakes": [
+  {
+   "wrong": "I use to play tennis when I was young.",
+   "right": "I used to play tennis when I was young.",
+   "rule": "Au passé : used to."
+  },
+  {
+   "wrong": "I used to living in Spain.",
+   "right": "I used to live in Spain.",
+   "rule": "Used to + base verbale."
+  },
+  {
+   "wrong": "I would have a dog.",
+   "right": "I used to have a dog.",
+   "rule": "État : used to seulement."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "When I was a child, I ___ afraid of the dark.",
+     "options": [
+      "would be",
+      "used to be"
+     ],
+     "answer": 1,
+     "why": "État : used to.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Did you ___ wear glasses?",
+     "options": [
+      "used to",
+      "use to"
+     ],
+     "answer": 1,
+     "why": "Après did : use to.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I'm ___ the noise now.",
+     "options": [
+      "used to",
+      "use to"
+     ],
+     "answer": 0,
+     "why": "Être habitué à : be used to.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Every Sunday, my grandfather ___ tell us stories.",
+     "options": [
+      "would",
+      "was"
+     ],
+     "answer": 0,
+     "why": "Action répétée : would.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "My dad ",
+     "verb": "avoir l'habitude, passé",
+     "after": " smoke, but he stopped.",
+     "answers": [
+      "used to"
+     ],
+     "why": "Habitude passée.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "We ",
+     "verb": "négation",
+     "after": " have a car.",
+     "answers": [
+      "didn't use to",
+      "did not use to"
+     ],
+     "why": "Négation : didn't use to.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "She",
+      "is used to",
+      "work",
+      "at night."
+     ],
+     "error": 2,
+     "fix": "She is used to working at night.",
+     "why": "Be used to + V-ING.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Compare ta vie quand tu avais 8 ans et ta vie aujourd'hui.",
+   "min": 40,
+   "max": 90,
+   "criteria": [
+    "J'utilise used to au moins 3 fois.",
+    "J'utilise une fois would pour une action répétée.",
+    "Je compare avec le présent."
+   ],
+   "toolbox": [
+    "used to",
+    "didn't use to",
+    "would",
+    "now",
+    "these days"
+   ],
+   "model": "When I was eight, I used to live in a small village. I didn't use to have a phone, so I used to play outside with my friends after school. On Sundays, my grandmother would make pancakes for everyone. Now I live in a city and I spend more time online."
+  }
+ ],
+ "related": [
+  {
+   "id": "preterit",
+   "title": "Le prétérit"
+  },
+  {
+   "id": "past-be-ing",
+   "title": "Le past BE + ING"
+  }
+ ]
+}

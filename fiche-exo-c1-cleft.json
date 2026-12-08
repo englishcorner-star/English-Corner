@@ -1,0 +1,164 @@
+{
+ "id": "exo-c1-cleft",
+ "title": "La mise en relief (cleft sentences)",
+ "rubric": "practice",
+ "folder": "c1",
+ "group": "Niveau C1",
+ "level": "C1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "It is / was … that / who : It was Tom who called (c'est Tom qui a appelé).",
+  "What … is / was : What I need is a holiday (ce dont j'ai besoin, c'est…).",
+  "All I want is… / The thing that… / The reason why… is that…"
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ was my sister who found the solution.",
+     "options": [
+      "It",
+      "What"
+     ],
+     "answer": 0,
+     "why": "It was… who.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ I don't understand is his attitude.",
+     "options": [
+      "That",
+      "What"
+     ],
+     "answer": 1,
+     "why": "What… is.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "It was in 2015 ___ they got married.",
+     "options": [
+      "that",
+      "what"
+     ],
+     "answer": 0,
+     "why": "It was… that.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "All I want ___ some peace and quiet.",
+     "options": [
+      "is",
+      "are"
+     ],
+     "answer": 0,
+     "why": "All I want is…",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "The reason why I called ___ that I need your help.",
+     "options": [
+      "is",
+      "because"
+     ],
+     "answer": 0,
+     "why": "The reason why… is that.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "What surprised me most ___ the silence.",
+     "options": [
+      "was",
+      "it was"
+     ],
+     "answer": 0,
+     "why": "What… was + nom.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "",
+     "verb": "Ce que",
+     "after": " I love about London is its parks.",
+     "answers": [
+      "What"
+     ],
+     "why": "What… is.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "It was Paul ",
+     "verb": "qui",
+     "after": " broke the window.",
+     "answers": [
+      "who",
+      "that"
+     ],
+     "why": "It was… who.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "C'était",
+     "after": " at that moment that I understood.",
+     "answers": [
+      "It was"
+     ],
+     "why": "It was… that.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "What you need ",
+     "verb": "être",
+     "after": " a good night's sleep.",
+     "answers": [
+      "is"
+     ],
+     "why": "What… is.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "relatives",
+   "title": "Les relatives"
+  },
+  {
+   "id": "opinion",
+   "title": "Donner son opinion"
+  }
+ ]
+}

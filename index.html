@@ -73,42 +73,46 @@ a.rub:hover{transform:translateY(-3px)}
 @media(max-width:520px){.grid8{grid-template-columns:minmax(0,1fr)}.rub{min-height:0}}
 </style>
 <section class="band" id="rubriques" style="padding-top:0"><div class="wrap">
+<style>
+.daily{display:flex;gap:22px;align-items:center;flex-wrap:wrap;background:var(--play);color:var(--play-ink);border-radius:32px;padding:clamp(20px,4vw,30px) clamp(20px,4vw,36px);box-shadow:var(--shadow);margin-bottom:34px}
+.daily .ic{display:grid;place-items:center;width:64px;height:64px;border-radius:20px;background:var(--paper);flex:none}
+.daily .ic .icon{width:36px;height:36px}
+.daily h2{margin:0;font-size:clamp(24px,3vw,30px)}
+.daily p{margin:.3em 0 0}
+.daily .go{margin-left:auto}
+</style>
+<div class="daily"><span class="ic"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><div><h2>Révision 3 minutes du jour</h2><p>3 phrases de grammaire · 5 mots à relier · 2 exercices de prononciation. Nouvelle chaque jour ! <b id="dstreak"></b></p></div><a class="btn primary go" href="daily.html">Commencer →</a></div>
   <h2>Explore your learning space</h2>
   <p class="muted">Huit espaces pour comprendre, apprendre, t'entraîner et progresser — à ton rythme, quel que soit ton niveau.</p>
   <div class="grid8" id="grid8"></div>
 </div></section>
 
 <style>
-.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
-.trio .card{padding:24px;display:flex;flex-direction:column;gap:6px}
-.trio .icon{width:32px;height:32px;color:var(--accent)}
-.routine{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}
-.routine label{display:flex;gap:10px;align-items:center;padding:8px 12px;border-radius:12px;background:var(--bg);cursor:pointer}
-.routine input{width:20px;height:20px;min-height:0;accent-color:var(--accent)}
-.routine .t{margin-left:auto;font-size:13px;color:var(--muted);white-space:nowrap}
-@media(max-width:900px){.trio{grid-template-columns:minmax(0,1fr)}}
+.basic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,4vw,48px);align-items:center}
+.basic h2{font-size:clamp(28px,3.4vw,38px);margin:.1em 0 .3em}
+.basic ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.basic li a{display:flex;gap:12px;align-items:center;padding:12px 16px;border-radius:16px;background:var(--paper);border:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:700;min-height:56px;transition:transform .2s}
+.basic li a:hover{transform:translateY(-2px)}
+.basic li .n{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:50%;background:var(--strat);color:var(--strat-ink);font-weight:800}
+@media(max-width:900px){.basic{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.basic ul{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" style="background:var(--strat);color:var(--ink)"><div class="wrap">
-  <div class="trio">
-    <div class="card">
-      <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M6.5 6.5l3 3M17.5 6.5l-3 3M6.5 17.5l3-3M17.5 17.5l-3-3"/></svg>
-      <h3>English Rescue Kit</h3>
-      <p>Reprendre les bases, quel que soit ton niveau : construire une phrase, BE, HAVE, DO, poser une question.</p>
-      <span class="chip" style="margin-top:auto;align-self:flex-start">En préparation</span>
-    </div>
-    <div class="card">
-      <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M15 9l-2 4-4 2 2-4z"/></svg>
-      <h3>Find your level</h3>
-      <p>Identifie tes acquis et les compétences à travailler, puis retrouve les ressources faites pour toi.</p>
-      <span class="chip" style="margin-top:auto;align-self:flex-start">En préparation</span>
-    </div>
-    <div class="card">
-      <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
-      <h3>English in 5 minutes</h3>
-      <p class="small muted">A little English every day makes a big difference.</p>
-      <ul class="routine" id="routine"></ul>
-    </div>
+<section class="band" style="background:var(--strat);color:var(--ink)" id="basic"><div class="wrap basic">
+  <div>
+    <span class="chip">Les bases, quel que soit ton niveau</span>
+    <h2>Basic English</h2>
+    <p>Les 8 fondamentaux à maîtriser absolument. Une fiche claire pour chacun, avec des exercices corrigés.</p>
   </div>
+  <ul>
+    <li><a href="fiche.html#auxiliaires"><span class="n">1</span>BE, HAVE, DO</a></li>
+    <li><a href="fiche.html#rappel-phrase"><span class="n">2</span>Faire une phrase simple</a></li>
+    <li><a href="fiche.html#rappel-phrase"><span class="n">3</span>L'ordre des mots dans la phrase</a></li>
+    <li><a href="fiche.html#there-is-are"><span class="n">4</span>Dire « il y a » (there is / there are)</a></li>
+    <li><a href="fiche.html#pluriel"><span class="n">5</span>Le pluriel des mots</a></li>
+    <li><a href="fiche.html#err-a-an"><span class="n">6</span>A ou AN ?</a></li>
+    <li><a href="fiche.html#questions"><span class="n">7</span>Poser une question</a></li>
+    <li><a href="fiche.html#negation"><span class="n">8</span>Faire une négation</a></li>
+  </ul>
 </div></section>
 
 <style>
@@ -139,18 +143,10 @@ a.rub:hover{transform:translateY(-3px)}
     return r.href ? `<a class="rub" href="${r.href}" style="${style}">${inner}</a>` : `<div class="rub" style="${style}" aria-disabled="true">${inner}</div>`;
   }).join('');
 
-  // Routine du jour (cochée par l'élève, mémorisée pour la journée)
-  const steps = [['Learn','Découvrir le mot du jour','1 min'],['Review','Réviser quelques mots','1 min'],['Practise','Réaliser un exercice rapide','2 min'],['Speak','Prononcer une phrase à voix haute','1 min']];
-  const key = 'routine:' + dayIndex(today());
-  const done = store.get(key, []);
-  const ul = document.getElementById('routine');
-  ul.innerHTML = steps.map(([en, fr, t], i) => `<li><label><input type="checkbox" data-i="${i}"${done.includes(i) ? ' checked' : ''}><span><b>${en}</b> · ${fr}</span><span class="t">${t}</span></label></li>`).join('');
-  ul.addEventListener('change', e => {
-    const i = +e.target.dataset.i, s = new Set(store.get(key, []));
-    e.target.checked ? s.add(i) : s.delete(i);
-    store.set(key, [...s]);
-  });
-
+  // Série de révisions du jour
+  { const E = Math.round((today() - new Date(2020, 0, 1)) / 864e5), days = new Set(store.get('daily:days', []));
+    let st = 0, d0 = days.has(E) ? E : E - 1; while (days.has(d0 - st)) st++;
+    if (st) document.getElementById('dstreak').textContent = `Série en cours : ${st} jour${st > 1 ? 's' : ''}${days.has(E) ? ' ✓' : ''}`; }
   // Word of the Day
   const card = document.getElementById('wotd');
   const POS = {noun:'nom', verb:'verbe', adjective:'adjectif', adverb:'adverbe', conjunction:'conjonction'};
@@ -184,6 +180,13 @@ a.rub:hover{transform:translateY(-3px)}
   let index = RUBRICS.map(r => ({t: r.name + ' — ' + r.fr, k: (r.name + ' ' + r.fr + ' ' + r.tag).toLowerCase(), href: r.href, ic: r.id}));
   data('fiches-index.json').then(({fiches}) => {
     index = index.concat(fiches.map(f => ({t: f.title + (f.ready ? '' : ' (en préparation)'), k: (f.title + ' ' + (f.keywords || []).join(' ') + ' ' + f.level).toLowerCase(), href: f.ready ? (f.href || 'fiche.html#' + f.id) : null, ic: 'toolbox'})));
+  }).catch(() => {});
+  data('sons-index.json').then(({fiches}) => {
+    index = index.concat(fiches.map(f => ({t: 'Sound & Speak — ' + f.title, k: (f.title + ' ' + (f.keywords || []).join(' ') + ' prononciation phonologie').toLowerCase(), href: f.href || 'fiche.html#' + f.id, ic: 'sound'})));
+  }).catch(() => {});
+  data('practice-index.json').then(({levels}) => {
+    levels.forEach(l => { index = index.concat(l.texts.map(x => ({t: `Practice Zone ${l.level} — ${x.title}`, k: (x.title + ' ' + x.theme + ' ' + x.axis + ' texte compréhension ' + l.level).toLowerCase(), href: 'texte.html#' + x.id, ic: 'practice'})),
+      l.exos.map(x => ({t: `Exercices ${l.level} — ${x.title}`, k: (x.title + ' exercices grammaire ' + l.level).toLowerCase(), href: 'fiche.html#' + x.id, ic: 'practice'}))); });
   }).catch(() => {});
   data('labs-index.json').then(({labs}) => {
     index = index.concat(labs.map(l => ({t: 'Strategy Lab — ' + l.title, k: (l.title + ' ' + l.what + ' stratégie méthodologie compréhension ' + l.skill).toLowerCase(), href: (l.page || 'module') + '.html#' + l.id, ic: 'strat'})));

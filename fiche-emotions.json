@@ -1,0 +1,185 @@
+{
+ "id": "emotions",
+ "title": "Exprimer ses émotions",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Dire ce que l'on ressent, avec précision et nuance.",
+ "sub": "Exprimer ses goûts et ses sentiments",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "I feel + adjectif",
+     "je me sens",
+     "I feel nervous."
+    ],
+    [
+     "I'm delighted / thrilled",
+     "je suis ravi",
+     "I'm thrilled to see you!"
+    ],
+    [
+     "I'm proud of…",
+     "je suis fier de",
+     "I'm proud of my sister."
+    ],
+    [
+     "I'm relieved",
+     "je suis soulagé",
+     "I'm relieved it's over."
+    ],
+    [
+     "I'm upset / disappointed",
+     "je suis contrarié / déçu",
+     "I'm disappointed with my mark."
+    ],
+    [
+     "I'm worried / anxious about…",
+     "je m'inquiète pour",
+     "I'm worried about the exam."
+    ],
+    [
+     "I'm scared / frightened of…",
+     "j'ai peur de",
+     "I'm scared of spiders."
+    ],
+    [
+     "I'm fed up with…",
+     "j'en ai marre de",
+     "I'm fed up with the rain."
+    ],
+    [
+     "It makes me + adjectif",
+     "ça me rend",
+     "It makes me sad."
+    ],
+    [
+     "I was moved by…",
+     "j'ai été ému par",
+     "I was moved by the film."
+    ],
+    [
+     "What a relief! / How sad!",
+     "quel soulagement ! / comme c'est triste !",
+     "What a relief!"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Pour ce que TU ressens : adjectifs en -ED (bored, excited, worried). Pour ce qui provoque l'émotion : -ING.",
+  "Retiens les prépositions : proud of, scared of, worried about, angry with someone / about something, fed up with.",
+  "It makes me + adjectif (sans to) : It makes me happy."
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I'm so proud ___ you!",
+     "options": [
+      "of",
+      "for",
+      "on"
+     ],
+     "answer": 0,
+     "why": "Proud of.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "This song makes me ___ .",
+     "options": [
+      "sad",
+      "to feel sad",
+      "sadly"
+     ],
+     "answer": 0,
+     "why": "Make + me + adjectif.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I'm ___ about tomorrow.",
+     "options": [
+      "worried",
+      "worrying"
+     ],
+     "answer": 0,
+     "why": "Ce que je ressens : -ED.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I'm fed up ",
+     "verb": "de",
+     "after": " doing the same thing every day.",
+     "answers": [
+      "with"
+     ],
+     "why": "Fed up with.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Raconte un moment où tu as ressenti une émotion forte (joie, peur, fierté…).",
+   "min": 40,
+   "max": 100,
+   "criteria": [
+    "J'utilise au moins 4 mots d'émotion.",
+    "J'emploie les bonnes prépositions."
+   ],
+   "toolbox": [
+    "I felt…",
+    "proud of",
+    "relieved",
+    "It made me…"
+   ],
+   "model": "Last June, I took part in a dance competition. Before going on stage, I felt really nervous and I was scared of making a mistake. But the show went well and the audience clapped a lot. I was so relieved! My parents were proud of me, and it made me very happy."
+  }
+ ],
+ "related": [
+  {
+   "id": "adjectifs-ed-ing",
+   "title": "Les adjectifs en -ED / -ING"
+  },
+  {
+   "id": "exclamatives",
+   "title": "Les phrases exclamatives"
+  }
+ ]
+}

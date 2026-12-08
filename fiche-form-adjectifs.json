@@ -1,0 +1,216 @@
+{
+ "id": "form-adjectifs",
+ "title": "Former des adjectifs (danger → dangerous)",
+ "rubric": "toolbox",
+ "folder": "formation",
+ "group": "Formation des mots",
+ "level": "A2–B2",
+ "status": "a_valider",
+ "goal": "Fabriquer un adjectif à partir d'un nom ou d'un verbe.",
+ "sub": "Les adjectifs",
+ "tables": [
+  {
+   "head": [
+    "Suffixe",
+    "Sens",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "-ous",
+     "qui a, qui est plein de",
+     "danger → dangerous, fame → famous, mystery → mysterious"
+    ],
+    [
+     "-ful",
+     "plein de",
+     "care → careful, help → helpful, beauty → beautiful, power → powerful"
+    ],
+    [
+     "-less",
+     "sans",
+     "care → careless, home → homeless, use → useless, hope → hopeless"
+    ],
+    [
+     "-able / -ible",
+     "qu'on peut…",
+     "wash → washable, enjoy → enjoyable, accept → acceptable, flex → flexible"
+    ],
+    [
+     "-al",
+     "relatif à",
+     "nation → national, culture → cultural, environment → environmental"
+    ],
+    [
+     "-ive",
+     "qui a tendance à",
+     "create → creative, act → active, attract → attractive"
+    ],
+    [
+     "-y",
+     "qui a, qui ressemble à",
+     "rain → rainy, sun → sunny, health → healthy, noise → noisy"
+    ],
+    [
+     "-ic",
+     "relatif à",
+     "history → historic, science → scientific, economy → economic"
+    ],
+    [
+     "-ish",
+     "un peu, plutôt ; nationalité",
+     "child → childish, red → reddish, Spain → Spanish"
+    ],
+    [
+     "-ly",
+     "qui a les qualités de",
+     "friend → friendly, love → lovely, day → daily"
+    ],
+    [
+     "-ed / -ing",
+     "ressenti / qui provoque",
+     "bore → bored / boring"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les suffixes qui forment des adjectifs"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "-ful et -less sont souvent opposés : careful / careless, useful / useless, hopeful / hopeless. Mais pas toujours : beautiful n'a pas de « beautiless » !",
+  "-ful ne prend qu'un seul L : beautiful, helpful (jamais beautifull).",
+  "Attention : friendly, lovely sont des adjectifs, pas des adverbes, même s'ils finissent par -ly."
+ ],
+ "mistakes": [
+  {
+   "wrong": "beautifull",
+   "right": "beautiful",
+   "rule": "-ful : un seul L."
+  },
+  {
+   "wrong": "a dangerous's road",
+   "right": "a dangerous road",
+   "rule": "Adjectif invariable."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "L'adjectif de « help » (qui aide) :",
+     "options": [
+      "helpful",
+      "helpless",
+      "helpy"
+     ],
+     "answer": 0,
+     "why": "Plein d'aide : helpful.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Qui n'a pas de maison :",
+     "options": [
+      "homeful",
+      "homeless"
+     ],
+     "answer": 1,
+     "why": "Sans : -less.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "L'adjectif de « environment » :",
+     "options": [
+      "environmental",
+      "environmentous"
+     ],
+     "answer": 0,
+     "why": "-al.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le temps quand il y a du soleil :",
+     "options": [
+      "sunful",
+      "sunny"
+     ],
+     "answer": 1,
+     "why": "-y (avec doublement du n).",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "This road is very ",
+     "verb": "danger → adjectif",
+     "after": " .",
+     "answers": [
+      "dangerous"
+     ],
+     "why": "Danger → dangerous.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "Be ",
+     "verb": "care → plein de",
+     "after": " ! The floor is wet.",
+     "answers": [
+      "careful"
+     ],
+     "why": "Careful.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "This phone is completely ",
+     "verb": "use → sans",
+     "after": " .",
+     "answers": [
+      "useless"
+     ],
+     "why": "Useless.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "suffixes",
+   "title": "Les suffixes"
+  },
+  {
+   "id": "adjectifs",
+   "title": "Les adjectifs"
+  },
+  {
+   "id": "form-adverbes",
+   "title": "Former des adverbes"
+  }
+ ]
+}

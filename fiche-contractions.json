@@ -1,0 +1,353 @@
+{
+ "id": "contractions",
+ "title": "Toutes les contractions (I'm, don't, won't…)",
+ "rubric": "toolbox",
+ "folder": "formation",
+ "group": "Formation des mots",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "Connaître toutes les formes contractées, les comprendre à l'oral et savoir quand les écrire.",
+ "sub": "Les contractions",
+ "tables": [
+  {
+   "head": [
+    "Forme contractée",
+    "Forme pleine",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "I'm",
+     "I am",
+     "I'm tired."
+    ],
+    [
+     "you're / we're / they're",
+     "you are / we are / they are",
+     "They're late."
+    ],
+    [
+     "he's / she's / it's",
+     "he is / she is / it is OU he has…",
+     "She's French. / He's finished."
+    ],
+    [
+     "I've / you've / we've / they've",
+     "I have…",
+     "I've seen it."
+    ],
+    [
+     "I'll / you'll / she'll…",
+     "I will…",
+     "I'll call you."
+    ],
+    [
+     "I'd / you'd / he'd…",
+     "I would OU I had",
+     "I'd like… / I'd seen it."
+    ],
+    [
+     "let's",
+     "let us",
+     "Let's go!"
+    ],
+    [
+     "there's / there're",
+     "there is / there are",
+     "There's a problem."
+    ],
+    [
+     "what's / where's / who's / how's",
+     "what is / where is…",
+     "What's your name?"
+    ]
+   ],
+   "en": [
+    0,
+    1,
+    2
+   ],
+   "title": "Sujet + BE / HAVE / WILL / WOULD"
+  },
+  {
+   "head": [
+    "Forme contractée",
+    "Forme pleine"
+   ],
+   "rows": [
+    [
+     "isn't / aren't",
+     "is not / are not"
+    ],
+    [
+     "wasn't / weren't",
+     "was not / were not"
+    ],
+    [
+     "don't / doesn't / didn't",
+     "do not / does not / did not"
+    ],
+    [
+     "haven't / hasn't / hadn't",
+     "have not / has not / had not"
+    ],
+    [
+     "won't",
+     "will not"
+    ],
+    [
+     "wouldn't",
+     "would not"
+    ],
+    [
+     "can't",
+     "cannot"
+    ],
+    [
+     "couldn't",
+     "could not"
+    ],
+    [
+     "shouldn't",
+     "should not"
+    ],
+    [
+     "mustn't",
+     "must not"
+    ],
+    [
+     "needn't",
+     "need not"
+    ],
+    [
+     "mightn't",
+     "might not (rare)"
+    ],
+    [
+     "shan't",
+     "shall not (UK)"
+    ],
+    [
+     "aren't I?",
+     "am I not? (question)"
+    ],
+    [
+     "ain't",
+     "am not / is not / have not (familier, à ne pas écrire)"
+    ]
+   ],
+   "en": [
+    0,
+    1
+   ],
+   "title": "Les négations"
+  },
+  {
+   "head": [
+    "Forme orale",
+    "Forme correcte",
+    "Sens"
+   ],
+   "rows": [
+    [
+     "gonna",
+     "going to",
+     "futur proche"
+    ],
+    [
+     "wanna",
+     "want to",
+     "vouloir"
+    ],
+    [
+     "gotta",
+     "have got to",
+     "devoir"
+    ],
+    [
+     "dunno",
+     "I don't know",
+     "je ne sais pas"
+    ],
+    [
+     "y'all",
+     "you all",
+     "vous tous (US, sud)"
+    ]
+   ],
+   "en": [
+    0,
+    1
+   ],
+   "title": "À reconnaître à l'oral (à ne pas écrire dans une copie)"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "Les contractions sont normales à l'oral et dans un écrit informel (message, dialogue). Dans une rédaction argumentée, privilégie les formes pleines.",
+  "'s = is OU has ; 'd = would OU had. Regarde ce qui suit : 's + V-ING / adjectif = is ; 's + participe passé = has. 'd + base verbale = would ; 'd + participe passé = had.",
+  "It's = it is / it has ; its = son, sa (possessif). Won't = will not (et non « willn't »)."
+ ],
+ "mistakes": [
+  {
+   "wrong": "Its raining.",
+   "right": "It's raining.",
+   "rule": "It is → it's."
+  },
+  {
+   "wrong": "I willn't come.",
+   "right": "I won't come.",
+   "rule": "Will not → won't."
+  },
+  {
+   "wrong": "I amn't sure.",
+   "right": "I'm not sure.",
+   "rule": "Am not → 'm not."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "« He's gone » = ",
+     "options": [
+      "He is gone",
+      "He has gone"
+     ],
+     "answer": 1,
+     "why": "'s + participe passé = has.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« I'd like » = ",
+     "options": [
+      "I would like",
+      "I had like"
+     ],
+     "answer": 0,
+     "why": "'d + base verbale = would.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Won't » = ",
+     "options": [
+      "want not",
+      "will not"
+     ],
+     "answer": 1,
+     "why": "Won't = will not.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« She's reading » = ",
+     "options": [
+      "She is reading",
+      "She has reading"
+     ],
+     "answer": 0,
+     "why": "'s + V-ING = is.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Dans une rédaction formelle, on écrit :",
+     "options": [
+      "I'm gonna explain",
+      "I am going to explain"
+     ],
+     "answer": 1,
+     "why": "Formes pleines, pas de gonna.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I ",
+     "verb": "can not, contracté",
+     "after": " swim.",
+     "answers": [
+      "can't"
+     ],
+     "why": "Cannot → can't.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "They ",
+     "verb": "have not, contracté",
+     "after": " finished yet.",
+     "answers": [
+      "haven't"
+     ],
+     "why": "Have not → haven't.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "It is, contracté",
+     "after": " my birthday today!",
+     "answers": [
+      "It's"
+     ],
+     "why": "It is → it's.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "The dog",
+      "is wagging",
+      "it's",
+      "tail."
+     ],
+     "error": 2,
+     "fix": "The dog is wagging its tail.",
+     "why": "Possessif : its (sans apostrophe).",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "auxiliaires",
+   "title": "Les auxiliaires"
+  },
+  {
+   "id": "err-homophones",
+   "title": "Erreur fréquente : its / it's"
+  }
+ ]
+}

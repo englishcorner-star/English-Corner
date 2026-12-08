@@ -1,0 +1,120 @@
+{
+ "id": "err-say-tell",
+ "title": "Say ou tell ?",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A2",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 9 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "She said me the truth. / He told that he was tired."
+    ],
+    [
+     "✓ Juste",
+     "She told me the truth. / He said (that) he was tired."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "tell a story, tell a lie, tell the truth"
+    ],
+    [
+     "say hello, say yes, say sorry"
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "Tell est suivi de la personne à qui on parle : tell someone something. Say est suivi de ce qui est dit (ou say something to someone).",
+  "Tell + personne (tell me, tell her) ; say + chose dite (say hello, say that…).",
+  "Si tu veux mettre la personne après say : say something TO someone.",
+  "Expressions avec tell : tell the truth, tell a lie, tell a story, tell a joke."
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Can you ___ me your name?",
+     "options": [
+      "say",
+      "tell"
+     ],
+     "answer": 1,
+     "why": "Suivi de la personne (me) : tell.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "Don't ___ lies!",
+     "options": [
+      "say",
+      "tell"
+     ],
+     "answer": 1,
+     "why": "Tell a lie (expression).",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "He",
+      "told",
+      "that",
+      "he was busy."
+     ],
+     "error": 1,
+     "fix": "He said that he was busy.",
+     "why": "Pas de personne après : say.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "Tell est suivi de la personne à qui on parle : tell someone something. Say est suivi de ce qui est dit (ou say something to someone)."
+}

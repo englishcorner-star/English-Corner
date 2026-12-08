@@ -1,0 +1,221 @@
+{
+ "id": "causatives",
+ "title": "Les structures causatives (have / get something done, make / let)",
+ "rubric": "toolbox",
+ "folder": "verbes",
+ "group": "Verbes et structures",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Dire qu'on fait faire quelque chose par quelqu'un, qu'on oblige quelqu'un, ou qu'on le laisse faire.",
+ "sub": "Voix passive et causatives",
+ "tables": [
+  {
+   "head": [
+    "Structure",
+    "Sens",
+    "Exemple",
+    "Traduction"
+   ],
+   "rows": [
+    [
+     "have + objet + participe passé",
+     "faire faire (par un professionnel)",
+     "I had my hair cut.",
+     "Je me suis fait couper les cheveux."
+    ],
+    [
+     "get + objet + participe passé",
+     "faire faire (plus familier)",
+     "We got the car repaired.",
+     "Nous avons fait réparer la voiture."
+    ],
+    [
+     "have + personne + base verbale",
+     "demander à quelqu'un de faire",
+     "I had the mechanic check the brakes.",
+     "J'ai fait vérifier les freins par le mécanicien."
+    ],
+    [
+     "get + personne + to + base verbale",
+     "persuader quelqu'un de faire",
+     "I got my brother to help me.",
+     "J'ai convaincu mon frère de m'aider."
+    ],
+    [
+     "make + personne + base verbale",
+     "obliger, faire faire (contrainte)",
+     "The teacher made us rewrite it.",
+     "Le prof nous l'a fait réécrire."
+    ],
+    [
+     "let + personne + base verbale",
+     "laisser, permettre",
+     "My parents let me go out.",
+     "Mes parents me laissent sortir."
+    ],
+    [
+     "have + objet + participe passé (subi)",
+     "quelque chose de désagréable qui nous arrive",
+     "He had his phone stolen.",
+     "Il s'est fait voler son téléphone."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les structures causatives"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "« Se faire + infinitif » (se faire couper, se faire voler) = have / get + objet + participe passé.",
+  "Make et let : base verbale sans to. Get : avec to. Au passif, make reprend to : We were made to wait.",
+  "Make = on oblige ; let = on autorise. Let n'a pas de passif : on dit be allowed to."
+ ],
+ "mistakes": [
+  {
+   "wrong": "I cut my hair at the hairdresser's.",
+   "right": "I had my hair cut at the hairdresser's.",
+   "rule": "Ce n'est pas toi qui coupes : have something done."
+  },
+  {
+   "wrong": "She made me to clean.",
+   "right": "She made me clean.",
+   "rule": "Make + base verbale."
+  },
+  {
+   "wrong": "They let him to go.",
+   "right": "They let him go.",
+   "rule": "Let + base verbale."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I'm going to ___ my eyes tested.",
+     "options": [
+      "make",
+      "have",
+      "let"
+     ],
+     "answer": 1,
+     "why": "Faire faire : have + objet + participe passé.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "My mum ___ me tidy my room every Saturday.",
+     "options": [
+      "makes",
+      "lets",
+      "gets"
+     ],
+     "answer": 0,
+     "why": "Obligation : make.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I finally got him ___ the truth.",
+     "options": [
+      "tell",
+      "to tell",
+      "told"
+     ],
+     "answer": 1,
+     "why": "Get + personne + to.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "She had her bag ___ on the train.",
+     "options": [
+      "steal",
+      "stolen",
+      "stealing"
+     ],
+     "answer": 1,
+     "why": "Événement subi : participe passé.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "We need to ",
+     "verb": "faire réparer le toit",
+     "after": " .",
+     "answers": [
+      "have the roof repaired",
+      "get the roof repaired",
+      "have the roof fixed",
+      "get the roof fixed"
+     ],
+     "why": "Have / get + objet + participe passé.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "My parents don't ",
+     "verb": "me laisser",
+     "after": " stay up late.",
+     "answers": [
+      "let me"
+     ],
+     "why": "Let + personne + base verbale.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "I",
+      "had",
+      "my car",
+      "wash yesterday."
+     ],
+     "error": 3,
+     "fix": "I had my car washed yesterday.",
+     "why": "Have + objet + participe passé.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "voix-passive",
+   "title": "La voix passive"
+  },
+  {
+   "id": "infinitif-to",
+   "title": "L'infinitif avec ou sans TO"
+  }
+ ]
+}

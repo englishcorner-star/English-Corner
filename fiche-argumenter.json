@@ -1,0 +1,175 @@
+{
+ "id": "argumenter",
+ "title": "Développer un argument",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Construire un argument complet : idée, explication, exemple, conclusion.",
+ "sub": "Donner son avis et argumenter",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Firstly / First of all, …",
+     "premièrement / tout d'abord",
+     "First of all, it saves time."
+    ],
+    [
+     "Secondly / Then, …",
+     "deuxièmement / ensuite",
+     "Secondly, it is cheaper."
+    ],
+    [
+     "The main reason is that…",
+     "la raison principale est que",
+     "The main reason is that it is safer."
+    ],
+    [
+     "This means that…",
+     "cela signifie que",
+     "This means that fewer people will travel by car."
+    ],
+    [
+     "On the one hand… on the other hand…",
+     "d'un côté… de l'autre",
+     "On the one hand, it is fun; on the other hand, it is expensive."
+    ],
+    [
+     "What is more, …",
+     "de plus",
+     "What's more, it's good for the planet."
+    ],
+    [
+     "However, …",
+     "cependant",
+     "However, not everyone agrees."
+    ],
+    [
+     "That is why…",
+     "c'est pourquoi",
+     "That is why I support this idea."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Un bon argument suit la méthode PEEL : Point (ton idée), Explanation (pourquoi), Example (un exemple précis), Link (retour à la question).",
+  "Un paragraphe = un argument. Commence chaque paragraphe par un connecteur.",
+  "On the one hand… on the other hand… sert à opposer deux aspects (et non à ajouter)."
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___, social media helps people stay in touch.",
+     "options": [
+      "On the one hand",
+      "Although"
+     ],
+     "answer": 0,
+     "why": "Premier aspect.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Cars pollute. ___, they are expensive.",
+     "options": [
+      "Moreover",
+      "However"
+     ],
+     "answer": 0,
+     "why": "Ajout.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Many jobs will disappear. ___ we must train people.",
+     "options": [
+      "That is why",
+      "Because"
+     ],
+     "answer": 0,
+     "why": "Conséquence.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "",
+     "verb": "Tout d'abord",
+     "after": ", homework helps students revise.",
+     "answers": [
+      "First of all",
+      "Firstly",
+      "First"
+     ],
+     "why": "Firstly / First of all.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Développe UN argument complet (méthode PEEL) pour répondre à : Should mobile phones be banned at school?",
+   "min": 45,
+   "max": 100,
+   "criteria": [
+    "Je donne une idée claire (Point).",
+    "Je l'explique et je donne un exemple précis.",
+    "Je reviens à la question à la fin."
+   ],
+   "toolbox": [
+    "The main reason is that…",
+    "For example…",
+    "This means that…",
+    "That is why…"
+   ],
+   "model": "Mobile phones should be banned in class. The main reason is that they distract students. For example, a notification can interrupt your concentration even if you do not answer it. This means that students learn less. That is why phones should stay in bags during lessons."
+  }
+ ],
+ "related": [
+  {
+   "id": "convaincre",
+   "title": "Convaincre et persuader"
+  },
+  {
+   "id": "donner-exemple",
+   "title": "Donner un exemple"
+  },
+  {
+   "id": "organiser-conclure",
+   "title": "Organiser et conclure"
+  }
+ ]
+}

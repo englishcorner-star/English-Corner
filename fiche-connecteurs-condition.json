@@ -1,0 +1,218 @@
+{
+ "id": "connecteurs-condition",
+ "title": "Connecteurs de condition",
+ "rubric": "toolbox",
+ "folder": "connecteurs",
+ "group": "Connecteurs",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Poser une condition : if, unless, as long as, provided that, in case…",
+ "tables": [
+  {
+   "head": [
+    "Connecteur",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "if",
+     "si",
+     "If it rains, we'll stay home."
+    ],
+    [
+     "unless",
+     "à moins que, sauf si (= if … not)",
+     "We'll go unless it rains."
+    ],
+    [
+     "as long as / so long as",
+     "tant que, du moment que",
+     "You can go out as long as you are back by 10."
+    ],
+    [
+     "provided (that) / providing (that)",
+     "à condition que",
+     "I'll lend it to you provided you give it back."
+    ],
+    [
+     "on condition that",
+     "à condition que (soutenu)",
+     "He was released on condition that he left the country."
+    ],
+    [
+     "in case",
+     "au cas où",
+     "Take an umbrella in case it rains."
+    ],
+    [
+     "even if",
+     "même si",
+     "I'll go even if it's raining."
+    ],
+    [
+     "whether … or not",
+     "que … ou non",
+     "We'll go whether you like it or not."
+    ],
+    [
+     "otherwise / or else",
+     "sinon",
+     "Hurry up, otherwise we'll miss the bus."
+    ],
+    [
+     "suppose / supposing",
+     "imaginons que",
+     "Suppose you won the lottery, what would you do?"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les connecteurs de condition"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "Après if, unless, as long as, provided that, in case : pas de will ! On met le présent même pour parler du futur : If it rains tomorrow…",
+  "Unless = if … not. Attention : unless est déjà négatif (unless you hurry = if you don't hurry).",
+  "In case (au cas où, par précaution) ≠ if (si, condition)."
+ ],
+ "mistakes": [
+  {
+   "wrong": "If it will rain, …",
+   "right": "If it rains, …",
+   "rule": "Pas de will après if."
+  },
+  {
+   "wrong": "Unless you don't hurry, …",
+   "right": "Unless you hurry, …",
+   "rule": "Unless est déjà négatif."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I'll come ___ you invite me.",
+     "options": [
+      "unless",
+      "if",
+      "otherwise"
+     ],
+     "answer": 1,
+     "why": "Condition simple : if.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "You can't go ___ you finish your homework.",
+     "options": [
+      "unless",
+      "in case"
+     ],
+     "answer": 0,
+     "why": "Sauf si : unless.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Take some water ___ you get thirsty.",
+     "options": [
+      "in case",
+      "unless"
+     ],
+     "answer": 0,
+     "why": "Au cas où : in case.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "You can borrow my bike ___ you're careful.",
+     "options": [
+      "as long as",
+      "even if"
+     ],
+     "answer": 0,
+     "why": "Du moment que : as long as.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "We'll play outside unless it ",
+     "verb": "pleuvoir",
+     "after": " .",
+     "answers": [
+      "rains"
+     ],
+     "why": "Présent après unless.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "Hurry up, ",
+     "verb": "sinon",
+     "after": " you'll be late.",
+     "answers": [
+      "otherwise",
+      "or else",
+      "or"
+     ],
+     "why": "Sinon : otherwise.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "If",
+      "you will",
+      "need help,",
+      "call me."
+     ],
+     "error": 1,
+     "fix": "If you need help, call me.",
+     "why": "Pas de will après if.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "conditionnels",
+   "title": "Les conditionnels"
+  },
+  {
+   "id": "hypothese",
+   "title": "Formuler une hypothèse"
+  }
+ ]
+}

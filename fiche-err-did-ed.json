@@ -1,0 +1,108 @@
+{
+ "id": "err-did-ed",
+ "title": "Did + verbe en -ed",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 17 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "Did you watched the match? / I didn't went."
+    ],
+    [
+     "✓ Juste",
+     "Did you watch the match? / I didn't go."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "Where did you go?"
+    ],
+    [
+     "She didn't see it."
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "Le passé est déjà porté par did / didn't : le verbe qui suit revient à la base verbale.",
+  "Le passé ne se met qu'une fois : soit sur did, soit sur le verbe.",
+  "Did / didn't + base verbale : Did you go? / I didn't go.",
+  "Phrase affirmative : pas de did, le verbe se met au prétérit : I went."
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "They didn't ___ the answer.",
+     "options": [
+      "knew",
+      "know"
+     ],
+     "answer": 1,
+     "why": "Didn't + base verbale.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "We",
+      "didn't",
+      "saw",
+      "the film."
+     ],
+     "error": 2,
+     "fix": "We didn't see the film.",
+     "why": "Didn't + base verbale.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "Le passé est déjà porté par did / didn't : le verbe qui suit revient à la base verbale."
+}

@@ -1,0 +1,234 @@
+{
+ "id": "connecteurs-temps",
+ "title": "Connecteurs de temps et de simultanéité",
+ "rubric": "toolbox",
+ "folder": "connecteurs",
+ "group": "Connecteurs",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Organiser les événements dans le temps : when, while, as, as soon as, until, before, after…",
+ "tables": [
+  {
+   "head": [
+    "Connecteur",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "when",
+     "quand",
+     "When I was young, I lived in Lyon."
+    ],
+    [
+     "while",
+     "pendant que (actions longues simultanées)",
+     "While I was cooking, he was reading."
+    ],
+    [
+     "as",
+     "au moment où, alors que (simultanéité, évolution)",
+     "As I left the house, it started to rain. / As time went by, she got better."
+    ],
+    [
+     "meanwhile / in the meantime",
+     "pendant ce temps",
+     "Tom cooked. Meanwhile, Sue set the table."
+    ],
+    [
+     "as soon as",
+     "dès que",
+     "Call me as soon as you arrive."
+    ],
+    [
+     "once",
+     "une fois que",
+     "Once you have finished, you can go."
+    ],
+    [
+     "before / after",
+     "avant (que) / après (que)",
+     "Before I go, … / After he left, …"
+    ],
+    [
+     "until / till",
+     "jusqu'à ce que",
+     "Wait here until I come back."
+    ],
+    [
+     "since",
+     "depuis que",
+     "I've known her since we were kids."
+    ],
+    [
+     "whenever",
+     "chaque fois que",
+     "Whenever I see him, he smiles."
+    ],
+    [
+     "then / afterwards / later",
+     "ensuite / après / plus tard",
+     "First we ate, then we danced."
+    ],
+    [
+     "by the time",
+     "le temps que, quand (déjà)",
+     "By the time we arrived, the film had started."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les connecteurs de temps"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "Comme après if : pas de will après when, as soon as, until, once, before, after quand on parle du futur. I'll call you when I ARRIVE.",
+  "While pour deux actions longues en parallèle ; as pour deux actions au même moment, ou une évolution (as time goes by).",
+  "Meanwhile est un adverbe : il commence une nouvelle phrase, suivi d'une virgule."
+ ],
+ "mistakes": [
+  {
+   "wrong": "I'll tell you when I will know.",
+   "right": "I'll tell you when I know.",
+   "rule": "Pas de will après when."
+  },
+  {
+   "wrong": "During I was sleeping, …",
+   "right": "While I was sleeping, …",
+   "rule": "During + nom ; while + phrase."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ I was walking home, I met Sarah.",
+     "options": [
+      "While",
+      "During",
+      "Meanwhile"
+     ],
+     "answer": 0,
+     "why": "Pendant que + phrase : while.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Text me as soon as you ___ home.",
+     "options": [
+      "get",
+      "will get"
+     ],
+     "answer": 0,
+     "why": "Pas de will après as soon as.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "We waited ___ the rain stopped.",
+     "options": [
+      "until",
+      "by",
+      "while"
+     ],
+     "answer": 0,
+     "why": "Jusqu'à ce que : until.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ the time I got there, everyone had left.",
+     "options": [
+      "By",
+      "Until",
+      "As"
+     ],
+     "answer": 0,
+     "why": "By the time + past perfect.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "",
+     "verb": "Dès que",
+     "after": " the bell rings, the students run out.",
+     "answers": [
+      "As soon as",
+      "Once"
+     ],
+     "why": "Dès que : as soon as.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "Pendant ce temps",
+     "after": ", the police were searching the house.",
+     "answers": [
+      "Meanwhile",
+      "In the meantime"
+     ],
+     "why": "Meanwhile.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "During",
+      "I was",
+      "on holiday,",
+      "it rained a lot."
+     ],
+     "error": 0,
+     "fix": "While I was on holiday, it rained a lot.",
+     "why": "Devant une phrase : while.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "past-be-ing",
+   "title": "Le past BE + ING"
+  },
+  {
+   "id": "raconter",
+   "title": "Raconter un événement"
+  },
+  {
+   "id": "prep-temps",
+   "title": "Prépositions de temps"
+  }
+ ]
+}

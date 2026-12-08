@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S'entraîner à prononcer — The English Corner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<style>
+.head{background:var(--sound);color:var(--sound-ink)}
+.head p{font-size:19px;max-width:66ch;margin:.4em 0 0}
+.crumb{font-size:15px;font-weight:700;margin-bottom:14px}.crumb a{color:inherit}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 24px;padding:0;list-style:none;counter-reset:s}
+.how li{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:14px 16px;font-size:15px;counter-increment:s}
+.how li::before{content:counter(s);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--sound);color:var(--sound-ink);font-weight:800;margin-right:8px}
+@media(max-width:820px){.how{grid-template-columns:1fr 1fr}}
+.sets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.sets a{padding:8px 14px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:700;font-size:15px;background:var(--paper)}
+.sets a.on{background:var(--sound);color:var(--sound-ink);border-color:var(--sound-ink)}
+.items{display:grid;gap:14px}
+.it{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:20px 22px;box-shadow:var(--shadow)}
+.it .t{font-family:Fraunces,serif;font-size:clamp(24px,3vw,32px);margin:0}
+.it .ipa{color:var(--muted);font-size:18px;margin:2px 0 0}
+.it .tip{font-size:15px;margin:6px 0 0}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.bar button{min-height:40px;padding:6px 14px;font-size:15px}
+.bar .rec.on{background:#c0392b;border-color:#c0392b;color:#fff}
+.res{margin-top:12px;font-size:16px}
+.res .w{display:inline-block;padding:1px 6px;border-radius:6px;margin:2px}
+.res .ok{background:var(--ok-bg);color:var(--ok)}
+.res .ko{background:#fbe3e0;color:#a52a1d}
+.warn{background:var(--hint-bg);border-radius:16px;padding:12px 16px;font-size:15px;margin-bottom:18px}
+</style>
+<section class="band head" id="head"><div class="wrap">
+  <p class="crumb"><a href="sound.html">Sound & Speak</a> · S'entraîner</p>
+  <h1>S'entraîner à prononcer</h1>
+  <p>Écoute le modèle, enregistre-toi, puis compare : on entend beaucoup mieux ses propres erreurs en se réécoutant. Des mots isolés et des phrases entières.</p>
+</div></section>
+<section class="band"><div class="wrap">
+  <ol class="how"><li><b>Écoute</b> le modèle (normal ou lent).</li><li><b>Enregistre-toi</b> : clique, parle, puis clique à nouveau pour arrêter.</li><li><b>Compare</b> : le modèle puis ta voix, l'un après l'autre.</li><li><b>Recommence</b> jusqu'à ce que ce soit pareil !</li></ol>
+  <div id="warn"></div>
+  <nav class="sets" id="sets" aria-label="Séries d'exercices"></nav>
+  <p id="desc" class="muted"></p>
+  <div class="items" id="items"><p class="muted">Chargement…</p></div>
+</div></section>
+</main>
+<script src="site.js"></script>
+<script>
+{
+  const {esc, icon, frame, data, speak, deco} = EC;
+  frame('sound.html');
+  deco(document.getElementById('head'), ['sound', 'speaker', 'check', 'sound', 'practice', 'speaker']);
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const canRec = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+  document.getElementById('warn').innerHTML = !canRec ? `<p class="warn">L'enregistrement n'est pas disponible sur ce navigateur. Tu peux quand même écouter les modèles et les répéter à voix haute.</p>`
+    : !SR ? `<p class="warn">Astuce : avec Chrome ou Edge, le site peut aussi te dire quels mots il a reconnus dans ta prononciation.</p>` : '';
+  const norm = t => t.toLowerCase().replace(/[’']/g, "'").replace(/[^a-z' ]+/g, ' ').split(/\s+/).filter(Boolean);
+  let current = null; // enregistrement en cours
+  const audios = new Map();
+
+  function stopCurrent() { if (current) current.stop(); }
+
+  async function record(btn, box, item, k) {
+    if (current && current.btn === btn) { stopCurrent(); return; }
+    stopCurrent();
+    let stream;
+    try { stream = await navigator.mediaDevices.getUserMedia({audio: true}); }
+    catch (e) { box.querySelector('.res').innerHTML = `<p class="warn" style="margin:0">Le micro n'est pas accessible. Autorise le micro pour ce site (icône à gauche de l'adresse), puis réessaie.</p>`; return; }
+    const chunks = [], mr = new MediaRecorder(stream);
+    mr.ondataavailable = e => chunks.push(e.data);
+    let heard = '', rec = null;
+    if (SR) { try { rec = new SR(); rec.lang = 'en-GB'; rec.interimResults = false; rec.maxAlternatives = 1; rec.continuous = true;
+      rec.onresult = e => { heard = [...e.results].map(r => r[0].transcript).join(' '); }; rec.start(); } catch (e) { rec = null; } }
+    btn.classList.add('on'); btn.innerHTML = `${icon('check')} Arrêter`;
+    box.querySelector('.res').innerHTML = '<p class="muted" style="margin:0">Je t\'écoute… parle, puis clique sur « Arrêter ».</p>';
+    current = {btn, stop: () => { try { mr.stop(); } catch (e) {} try { rec && rec.stop(); } catch (e) {} }};
+    mr.onstop = () => {
+      stream.getTracks().forEach(t => t.stop());
+      current = null; btn.classList.remove('on'); btn.innerHTML = `${icon('sound')} Me réenregistrer`;
+      const url = URL.createObjectURL(new Blob(chunks, {type: mr.mimeType || 'audio/webm'}));
+      if (audios.has(k)) URL.revokeObjectURL(audios.get(k));
+      audios.set(k, url);
+      box.querySelector('.mine').disabled = false; box.querySelector('.cmp').disabled = false;
+      setTimeout(() => showResult(box, item, heard, !!rec), 600);
+    };
+    mr.start();
+  }
+
+  function showResult(box, item, heard, used) {
+    const res = box.querySelector('.res');
+    if (!used) { res.innerHTML = '<p class="muted" style="margin:0">Enregistrement terminé. Clique sur « Comparer » pour écouter le modèle puis ta voix.</p>'; return; }
+    const exp = norm(item.text), got = norm(heard);
+    if (!got.length) { res.innerHTML = '<p class="muted" style="margin:0">Je n\'ai pas reconnu de mots. Parle un peu plus fort, plus près du micro, puis réessaie. Tu peux quand même comparer ta voix au modèle.</p>'; return; }
+    const pool = got.slice(); let ok = 0;
+    const marks = exp.map(w => { const j = pool.indexOf(w); if (j >= 0) { pool.splice(j, 1); ok++; return `<span class="w ok">${esc(w)}</span>`; } return `<span class="w ko">${esc(w)}</span>`; });
+    const pc = Math.round(ok / exp.length * 100);
+    res.innerHTML = `<p style="margin:0 0 4px"><b>${pc === 100 ? 'Parfait, tout a été reconnu !' : pc >= 60 ? 'Bien, encore un effort sur les mots en rouge.' : 'Réessaie en écoutant bien le modèle.'}</b> (${pc} % des mots reconnus)</p>
+      <p style="margin:0">${marks.join(' ')}</p><p class="small muted" style="margin:6px 0 0">Ce que la machine a compris : « ${esc(heard)} ». La reconnaissance vocale n'est pas parfaite : fie-toi surtout à ton oreille en comparant.</p>`;
+  }
+
+  function play(url) { return new Promise(r => { const a = new Audio(url); a.onended = r; a.onerror = r; a.play().catch(r); }); }
+  const speakWait = (t, rate) => speak(t, rate);
+
+  data('pratique.json').then(d => {
+    const sets = d.sets;
+    const draw = () => {
+      stopCurrent();
+      const s = sets.find(x => x.id === location.hash.slice(1)) || sets[0];
+      document.getElementById('sets').innerHTML = sets.map(x => `<a href="#${esc(x.id)}" class="${x === s ? 'on' : ''}">${esc(x.title)}</a>`).join('');
+      document.getElementById('desc').textContent = s.desc;
+      const it = document.getElementById('items');
+      it.innerHTML = s.items.map((x, i) => `<article class="it" data-i="${i}"><p class="t" lang="en">${esc(x.text)}</p><p class="ipa">${esc(x.ipa)}</p>${x.tip ? `<p class="tip">${icon('bulb')} ${esc(x.tip)}</p>` : ''}
+        <div class="bar"><button type="button" class="primary lis">${icon('speaker')} Écouter</button><button type="button" class="slow">Lentement</button>
+        ${canRec ? `<button type="button" class="rec">${icon('sound')} M'enregistrer</button><button type="button" class="mine" disabled>Réécouter ma voix</button><button type="button" class="cmp" disabled>Comparer : modèle puis moi</button>` : ''}</div><div class="res"></div></article>`).join('');
+      it.querySelectorAll('.it').forEach(box => {
+        const i = +box.dataset.i, item = s.items[i], k = s.id + ':' + i, txt = item.text.replace(/—/g, ',');
+        box.querySelector('.lis').onclick = () => speak(txt, .9);
+        box.querySelector('.slow').onclick = () => speak(txt, .55);
+        if (!canRec) return;
+        box.querySelector('.rec').onclick = e => record(e.currentTarget, box, item, k);
+        box.querySelector('.mine').onclick = () => audios.has(k) && play(audios.get(k));
+        box.querySelector('.cmp').onclick = async () => { await speakWait(txt, .9); await new Promise(r => setTimeout(r, 400)); if (audios.has(k)) await play(audios.get(k)); };
+      });
+    };
+    draw(); window.addEventListener('hashchange', () => { draw(); window.scrollTo({top: 0}); });
+  }).catch(() => document.getElementById('items').innerHTML = '<p>Les exercices n\'ont pas pu être chargés.</p>');
+}
+</script>
+</body>
+</html>

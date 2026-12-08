@@ -1,0 +1,231 @@
+{
+ "id": "prefixes",
+ "title": "Les préfixes (un-, dis-, mis-, re-, over-…)",
+ "rubric": "toolbox",
+ "folder": "formation",
+ "group": "Formation des mots",
+ "level": "A2–B2",
+ "status": "a_valider",
+ "goal": "Comprendre et créer des mots en ajoutant un préfixe : le contraire, la répétition, l'excès…",
+ "sub": "Préfixes et suffixes",
+ "tables": [
+  {
+   "head": [
+    "Préfixe",
+    "Sens",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "un-",
+     "le contraire, pas",
+     "happy → unhappy, fair → unfair, lock → unlock"
+    ],
+    [
+     "dis-",
+     "le contraire",
+     "agree → disagree, like → dislike, honest → dishonest"
+    ],
+    [
+     "in- / im- / il- / ir-",
+     "le contraire (im- devant m, p ; il- devant l ; ir- devant r)",
+     "correct → incorrect, possible → impossible, legal → illegal, regular → irregular"
+    ],
+    [
+     "mis-",
+     "mal, de travers",
+     "understand → misunderstand, lead → mislead, spell → misspell"
+    ],
+    [
+     "re-",
+     "de nouveau, re-",
+     "do → redo, write → rewrite, cycle → recycle"
+    ],
+    [
+     "over-",
+     "trop",
+     "sleep → oversleep, eat → overeat, crowded → overcrowded"
+    ],
+    [
+     "under-",
+     "pas assez, sous",
+     "estimate → underestimate, paid → underpaid"
+    ],
+    [
+     "pre- / post-",
+     "avant / après",
+     "prehistoric, preview / post-war, postpone"
+    ],
+    [
+     "anti- / pro-",
+     "contre / pour",
+     "antisocial, anti-racist / pro-European"
+    ],
+    [
+     "co-",
+     "avec",
+     "co-worker, cooperate"
+    ],
+    [
+     "ex-",
+     "ancien",
+     "ex-president, ex-wife"
+    ],
+    [
+     "inter-",
+     "entre",
+     "international, interact"
+    ],
+    [
+     "multi-",
+     "plusieurs",
+     "multicultural, multinational"
+    ],
+    [
+     "non-",
+     "non",
+     "non-smoker, non-violent"
+    ],
+    [
+     "self-",
+     "soi-même",
+     "self-confident, self-made"
+    ],
+    [
+     "out-",
+     "dépasser",
+     "outnumber, outrun"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les préfixes les plus utiles"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "Un préfixe ne change PAS la nature du mot : happy (adjectif) → unhappy (adjectif).",
+  "Le préfixe s'ajoute sans modifier l'orthographe : mis + spell = misspell (deux s), un + necessary = unnecessary (deux n).",
+  "En compréhension écrite, découpe le mot : un-believ-able = « qu'on ne peut pas croire »."
+ ],
+ "mistakes": [
+  {
+   "wrong": "unpossible",
+   "right": "impossible",
+   "rule": "Devant p : im-."
+  },
+  {
+   "wrong": "inlegal",
+   "right": "illegal",
+   "rule": "Devant l : il-."
+  },
+  {
+   "wrong": "unagree",
+   "right": "disagree",
+   "rule": "Agree → disagree."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Le contraire de « honest » :",
+     "options": [
+      "unhonest",
+      "dishonest",
+      "inhonest"
+     ],
+     "answer": 1,
+     "why": "Dis-.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le contraire de « responsible » :",
+     "options": [
+      "irresponsible",
+      "unresponsible"
+     ],
+     "answer": 0,
+     "why": "Devant r : ir-.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Comprendre de travers :",
+     "options": [
+      "disunderstand",
+      "misunderstand"
+     ],
+     "answer": 1,
+     "why": "Mis- = de travers.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Dormir trop (et être en retard) :",
+     "options": [
+      "oversleep",
+      "undersleep"
+     ],
+     "answer": 0,
+     "why": "Over- = trop.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "This answer is ",
+     "verb": "correct → contraire",
+     "after": " .",
+     "answers": [
+      "incorrect"
+     ],
+     "why": "In- + correct.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "I had to ",
+     "verb": "write → de nouveau",
+     "after": " my essay.",
+     "answers": [
+      "rewrite",
+      "re-write"
+     ],
+     "why": "Re- + write.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "suffixes",
+   "title": "Les suffixes"
+  },
+  {
+   "id": "familles-mots",
+   "title": "Les familles de mots"
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "id": "auxiliaires",
+ "title": "Rappel : les auxiliaires BE, HAVE, DO",
+ "rubric": "toolbox",
+ "folder": "rappels",
+ "group": "Rappels",
+ "level": "A1–A2",
+ "status": "a_valider",
+ "goal": "Les trois auxiliaires sont les « outils » de toutes les questions, négations et temps composés. Les maîtriser, c'est débloquer toute la grammaire.",
+ "learn": [
+  "Conjuguer BE, HAVE et DO au présent et au prétérit.",
+  "Savoir quel auxiliaire utiliser pour quel temps.",
+  "Former questions et négations avec le bon auxiliaire."
+ ],
+ "tables": [
+  {
+   "head": [
+    "Sujet",
+    "BE présent",
+    "BE prétérit",
+    "HAVE présent",
+    "HAVE prétérit",
+    "DO présent",
+    "DO prétérit"
+   ],
+   "rows": [
+    [
+     "I",
+     "am",
+     "was",
+     "have",
+     "had",
+     "do",
+     "did"
+    ],
+    [
+     "you",
+     "are",
+     "were",
+     "have",
+     "had",
+     "do",
+     "did"
+    ],
+    [
+     "he / she / it",
+     "is",
+     "was",
+     "has",
+     "had",
+     "does",
+     "did"
+    ],
+    [
+     "we / you / they",
+     "are",
+     "were",
+     "have",
+     "had",
+     "do",
+     "did"
+    ]
+   ],
+   "en": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "title": "Les formes à connaître par cœur"
+  },
+  {
+   "head": [
+    "Auxiliaire",
+    "Il sert à former…",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "BE",
+     "les formes en BE + ING (présent, passé) et la voix passive",
+     "She is reading. / The car was stolen."
+    ],
+    [
+     "HAVE",
+     "le present perfect et le past perfect",
+     "I have finished. / They had left."
+    ],
+    [
+     "DO",
+     "les questions et négations au present simple et au prétérit",
+     "Do you like it? / He didn't come."
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Quel auxiliaire pour quel temps ?"
+  },
+  {
+   "head": [
+    "Forme pleine",
+    "Négation",
+    "Contraction"
+   ],
+   "rows": [
+    [
+     "I am",
+     "I am not",
+     "I'm not"
+    ],
+    [
+     "he is",
+     "he is not",
+     "he isn't / he's not"
+    ],
+    [
+     "they were",
+     "they were not",
+     "they weren't"
+    ],
+    [
+     "she has",
+     "she has not",
+     "she hasn't"
+    ],
+    [
+     "we do",
+     "we do not",
+     "we don't"
+    ],
+    [
+     "it does",
+     "it does not",
+     "it doesn't"
+    ],
+    [
+     "you did",
+     "you did not",
+     "you didn't"
+    ]
+   ],
+   "en": [
+    0,
+    1,
+    2
+   ],
+   "title": "Négations et contractions"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "BE, HAVE et DO sont aussi de « vrais » verbes : be (être), have (avoir), do (faire). Dans I do my homework, do est un verbe ; dans Do you work?, c'est un auxiliaire.",
+  "Pour faire une question, on met l'auxiliaire devant le sujet : She is → Is she…? / You have → Have you…? / You work → Do you work?",
+  "Après DO / DOES / DID, le verbe est toujours à la base verbale : Does she play? (jamais plays)."
+ ],
+ "tipTitle": "Les réflexes à avoir",
+ "mistakes": [
+  {
+   "wrong": "Do you are ready?",
+   "right": "Are you ready?",
+   "rule": "Avec BE, pas besoin de DO : on inverse simplement."
+  },
+  {
+   "wrong": "She don't like tea.",
+   "right": "She doesn't like tea.",
+   "rule": "Avec he / she / it : does / doesn't."
+  },
+  {
+   "wrong": "Did you went?",
+   "right": "Did you go?",
+   "rule": "Après did : base verbale."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ you tired?",
+     "options": [
+      "Do",
+      "Are",
+      "Have"
+     ],
+     "answer": 1,
+     "why": "Tired est un adjectif : on utilise BE.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ she finished her homework?",
+     "options": [
+      "Has",
+      "Does",
+      "Is"
+     ],
+     "answer": 0,
+     "why": "Present perfect : HAVE / HAS + participe passé.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "They ___ like horror films.",
+     "options": [
+      "doesn't",
+      "don't",
+      "aren't"
+     ],
+     "answer": 1,
+     "why": "They + don't + base verbale.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Where ___ you yesterday?",
+     "options": [
+      "was",
+      "were",
+      "did"
+     ],
+     "answer": 1,
+     "why": "You + were au prétérit de BE.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "He ",
+     "verb": "do, négation, présent",
+     "after": " speak Spanish.",
+     "answers": [
+      "doesn't",
+      "does not"
+     ],
+     "why": "He → does not / doesn't.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "be, présent, question",
+     "after": " your parents at home?",
+     "answers": [
+      "Are",
+      "are"
+     ],
+     "why": "Your parents = they → are.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "We ",
+     "verb": "have, présent",
+     "after": " already seen this film.",
+     "answers": [
+      "have",
+      "'ve"
+     ],
+     "why": "Present perfect avec we : have.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "My brother",
+      "don't",
+      "like",
+      "football."
+     ],
+     "error": 1,
+     "fix": "My brother doesn't like football.",
+     "why": "My brother = he → doesn't.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    },
+    {
+     "tokens": [
+      "Do",
+      "you",
+      "are",
+      "French?"
+     ],
+     "error": 0,
+     "fix": "Are you French?",
+     "why": "Avec BE, on inverse sans DO.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "checklist": [
+  "Je connais BE, HAVE et DO au présent et au prétérit.",
+  "Je sais quel auxiliaire utiliser pour chaque temps.",
+  "Je mets la base verbale après do / does / did."
+ ],
+ "related": [
+  {
+   "id": "questions",
+   "title": "Poser des questions"
+  },
+  {
+   "id": "reponses-courtes",
+   "title": "Les réponses courtes"
+  },
+  {
+   "id": "question-tags",
+   "title": "Les question tags"
+  }
+ ]
+}

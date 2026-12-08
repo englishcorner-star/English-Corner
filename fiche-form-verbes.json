@@ -1,0 +1,163 @@
+{
+ "id": "form-verbes",
+ "title": "Former des verbes (modern → modernise)",
+ "rubric": "toolbox",
+ "folder": "formation",
+ "group": "Formation des mots",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Fabriquer un verbe à partir d'un adjectif ou d'un nom.",
+ "sub": "Les verbes",
+ "tables": [
+  {
+   "head": [
+    "Affixe",
+    "Sens",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "-ise / -ize",
+     "rendre, mettre en œuvre",
+     "modern → modernise, real → realise, critic → criticise, organ → organise"
+    ],
+    [
+     "-en",
+     "rendre (plus)",
+     "wide → widen, short → shorten, dark → darken, strength → strengthen"
+    ],
+    [
+     "-ify",
+     "rendre, transformer en",
+     "simple → simplify, class → classify, pure → purify, beauty → beautify"
+    ],
+    [
+     "-ate",
+     "faire, rendre",
+     "active → activate, motive → motivate, origin → originate"
+    ],
+    [
+     "en- / em-",
+     "mettre dans, rendre",
+     "able → enable, courage → encourage, danger → endanger, power → empower"
+    ],
+    [
+     "be-",
+     "rendre, traiter comme",
+     "friend → befriend, little → belittle"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les affixes qui forment des verbes"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "-ise (anglais britannique) ou -ize (américain) : les deux sont justes, reste cohérent dans ta copie.",
+  "-en se met après certains adjectifs courts : wide → widen, mais aussi devant : rich → enrich.",
+  "Beaucoup de verbes se forment aussi par conversion, sans rien ajouter : an email → to email (voir fiche Conversion)."
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Rendre plus simple :",
+     "options": [
+      "simplify",
+      "simplise",
+      "simplen"
+     ],
+     "answer": 0,
+     "why": "-ify.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Rendre plus large :",
+     "options": [
+      "widen",
+      "widify"
+     ],
+     "answer": 0,
+     "why": "-en.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Donner du courage :",
+     "options": [
+      "courageise",
+      "encourage"
+     ],
+     "answer": 1,
+     "why": "en-.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Rendre moderne :",
+     "options": [
+      "modernify",
+      "modernise"
+     ],
+     "answer": 1,
+     "why": "-ise.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "The city wants to ",
+     "verb": "wide → verbe",
+     "after": " the road.",
+     "answers": [
+      "widen"
+     ],
+     "why": "Wide → widen.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "Many species are ",
+     "verb": "danger → verbe, participe",
+     "after": " .",
+     "answers": [
+      "endangered"
+     ],
+     "why": "Endanger → endangered.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "conversion",
+   "title": "La conversion"
+  },
+  {
+   "id": "suffixes",
+   "title": "Les suffixes"
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "err-adjectifs",
+ "title": "Les adjectifs : place et accord",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 13 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "a car red / reds cars / two news students"
+    ],
+    [
+     "✓ Juste",
+     "a red car / red cars / two new students"
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "beautiful old houses"
+    ],
+    [
+     "They are happy."
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "L'adjectif se place avant le nom et ne prend jamais de -s, même devant un pluriel.",
+  "L'adjectif va devant le nom : a red car (jamais a car red).",
+  "Il ne prend jamais de -s : two red cars.",
+  "Seul le nom porte le pluriel."
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Choisis la bonne forme :",
+     "options": [
+      "three blacks cats",
+      "three black cats"
+     ],
+     "answer": 1,
+     "why": "Adjectif invariable avant le nom.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "I bought",
+      "some",
+      "news",
+      "books."
+     ],
+     "error": 2,
+     "fix": "I bought some new books.",
+     "why": "Adjectif invariable : new.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "L'adjectif se place avant le nom et ne prend jamais de -s, même devant un pluriel."
+}

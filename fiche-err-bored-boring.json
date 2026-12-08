@@ -1,0 +1,108 @@
+{
+ "id": "err-bored-boring",
+ "title": "I am boring / I am bored",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A2",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 18 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "I'm boring in this lesson."
+    ],
+    [
+     "✓ Juste",
+     "I'm bored in this lesson."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "I'm interested / It's interesting"
+    ],
+    [
+     "She was surprised / It was surprising"
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "-ED décrit ce que tu ressens (bored = qui s'ennuie). -ING décrit ce qui provoque le sentiment (boring = ennuyeux). I'm boring = je suis ennuyeux !",
+  "-ED = ce que tu ressens (I'm bored, interested, tired).",
+  "-ING = ce qui provoque le sentiment (it's boring, interesting, tiring).",
+  "Si la phrase parle de toi et de ton émotion : -ED."
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "This documentary is really ___ .",
+     "options": [
+      "interested",
+      "interesting"
+     ],
+     "answer": 1,
+     "why": "Le documentaire provoque l'intérêt : interesting.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "I'm",
+      "really",
+      "exciting",
+      "about the trip."
+     ],
+     "error": 2,
+     "fix": "I'm really excited about the trip.",
+     "why": "Je ressens : excited.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "-ED décrit ce que tu ressens (bored = qui s'ennuie). -ING décrit ce qui provoque le sentiment (boring = ennuyeux). I'm boring = je suis ennuyeux !"
+}

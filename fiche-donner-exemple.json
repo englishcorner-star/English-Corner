@@ -1,0 +1,147 @@
+{
+ "id": "donner-exemple",
+ "title": "Donner un exemple",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Illustrer une idée avec un exemple précis pour la rendre convaincante.",
+ "sub": "Donner son avis et argumenter",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "For example, …",
+     "par exemple",
+     "For example, Sweden recycles 99% of its waste."
+    ],
+    [
+     "For instance, …",
+     "par exemple",
+     "For instance, my brother walks to work."
+    ],
+    [
+     "such as…",
+     "comme, tel que",
+     "countries such as India and Canada"
+    ],
+    [
+     "A good example of this is…",
+     "un bon exemple de cela est",
+     "A good example of this is the Paris Agreement."
+    ],
+    [
+     "Take… for example",
+     "prenons… par exemple",
+     "Take Greta Thunberg, for example."
+    ],
+    [
+     "This is illustrated by…",
+     "cela est illustré par",
+     "This is illustrated by the latest figures."
+    ],
+    [
+     "In my case / Personally, …",
+     "dans mon cas",
+     "In my case, I use my phone 4 hours a day."
+    ],
+    [
+     "like…",
+     "comme (oral)",
+     "big cities like New York"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Un bon exemple est PRÉCIS : un chiffre, un nom, un lieu, une expérience personnelle.",
+  "Such as s'utilise dans la phrase, sans virgule ; for example peut commencer une phrase.",
+  "Varie : n'utilise pas for example trois fois de suite."
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Many sports, ___ football and rugby, are played in winter.",
+     "options": [
+      "such as",
+      "for example of"
+     ],
+     "answer": 0,
+     "why": "Such as.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ my sister, for example.",
+     "options": [
+      "Take",
+      "Took"
+     ],
+     "answer": 0,
+     "why": "Take… for example.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "A good example ___ this is Wales.",
+     "options": [
+      "of",
+      "for"
+     ],
+     "answer": 0,
+     "why": "An example of.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Les réseaux sociaux peuvent être dangereux. Donne deux exemples précis pour illustrer cette idée.",
+   "min": 35,
+   "max": 90,
+   "criteria": [
+    "J'utilise au moins 2 expressions différentes.",
+    "Mes exemples sont précis."
+   ],
+   "toolbox": [
+    "For instance…",
+    "such as…",
+    "A good example of this is…"
+   ],
+   "model": "Social media can be dangerous. For instance, some teenagers are victims of cyberbullying and feel alone. Platforms such as TikTok can also be addictive: a good example of this is my cousin, who spends five hours a day on her phone."
+  }
+ ],
+ "related": [
+  {
+   "id": "connecteurs-addition",
+   "title": "Connecteurs d'addition et d'illustration"
+  },
+  {
+   "id": "argumenter",
+   "title": "Développer un argument"
+  }
+ ]
+}

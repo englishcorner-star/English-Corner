@@ -1,0 +1,135 @@
+{
+ "id": "son-accent-mots",
+ "title": "L'accent tonique des mots : les bases",
+ "rubric": "sound",
+ "folder": "accent",
+ "group": "Accent tonique et rythme",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "Comprendre qu'en anglais, toutes les syllabes ne se valent pas : une est plus forte, plus longue, plus haute. Et la mettre au bon endroit.",
+ "tables": [
+  {
+   "head": [
+    "Règle",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "Chaque mot de 2 syllabes ou plus a UNE syllabe accentuée (plus forte, plus longue, plus aiguë). Les autres sont faibles, souvent avec un schwa.",
+     "TEAcher, aBOUT, baNAna"
+    ],
+    [
+     "Noms et adjectifs de 2 syllabes : accent sur la 1re syllabe (en général)",
+     "TAble, HAPpy, MOther, CLEver, PICture"
+    ],
+    [
+     "Verbes de 2 syllabes : accent souvent sur la 2e syllabe",
+     "beGIN, deCIDE, forGET, reLAX, inVITE"
+    ],
+    [
+     "Mots qui sont à la fois nom et verbe : nom = 1re, verbe = 2e",
+     "a PREsent / to preSENT, a REcord / to reCORD, an OBject / to obJECT"
+    ],
+    [
+     "Noms composés : accent sur le 1er élément",
+     "BEDroom, FOOTball, GREENhouse, TOOTHbrush"
+    ],
+    [
+     "Préfixes et terminaisons « neutres » (-ful, -less, -ness, -ment, -er, -ing, -ly, -able, un-, re-…) ne bougent pas l'accent",
+     "HAPpy → unHAPpiness, emPLOY → emPLOYment, COMfort → COMfortable"
+    ],
+    [
+     "Nombres : -TEEN accentué à la fin, -TY au début",
+     "thirTEEN / THIRty, fifTEEN / FIFty"
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Les règles de base",
+   "say": [
+    1
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "En français, on accentue toujours la DERNIÈRE syllabe (informaTION, hôTEL). En anglais, c'est très souvent une autre : INformation ✗ → inforMAtion ✓, hoTEL ✓, COMfortable ✓.",
+  "Pour accentuer : la syllabe est plus FORTE, plus LONGUE et plus AIGUË. Tape dans tes mains sur la syllabe accentuée pour t'entraîner.",
+  "Mal placer l'accent rend un mot incompréhensible, même si tous les sons sont justes ! Dans le dictionnaire, cherche le signe ˈ.",
+  "Clique sur 🔊 et écoute bien quelle syllabe ressort."
+ ],
+ "tipTitle": "Pourquoi c'est si important",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Où est l'accent dans « teacher » ?",
+     "options": [
+      "TEA-cher",
+      "tea-CHER"
+     ],
+     "answer": 0,
+     "why": "Nom de 2 syllabes → 1re.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Où est l'accent dans « begin » ?",
+     "options": [
+      "BE-gin",
+      "be-GIN"
+     ],
+     "answer": 1,
+     "why": "Verbe de 2 syllabes → 2e.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« A present » (un cadeau) :",
+     "options": [
+      "PRE-sent",
+      "pre-SENT"
+     ],
+     "answer": 0,
+     "why": "Nom → 1re.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Fifteen » :",
+     "options": [
+      "FIF-teen",
+      "fif-TEEN"
+     ],
+     "answer": 1,
+     "why": "-TEEN accentué.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-accent-suffixes",
+   "title": "Accent tonique et suffixes"
+  },
+  {
+   "id": "son-schwa",
+   "title": "Le schwa"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

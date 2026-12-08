@@ -1,0 +1,179 @@
+{
+ "id": "exo-a2-preterit",
+ "title": "Le prétérit : verbes réguliers et irréguliers",
+ "rubric": "practice",
+ "folder": "a2",
+ "group": "Niveau A2",
+ "level": "A2",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Prétérit = action terminée dans le passé, souvent avec une date (yesterday, last week, in 2020, ago).",
+  "Verbes réguliers : + ED. Irréguliers : à apprendre (go → went, see → saw…).",
+  "Question et négation : did / didn't + base verbale."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Yesterday I ___ a film.",
+     "options": [
+      "see",
+      "saw",
+      "seen"
+     ],
+     "answer": 1,
+     "why": "See → saw.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "We ___ to London last summer.",
+     "options": [
+      "went",
+      "goed",
+      "gone"
+     ],
+     "answer": 0,
+     "why": "Go → went.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ you ___ your homework?",
+     "options": [
+      "Did / finished",
+      "Did / finish"
+     ],
+     "answer": 1,
+     "why": "Did + base verbale.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "She didn't ___ the bus.",
+     "options": [
+      "took",
+      "take"
+     ],
+     "answer": 1,
+     "why": "Didn't + base verbale.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "They ___ pizza for dinner.",
+     "options": [
+      "eat",
+      "ate"
+     ],
+     "answer": 1,
+     "why": "Eat → ate.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I ___ my keys two days ago.",
+     "options": [
+      "lose",
+      "lost"
+     ],
+     "answer": 1,
+     "why": "Lose → lost.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "Last night, I ",
+     "verb": "write",
+     "after": " a letter.",
+     "answers": [
+      "wrote"
+     ],
+     "why": "Write → wrote.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "She ",
+     "verb": "buy",
+     "after": " a new phone.",
+     "answers": [
+      "bought"
+     ],
+     "why": "Buy → bought.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "We ",
+     "verb": "not / like",
+     "after": " the film.",
+     "answers": [
+      "didn't like",
+      "did not like"
+     ],
+     "why": "Didn't + base verbale.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "Where ",
+     "verb": "you / go",
+     "after": " on holiday?",
+     "answers": [
+      "did you go"
+     ],
+     "why": "Question : did + sujet + base verbale.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "He ",
+     "verb": "visit",
+     "after": " his grandparents on Sunday.",
+     "answers": [
+      "visited"
+     ],
+     "why": "Régulier : + ED.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "preterit",
+   "title": "Le prétérit"
+  },
+  {
+   "id": "verbes",
+   "title": "Les verbes irréguliers",
+   "href": "verbes.html"
+  }
+ ]
+}

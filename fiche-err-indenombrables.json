@@ -1,0 +1,120 @@
+{
+ "id": "err-indenombrables",
+ "title": "Informations, advices, homeworks…",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A2",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 11 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "Can you give me some informations? / She gave me good advices."
+    ],
+    [
+     "✓ Juste",
+     "Can you give me some information? / She gave me good advice."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "a piece of advice"
+    ],
+    [
+     "The news is good."
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "Certains noms sont indénombrables en anglais alors qu'ils se comptent en français : information, advice, news, homework, furniture, luggage, money, hair (les cheveux). Pas de -s, pas de a.",
+  "Apprends la liste des indénombrables pièges : information, advice, news, homework, furniture, luggage, equipment, research, knowledge.",
+  "Pas de -s, pas de a, et le verbe au singulier : The news is…",
+  "Pour en compter : a piece of advice, two pieces of information."
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I have a lot of ___ tonight.",
+     "options": [
+      "homeworks",
+      "homework"
+     ],
+     "answer": 1,
+     "why": "Homework est indénombrable.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "I need ___ advice.",
+     "options": [
+      "an",
+      "some"
+     ],
+     "answer": 1,
+     "why": "Some advice.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "The news",
+      "are",
+      "very good",
+      "today."
+     ],
+     "error": 1,
+     "fix": "The news is very good today.",
+     "why": "News est indénombrable : is.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "Certains noms sont indénombrables en anglais alors qu'ils se comptent en français : information, advice, news, homework, furniture, luggage, money, hair (les cheveux). Pas de -s, pas de a."
+}

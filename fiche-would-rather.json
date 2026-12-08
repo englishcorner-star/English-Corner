@@ -1,0 +1,211 @@
+{
+ "id": "would-rather",
+ "title": "Would rather, would prefer, had better",
+ "rubric": "toolbox",
+ "folder": "verbes",
+ "group": "Verbes et structures",
+ "level": "B1",
+ "status": "a_valider",
+ "goal": "Exprimer une préférence (je préférerais) ou un conseil pressant (tu ferais mieux de).",
+ "sub": "Conditions, souhaits et préférences",
+ "tables": [
+  {
+   "head": [
+    "Structure",
+    "Sens",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "would rather + base verbale (+ than)",
+     "je préférerais",
+     "I'd rather stay at home (than go out)."
+    ],
+    [
+     "would rather not + base verbale",
+     "je préférerais ne pas",
+     "I'd rather not talk about it."
+    ],
+    [
+     "would rather + sujet + prétérit",
+     "je préférerais que quelqu'un…",
+     "I'd rather you didn't smoke here."
+    ],
+    [
+     "would prefer + to + base verbale (rather than)",
+     "je préférerais",
+     "I'd prefer to walk rather than take the bus."
+    ],
+    [
+     "prefer + V-ING + to + V-ING",
+     "préférer en général",
+     "I prefer reading to watching TV."
+    ],
+    [
+     "had better + base verbale",
+     "tu ferais mieux de (sinon…)",
+     "You'd better hurry or you'll miss the train."
+    ],
+    [
+     "had better not + base verbale",
+     "tu ferais mieux de ne pas",
+     "You'd better not be late."
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Préférences et conseils"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "I'd rather = I would rather (préférence) ; You'd better = You had better (conseil). Le 'd n'est pas le même mot !",
+  "Would rather et had better sont suivis de la base verbale, sans to. Would prefer, lui, prend to.",
+  "Après would rather + autre personne, on met le prétérit même si on parle du présent : I'd rather you came now."
+ ],
+ "mistakes": [
+  {
+   "wrong": "I would rather to stay.",
+   "right": "I would rather stay.",
+   "rule": "Would rather + base verbale."
+  },
+  {
+   "wrong": "You had better to go.",
+   "right": "You had better go.",
+   "rule": "Had better + base verbale."
+  },
+  {
+   "wrong": "I'd rather you stay.",
+   "right": "I'd rather you stayed.",
+   "rule": "Would rather + sujet + prétérit."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I'd rather ___ by train.",
+     "options": [
+      "travel",
+      "to travel",
+      "travelling"
+     ],
+     "answer": 0,
+     "why": "Would rather + base verbale.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I'd prefer ___ at home tonight.",
+     "options": [
+      "stay",
+      "to stay"
+     ],
+     "answer": 1,
+     "why": "Would prefer + to.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "It's cold. You'd better ___ a coat.",
+     "options": [
+      "take",
+      "to take",
+      "took"
+     ],
+     "answer": 0,
+     "why": "Had better + base verbale.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I'd rather you ___ me the truth.",
+     "options": [
+      "tell",
+      "told"
+     ],
+     "answer": 1,
+     "why": "Autre sujet : prétérit.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I'd rather ",
+     "verb": "ne pas, répondre",
+     "after": " this question.",
+     "answers": [
+      "not answer"
+     ],
+     "why": "Would rather not + base verbale.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "You'd ",
+     "verb": "ferais mieux",
+     "after": " call your mum.",
+     "answers": [
+      "better"
+     ],
+     "why": "You'd better + base verbale.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "I",
+      "prefer",
+      "swim",
+      "to running."
+     ],
+     "error": 2,
+     "fix": "I prefer swimming to running.",
+     "why": "Prefer + V-ING + to + V-ING.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "preferences",
+   "title": "Exprimer ses préférences"
+  },
+  {
+   "id": "conseil",
+   "title": "Donner un conseil"
+  },
+  {
+   "id": "modaux",
+   "title": "Les modaux"
+  }
+ ]
+}

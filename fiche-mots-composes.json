@@ -1,0 +1,187 @@
+{
+ "id": "mots-composes",
+ "title": "Les mots composés (greenhouse, workplace)",
+ "rubric": "toolbox",
+ "folder": "formation",
+ "group": "Formation des mots",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Comprendre et former des mots composés de deux mots : le deuxième est le mot principal.",
+ "sub": "Familles et mots composés",
+ "tables": [
+  {
+   "head": [
+    "Composition",
+    "Exemples",
+    "Traduction"
+   ],
+   "rows": [
+    [
+     "nom + nom",
+     "bookshop, toothbrush, football, website, workplace, classroom",
+     "librairie, brosse à dents…"
+    ],
+    [
+     "adjectif + nom",
+     "greenhouse, blackboard, software, highway",
+     "serre, tableau noir, logiciel"
+    ],
+    [
+     "verbe / V-ING + nom",
+     "swimming pool, washing machine, driving licence",
+     "piscine, lave-linge, permis"
+    ],
+    [
+     "nom + V-ING",
+     "sightseeing, hairdressing, bird-watching",
+     "tourisme, coiffure"
+    ],
+    [
+     "adjectif composé",
+     "well-known, good-looking, open-minded, long-haired, part-time, eco-friendly",
+     "célèbre, beau, ouvert d'esprit…"
+    ],
+    [
+     "avec un nombre",
+     "a ten-minute walk, a five-year-old boy, a two-hour film",
+     "une marche de dix minutes"
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Les types de mots composés"
+  },
+  {
+   "head": [
+    "Forme",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "en un seul mot",
+     "bedroom, sunglasses, weekend"
+    ],
+    [
+     "avec un trait d'union",
+     "mother-in-law, well-known, check-in"
+    ],
+    [
+     "en deux mots",
+     "bus stop, ice cream, post office"
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Comment les écrire ?"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "Lis le mot composé DE DROITE À GAUCHE : a toothbrush = une brosse (brush) pour les dents (tooth). Le dernier mot est le mot principal.",
+  "Le premier nom reste au singulier : a toothbrush (et non teethbrush), a ten-minute walk (et non minutes).",
+  "En cas de doute sur l'écriture (un mot, deux mots, trait d'union), vérifie dans un dictionnaire."
+ ],
+ "mistakes": [
+  {
+   "wrong": "a ten-minutes walk",
+   "right": "a ten-minute walk",
+   "rule": "Adjectif composé : pas de -s."
+  },
+  {
+   "wrong": "a shop book",
+   "right": "a bookshop",
+   "rule": "Le mot principal à la fin."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Une piscine :",
+     "options": [
+      "a pool swimming",
+      "a swimming pool"
+     ],
+     "answer": 1,
+     "why": "Mot principal à la fin.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Un garçon de cinq ans :",
+     "options": [
+      "a five-years-old boy",
+      "a five-year-old boy"
+     ],
+     "answer": 1,
+     "why": "Pas de -s.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "A « greenhouse » est :",
+     "options": [
+      "une maison verte",
+      "une serre"
+     ],
+     "answer": 1,
+     "why": "Mot composé au sens propre.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Une brosse à dents :",
+     "options": [
+      "a toothbrush",
+      "a teethbrush"
+     ],
+     "answer": 0,
+     "why": "Premier nom au singulier.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "It's a ",
+     "verb": "trajet de deux heures",
+     "after": " .",
+     "answers": [
+      "two-hour journey",
+      "two-hour trip",
+      "two-hour drive"
+     ],
+     "why": "Nombre + nom singulier avec trait d'union.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "familles-mots",
+   "title": "Les familles de mots"
+  },
+  {
+   "id": "adjectifs",
+   "title": "Les adjectifs"
+  }
+ ]
+}

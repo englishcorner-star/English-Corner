@@ -1,0 +1,183 @@
+{
+ "id": "exo-b2-passif",
+ "title": "La voix passive à tous les temps",
+ "rubric": "practice",
+ "folder": "b2",
+ "group": "Niveau B2",
+ "level": "B2",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "BE au temps du verbe actif + participe passé. Seul BE change !",
+  "Is made / was made / is being made / has been made / had been made / will be made / must be made / should have been made."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "The Eiffel Tower ___ in 1889.",
+     "options": [
+      "was built",
+      "has been built"
+     ],
+     "answer": 0,
+     "why": "Prétérit passif.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "The road ___ at the moment.",
+     "options": [
+      "is repaired",
+      "is being repaired"
+     ],
+     "answer": 1,
+     "why": "En cours : is being.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Three new schools ___ since 2020.",
+     "options": [
+      "were opened",
+      "have been opened"
+     ],
+     "answer": 1,
+     "why": "Since → present perfect.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "The results ___ next week.",
+     "options": [
+      "will be published",
+      "will publish"
+     ],
+     "answer": 0,
+     "why": "Futur passif.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "This form must ___ in black ink.",
+     "options": [
+      "be filled",
+      "filled",
+      "be fill"
+     ],
+     "answer": 0,
+     "why": "Modal + be + participe passé.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I was ___ a prize.",
+     "options": [
+      "given",
+      "gave"
+     ],
+     "answer": 0,
+     "why": "They gave me → I was given.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "English ",
+     "verb": "speak, présent",
+     "after": " all over the world.",
+     "answers": [
+      "is spoken"
+     ],
+     "why": "Present simple passif.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "My bike ",
+     "verb": "steal, present perfect",
+     "after": "!",
+     "answers": [
+      "has been stolen"
+     ],
+     "why": "Present perfect passif.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "The windows ",
+     "verb": "clean, past BE + ING",
+     "after": " when we arrived.",
+     "answers": [
+      "were being cleaned"
+     ],
+     "why": "Past BE + ING passif.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "The letter should ",
+     "verb": "send, modal passé",
+     "after": " yesterday.",
+     "answers": [
+      "have been sent"
+     ],
+     "why": "Modal + have been + participe.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "When I arrived, the cake ",
+     "verb": "eat, past perfect",
+     "after": ".",
+     "answers": [
+      "had been eaten"
+     ],
+     "why": "Past perfect passif.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "He is said ",
+     "verb": "be",
+     "after": " very rich.",
+     "answers": [
+      "to be"
+     ],
+     "why": "Be said to + base verbale.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "voix-passive",
+   "title": "La voix passive"
+  }
+ ]
+}

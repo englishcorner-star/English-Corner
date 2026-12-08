@@ -1,0 +1,121 @@
+{
+ "id": "err-i-majuscule",
+ "title": "I toujours en majuscule",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 1 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "Yesterday i went to the cinema."
+    ],
+    [
+     "✓ Juste",
+     "Yesterday I went to the cinema."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "My friends and I…"
+    ],
+    [
+     "I think I'm right."
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "Le pronom I (je) s'écrit toujours avec une majuscule, même au milieu d'une phrase. Une minuscule est comptée comme une faute.",
+  "Relis ta copie en cherchant uniquement les « i » isolés : chacun doit devenir « I ».",
+  "Le traitement de texte corrige souvent ce mot automatiquement… mais pas sur ta copie papier !",
+  "Astuce : I est un mot à lui tout seul, comme un prénom. Il a toujours sa majuscule."
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "My sister and ___ love jazz.",
+     "options": [
+      "i",
+      "I"
+     ],
+     "answer": 1,
+     "why": "I s'écrit toujours en majuscule.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "Laquelle est correcte ?",
+     "options": [
+      "Tom and i are friends.",
+      "Tom and I are friends."
+     ],
+     "answer": 1,
+     "why": "I prend toujours une majuscule.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "When",
+      "i",
+      "was",
+      "a child,",
+      "I lived in Wales."
+     ],
+     "error": 1,
+     "fix": "When I was a child, I lived in Wales.",
+     "why": "I toujours en majuscule, même au milieu de la phrase.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "Le pronom I (je) s'écrit toujours avec une majuscule, même au milieu d'une phrase. Une minuscule est comptée comme une faute."
+}

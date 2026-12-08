@@ -1,0 +1,211 @@
+{
+ "id": "there-is-are",
+ "title": "There is / There are (il y a)",
+ "rubric": "toolbox",
+ "folder": "phrase",
+ "group": "La phrase",
+ "level": "A1–A2",
+ "status": "a_valider",
+ "goal": "Dire ce qu'il y a (ou ce qu'il y avait, ce qu'il y aura) dans un lieu ou une situation.",
+ "sub": "Types de phrases",
+ "tables": [
+  {
+   "head": [
+    "Temps",
+    "Singulier / indénombrable",
+    "Pluriel"
+   ],
+   "rows": [
+    [
+     "Présent",
+     "There is a cat. / There is some milk.",
+     "There are two cats."
+    ],
+    [
+     "Négation",
+     "There isn't any milk.",
+     "There aren't any cats."
+    ],
+    [
+     "Question",
+     "Is there a bank near here?",
+     "Are there any shops?"
+    ],
+    [
+     "Prétérit",
+     "There was a storm.",
+     "There were many people."
+    ],
+    [
+     "Present perfect",
+     "There has been an accident.",
+     "There have been changes."
+    ],
+    [
+     "Futur",
+     "There will be a test.",
+     "There will be fireworks."
+    ],
+    [
+     "Avec un modal",
+     "There must be a solution.",
+     "There might be problems."
+    ]
+   ],
+   "en": [
+    1,
+    2
+   ],
+   "title": "There is / are à tous les temps"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "Le verbe s'accorde avec ce qui suit : There IS a book / There ARE books.",
+  "Ne traduis pas « il y a » par it has ou it is : on dit there is / there are.",
+  "« Il y a deux ans » (temps écoulé) ne se dit PAS there is : on dit two years ago."
+ ],
+ "mistakes": [
+  {
+   "wrong": "It has a lot of people.",
+   "right": "There are a lot of people.",
+   "rule": "Il y a = there is / there are."
+  },
+  {
+   "wrong": "There is many students.",
+   "right": "There are many students.",
+   "rule": "Pluriel : there are."
+  },
+  {
+   "wrong": "There is two years, I went to Spain.",
+   "right": "Two years ago, I went to Spain.",
+   "rule": "Il y a + durée passée = ago."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ any milk in the fridge?",
+     "options": [
+      "Are there",
+      "Is there",
+      "Has it"
+     ],
+     "answer": 1,
+     "why": "Milk est indénombrable : is there.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ a lot of tourists last summer.",
+     "options": [
+      "There was",
+      "There were"
+     ],
+     "answer": 1,
+     "why": "Pluriel au passé.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I met her three years ___.",
+     "options": [
+      "there is",
+      "ago",
+      "since"
+     ],
+     "answer": 1,
+     "why": "Il y a (temps écoulé) = ago.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ be a party next Saturday.",
+     "options": [
+      "There will",
+      "It will",
+      "There is"
+     ],
+     "answer": 0,
+     "why": "Futur : there will be.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "",
+     "verb": "il y a, pluriel",
+     "after": " twenty students in my class.",
+     "answers": [
+      "There are",
+      "There're"
+     ],
+     "why": "Pluriel : there are.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "il y a eu, present perfect",
+     "after": " an accident on the motorway.",
+     "answers": [
+      "There has been",
+      "There's been"
+     ],
+     "why": "Present perfect : there has been.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "In my town,",
+      "it has",
+      "a big",
+      "stadium."
+     ],
+     "error": 1,
+     "fix": "In my town, there is a big stadium.",
+     "why": "Il y a = there is.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "quantifieurs",
+   "title": "Les quantifieurs"
+  },
+  {
+   "id": "decrire-image",
+   "title": "Décrire une image"
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "id": "relatives",
+ "title": "Les propositions relatives (who, which, that, whose, what, where)",
+ "rubric": "toolbox",
+ "folder": "phrase",
+ "group": "La phrase",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Relier deux phrases en apportant une précision sur une personne, une chose ou un lieu.",
+ "sub": "Phrases complexes",
+ "tables": [
+  {
+   "head": [
+    "Pronom",
+    "Remplace…",
+    "Exemple",
+    "Traduction"
+   ],
+   "rows": [
+    [
+     "who",
+     "une personne",
+     "The girl who lives next door is Irish.",
+     "qui"
+    ],
+    [
+     "which",
+     "une chose, un animal",
+     "The book which I read was great.",
+     "qui, que"
+    ],
+    [
+     "that",
+     "personne ou chose (relative essentielle)",
+     "The film that we saw was scary.",
+     "qui, que"
+    ],
+    [
+     "whose",
+     "possession",
+     "That's the boy whose dad is a pilot.",
+     "dont le / la"
+    ],
+    [
+     "what",
+     "« ce qui / ce que » (sans antécédent)",
+     "I don't understand what he says.",
+     "ce que"
+    ],
+    [
+     "where",
+     "un lieu",
+     "This is the town where I was born.",
+     "où"
+    ],
+    [
+     "when",
+     "un moment",
+     "I remember the day when we met.",
+     "où (temps)"
+    ],
+    [
+     "Ø",
+     "complément (on peut l'omettre)",
+     "The man (who) I saw was tall.",
+     "que"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les pronoms relatifs"
+  },
+  {
+   "head": [
+    "Relative déterminative (essentielle)",
+    "Relative appositive (information en plus)"
+   ],
+   "rows": [
+    [
+     "Pas de virgules ; that possible",
+     "Entre virgules ; jamais that"
+    ],
+    [
+     "The students who work hard succeed.",
+     "My sister, who is 20, lives in Leeds."
+    ]
+   ],
+   "en": [],
+   "title": "Avec ou sans virgules ?"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "Personne → who ; chose → which ; that marche pour les deux, sauf entre virgules.",
+  "« Ce que / ce qui » = what (et non which ou that) : What I need is time.",
+  "Ne répète pas le pronom dans la relative : The film which I saw it ✗ → The film which I saw ✓.",
+  "« Dont » se traduit par whose seulement pour une possession ; sinon, préposition à la fin : the film I told you about (le film dont je t'ai parlé)."
+ ],
+ "mistakes": [
+  {
+   "wrong": "The man which called is my uncle.",
+   "right": "The man who called is my uncle.",
+   "rule": "Personne : who."
+  },
+  {
+   "wrong": "I know that you mean.",
+   "right": "I know what you mean.",
+   "rule": "Ce que = what."
+  },
+  {
+   "wrong": "My brother, that lives in Paris, is a nurse.",
+   "right": "My brother, who lives in Paris, is a nurse.",
+   "rule": "Entre virgules : jamais that."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "The woman ___ helped me was very kind.",
+     "options": [
+      "which",
+      "who",
+      "whose"
+     ],
+     "answer": 1,
+     "why": "Personne : who.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I lost the keys ___ you gave me.",
+     "options": [
+      "who",
+      "which",
+      "what"
+     ],
+     "answer": 1,
+     "why": "Chose : which.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "She is the singer ___ songs I love.",
+     "options": [
+      "who",
+      "whose",
+      "which"
+     ],
+     "answer": 1,
+     "why": "Possession : whose.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ he said was true.",
+     "options": [
+      "That",
+      "Which",
+      "What"
+     ],
+     "answer": 2,
+     "why": "Ce qu'il a dit : what.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "That's the café ___ we first met.",
+     "options": [
+      "where",
+      "which",
+      "who"
+     ],
+     "answer": 0,
+     "why": "Lieu : where.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I have a friend ",
+     "verb": "dont",
+     "after": " mother is a doctor.",
+     "answers": [
+      "whose"
+     ],
+     "why": "Possession : whose.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "Paris is the city ",
+     "verb": "où",
+     "after": " I grew up.",
+     "answers": [
+      "where"
+     ],
+     "why": "Lieu : where.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "Tell me ",
+     "verb": "ce que",
+     "after": " you want.",
+     "answers": [
+      "what"
+     ],
+     "why": "Ce que : what.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "The phone",
+      "who",
+      "I bought",
+      "is broken."
+     ],
+     "error": 1,
+     "fix": "The phone which / that I bought is broken.",
+     "why": "Chose : which ou that.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    },
+    {
+     "tokens": [
+      "This is",
+      "the film",
+      "which I saw",
+      "it twice."
+     ],
+     "error": 3,
+     "fix": "This is the film which I saw twice.",
+     "why": "On ne reprend pas l'objet avec it.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Présente trois personnes ou trois objets importants pour toi, en utilisant au moins trois pronoms relatifs différents.",
+   "min": 40,
+   "max": 90,
+   "criteria": [
+    "J'utilise au moins 3 pronoms relatifs différents.",
+    "Je choisis who pour les personnes et which / that pour les choses.",
+    "Je n'ajoute pas de pronom inutile dans la relative."
+   ],
+   "toolbox": [
+    "who",
+    "which",
+    "that",
+    "whose",
+    "where",
+    "what"
+   ],
+   "model": "My grandmother is the person who taught me to cook. She lives in a village where everybody knows each other. I also love my old guitar, which my uncle gave me for my tenth birthday. Finally, I have a friend whose parents run a bookshop, and what I like most is visiting it with her."
+  }
+ ],
+ "related": [
+  {
+   "id": "rappel-phrase",
+   "title": "Construire une phrase complexe"
+  }
+ ]
+}

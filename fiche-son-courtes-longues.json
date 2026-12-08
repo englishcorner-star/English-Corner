@@ -1,0 +1,184 @@
+{
+ "id": "son-courtes-longues",
+ "title": "Voyelles courtes, longues et diphtongues",
+ "rubric": "sound",
+ "folder": "voyelles",
+ "group": "Les voyelles",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Distinguer ship et sheep, full et fool, cat et cart : la longueur d'une voyelle change le sens du mot !",
+ "sub": "Courtes, longues et diphtongues",
+ "tables": [
+  {
+   "head": [
+    "Courte",
+    "Longue",
+    "Exemple de paire"
+   ],
+   "rows": [
+    [
+     "/ɪ/ ship",
+     "/iː/ sheep",
+     "ship / sheep, live / leave, sit / seat, fill / feel"
+    ],
+    [
+     "/ʊ/ full",
+     "/uː/ fool",
+     "full / fool, pull / pool, look / Luke"
+    ],
+    [
+     "/æ/ cat",
+     "/ɑː/ cart",
+     "cat / cart, hat / heart, cap / carp"
+    ],
+    [
+     "/ɒ/ cot",
+     "/ɔː/ caught",
+     "cot / caught, shot / short, pot / port"
+    ],
+    [
+     "/ə/ (schwa)",
+     "/ɜː/ bird",
+     "ago / bird, the / her"
+    ]
+   ],
+   "en": [
+    0,
+    1,
+    2
+   ],
+   "title": "Les paires courte / longue",
+   "say": [
+    1,
+    2
+   ]
+  },
+  {
+   "head": [
+    "Diphtongue",
+    "Comment la faire",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "/eɪ/",
+     "« è » qui glisse vers « i »",
+     "day, make, rain"
+    ],
+    [
+     "/aɪ/",
+     "« a » qui glisse vers « i »",
+     "my, time, night"
+    ],
+    [
+     "/ɔɪ/",
+     "« o » qui glisse vers « i »",
+     "boy, noise"
+    ],
+    [
+     "/aʊ/",
+     "« a » qui glisse vers « ou »",
+     "now, house"
+    ],
+    [
+     "/əʊ/",
+     "« eu » qui glisse vers « ou »",
+     "go, home, boat"
+    ],
+    [
+     "/ɪə/",
+     "« i » qui glisse vers « eu »",
+     "here, near"
+    ],
+    [
+     "/eə/",
+     "« è » qui glisse vers « eu »",
+     "hair, where"
+    ],
+    [
+     "/ʊə/",
+     "« ou » qui glisse vers « eu »",
+     "tour, pure"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Les 8 diphtongues : deux sons en un",
+   "say": [
+    2
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Une voyelle longue n'est pas seulement plus longue : la bouche est plus tendue. Pour /iː/ (sheep), souris ; pour /ɪ/ (ship), relâche.",
+  "Les francophones prononcent souvent les diphtongues comme une seule voyelle : « go » dit « go » au lieu de « geou », « day » dit « dé » au lieu de « déï ». Fais glisser le son !",
+  "Attention aux paires embarrassantes : beach / bitch, sheet / shit, piece / piss… La longueur compte vraiment !"
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Quel mot a une voyelle LONGUE ?",
+     "options": [
+      "ship",
+      "sheep"
+     ],
+     "answer": 1,
+     "why": "Sheep /ʃiːp/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Quel mot a une voyelle COURTE ?",
+     "options": [
+      "full",
+      "fool"
+     ],
+     "answer": 0,
+     "why": "Full /fʊl/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Day » contient…",
+     "options": [
+      "une voyelle simple /e/",
+      "une diphtongue /eɪ/"
+     ],
+     "answer": 1,
+     "why": "Day /deɪ/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-a",
+   "title": "La lettre A"
+  },
+  {
+   "id": "son-i",
+   "title": "La lettre I"
+  },
+  {
+   "id": "son-accent-anglais",
+   "title": "Parler avec un accent anglais"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

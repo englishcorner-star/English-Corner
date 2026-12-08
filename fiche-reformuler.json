@@ -1,0 +1,129 @@
+{
+ "id": "reformuler",
+ "title": "Reformuler une idée",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Redire une idée autrement pour la clarifier ou la souligner.",
+ "sub": "Donner son avis et argumenter",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "In other words, …",
+     "en d'autres termes",
+     "In other words, we need more money."
+    ],
+    [
+     "That is to say…",
+     "c'est-à-dire",
+     "next month, that is to say in June"
+    ],
+    [
+     "i.e. (écrit)",
+     "c'est-à-dire",
+     "the UK, i.e. England, Scotland, Wales and Northern Ireland"
+    ],
+    [
+     "To put it simply, …",
+     "pour faire simple",
+     "To put it simply, the plan failed."
+    ],
+    [
+     "What I mean is…",
+     "ce que je veux dire, c'est",
+     "What I mean is that we should wait."
+    ],
+    [
+     "Let me put it another way:…",
+     "laisse-moi le dire autrement",
+     "Let me put it another way: it's too risky."
+    ],
+    [
+     "In short / In a nutshell, …",
+     "en bref",
+     "In a nutshell, it was a disaster."
+    ],
+    [
+     "To sum up, …",
+     "pour résumer",
+     "To sum up, both options have advantages."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Reformuler, ce n'est pas répéter : change les mots et souvent la structure.",
+  "À l'oral, si on ne te comprend pas, What I mean is… ou Let me put it another way… te sauvent.",
+  "In other words introduit une version plus simple ou plus directe."
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "He's not very rich. ___, he's poor.",
+     "options": [
+      "In other words",
+      "For example"
+     ],
+     "answer": 0,
+     "why": "Reformulation.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ simply, we lost.",
+     "options": [
+      "To put it",
+      "Putting"
+     ],
+     "answer": 0,
+     "why": "To put it simply.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "What I ___ is that it's too late.",
+     "options": [
+      "mean",
+      "want say"
+     ],
+     "answer": 0,
+     "why": "What I mean is…",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "demander-reformulation",
+   "title": "Demander une reformulation"
+  },
+  {
+   "id": "organiser-conclure",
+   "title": "Organiser et conclure"
+  }
+ ]
+}

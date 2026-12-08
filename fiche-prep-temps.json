@@ -1,0 +1,287 @@
+{
+ "id": "prep-temps",
+ "title": "Prépositions de temps et de durée",
+ "rubric": "toolbox",
+ "folder": "prepositions",
+ "group": "Prépositions",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "Situer un moment (in, on, at) et exprimer une durée (for, since, during, until, by…).",
+ "tables": [
+  {
+   "head": [
+    "Préposition",
+    "Avec…",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "at",
+     "une heure, un moment précis, les fêtes",
+     "at 7 o'clock / at night / at the weekend (UK) / at Christmas"
+    ],
+    [
+     "on",
+     "un jour, une date",
+     "on Monday / on 14 July / on my birthday / on Friday morning"
+    ],
+    [
+     "in",
+     "mois, saisons, années, siècles, moments de la journée",
+     "in May / in winter / in 2025 / in the 19th century / in the morning"
+    ],
+    [
+     "Ø (rien)",
+     "this, next, last, every, tomorrow, yesterday",
+     "next week / last year / every day"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Situer dans le temps : at, on, in"
+  },
+  {
+   "head": [
+    "Préposition",
+    "Sens",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "for",
+     "pendant, depuis (une durée)",
+     "for two hours / for ten years"
+    ],
+    [
+     "since",
+     "depuis (un point de départ)",
+     "since 2020 / since Monday"
+    ],
+    [
+     "during",
+     "pendant (au cours de)",
+     "during the holidays"
+    ],
+    [
+     "from … to / until",
+     "de … à",
+     "from 9 to 5"
+    ],
+    [
+     "until / till",
+     "jusqu'à (une action qui continue)",
+     "I waited until midnight."
+    ],
+    [
+     "by",
+     "au plus tard, d'ici",
+     "Finish it by Friday."
+    ],
+    [
+     "within",
+     "en moins de, dans un délai de",
+     "within 24 hours"
+    ],
+    [
+     "in",
+     "dans (futur) / en (temps nécessaire)",
+     "I'll be back in ten minutes. / She did it in an hour."
+    ],
+    [
+     "ago",
+     "il y a (après la durée)",
+     "three years ago"
+    ],
+    [
+     "before / after",
+     "avant / après",
+     "before lunch / after school"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "La durée et les limites"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "Retiens la pyramide : AT pour le plus précis (l'heure), ON pour le jour, IN pour le plus large (mois, année).",
+  "Pendant combien de temps ? → for. Pendant quoi ? → during (during the film).",
+  "Until = l'action dure jusqu'à ce moment ; by = l'action est finie au plus tard à ce moment.",
+  "Ago se place APRÈS la durée : two days ago."
+ ],
+ "mistakes": [
+  {
+   "wrong": "in Monday",
+   "right": "on Monday",
+   "rule": "Jour : on."
+  },
+  {
+   "wrong": "I've lived here since three years.",
+   "right": "I've lived here for three years.",
+   "rule": "Durée : for."
+  },
+  {
+   "wrong": "during two hours",
+   "right": "for two hours",
+   "rule": "Durée chiffrée : for."
+  },
+  {
+   "wrong": "since two days ago",
+   "right": "two days ago",
+   "rule": "Ago s'emploie seul."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "The concert starts ___ 8 pm.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 2,
+     "why": "Heure : at.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I was born ___ 2009.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 0,
+     "why": "Année : in.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "We'll meet ___ Saturday.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 1,
+     "why": "Jour : on.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I fell asleep ___ the film.",
+     "options": [
+      "for",
+      "during",
+      "since"
+     ],
+     "answer": 1,
+     "why": "Au cours du film : during.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Hand in your essay ___ Thursday at the latest.",
+     "options": [
+      "until",
+      "by"
+     ],
+     "answer": 1,
+     "why": "Au plus tard : by.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I haven't seen him ",
+     "verb": "depuis",
+     "after": " last summer.",
+     "answers": [
+      "since"
+     ],
+     "why": "Point de départ : since.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "She lived in Ireland ",
+     "verb": "pendant",
+     "after": " five years.",
+     "answers": [
+      "for"
+     ],
+     "why": "Durée : for.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "I'll call you back ",
+     "verb": "dans",
+     "after": " ten minutes.",
+     "answers": [
+      "in"
+     ],
+     "why": "Dans + durée (futur) : in.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "My birthday",
+      "is",
+      "in",
+      "15th March."
+     ],
+     "error": 2,
+     "fix": "My birthday is on 15th March.",
+     "why": "Date : on.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "err-since-for",
+   "title": "Erreur fréquente : since / for"
+  },
+  {
+   "id": "present-perfect",
+   "title": "Le present perfect"
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "id": "evolution",
+ "title": "Décrire une évolution",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Dire comment une situation a changé ou change : augmenter, baisser, rester stable.",
+ "sub": "Décrire et raconter",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "to increase / to rise / to grow",
+     "augmenter",
+     "Prices have risen."
+    ],
+    [
+     "to decrease / to fall / to drop / to decline",
+     "baisser",
+     "Unemployment fell in 2024."
+    ],
+    [
+     "to remain stable / to stay the same",
+     "rester stable",
+     "The number remained stable."
+    ],
+    [
+     "to reach a peak",
+     "atteindre un pic",
+     "Sales reached a peak in July."
+    ],
+    [
+     "to double / to triple",
+     "doubler / tripler",
+     "The population has doubled."
+    ],
+    [
+     "sharply / dramatically",
+     "fortement",
+     "It increased sharply."
+    ],
+    [
+     "slightly / gradually / steadily",
+     "légèrement / progressivement / régulièrement",
+     "It fell slightly."
+    ],
+    [
+     "more and more / less and less",
+     "de plus en plus / de moins en moins",
+     "More and more people work from home."
+    ],
+    [
+     "compared to / with…",
+     "par rapport à",
+     "compared to last year"
+    ],
+    [
+     "a rise / an increase / a fall / a drop + in",
+     "une hausse / une baisse de",
+     "a sharp rise in prices"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Verbe (to rise) + adverbe (sharply) OU nom (a rise) + adjectif (sharp) : The price rose sharply = There was a sharp rise in the price.",
+  "Rise / rose / risen (irrégulier) ; fall / fell / fallen.",
+  "Pour un changement encore en cours, utilise le present perfect : The number of cyclists has increased since 2020.",
+  "Une hausse DE = an increase IN (et non of)."
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Prices ___ sharply last year.",
+     "options": [
+      "rose",
+      "raised"
+     ],
+     "answer": 0,
+     "why": "Rise (intransitif) → rose.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "There was a slight ___ in sales.",
+     "options": [
+      "fall",
+      "fell"
+     ],
+     "answer": 0,
+     "why": "Nom : a fall.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ people use e-bikes.",
+     "options": [
+      "More and more",
+      "More or more"
+     ],
+     "answer": 0,
+     "why": "De plus en plus.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "The number of students has ___ since 2010.",
+     "options": [
+      "doubled",
+      "double"
+     ],
+     "answer": 0,
+     "why": "Present perfect : has doubled.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "Unemployment ",
+     "verb": "baisser, prétérit",
+     "after": " slightly in 2023.",
+     "answers": [
+      "fell",
+      "decreased",
+      "dropped",
+      "declined"
+     ],
+     "why": "Baisser au prétérit : fell / decreased.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Décris l'évolution de ton utilisation du téléphone depuis tes 12 ans.",
+   "min": 40,
+   "max": 100,
+   "criteria": [
+    "J'utilise au moins 4 mots d'évolution.",
+    "J'utilise un adverbe (sharply, slightly…).",
+    "J'emploie le present perfect pour ce qui continue."
+   ],
+   "toolbox": [
+    "has increased",
+    "more and more",
+    "sharply",
+    "compared to"
+   ],
+   "model": "Since I was twelve, the time I spend on my phone has increased sharply. At first, I only used it to call my parents. Then I started using social media more and more. Compared to two years ago, I play fewer games, but I watch more videos. Recently, my screen time has fallen slightly because I do more sport."
+  }
+ ],
+ "related": [
+  {
+   "id": "chiffres",
+   "title": "Commenter des chiffres"
+  },
+  {
+   "id": "present-perfect",
+   "title": "Le present perfect"
+  }
+ ]
+}

@@ -1,0 +1,610 @@
+{
+ "status": "a_valider",
+ "sounds": [
+  {
+   "sym": "ɪ",
+   "group": "Voyelles courtes",
+   "word": "sit",
+   "mark": "s[i]t",
+   "ipa": "/sɪt/",
+   "spell": "i, y, e (English), u (busy)",
+   "fr": "un « i » détendu, entre « i » et « é »",
+   "more": [
+    "big",
+    "gym",
+    "English"
+   ]
+  },
+  {
+   "sym": "e",
+   "group": "Voyelles courtes",
+   "word": "bed",
+   "mark": "b[e]d",
+   "ipa": "/bed/",
+   "spell": "e, ea (head), ai (said)",
+   "fr": "proche du « è » de « mère », plus court",
+   "more": [
+    "pen",
+    "head",
+    "many"
+   ]
+  },
+  {
+   "sym": "æ",
+   "group": "Voyelles courtes",
+   "word": "cat",
+   "mark": "c[a]t",
+   "ipa": "/kæt/",
+   "spell": "a",
+   "fr": "entre « a » et « è », bouche bien ouverte",
+   "more": [
+    "map",
+    "black",
+    "happy"
+   ]
+  },
+  {
+   "sym": "ʌ",
+   "group": "Voyelles courtes",
+   "word": "cup",
+   "mark": "c[u]p",
+   "ipa": "/kʌp/",
+   "spell": "u, o (love), ou (young)",
+   "fr": "un « a » bref et sourd, presque « eu »",
+   "more": [
+    "bus",
+    "love",
+    "money"
+   ]
+  },
+  {
+   "sym": "ɒ",
+   "group": "Voyelles courtes",
+   "word": "hot",
+   "mark": "h[o]t",
+   "ipa": "/hɒt/",
+   "spell": "o, a (want)",
+   "fr": "le « o » ouvert de « porte », plus court",
+   "more": [
+    "dog",
+    "stop",
+    "watch"
+   ]
+  },
+  {
+   "sym": "ʊ",
+   "group": "Voyelles courtes",
+   "word": "book",
+   "mark": "b[oo]k",
+   "ipa": "/bʊk/",
+   "spell": "oo, u (put), ou (could)",
+   "fr": "un « ou » court et relâché",
+   "more": [
+    "good",
+    "put",
+    "could"
+   ]
+  },
+  {
+   "sym": "ə",
+   "group": "Voyelles courtes",
+   "word": "about",
+   "mark": "[a]bout",
+   "ipa": "/əˈbaʊt/",
+   "spell": "toutes les voyelles non accentuées",
+   "fr": "le schwa : un « eu » très bref et détendu",
+   "more": [
+    "banana",
+    "teacher",
+    "the"
+   ]
+  },
+  {
+   "sym": "iː",
+   "group": "Voyelles longues",
+   "word": "see",
+   "mark": "s[ee]",
+   "ipa": "/siː/",
+   "spell": "ee, ea, e, ie, ei",
+   "fr": "un « i » long et tendu (on sourit)",
+   "more": [
+    "tree",
+    "eat",
+    "piece"
+   ]
+  },
+  {
+   "sym": "ɑː",
+   "group": "Voyelles longues",
+   "word": "car",
+   "mark": "c[ar]",
+   "ipa": "/kɑː/",
+   "spell": "ar, a (father, fast)",
+   "fr": "un « a » long, au fond de la bouche",
+   "more": [
+    "park",
+    "father",
+    "class"
+   ]
+  },
+  {
+   "sym": "ɔː",
+   "group": "Voyelles longues",
+   "word": "door",
+   "mark": "d[oor]",
+   "ipa": "/dɔː/",
+   "spell": "or, oor, our, al, aw, ough",
+   "fr": "un « o » long et ouvert, lèvres arrondies",
+   "more": [
+    "more",
+    "talk",
+    "saw"
+   ]
+  },
+  {
+   "sym": "uː",
+   "group": "Voyelles longues",
+   "word": "blue",
+   "mark": "bl[ue]",
+   "ipa": "/bluː/",
+   "spell": "oo, ue, u, ew, o (do)",
+   "fr": "un « ou » long",
+   "more": [
+    "food",
+    "rule",
+    "new"
+   ]
+  },
+  {
+   "sym": "ɜː",
+   "group": "Voyelles longues",
+   "word": "bird",
+   "mark": "b[ir]d",
+   "ipa": "/bɜːd/",
+   "spell": "ir, er, ur, ear, wor",
+   "fr": "un « eu » long, lèvres détendues, pas arrondies",
+   "more": [
+    "her",
+    "turn",
+    "learn"
+   ]
+  },
+  {
+   "sym": "eɪ",
+   "group": "Diphtongues",
+   "word": "day",
+   "mark": "d[ay]",
+   "ipa": "/deɪ/",
+   "spell": "a-e, ai, ay, ea, ey, eigh",
+   "fr": "« è » qui glisse vers « i » : « déï »",
+   "more": [
+    "make",
+    "rain",
+    "great"
+   ]
+  },
+  {
+   "sym": "aɪ",
+   "group": "Diphtongues",
+   "word": "my",
+   "mark": "m[y]",
+   "ipa": "/maɪ/",
+   "spell": "i-e, igh, y, ie",
+   "fr": "« aïe »",
+   "more": [
+    "time",
+    "night",
+    "why"
+   ]
+  },
+  {
+   "sym": "ɔɪ",
+   "group": "Diphtongues",
+   "word": "boy",
+   "mark": "b[oy]",
+   "ipa": "/bɔɪ/",
+   "spell": "oy, oi",
+   "fr": "« oï »",
+   "more": [
+    "coin",
+    "enjoy",
+    "noise"
+   ]
+  },
+  {
+   "sym": "aʊ",
+   "group": "Diphtongues",
+   "word": "now",
+   "mark": "n[ow]",
+   "ipa": "/naʊ/",
+   "spell": "ow, ou",
+   "fr": "« aou »",
+   "more": [
+    "house",
+    "town",
+    "out"
+   ]
+  },
+  {
+   "sym": "əʊ",
+   "group": "Diphtongues",
+   "word": "go",
+   "mark": "g[o]",
+   "ipa": "/ɡəʊ/",
+   "spell": "o, o-e, oa, ow",
+   "fr": "« eu » qui glisse vers « ou » : jamais un « o » pur !",
+   "more": [
+    "home",
+    "boat",
+    "show"
+   ]
+  },
+  {
+   "sym": "ɪə",
+   "group": "Diphtongues",
+   "word": "here",
+   "mark": "h[ere]",
+   "ipa": "/hɪə/",
+   "spell": "ear, eer, ere",
+   "fr": "« i » qui glisse vers « eu »",
+   "more": [
+    "near",
+    "beer",
+    "idea"
+   ]
+  },
+  {
+   "sym": "eə",
+   "group": "Diphtongues",
+   "word": "hair",
+   "mark": "h[air]",
+   "ipa": "/heə/",
+   "spell": "air, are, ear, ere",
+   "fr": "« è » qui glisse vers « eu »",
+   "more": [
+    "care",
+    "bear",
+    "where"
+   ]
+  },
+  {
+   "sym": "ʊə",
+   "group": "Diphtongues",
+   "word": "tour",
+   "mark": "t[our]",
+   "ipa": "/tʊə/",
+   "spell": "our, ure",
+   "fr": "« ou » qui glisse vers « eu »",
+   "more": [
+    "pure",
+    "tourist"
+   ]
+  },
+  {
+   "sym": "p",
+   "group": "Consonnes",
+   "word": "pen",
+   "mark": "[p]en",
+   "ipa": "/pen/",
+   "spell": "p, pp",
+   "fr": "comme en français, avec un petit souffle en début de mot",
+   "more": [
+    "happy",
+    "stop"
+   ]
+  },
+  {
+   "sym": "b",
+   "group": "Consonnes",
+   "word": "bag",
+   "mark": "[b]ag",
+   "ipa": "/bæɡ/",
+   "spell": "b, bb",
+   "fr": "comme en français",
+   "more": [
+    "job",
+    "rabbit"
+   ]
+  },
+  {
+   "sym": "t",
+   "group": "Consonnes",
+   "word": "tea",
+   "mark": "[t]ea",
+   "ipa": "/tiː/",
+   "spell": "t, tt, -ed",
+   "fr": "comme en français, langue un peu plus en arrière, avec souffle",
+   "more": [
+    "time",
+    "worked"
+   ]
+  },
+  {
+   "sym": "d",
+   "group": "Consonnes",
+   "word": "dog",
+   "mark": "[d]og",
+   "ipa": "/dɒɡ/",
+   "spell": "d, dd, -ed",
+   "fr": "comme en français",
+   "more": [
+    "day",
+    "played"
+   ]
+  },
+  {
+   "sym": "k",
+   "group": "Consonnes",
+   "word": "cat",
+   "mark": "[c]at",
+   "ipa": "/kæt/",
+   "spell": "c, k, ck, ch, q",
+   "fr": "comme en français, avec souffle",
+   "more": [
+    "kite",
+    "black",
+    "school"
+   ]
+  },
+  {
+   "sym": "ɡ",
+   "group": "Consonnes",
+   "word": "go",
+   "mark": "[g]o",
+   "ipa": "/ɡəʊ/",
+   "spell": "g, gg, gu",
+   "fr": "comme « g » dans « gare »",
+   "more": [
+    "big",
+    "guess"
+   ]
+  },
+  {
+   "sym": "f",
+   "group": "Consonnes",
+   "word": "fish",
+   "mark": "[f]ish",
+   "ipa": "/fɪʃ/",
+   "spell": "f, ff, ph, gh",
+   "fr": "comme en français",
+   "more": [
+    "phone",
+    "laugh"
+   ]
+  },
+  {
+   "sym": "v",
+   "group": "Consonnes",
+   "word": "very",
+   "mark": "[v]ery",
+   "ipa": "/ˈveri/",
+   "spell": "v",
+   "fr": "comme en français",
+   "more": [
+    "love",
+    "five"
+   ]
+  },
+  {
+   "sym": "θ",
+   "group": "Consonnes",
+   "word": "think",
+   "mark": "[th]ink",
+   "ipa": "/θɪŋk/",
+   "spell": "th",
+   "fr": "n'existe pas en français : langue entre les dents, on souffle",
+   "more": [
+    "three",
+    "bath",
+    "month"
+   ]
+  },
+  {
+   "sym": "ð",
+   "group": "Consonnes",
+   "word": "this",
+   "mark": "[th]is",
+   "ipa": "/ðɪs/",
+   "spell": "th",
+   "fr": "n'existe pas en français : langue entre les dents, la gorge vibre",
+   "more": [
+    "the",
+    "mother",
+    "they"
+   ]
+  },
+  {
+   "sym": "s",
+   "group": "Consonnes",
+   "word": "sun",
+   "mark": "[s]un",
+   "ipa": "/sʌn/",
+   "spell": "s, ss, c, sc",
+   "fr": "comme en français",
+   "more": [
+    "city",
+    "class",
+    "science"
+   ]
+  },
+  {
+   "sym": "z",
+   "group": "Consonnes",
+   "word": "zoo",
+   "mark": "[z]oo",
+   "ipa": "/zuː/",
+   "spell": "z, s, ss",
+   "fr": "comme en français",
+   "more": [
+    "is",
+    "dogs",
+    "easy"
+   ]
+  },
+  {
+   "sym": "ʃ",
+   "group": "Consonnes",
+   "word": "shoe",
+   "mark": "[sh]oe",
+   "ipa": "/ʃuː/",
+   "spell": "sh, -tion, ch, s (sure)",
+   "fr": "comme « ch » dans « chat »",
+   "more": [
+    "she",
+    "nation",
+    "chef"
+   ]
+  },
+  {
+   "sym": "ʒ",
+   "group": "Consonnes",
+   "word": "television",
+   "mark": "televi[s]ion",
+   "ipa": "/ˈtelɪvɪʒn/",
+   "spell": "s, -sion, -sure, ge",
+   "fr": "comme « j » dans « jour »",
+   "more": [
+    "measure",
+    "usual",
+    "garage"
+   ]
+  },
+  {
+   "sym": "h",
+   "group": "Consonnes",
+   "word": "hat",
+   "mark": "[h]at",
+   "ipa": "/hæt/",
+   "spell": "h, wh (who)",
+   "fr": "un souffle, comme sur une vitre : on le prononce !",
+   "more": [
+    "house",
+    "hello",
+    "who"
+   ]
+  },
+  {
+   "sym": "tʃ",
+   "group": "Consonnes",
+   "word": "chair",
+   "mark": "[ch]air",
+   "ipa": "/tʃeə/",
+   "spell": "ch, tch, -ture",
+   "fr": "« tch »",
+   "more": [
+    "watch",
+    "picture",
+    "cheese"
+   ]
+  },
+  {
+   "sym": "dʒ",
+   "group": "Consonnes",
+   "word": "jam",
+   "mark": "[j]am",
+   "ipa": "/dʒæm/",
+   "spell": "j, g, -dge, -ge",
+   "fr": "« dj » (pas le « j » français !)",
+   "more": [
+    "job",
+    "age",
+    "bridge"
+   ]
+  },
+  {
+   "sym": "m",
+   "group": "Consonnes",
+   "word": "man",
+   "mark": "[m]an",
+   "ipa": "/mæn/",
+   "spell": "m, mm, mb",
+   "fr": "comme en français",
+   "more": [
+    "summer",
+    "climb"
+   ]
+  },
+  {
+   "sym": "n",
+   "group": "Consonnes",
+   "word": "no",
+   "mark": "[n]o",
+   "ipa": "/nəʊ/",
+   "spell": "n, nn, kn",
+   "fr": "comme en français",
+   "more": [
+    "sun",
+    "know"
+   ]
+  },
+  {
+   "sym": "ŋ",
+   "group": "Consonnes",
+   "word": "sing",
+   "mark": "si[ng]",
+   "ipa": "/sɪŋ/",
+   "spell": "ng, n (think)",
+   "fr": "comme dans « parking », sans prononcer le g",
+   "more": [
+    "thing",
+    "morning",
+    "think"
+   ]
+  },
+  {
+   "sym": "l",
+   "group": "Consonnes",
+   "word": "leg",
+   "mark": "[l]eg",
+   "ipa": "/leɡ/",
+   "spell": "l, ll",
+   "fr": "comme en français en début de mot ; plus sombre en fin de mot",
+   "more": [
+    "hello",
+    "ball"
+   ]
+  },
+  {
+   "sym": "r",
+   "group": "Consonnes",
+   "word": "red",
+   "mark": "[r]ed",
+   "ipa": "/red/",
+   "spell": "r, rr, wr",
+   "fr": "langue en arrière, sans toucher le palais, pas roulé ni raclé",
+   "more": [
+    "very",
+    "sorry",
+    "write"
+   ]
+  },
+  {
+   "sym": "j",
+   "group": "Consonnes",
+   "word": "yes",
+   "mark": "[y]es",
+   "ipa": "/jes/",
+   "spell": "y, (u = /juː/)",
+   "fr": "comme « y » dans « yaourt »",
+   "more": [
+    "you",
+    "year",
+    "use"
+   ]
+  },
+  {
+   "sym": "w",
+   "group": "Consonnes",
+   "word": "wet",
+   "mark": "[w]et",
+   "ipa": "/wet/",
+   "spell": "w, wh, (qu)",
+   "fr": "comme « ou » dans « oui »",
+   "more": [
+    "we",
+    "what",
+    "queen"
+   ]
+  }
+ ]
+}

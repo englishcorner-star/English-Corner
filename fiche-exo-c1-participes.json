@@ -1,0 +1,158 @@
+{
+ "id": "exo-c1-participes",
+ "title": "Les propositions participiales",
+ "rubric": "practice",
+ "folder": "c1",
+ "group": "Niveau C1",
+ "level": "C1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "V-ING : action simultanée ou cause active (Walking home, I met Tom). Having + participe passé : action antérieure (Having finished, she left).",
+  "Participe passé : sens passif (Built in 1900, the house…). Le sujet sous-entendu doit être le même que celui de la principale !"
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ the letter, she burst into tears.",
+     "options": [
+      "Reading",
+      "Read"
+     ],
+     "answer": 0,
+     "why": "Simultané, actif.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ his homework, he went out.",
+     "options": [
+      "Finishing",
+      "Having finished"
+     ],
+     "answer": 1,
+     "why": "Antérieur.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ in 1889, the tower attracts millions of visitors.",
+     "options": [
+      "Building",
+      "Built"
+     ],
+     "answer": 1,
+     "why": "Sens passif.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Not ___ what to say, I kept quiet.",
+     "options": [
+      "knowing",
+      "known"
+     ],
+     "answer": 0,
+     "why": "Cause : not knowing.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ by the noise, the baby started crying.",
+     "options": [
+      "Woken",
+      "Waking"
+     ],
+     "answer": 0,
+     "why": "Passif : réveillé par.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Which is correct?",
+     "options": [
+      "Walking in the park, the rain started.",
+      "Walking in the park, we got caught in the rain."
+     ],
+     "answer": 1,
+     "why": "Le sujet doit être le même (we).",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "",
+     "verb": "Ayant vécu",
+     "after": " in Japan, she speaks Japanese fluently.",
+     "answers": [
+      "Having lived"
+     ],
+     "why": "Having + participe passé.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "Ne pas avoir",
+     "after": " a car, I take the bus.",
+     "answers": [
+      "Not having"
+     ],
+     "why": "Not + V-ING.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "Écrit",
+     "after": " in simple English, the book is easy to read.",
+     "answers": [
+      "Written"
+     ],
+     "why": "Participe passé passif.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "He hurt his back ",
+     "verb": "soulever",
+     "after": " a heavy box.",
+     "answers": [
+      "lifting"
+     ],
+     "why": "V-ING simultané.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "v-ing",
+   "title": "Les verbes en -ING"
+  }
+ ]
+}

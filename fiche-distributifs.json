@@ -1,0 +1,231 @@
+{
+ "id": "distributifs",
+ "title": "Each, every, either, neither, both, all",
+ "rubric": "toolbox",
+ "folder": "noms",
+ "group": "Noms, déterminants et adjectifs",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Parler de chaque élément d'un groupe, de tous, de l'un ou l'autre, ou d'aucun des deux.",
+ "sub": "Déterminants et quantifieurs",
+ "tables": [
+  {
+   "head": [
+    "Mot",
+    "Sens",
+    "Construction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "each",
+     "chaque (un par un, groupe de 2 ou plus)",
+     "each + nom singulier / each of + pluriel",
+     "Each student has a tablet. / Each of them spoke."
+    ],
+    [
+     "every",
+     "chaque, tous les (groupe de 3 ou plus, vu globalement)",
+     "every + nom singulier",
+     "Every room has a TV. / every day"
+    ],
+    [
+     "all",
+     "tous, tout",
+     "all + pluriel / indénombrable",
+     "All students must attend. / all day"
+    ],
+    [
+     "both",
+     "les deux",
+     "both + pluriel / both … and",
+     "Both answers are correct. / both Tom and Ann"
+    ],
+    [
+     "either",
+     "l'un ou l'autre (sur 2)",
+     "either + singulier / either … or",
+     "You can take either bus. / either tea or coffee"
+    ],
+    [
+     "neither",
+     "aucun des deux, ni l'un ni l'autre",
+     "neither + singulier / neither … nor",
+     "Neither answer is right. / neither Tom nor Ann"
+    ],
+    [
+     "none of",
+     "aucun (de 3 ou plus)",
+     "none of + pluriel",
+     "None of my friends came."
+    ]
+   ],
+   "en": [
+    3
+   ],
+   "title": "Les distributifs"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "Each et every sont suivis d'un nom SINGULIER et d'un verbe au singulier : Every student IS…",
+  "Every ne s'emploie pas seul : every one of them, every student. Each peut être seul : They each got a prize.",
+  "Pour deux choses : both, either, neither. Pour plus de deux : all, any, none.",
+  "Neither est déjà négatif : Neither of them came (pas didn't come)."
+ ],
+ "mistakes": [
+  {
+   "wrong": "Every students are here.",
+   "right": "Every student is here.",
+   "rule": "Every + singulier."
+  },
+  {
+   "wrong": "Neither of them didn't come.",
+   "right": "Neither of them came.",
+   "rule": "Pas de double négation."
+  },
+  {
+   "wrong": "Both of the three",
+   "right": "All three",
+   "rule": "Both = deux seulement."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ of my parents are teachers.",
+     "options": [
+      "Both",
+      "Either",
+      "Every"
+     ],
+     "answer": 0,
+     "why": "Les deux : both.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I go swimming ___ Wednesday.",
+     "options": [
+      "each of",
+      "every",
+      "all"
+     ],
+     "answer": 1,
+     "why": "Tous les mercredis : every Wednesday.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "You can sit on ___ side, it doesn't matter.",
+     "options": [
+      "either",
+      "neither",
+      "both"
+     ],
+     "answer": 0,
+     "why": "L'un ou l'autre : either.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ of the four films was good.",
+     "options": [
+      "Neither",
+      "None"
+     ],
+     "answer": 1,
+     "why": "Plus de deux : none.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ Tom nor his sister was at home.",
+     "options": [
+      "Either",
+      "Neither",
+      "Both"
+     ],
+     "answer": 1,
+     "why": "Ni… ni : neither … nor.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "",
+     "verb": "Chaque",
+     "after": " student has to give a presentation.",
+     "answers": [
+      "Each",
+      "Every"
+     ],
+     "why": "Each / every + singulier.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "I like ",
+     "verb": "les deux",
+     "after": " colours.",
+     "answers": [
+      "both"
+     ],
+     "why": "Les deux : both.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "Every",
+      "players",
+      "must wear",
+      "a helmet."
+     ],
+     "error": 1,
+     "fix": "Every player must wear a helmet.",
+     "why": "Every + singulier.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "quantifieurs",
+   "title": "Les quantifieurs"
+  },
+  {
+   "id": "determinants",
+   "title": "Les déterminants"
+  }
+ ]
+}

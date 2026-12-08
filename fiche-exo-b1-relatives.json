@@ -1,0 +1,159 @@
+{
+ "id": "exo-b1-relatives",
+ "title": "Les pronoms relatifs",
+ "rubric": "practice",
+ "folder": "b1",
+ "group": "Niveau B1",
+ "level": "B1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Who (personnes), which (choses), that (les deux, sans virgules), whose (possession), where (lieu), what (ce que / ce qui)."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "The man ___ lives next door is a pilot.",
+     "options": [
+      "who",
+      "which"
+     ],
+     "answer": 0,
+     "why": "Personne.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "The book ___ I'm reading is great.",
+     "options": [
+      "who",
+      "which"
+     ],
+     "answer": 1,
+     "why": "Chose.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "That's the girl ___ brother is in my class.",
+     "options": [
+      "who",
+      "whose"
+     ],
+     "answer": 1,
+     "why": "Possession.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "This is the hotel ___ we stayed.",
+     "options": [
+      "which",
+      "where"
+     ],
+     "answer": 1,
+     "why": "Lieu.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I don't understand ___ you mean.",
+     "options": [
+      "what",
+      "which"
+     ],
+     "answer": 0,
+     "why": "Ce que : what.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "My car, ___ is very old, still works.",
+     "options": [
+      "that",
+      "which"
+     ],
+     "answer": 1,
+     "why": "Entre virgules : pas de that.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "The film ",
+     "verb": "que",
+     "after": " we saw was scary.",
+     "answers": [
+      "that",
+      "which"
+     ],
+     "why": "Chose.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "Do you know the boy ",
+     "verb": "qui",
+     "after": " is talking to Emma?",
+     "answers": [
+      "who",
+      "that"
+     ],
+     "why": "Personne.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "Ce qui",
+     "after": " surprised me was the price.",
+     "answers": [
+      "What"
+     ],
+     "why": "Ce qui : what.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "I have a friend ",
+     "verb": "dont",
+     "after": " father is famous.",
+     "answers": [
+      "whose"
+     ],
+     "why": "Possession.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "relatives",
+   "title": "Les relatives"
+  }
+ ]
+}

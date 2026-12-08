@@ -1,0 +1,285 @@
+{
+ "id": "negation",
+ "title": "Faire une phrase négative",
+ "rubric": "toolbox",
+ "folder": "rappels",
+ "group": "Rappels",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Dire NON en anglais : not, don't, doesn't, didn't, never, nothing… à tous les temps.",
+ "tables": [
+  {
+   "head": [
+    "Temps / verbe",
+    "Négation",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "BE (présent)",
+     "am not / isn't / aren't",
+     "I'm not tired. / She isn't here."
+    ],
+    [
+     "BE (prétérit)",
+     "wasn't / weren't",
+     "They weren't at home."
+    ],
+    [
+     "Present simple",
+     "don't / doesn't + base verbale",
+     "I don't like tea. / He doesn't play."
+    ],
+    [
+     "Prétérit",
+     "didn't + base verbale",
+     "We didn't go out."
+    ],
+    [
+     "Present perfect",
+     "haven't / hasn't + participe passé",
+     "I haven't finished."
+    ],
+    [
+     "Futur",
+     "won't + base verbale",
+     "It won't rain."
+    ],
+    [
+     "Modaux",
+     "can't, mustn't, shouldn't…",
+     "You can't park here."
+    ],
+    [
+     "Impératif",
+     "don't + base verbale",
+     "Don't worry!"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "La négation à tous les temps"
+  },
+  {
+   "head": [
+    "Mot",
+    "Sens",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "never",
+     "ne… jamais",
+     "I never eat meat."
+    ],
+    [
+     "nothing",
+     "ne… rien",
+     "I saw nothing. = I didn't see anything."
+    ],
+    [
+     "nobody / no one",
+     "personne",
+     "Nobody came."
+    ],
+    [
+     "nowhere",
+     "nulle part",
+     "I went nowhere."
+    ],
+    [
+     "no + nom",
+     "pas de, aucun",
+     "I have no money."
+    ],
+    [
+     "not … any",
+     "pas de",
+     "I don't have any money."
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Les autres mots négatifs"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "Règle d'or : une seule négation par phrase ! I don't know nothing ✗ → I don't know anything ✓ / I know nothing ✓.",
+  "Avec BE, HAVE (auxiliaire) et les modaux, on ajoute simplement NOT. Avec tous les autres verbes, on utilise DO / DOES / DID + NOT + base verbale.",
+  "Après doesn't et didn't, plus de -s et plus de -ed : He doesn't play (pas plays), I didn't go (pas went)."
+ ],
+ "mistakes": [
+  {
+   "wrong": "I not like it.",
+   "right": "I don't like it.",
+   "rule": "Il faut l'auxiliaire do."
+  },
+  {
+   "wrong": "She don't speak English.",
+   "right": "She doesn't speak English.",
+   "rule": "3e personne : doesn't."
+  },
+  {
+   "wrong": "I didn't went.",
+   "right": "I didn't go.",
+   "rule": "Base verbale après didn't."
+  },
+  {
+   "wrong": "I don't have nothing.",
+   "right": "I don't have anything.",
+   "rule": "Une seule négation."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "He ___ like football.",
+     "options": [
+      "don't",
+      "doesn't",
+      "isn't"
+     ],
+     "answer": 1,
+     "why": "He → doesn't.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "We ___ at school yesterday.",
+     "options": [
+      "didn't",
+      "weren't"
+     ],
+     "answer": 1,
+     "why": "BE au prétérit → weren't.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I ___ seen this film.",
+     "options": [
+      "haven't",
+      "didn't"
+     ],
+     "answer": 0,
+     "why": "Present perfect → haven't.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "There is ___ milk.",
+     "options": [
+      "no",
+      "not"
+     ],
+     "answer": 0,
+     "why": "No + nom.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I didn't buy ___.",
+     "options": [
+      "nothing",
+      "anything"
+     ],
+     "answer": 1,
+     "why": "Une seule négation.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "She ",
+     "verb": "ne pas aimer, présent",
+     "after": " spiders.",
+     "answers": [
+      "doesn't like",
+      "does not like"
+     ],
+     "why": "Doesn't + base verbale.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "They ",
+     "verb": "ne pas venir, prétérit",
+     "after": " to the party.",
+     "answers": [
+      "didn't come",
+      "did not come"
+     ],
+     "why": "Didn't + base verbale.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "I ",
+     "verb": "ne pas être",
+     "after": " hungry.",
+     "answers": [
+      "'m not",
+      "am not"
+     ],
+     "why": "BE : am not.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "My sister",
+      "don't",
+      "want",
+      "to come."
+     ],
+     "error": 1,
+     "fix": "My sister doesn't want to come.",
+     "why": "My sister = she → doesn't.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "auxiliaires",
+   "title": "Les auxiliaires BE, HAVE, DO"
+  },
+  {
+   "id": "questions",
+   "title": "Poser des questions"
+  }
+ ]
+}

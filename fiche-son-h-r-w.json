@@ -1,0 +1,133 @@
+{
+ "id": "son-h-r-w",
+ "title": "Le H, le R, le W et le -NG",
+ "rubric": "sound",
+ "folder": "consonnes",
+ "group": "Les consonnes et groupes de lettres",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "Quatre consonnes que les francophones prononcent souvent mal… et comment les réussir.",
+ "tables": [
+  {
+   "head": [
+    "Son",
+    "Quand ?",
+    "Exemples (clique pour écouter)"
+   ],
+   "rows": [
+    [
+     "/h/ aspiré (on souffle, comme sur une vitre)",
+     "H en début de mot ou de syllabe : il se prononce presque toujours",
+     "hello /həˈləʊ/, house /haʊs/, happy /ˈhæpi/, behind /bɪˈhaɪnd/, Harry /ˈhæri/"
+    ],
+    [
+     "H muet",
+     "quelques mots seulement (souvent d'origine française), + WH dans who",
+     "hour /ˈaʊə/, honest /ˈɒnɪst/, honour /ˈɒnə/, heir /eə/"
+    ],
+    [
+     "/r/ anglais (langue en arrière, sans toucher le palais, pas roulé)",
+     "devant une voyelle ; en anglais britannique, R final ou + consonne ne se prononce pas",
+     "red /red/, very /ˈveri/, sorry /ˈsɒri/ ; car /kɑː/, park /pɑːk/ (UK)"
+    ],
+    [
+     "/w/ (lèvres arrondies, « oua »)",
+     "W, WH, et le U de QU",
+     "we /wiː/, what /wɒt/, why /waɪ/, queen /kwiːn/, one /wʌn/"
+    ],
+    [
+     "/ŋ/ (son nasal, au fond de la gorge, sans « g » à la fin)",
+     "NG ; N devant K ou G",
+     "sing /sɪŋ/, thing /θɪŋ/, morning /ˈmɔːnɪŋ/, think /θɪŋk/, English /ˈɪŋɡlɪʃ/"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Quatre consonnes à soigner",
+   "say": [
+    2
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "H : si tu ne le prononces pas, « hair » (cheveux) devient « air » et « heat » (chaleur) devient « eat » ! Souffle comme pour faire de la buée.",
+  "Ne prononce pas un H qui n'existe pas : « I » ne devient pas « hI ». Les francophones en ajoutent souvent par excès de zèle !",
+  "R : ne le racle pas au fond de la gorge comme en français. Recule la langue sans toucher le palais, lèvres légèrement arrondies.",
+  "-ING : ne dis pas « inn-gue ». Le G ne s'entend pas : morning = « mor-ninng »."
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Le H de « house » est…",
+     "options": [
+      "prononcé (aspiré)",
+      "muet"
+     ],
+     "answer": 0,
+     "why": "Presque tous les H se prononcent.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le H de « hour » est…",
+     "options": [
+      "prononcé",
+      "muet"
+     ],
+     "answer": 1,
+     "why": "Hour fait partie des exceptions.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Dans « car » (anglais britannique), le R…",
+     "options": [
+      "se prononce",
+      "ne se prononce pas"
+     ],
+     "answer": 1,
+     "why": "R final non prononcé au Royaume-Uni.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« One » commence par le son…",
+     "options": [
+      "/w/",
+      "/o/"
+     ],
+     "answer": 0,
+     "why": "One /wʌn/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-accent-anglais",
+   "title": "Parler avec un accent anglais"
+  },
+  {
+   "id": "err-a-an",
+   "title": "A ou an ?"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

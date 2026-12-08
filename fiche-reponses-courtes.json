@@ -1,0 +1,237 @@
+{
+ "id": "reponses-courtes",
+ "title": "Les réponses courtes (Yes, I do / No, I don't)",
+ "rubric": "toolbox",
+ "folder": "phrase",
+ "group": "La phrase",
+ "level": "A1–A2",
+ "status": "a_valider",
+ "goal": "Répondre à une question fermée comme un anglophone, sans se contenter d'un simple yes ou no, qui peut paraître sec.",
+ "sub": "Questions et réponses",
+ "tables": [
+  {
+   "head": [
+    "Question",
+    "Oui",
+    "Non"
+   ],
+   "rows": [
+    [
+     "Do you like music?",
+     "Yes, I do.",
+     "No, I don't."
+    ],
+    [
+     "Does he speak English?",
+     "Yes, he does.",
+     "No, he doesn't."
+    ],
+    [
+     "Did they win?",
+     "Yes, they did.",
+     "No, they didn't."
+    ],
+    [
+     "Are you ready?",
+     "Yes, I am.",
+     "No, I'm not."
+    ],
+    [
+     "Is it raining?",
+     "Yes, it is.",
+     "No, it isn't."
+    ],
+    [
+     "Have you finished?",
+     "Yes, I have.",
+     "No, I haven't."
+    ],
+    [
+     "Can she swim?",
+     "Yes, she can.",
+     "No, she can't."
+    ],
+    [
+     "Will you come?",
+     "Yes, I will.",
+     "No, I won't."
+    ]
+   ],
+   "en": [
+    0,
+    1,
+    2
+   ],
+   "title": "On reprend l'auxiliaire de la question"
+  },
+  {
+   "head": [
+    "Situation",
+    "Affirmatif",
+    "Négatif"
+   ],
+   "rows": [
+    [
+     "Moi aussi",
+     "I like jazz. — So do I.",
+     "I can't swim. — Neither can I."
+    ],
+    [
+     "Moi non",
+     "I like jazz. — I don't.",
+     "I can't swim. — I can."
+    ]
+   ],
+   "en": [
+    1,
+    2
+   ],
+   "title": "Pour aller plus loin : moi aussi, moi non plus"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "Écoute l'auxiliaire de la question et renvoie-le : Have you…? → Yes, I have.",
+  "Jamais de contraction dans la réponse positive : Yes, I am (pas Yes, I'm).",
+  "So / Neither + auxiliaire + sujet = moi aussi / moi non plus : So am I, Neither do I."
+ ],
+ "mistakes": [
+  {
+   "wrong": "Are you hungry? — Yes, I do.",
+   "right": "Yes, I am.",
+   "rule": "On reprend l'auxiliaire de la question : are → am."
+  },
+  {
+   "wrong": "Is she here? — Yes, she's.",
+   "right": "Yes, she is.",
+   "rule": "Pas de contraction en réponse affirmative."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Did you see the match? — Yes, I ___.",
+     "options": [
+      "did",
+      "saw",
+      "do"
+     ],
+     "answer": 0,
+     "why": "Did → did.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Can your brother cook? — No, he ___.",
+     "options": [
+      "doesn't",
+      "can't",
+      "isn't"
+     ],
+     "answer": 1,
+     "why": "Can → can't.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Have they arrived? — Yes, they ___.",
+     "options": [
+      "are",
+      "have",
+      "did"
+     ],
+     "answer": 1,
+     "why": "Have → have.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I love chocolate. — So ___ I.",
+     "options": [
+      "am",
+      "do",
+      "love"
+     ],
+     "answer": 1,
+     "why": "Love est au present simple : so do I.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "Is your mum a teacher? — No, she ",
+     "verb": "négation",
+     "after": ".",
+     "answers": [
+      "isn't",
+      "is not",
+      "'s not"
+     ],
+     "why": "Is → isn't.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "Do you play chess? — Yes, I ",
+     "verb": "réponse",
+     "after": ".",
+     "answers": [
+      "do"
+     ],
+     "why": "Do → do.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "Were you",
+      "at home?",
+      "— Yes,",
+      "I was it."
+     ],
+     "error": 3,
+     "fix": "Yes, I was.",
+     "why": "On ne répète pas de complément après l'auxiliaire.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "question-tags",
+   "title": "Les question tags"
+  },
+  {
+   "id": "auxiliaires",
+   "title": "Les auxiliaires"
+  }
+ ]
+}

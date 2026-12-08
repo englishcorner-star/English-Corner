@@ -1,0 +1,149 @@
+{
+ "id": "err-a-an",
+ "title": "A ou an ?",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 4 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "an university, a hour, a apple"
+    ],
+    [
+     "✓ Juste",
+     "a university, an hour, an apple"
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "a European country"
+    ],
+    [
+     "an honest man"
+    ],
+    [
+     "an MP (on entend « em »)"
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "Ce qui compte, c'est le son qui suit, pas la lettre. A devant un son consonne, an devant un son voyelle. University commence par le son « you » (consonne), hour commence par un h muet (voyelle).",
+  "Dis le mot à voix haute : si tu entends une voyelle au début, c'est an.",
+  "Les pièges : university, European, one (son consonne → a) ; hour, honest, honour (h muet → an).",
+  "Les sigles se lisent lettre par lettre : an MP, an FBI agent, a UFO."
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "She waited for ___ hour.",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 1,
+     "why": "H muet : on entend une voyelle, donc an.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "He studies at ___ university.",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 0,
+     "why": "On entend « you » : son consonne, donc a.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "He is ___ honest man.",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 1,
+     "why": "H muet : an honest man.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "It took",
+      "a",
+      "hour",
+      "to get there."
+     ],
+     "error": 1,
+     "fix": "It took an hour to get there.",
+     "why": "H muet : an hour.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    },
+    {
+     "tokens": [
+      "She is",
+      "an",
+      "European",
+      "student."
+     ],
+     "error": 1,
+     "fix": "She is a European student.",
+     "why": "European commence par le son « you » : a.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "Ce qui compte, c'est le son qui suit, pas la lettre. A devant un son consonne, an devant un son voyelle. University commence par le son « you » (consonne), hour commence par un h muet (voyelle)."
+}

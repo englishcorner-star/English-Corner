@@ -13,56 +13,88 @@
 <main>
 <style>
 .head{background:var(--toolbox);color:var(--toolbox-ink)}
-.head h1{margin:0}
-.head p{font-size:19px;max-width:60ch;margin:.4em 0 0}
-.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.head p{font-size:19px;max-width:62ch;margin:.4em 0 0}
+.crumb{font-size:15px;font-weight:700;margin-bottom:14px}.crumb a{color:inherit}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
 .filters input{flex:1 1 260px}
-.groups{display:grid;gap:30px}
-.group h2{font-size:24px}
-.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
-.f{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:var(--radius);background:var(--paper);border:1px solid var(--line);text-decoration:none;color:var(--ink);min-height:150px;box-shadow:var(--shadow);transition:transform .2s}
+.folders{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+.fold{display:flex;flex-direction:column;gap:8px;padding:22px;border-radius:24px;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);min-height:190px;position:relative;overflow:hidden;transition:transform .2s}
+.fold:hover{transform:translateY(-3px)}
+.fold::before{content:"";position:absolute;inset:0 0 auto 0;height:8px;background:var(--c)}
+.fold .ic{display:grid;place-items:center;width:48px;height:48px;border-radius:16px;background:var(--c);color:var(--ci)}
+.fold .ic .icon{width:28px;height:28px}
+.fold h2{font-size:22px;margin:4px 0 0}
+.fold p{margin:0;font-size:15px;color:var(--muted)}
+.fold .n{margin-top:auto;font-weight:800;font-size:14px;color:var(--ci)}
+.sub{margin-top:30px}
+.sub h2{font-size:24px;display:flex;gap:10px;align-items:center}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.f{display:flex;flex-direction:column;gap:8px;padding:18px 20px;border-radius:var(--radius);background:var(--paper);border:1px solid var(--line);text-decoration:none;color:var(--ink);min-height:120px;box-shadow:var(--shadow);transition:transform .2s}
 a.f:hover{transform:translateY(-3px)}
-.f h3{font-size:19px;margin:0}
+.f h3{font-size:18px;margin:0}
 .f .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
-.f.soon{box-shadow:none;background:transparent;border-style:dashed;color:var(--muted)}
 .chip.lv{background:var(--toolbox);color:var(--toolbox-ink)}
 .chip.st{background:var(--hint-bg)}
+.chip.fd{background:var(--bg)}
 .empty{padding:20px;text-align:center}
 </style>
-<section class="band head" id="head"><div class="wrap">
+<section class="band head" id="head"><div class="wrap" id="hwrap">
   <h1>Language Toolbox</h1>
-  <p>Understand how English works. Des fiches claires pour comprendre chaque notion, avec des exemples, des pièges à éviter et des exercices corrigés et expliqués.</p>
+  <p>Understand how English works. Toutes les fiches de grammaire, rangées par dossiers : clique sur un dossier pour l'ouvrir, ou cherche directement une notion.</p>
 </div></section>
 
 <section class="band"><div class="wrap">
   <div class="filters">
-    <input id="q" type="search" placeholder="Chercher une notion : present perfect, modaux, since…" aria-label="Chercher une fiche">
+    <input id="q" type="search" placeholder="Chercher une notion dans toute la Toolbox : modaux, since, people, used to…" aria-label="Chercher une fiche">
     <select id="lv" aria-label="Filtrer par niveau"><option value="">Tous les niveaux</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select>
   </div>
-  <div class="groups" id="groups"><p class="muted">Chargement des fiches…</p></div>
+  <div id="view"><p class="muted">Chargement des fiches…</p></div>
 </div></section>
 </main>
 
 <script src="site.js"></script>
 <script>
 {
-  const {esc, frame, data, deco} = EC;
+  const {esc, icon, frame, data, deco} = EC;
   frame('toolbox.html');
   deco(document.getElementById('head'), ['toolbox', 'pen', 'bulb', 'check', 'strat', 'toolbox']);
-  const box = document.getElementById('groups'), q = document.getElementById('q'), lv = document.getElementById('lv');
-  let all = [];
-  const draw = () => {
-    const v = q.value.trim().toLowerCase(), l = lv.value;
-    const list = all.filter(f => (!v || (f.title + ' ' + (f.keywords || []).join(' ')).toLowerCase().includes(v)) && (!l || f.level.includes(l)));
-    if (!list.length) { box.innerHTML = '<p class="empty muted">Aucune fiche ne correspond. Essaie un autre mot-clé.</p>'; return; }
-    const groups = [...new Set(list.map(f => f.group))];
-    box.innerHTML = groups.map(g => `<div class="group"><h2>${esc(g)}</h2><div class="list">${list.filter(f => f.group === g).map(f => {
-      const meta = `<span class="meta"><span class="chip lv">${esc(f.level)}</span>${f.ready ? (f.status === 'a_valider' ? '<span class="chip st">Version de travail</span>' : '') : '<span class="chip">En préparation</span>'}</span>`;
-      return f.ready ? `<a class="f" href="${f.href ? esc(f.href) : 'fiche.html#' + esc(f.id)}"><h3>${esc(f.title)}</h3>${meta}</a>` : `<div class="f soon"><h3>${esc(f.title)}</h3>${meta}</div>`;
-    }).join('')}</div></div>`).join('');
-  };
-  data('fiches-index.json').then(d => { all = d.fiches; draw(); }).catch(() => box.innerHTML = '<p>Les fiches n\'ont pas pu être chargées.</p>');
+  const view = document.getElementById('view'), q = document.getElementById('q'), lv = document.getElementById('lv'), hw = document.getElementById('hwrap');
+  const HEAD = hw.innerHTML;
+  let F = [], D = [];
+  const href = f => f.href || 'fiche.html#' + f.id;
+  const card = (f, showFolder) => `<a class="f" href="${esc(href(f))}"><h3>${esc(f.title)}</h3><span class="meta"><span class="chip lv">${esc(f.level)}</span>${showFolder ? `<span class="chip fd">${esc((D.find(d => d.id === f.folder) || {}).title || '')}</span>` : ''}${f.status === 'a_valider' ? '<span class="chip st">Version de travail</span>' : ''}</span></a>`;
+  const matchLv = f => !lv.value || f.level.includes(lv.value);
+
+  function draw() {
+    const v = q.value.trim().toLowerCase();
+    const folder = D.find(d => d.id === location.hash.slice(1));
+    if (v) {
+      hw.innerHTML = HEAD;
+      const hits = F.filter(f => matchLv(f) && (f.title + ' ' + (f.keywords || []).join(' ') + ' ' + (f.sub || '')).toLowerCase().includes(v));
+      view.innerHTML = hits.length ? `<p class="muted">${hits.length} fiche${hits.length > 1 ? 's' : ''} trouvée${hits.length > 1 ? 's' : ''}</p><div class="list">${hits.map(f => card(f, true)).join('')}</div>` : '<p class="empty muted">Aucune fiche ne correspond. Essaie un autre mot-clé.</p>';
+      return;
+    }
+    if (folder) {
+      hw.innerHTML = `<p class="crumb"><a href="toolbox.html">Language Toolbox</a> · Dossier</p><h1>${esc(folder.title)}</h1><p>${esc(folder.desc)}</p>`;
+      const fs = F.filter(f => f.folder === folder.id && matchLv(f));
+      const subs = folder.subs && folder.subs.length ? folder.subs : [null];
+      view.innerHTML = `<p><a class="btn" href="toolbox.html">← Tous les dossiers</a></p>` + subs.map(sname => {
+        const list = fs.filter(f => (f.sub || null) === sname);
+        if (!list.length) return '';
+        return `<div class="sub">${sname ? `<h2>${icon('toolbox')}${esc(sname)}</h2>` : ''}<div class="list">${list.map(f => card(f)).join('')}</div></div>`;
+      }).join('') || '<p class="empty muted">Aucune fiche à ce niveau dans ce dossier.</p>';
+      window.scrollTo({top: 0});
+      return;
+    }
+    hw.innerHTML = HEAD;
+    view.innerHTML = `<div class="folders">${D.map(d => {
+      const n = F.filter(f => f.folder === d.id && matchLv(f)).length;
+      return `<a class="fold" href="#${esc(d.id)}" style="--c:var(--${d.color});--ci:var(--${d.color}-ink)"><span class="ic">${icon(d.icon)}</span><h2>${esc(d.title)}</h2><p>${esc(d.desc)}</p><span class="n">${n} fiche${n > 1 ? 's' : ''}${d.subs && d.subs.length ? ` · ${d.subs.length} sous-dossiers` : ''} →</span></a>`;
+    }).join('')}</div>`;
+  }
+  data('fiches-index.json').then(d => { F = d.fiches; D = d.folders; draw(); }).catch(() => view.innerHTML = '<p>Les fiches n\'ont pas pu être chargées.</p>');
   q.addEventListener('input', draw); lv.addEventListener('change', draw);
+  window.addEventListener('hashchange', draw);
 }
 </script>
 </body>

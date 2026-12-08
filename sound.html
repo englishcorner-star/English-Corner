@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sound & Speak — The English Corner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<style>
+.head{background:var(--sound);color:var(--sound-ink)}
+.quick{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.head p{font-size:19px;max-width:62ch;margin:.4em 0 0}
+.crumb{font-size:15px;font-weight:700;margin-bottom:14px}.crumb a{color:inherit}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
+.filters input{flex:1 1 260px}
+.folders{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+.fold{display:flex;flex-direction:column;gap:8px;padding:22px;border-radius:24px;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);min-height:190px;position:relative;overflow:hidden;transition:transform .2s}
+.fold:hover{transform:translateY(-3px)}
+.fold::before{content:"";position:absolute;inset:0 0 auto 0;height:8px;background:var(--c)}
+.fold .ic{display:grid;place-items:center;width:48px;height:48px;border-radius:16px;background:var(--c);color:var(--ci)}
+.fold .ic .icon{width:28px;height:28px}
+.fold h2{font-size:22px;margin:4px 0 0}
+.fold p{margin:0;font-size:15px;color:var(--muted)}
+.fold .n{margin-top:auto;font-weight:800;font-size:14px;color:var(--ci)}
+.sub{margin-top:30px}
+.sub h2{font-size:24px;display:flex;gap:10px;align-items:center}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.f{display:flex;flex-direction:column;gap:8px;padding:18px 20px;border-radius:var(--radius);background:var(--paper);border:1px solid var(--line);text-decoration:none;color:var(--ink);min-height:120px;box-shadow:var(--shadow);transition:transform .2s}
+a.f:hover{transform:translateY(-3px)}
+.f h3{font-size:18px;margin:0}
+.f .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.chip.lv{background:var(--sound);color:var(--sound-ink)}
+.chip.st{background:var(--hint-bg)}
+.chip.fd{background:var(--bg)}
+.empty{padding:20px;text-align:center}
+</style>
+<section class="band head" id="head"><div class="wrap" id="hwrap">
+  <h1>Sound & Speak</h1>
+  <p>Speak clearly. Speak confidently. Les sons de l'anglais, les règles de prononciation, et un espace pour t'enregistrer et comparer ta prononciation avec un modèle.</p>
+  <div class="quick"><a class="btn primary" href="phonetique.html">Le tableau des 44 sons</a><a class="btn" href="pratique.html">S'entraîner à prononcer</a></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="filters">
+    <input id="q" type="search" placeholder="Chercher un son ou une règle : th, schwa, -ed, accent tonique…" aria-label="Chercher une fiche">
+    <select id="lv" aria-label="Filtrer par niveau"><option value="">Tous les niveaux</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select>
+  </div>
+  <div id="view"><p class="muted">Chargement des fiches…</p></div>
+</div></section>
+</main>
+
+<script src="site.js"></script>
+<script>
+{
+  const {esc, icon, frame, data, deco} = EC;
+  frame('sound.html');
+  deco(document.getElementById('head'), ['sound', 'speaker', 'bulb', 'check', 'sound', 'speaker']);
+  const view = document.getElementById('view'), q = document.getElementById('q'), lv = document.getElementById('lv'), hw = document.getElementById('hwrap');
+  const HEAD = hw.innerHTML;
+  let F = [], D = [];
+  const href = f => f.href || 'fiche.html#' + f.id;
+  const card = (f, showFolder) => `<a class="f" href="${esc(href(f))}"><h3>${esc(f.title)}</h3><span class="meta"><span class="chip lv">${esc(f.level)}</span>${showFolder ? `<span class="chip fd">${esc((D.find(d => d.id === f.folder) || {}).title || '')}</span>` : ''}${f.status === 'a_valider' ? '<span class="chip st">Version de travail</span>' : ''}</span></a>`;
+  const matchLv = f => !lv.value || f.level.includes(lv.value);
+
+  function draw() {
+    const v = q.value.trim().toLowerCase();
+    const folder = D.find(d => d.id === location.hash.slice(1));
+    if (v) {
+      hw.innerHTML = HEAD;
+      const hits = F.filter(f => matchLv(f) && (f.title + ' ' + (f.keywords || []).join(' ') + ' ' + (f.sub || '')).toLowerCase().includes(v));
+      view.innerHTML = hits.length ? `<p class="muted">${hits.length} fiche${hits.length > 1 ? 's' : ''} trouvée${hits.length > 1 ? 's' : ''}</p><div class="list">${hits.map(f => card(f, true)).join('')}</div>` : '<p class="empty muted">Aucune fiche ne correspond. Essaie un autre mot-clé.</p>';
+      return;
+    }
+    if (folder) {
+      hw.innerHTML = `<p class="crumb"><a href="sound.html">Sound & Speak</a> · Dossier</p><h1>${esc(folder.title)}</h1><p>${esc(folder.desc)}</p>`;
+      const fs = F.filter(f => f.folder === folder.id && matchLv(f));
+      const subs = folder.subs && folder.subs.length ? folder.subs : [null];
+      view.innerHTML = `<p><a class="btn" href="sound.html">← Tous les dossiers</a></p>` + subs.map(sname => {
+        const list = fs.filter(f => (f.sub || null) === sname);
+        if (!list.length) return '';
+        return `<div class="sub">${sname ? `<h2>${icon('toolbox')}${esc(sname)}</h2>` : ''}<div class="list">${list.map(f => card(f)).join('')}</div></div>`;
+      }).join('') || '<p class="empty muted">Aucune fiche à ce niveau dans ce dossier.</p>';
+      window.scrollTo({top: 0});
+      return;
+    }
+    hw.innerHTML = HEAD;
+    view.innerHTML = `<div class="folders">${D.map(d => {
+      const n = F.filter(f => f.folder === d.id && matchLv(f)).length;
+      return `<a class="fold" href="#${esc(d.id)}" style="--c:var(--${d.color});--ci:var(--${d.color}-ink)"><span class="ic">${icon(d.icon)}</span><h2>${esc(d.title)}</h2><p>${esc(d.desc)}</p><span class="n">${n} fiche${n > 1 ? 's' : ''}${d.subs && d.subs.length ? ` · ${d.subs.length} sous-dossiers` : ''} →</span></a>`;
+    }).join('')}</div>`;
+  }
+  data('sons-index.json').then(d => { F = d.fiches; D = d.folders; draw(); }).catch(() => view.innerHTML = '<p>Les fiches n\'ont pas pu être chargées.</p>');
+  q.addEventListener('input', draw); lv.addEventListener('change', draw);
+  window.addEventListener('hashchange', draw);
+}
+</script>
+</body>
+</html>

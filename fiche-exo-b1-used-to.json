@@ -1,0 +1,147 @@
+{
+ "id": "exo-b1-used-to",
+ "title": "Used to, would, be used to",
+ "rubric": "practice",
+ "folder": "b1",
+ "group": "Niveau B1",
+ "level": "B1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Used to + base verbale : habitude ou état passé qui n'existe plus. Would : action répétée dans le passé (pas les états).",
+  "Be / get used to + V-ING : être / s'habituer à."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I ___ live in Lille, but now I live in Nice.",
+     "options": [
+      "used to",
+      "am used to"
+     ],
+     "answer": 0,
+     "why": "Passé révolu.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I'm used to ___ up early.",
+     "options": [
+      "get",
+      "getting"
+     ],
+     "answer": 1,
+     "why": "Be used to + V-ING.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Did you ___ have long hair?",
+     "options": [
+      "used to",
+      "use to"
+     ],
+     "answer": 1,
+     "why": "Did + use to.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "When we were kids, my dad ___ read us a story every night.",
+     "options": [
+      "would",
+      "was"
+     ],
+     "answer": 0,
+     "why": "Action répétée.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "She ___ like vegetables, but now she loves them.",
+     "options": [
+      "didn't use to",
+      "wasn't used to"
+     ],
+     "answer": 0,
+     "why": "Habitude passée négative.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "You'll soon get used to ___ English every day.",
+     "options": [
+      "speak",
+      "speaking"
+     ],
+     "answer": 1,
+     "why": "Get used to + V-ING.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "There ",
+     "verb": "avoir l'habitude, passé",
+     "after": " be a cinema here.",
+     "answers": [
+      "used to"
+     ],
+     "why": "État passé.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "I'm not used to ",
+     "verb": "drive",
+     "after": " on the left.",
+     "answers": [
+      "driving"
+     ],
+     "why": "Be used to + V-ING.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "We ",
+     "verb": "avoir l'habitude, passé",
+     "after": " go camping every summer.",
+     "answers": [
+      "used to",
+      "would"
+     ],
+     "why": "Habitude passée.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "used-to",
+   "title": "Used to / would"
+  }
+ ]
+}

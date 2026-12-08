@@ -1,0 +1,242 @@
+{
+ "id": "orthographe-mots",
+ "title": "Les transformations orthographiques (lonely → loneliness)",
+ "rubric": "toolbox",
+ "folder": "formation",
+ "group": "Formation des mots",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Bien écrire un mot quand on lui ajoute une terminaison (-s, -ed, -ing, -er, -ness, -ly…).",
+ "sub": "Conversion et orthographe",
+ "tables": [
+  {
+   "head": [
+    "Règle",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "consonne + y → i (devant -es, -ed, -er, -est, -ness, -ly, -ful)",
+     "lonely → loneliness, happy → happiness, study → studied, carry → carries, beauty → beautiful"
+    ],
+    [
+     "voyelle + y → y garde",
+     "play → played, enjoy → enjoyment, grey → greyness"
+    ],
+    [
+     "mais y garde devant -ing",
+     "study → studying, cry → crying"
+    ],
+    [
+     "e muet disparaît devant une voyelle",
+     "make → making, nice → nicer, use → usable, create → creative"
+    ],
+    [
+     "e muet reste devant une consonne",
+     "use → useful, hope → hopeless, care → careful (exception : true → truly, argue → argument)"
+    ],
+    [
+     "consonne finale doublée (1 voyelle + 1 consonne, syllabe accentuée)",
+     "stop → stopped, big → bigger, run → running, begin → beginning, sun → sunny"
+    ],
+    [
+     "pas de doublement si 2 voyelles ou syllabe non accentuée",
+     "rain → raining, visit → visited, open → opening"
+    ],
+    [
+     "-l doublé en anglais britannique",
+     "travel → travelling (UK) / traveling (US)"
+    ],
+    [
+     "-ie → -y devant -ing",
+     "lie → lying, die → dying, tie → tying"
+    ],
+    [
+     "-s, -sh, -ch, -x, -o → -es",
+     "bus → buses, wish → wishes, watch → watches, go → goes"
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Les règles à retenir"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "La règle la plus fréquente : consonne + y → i. Lonely → loneliness, easy → easily, try → tried.",
+  "Doublement : stop → stopped, mais seulement si le mot finit par 1 voyelle + 1 consonne (et si l'accent est sur la dernière syllabe).",
+  "En cas de doute, relis-toi en cherchant spécialement les -ing, -ed et -ness : ce sont là que se cachent les fautes."
+ ],
+ "mistakes": [
+  {
+   "wrong": "happyness",
+   "right": "happiness",
+   "rule": "Consonne + y → i."
+  },
+  {
+   "wrong": "stoped",
+   "right": "stopped",
+   "rule": "Doublement de la consonne."
+  },
+  {
+   "wrong": "makeing",
+   "right": "making",
+   "rule": "Le e muet disparaît."
+  },
+  {
+   "wrong": "studing",
+   "right": "studying",
+   "rule": "Y garde devant -ing."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Le nom de « lazy » :",
+     "options": [
+      "lazyness",
+      "laziness"
+     ],
+     "answer": 1,
+     "why": "Y → i.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le V-ING de « swim » :",
+     "options": [
+      "swiming",
+      "swimming"
+     ],
+     "answer": 1,
+     "why": "Doublement.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le prétérit de « play » :",
+     "options": [
+      "plaied",
+      "played"
+     ],
+     "answer": 1,
+     "why": "Voyelle + y : y reste.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le V-ING de « lie » :",
+     "options": [
+      "lieing",
+      "lying"
+     ],
+     "answer": 1,
+     "why": "-ie → -y.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "L'adjectif de « use » + -ful :",
+     "options": [
+      "usful",
+      "useful"
+     ],
+     "answer": 1,
+     "why": "Le e reste devant une consonne.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "She ",
+     "verb": "try, prétérit",
+     "after": " to call you.",
+     "answers": [
+      "tried"
+     ],
+     "why": "Y → i + -ed.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "We are ",
+     "verb": "plan, V-ING",
+     "after": " a trip.",
+     "answers": [
+      "planning"
+     ],
+     "why": "Doublement du n.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "I love ",
+     "verb": "write, V-ING",
+     "after": " stories.",
+     "answers": [
+      "writing"
+     ],
+     "why": "Le e disparaît.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "He is",
+      "sitting",
+      "and",
+      "writeing a letter."
+     ],
+     "error": 3,
+     "fix": "He is sitting and writing a letter.",
+     "why": "Le e muet disparaît devant -ing.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "form-noms",
+   "title": "Former des noms"
+  },
+  {
+   "id": "form-adverbes",
+   "title": "Former des adverbes"
+  },
+  {
+   "id": "err-homophones",
+   "title": "Erreur fréquente : les homophones"
+  }
+ ]
+}

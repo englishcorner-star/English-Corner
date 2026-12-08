@@ -1,0 +1,179 @@
+{
+ "id": "conseil",
+ "title": "Donner un conseil",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Conseiller quelqu'un avec plus ou moins d'insistance.",
+ "sub": "Donner son avis et argumenter",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "You should / shouldn't…",
+     "tu devrais / ne devrais pas",
+     "You should see a doctor."
+    ],
+    [
+     "You ought to…",
+     "tu devrais (plus formel)",
+     "You ought to apologise."
+    ],
+    [
+     "You'd better (not)…",
+     "tu ferais mieux de (ne pas)",
+     "You'd better hurry!"
+    ],
+    [
+     "If I were you, I would…",
+     "à ta place, je",
+     "If I were you, I'd talk to her."
+    ],
+    [
+     "Why don't you…?",
+     "pourquoi tu ne… pas ?",
+     "Why don't you ask your teacher?"
+    ],
+    [
+     "It might be a good idea to…",
+     "ce serait peut-être une bonne idée de",
+     "It might be a good idea to rest."
+    ],
+    [
+     "My advice would be to…",
+     "mon conseil serait de",
+     "My advice would be to start early."
+    ],
+    [
+     "Have you thought about + V-ING?",
+     "as-tu pensé à",
+     "Have you thought about joining a club?"
+    ],
+    [
+     "Make sure you…",
+     "assure-toi de",
+     "Make sure you sleep well."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Advice est indénombrable : some advice, a piece of advice (jamais an advice / advices).",
+  "Du plus doux au plus fort : It might be a good idea to… < You should… < You'd better…",
+  "Après should, ought to, had better : base verbale."
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "If I ___ you, I'd tell the truth.",
+     "options": [
+      "am",
+      "were"
+     ],
+     "answer": 1,
+     "why": "If I were you.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Can you give me ___ ?",
+     "options": [
+      "an advice",
+      "some advice"
+     ],
+     "answer": 1,
+     "why": "Indénombrable.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Why don't you ___ a break?",
+     "options": [
+      "take",
+      "taking",
+      "to take"
+     ],
+     "answer": 0,
+     "why": "Why don't you + base verbale.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "You ",
+     "verb": "devrais",
+     "after": " drink more water.",
+     "answers": [
+      "should",
+      "ought to"
+     ],
+     "why": "Conseil : should.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Un ami anglais stresse avant le bac. Donne-lui 4 conseils différents.",
+   "min": 40,
+   "max": 100,
+   "criteria": [
+    "J'utilise au moins 4 structures différentes.",
+    "J'utilise une base verbale après should / had better."
+   ],
+   "toolbox": [
+    "You should…",
+    "If I were you…",
+    "Why don't you…?",
+    "You'd better…"
+   ],
+   "model": "Don't panic! First, you should make a revision timetable. If I were you, I would revise with friends, because it's more fun. Why don't you do some sport to relax? And you'd better go to bed early the night before the exam. Good luck!"
+  }
+ ],
+ "related": [
+  {
+   "id": "modaux",
+   "title": "Les modaux"
+  },
+  {
+   "id": "suggestion",
+   "title": "Faire une suggestion"
+  },
+  {
+   "id": "would-rather",
+   "title": "Had better"
+  }
+ ]
+}

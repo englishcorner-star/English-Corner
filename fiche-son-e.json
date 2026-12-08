@@ -1,0 +1,161 @@
+{
+ "id": "son-e",
+ "title": "Tous les sons de la lettre E",
+ "rubric": "sound",
+ "folder": "voyelles",
+ "group": "Les voyelles",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "Savoir quand E se prononce « è », « i », « eu »… ou pas du tout.",
+ "sub": "La lettre E",
+ "tables": [
+  {
+   "head": [
+    "Son",
+    "Quand ?",
+    "Exemples (clique pour écouter)"
+   ],
+   "rows": [
+    [
+     "/e/ (« è » court)",
+     "E + consonne (syllabe fermée) ; parfois EA",
+     "bed /bed/, pen /pen/, get /ɡet/, head /hed/, bread /bred/"
+    ],
+    [
+     "/iː/ (i long)",
+     "EE, EA ; E + consonne + E ; E seul en fin de mot court ; IE, EI après C",
+     "see /siː/, tree /triː/, eat /iːt/, these /ðiːz/, me /miː/, piece /piːs/, receive /rɪˈsiːv/"
+    ],
+    [
+     "/ɜː/ (« eu » long, lèvres détendues)",
+     "ER, EAR + consonne",
+     "her /hɜː/, term /tɜːm/, learn /lɜːn/, early /ˈɜːli/"
+    ],
+    [
+     "/ɪə/ (« i » qui glisse vers « eu »)",
+     "EAR, EER, ERE",
+     "hear /hɪə/, year /jɪə/, beer /bɪə/, here /hɪə/"
+    ],
+    [
+     "/eə/ (« è » qui glisse vers « eu »)",
+     "EAR, ERE dans quelques mots",
+     "bear /beə/, wear /weə/, where /weə/, there /ðeə/"
+    ],
+    [
+     "/eɪ/ (« eille »)",
+     "EA, EY, EIGH dans quelques mots",
+     "great /ɡreɪt/, break /breɪk/, they /ðeɪ/, eight /eɪt/"
+    ],
+    [
+     "/ɪ/ (i court)",
+     "E non accentué dans les préfixes RE-, BE-, DE-, E- ; terminaisons -ES, -ED",
+     "return /rɪˈtɜːn/, begin /bɪˈɡɪn/, decide /dɪˈsaɪd/, wanted /ˈwɒntɪd/, English /ˈɪŋɡlɪʃ/"
+    ],
+    [
+     "/ə/ (schwa)",
+     "E dans une syllabe non accentuée",
+     "open /ˈəʊpən/, problem /ˈprɒbləm/, teacher /ˈtiːtʃə/"
+    ],
+    [
+     "/juː/ ou /uː/",
+     "EW, EU",
+     "new /njuː/, few /fjuː/, Europe /ˈjʊərəp/"
+    ],
+    [
+     "muet",
+     "E en fin de mot après une consonne : il allonge la voyelle d'avant",
+     "make /meɪk/, hope /həʊp/, time /taɪm/, love /lʌv/"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Les sons de E",
+   "say": [
+    2
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Le E final est presque toujours MUET… mais il a un rôle : il transforme la voyelle d'avant. Compare hop /hɒp/ et hope /həʊp/, plan et plane, kit et kite.",
+  "EA a trois prononciations : /iː/ (eat, sea), /e/ (head, bread, weather) et /eɪ/ (great, break). Les mots en /iː/ sont les plus nombreux.",
+  "Ne prononce jamais le E de -ED comme « èd » : wanted = /ˈwɒntɪd/ (voir la fiche -ED).",
+  "Clique sur 🔊 pour écouter les exemples. Répète chaque mot à voix haute, en exagérant le son au début."
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Le E final de « hope » est…",
+     "options": [
+      "prononcé « eu »",
+      "muet"
+     ],
+     "answer": 1,
+     "why": "E final muet ; il allonge le O.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Quel mot contient le son /e/ ?",
+     "options": [
+      "head",
+      "heat",
+      "here"
+     ],
+     "answer": 0,
+     "why": "Head /hed/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Quel mot contient le son /ɜː/ ?",
+     "options": [
+      "learn",
+      "lean",
+      "lend"
+     ],
+     "answer": 0,
+     "why": "EAR + consonne → /ɜː/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Great » rime avec…",
+     "options": [
+      "eat",
+      "late"
+     ],
+     "answer": 1,
+     "why": "Great /ɡreɪt/ comme late.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-ed",
+   "title": "Le -ED du prétérit"
+  },
+  {
+   "id": "son-schwa",
+   "title": "Le schwa"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

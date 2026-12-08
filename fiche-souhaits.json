@@ -1,0 +1,173 @@
+{
+ "id": "souhaits",
+ "title": "Exprimer ses souhaits",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "B1",
+ "status": "a_valider",
+ "goal": "Dire ce que l'on voudrait, espère ou souhaite, pour soi ou pour les autres.",
+ "sub": "Exprimer ses goûts et ses sentiments",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "I'd like to / I'd love to…",
+     "j'aimerais / j'adorerais",
+     "I'd love to visit Japan."
+    ],
+    [
+     "I hope (that)…",
+     "j'espère que",
+     "I hope you will come."
+    ],
+    [
+     "I hope to…",
+     "j'espère + infinitif",
+     "I hope to become a nurse."
+    ],
+    [
+     "I'm looking forward to + V-ING",
+     "j'ai hâte de",
+     "I'm looking forward to seeing you."
+    ],
+    [
+     "My dream is to…",
+     "mon rêve est de",
+     "My dream is to live abroad."
+    ],
+    [
+     "I wish + prétérit",
+     "j'aimerais que / si seulement (présent)",
+     "I wish I had more time."
+    ],
+    [
+     "If only + prétérit",
+     "si seulement",
+     "If only it were sunny!"
+    ],
+    [
+     "I wish you would…",
+     "j'aimerais que tu…",
+     "I wish you would listen."
+    ],
+    [
+     "I can't wait to…",
+     "je meurs d'impatience de",
+     "I can't wait to start!"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Hope = souhait réaliste (I hope it will be sunny). Wish = souhait irréel ou impossible pour l'instant (I wish I could fly).",
+  "Après I wish, on recule le temps : présent → prétérit (I wish I was / were taller).",
+  "Look forward to + V-ING (to est une préposition)."
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I ___ you have a great holiday!",
+     "options": [
+      "hope",
+      "wish"
+     ],
+     "answer": 0,
+     "why": "Souhait réaliste : hope.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I wish I ___ speak Chinese.",
+     "options": [
+      "can",
+      "could"
+     ],
+     "answer": 1,
+     "why": "Wish + prétérit : could.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I can't wait ___ my results.",
+     "options": [
+      "to get",
+      "getting"
+     ],
+     "answer": 0,
+     "why": "Can't wait to.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I wish I ",
+     "verb": "avoir, prétérit",
+     "after": " a dog.",
+     "answers": [
+      "had"
+     ],
+     "why": "Wish + prétérit.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Écris tes souhaits pour l'année prochaine (pour toi, ta famille, le monde).",
+   "min": 40,
+   "max": 100,
+   "criteria": [
+    "J'utilise hope et wish correctement.",
+    "J'utilise au moins 4 expressions différentes."
+   ],
+   "toolbox": [
+    "I hope…",
+    "I'd love to…",
+    "I wish…",
+    "I'm looking forward to…"
+   ],
+   "model": "Next year, I hope to pass my exams and I'd love to travel to Ireland with my class. I'm looking forward to learning to drive too! I wish my grandparents lived closer, because I miss them. Finally, I hope the world will be more peaceful."
+  }
+ ],
+ "related": [
+  {
+   "id": "regrets",
+   "title": "Exprimer des regrets"
+  },
+  {
+   "id": "conditionnels",
+   "title": "Les conditionnels"
+  }
+ ]
+}

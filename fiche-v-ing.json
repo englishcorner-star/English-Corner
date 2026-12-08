@@ -1,0 +1,232 @@
+{
+ "id": "v-ing",
+ "title": "Les verbes en -ING sans BE (eating = en mangeant)",
+ "rubric": "toolbox",
+ "folder": "phrase",
+ "group": "La phrase",
+ "level": "B1",
+ "status": "a_valider",
+ "goal": "Comprendre et utiliser les formes en -ING qui ne sont pas des temps : gérondif (nom) et participe (en faisant).",
+ "sub": "Phrases complexes",
+ "tables": [
+  {
+   "head": [
+    "Emploi",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Sujet de la phrase (gérondif)",
+     "le fait de…",
+     "Swimming is good for you. (Nager…)"
+    ],
+    [
+     "Après une préposition",
+     "de / à + infinitif",
+     "I'm tired of waiting."
+    ],
+    [
+     "by + V-ING",
+     "en + participe (moyen)",
+     "You learn by practising."
+    ],
+    [
+     "while + V-ING",
+     "en + participe (simultanéité)",
+     "I hurt myself while playing football."
+    ],
+    [
+     "after / before + V-ING",
+     "après avoir… / avant de…",
+     "After eating, we went out. / Brush your teeth before going to bed."
+    ],
+    [
+     "without + V-ING",
+     "sans + infinitif",
+     "He left without saying goodbye."
+    ],
+    [
+     "V-ING en début de phrase",
+     "en / comme…",
+     "Walking home, I met Tom. (En rentrant…)"
+    ],
+    [
+     "Nom + V-ING",
+     "qui + verbe",
+     "The girl sitting next to me is Spanish."
+    ],
+    [
+     "Verbe de perception + objet + V-ING",
+     "en train de",
+     "I saw him running."
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Les emplois de V-ING"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "« En + participe présent » se traduit par by (moyen) ou while / when (en même temps) : by working, while working.",
+  "Après une préposition, le verbe prend TOUJOURS -ing : without saying, after eating, instead of watching.",
+  "Une activité utilisée comme sujet : V-ING (Reading is fun), pas to read ni the reading."
+ ],
+ "mistakes": [
+  {
+   "wrong": "After to eat, we left.",
+   "right": "After eating, we left.",
+   "rule": "Après une préposition : V-ING."
+  },
+  {
+   "wrong": "He left without say goodbye.",
+   "right": "He left without saying goodbye.",
+   "rule": "Without + V-ING."
+  },
+  {
+   "wrong": "Read is my passion.",
+   "right": "Reading is my passion.",
+   "rule": "Activité sujet : V-ING."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "You can improve your English ___ watching films.",
+     "options": [
+      "by",
+      "while",
+      "for"
+     ],
+     "answer": 0,
+     "why": "Moyen : by.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ is my favourite hobby.",
+     "options": [
+      "Dance",
+      "Dancing",
+      "To dancing"
+     ],
+     "answer": 1,
+     "why": "Sujet : V-ING.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "He fell asleep ___ watching TV.",
+     "options": [
+      "while",
+      "by",
+      "without"
+     ],
+     "answer": 0,
+     "why": "En même temps : while.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "She went out without ___ a coat.",
+     "options": [
+      "take",
+      "to take",
+      "taking"
+     ],
+     "answer": 2,
+     "why": "Without + V-ING.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "Before ",
+     "verb": "partir",
+     "after": ", close the windows.",
+     "answers": [
+      "leaving"
+     ],
+     "why": "Before + V-ING.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "Fumer",
+     "after": " is bad for your health.",
+     "answers": [
+      "Smoking"
+     ],
+     "why": "Sujet : V-ING.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "I relax by ",
+     "verb": "écouter",
+     "after": " music.",
+     "answers": [
+      "listening to",
+      "listening"
+     ],
+     "why": "By + V-ING.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "Instead of",
+      "revise,",
+      "he played",
+      "video games."
+     ],
+     "error": 1,
+     "fix": "Instead of revising, he played video games.",
+     "why": "Après of : V-ING.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "infinitif-to",
+   "title": "L'infinitif avec ou sans TO"
+  },
+  {
+   "id": "present-simple-be-ing",
+   "title": "Present simple et BE + ING"
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "id": "decrire-image",
+ "title": "Décrire une image (photo, dessin, affiche)",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Présenter et décrire un document iconographique, puis l'interpréter.",
+ "sub": "Décrire et raconter",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "This picture / photo / cartoon shows…",
+     "cette image / photo montre",
+     "This photo shows a crowded street."
+    ],
+    [
+     "In the foreground / background",
+     "au premier plan / à l'arrière-plan",
+     "In the foreground, there is a girl."
+    ],
+    [
+     "In the middle / centre",
+     "au milieu, au centre",
+     "In the middle, we can see a statue."
+    ],
+    [
+     "On the left / On the right",
+     "à gauche / à droite",
+     "On the left, a man is reading."
+    ],
+    [
+     "At the top / At the bottom",
+     "en haut / en bas",
+     "At the bottom, there is a caption."
+    ],
+    [
+     "There is / There are…",
+     "il y a",
+     "There are lots of people."
+    ],
+    [
+     "We can see…",
+     "on peut voir",
+     "We can see two children playing."
+    ],
+    [
+     "He / She seems to be + V-ING",
+     "il / elle semble être en train de",
+     "She seems to be waiting."
+    ],
+    [
+     "It looks like… / It looks as if…",
+     "on dirait / ça ressemble à",
+     "It looks like a protest."
+    ],
+    [
+     "The artist wants to show / denounce…",
+     "l'artiste veut montrer / dénoncer",
+     "The artist wants to denounce pollution."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Méthode en 3 étapes : 1) Présente (type de document, auteur, date) ; 2) Décris (du premier plan à l'arrière-plan) ; 3) Interprète (message, opinion).",
+  "Pour décrire les actions sur l'image : présent BE + ING (A man is running).",
+  "Pour interpréter, utilise des expressions d'hypothèse : It might be…, It seems that…"
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ the foreground, there is a car.",
+     "options": [
+      "In",
+      "On",
+      "At"
+     ],
+     "answer": 0,
+     "why": "In the foreground.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ the left, a woman is smiling.",
+     "options": [
+      "On",
+      "In",
+      "At"
+     ],
+     "answer": 0,
+     "why": "On the left.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "The children ___ in the park.",
+     "options": [
+      "are playing",
+      "play always"
+     ],
+     "answer": 0,
+     "why": "Description : BE + ING.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "",
+     "verb": "À l'arrière-plan",
+     "after": ", we can see mountains.",
+     "answers": [
+      "In the background"
+     ],
+     "why": "In the background.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Décris une photo de ton choix (réelle ou imaginaire) en suivant la méthode en 3 étapes.",
+   "min": 45,
+   "max": 110,
+   "criteria": [
+    "Je présente le document.",
+    "J'utilise au moins 4 expressions de localisation.",
+    "J'interprète le message."
+   ],
+   "toolbox": [
+    "This photo shows…",
+    "In the foreground…",
+    "In the background…",
+    "It looks as if…"
+   ],
+   "model": "This photo shows a beach in summer. In the foreground, two children are building a sandcastle. On the right, their parents are sitting under an umbrella. In the background, we can see boats on the sea. It looks as if the family is having a great time. The photographer probably wants to show simple happiness."
+  }
+ ],
+ "related": [
+  {
+   "id": "hypothese",
+   "title": "Formuler une hypothèse"
+  },
+  {
+   "id": "there-is-are",
+   "title": "There is / there are"
+  },
+  {
+   "id": "prep-lieu",
+   "title": "Prépositions de lieu"
+  }
+ ]
+}

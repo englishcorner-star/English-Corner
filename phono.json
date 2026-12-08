@@ -1,0 +1,501 @@
+{
+ "status": "a_valider",
+ "items": [
+  {
+   "type": "stress",
+   "q": "Où est l'accent tonique dans « photograph » ?",
+   "say": "photograph",
+   "options": [
+    "PHO-to-graph",
+    "pho-TO-graph",
+    "pho-to-GRAPH"
+   ],
+   "answer": 0,
+   "why": "PHOtograph. Mais phoTOgraphy et photoGRAPHic : l'accent bouge avec le suffixe !"
+  },
+  {
+   "type": "stress",
+   "q": "Où est l'accent tonique dans « photography » ?",
+   "say": "photography",
+   "options": [
+    "PHO-to-gra-phy",
+    "pho-TO-gra-phy",
+    "pho-to-GRA-phy"
+   ],
+   "answer": 1,
+   "why": "Les mots en -graphy sont accentués juste avant : phoTOgraphy, geOgraphy."
+  },
+  {
+   "type": "stress",
+   "q": "Où est l'accent tonique dans « hotel » ?",
+   "say": "hotel",
+   "options": [
+    "HO-tel",
+    "ho-TEL"
+   ],
+   "answer": 1,
+   "why": "hoTEL : une exception parmi les noms de 2 syllabes."
+  },
+  {
+   "type": "stress",
+   "q": "Où est l'accent tonique dans « comfortable » ?",
+   "say": "comfortable",
+   "options": [
+    "COM-for-ta-ble",
+    "com-FOR-ta-ble",
+    "com-for-TA-ble"
+   ],
+   "answer": 0,
+   "why": "COMFortable — et on dit souvent « COMF-ta-ble » en 3 syllabes."
+  },
+  {
+   "type": "stress",
+   "q": "Où est l'accent tonique dans « vegetable » ?",
+   "say": "vegetable",
+   "options": [
+    "VEG-e-ta-ble",
+    "ve-GE-ta-ble",
+    "ve-ge-TA-ble"
+   ],
+   "answer": 0,
+   "why": "VEGetable, souvent prononcé « VEDJ-ta-ble »."
+  },
+  {
+   "type": "stress",
+   "q": "Où est l'accent tonique dans « interesting » ?",
+   "say": "interesting",
+   "options": [
+    "IN-ter-est-ing",
+    "in-ter-EST-ing",
+    "in-TER-est-ing"
+   ],
+   "answer": 0,
+   "why": "INteresting (et non interESTing)."
+  },
+  {
+   "type": "stress",
+   "q": "Où est l'accent tonique dans « information » ?",
+   "say": "information",
+   "options": [
+    "IN-for-ma-tion",
+    "in-for-MA-tion",
+    "in-FOR-ma-tion"
+   ],
+   "answer": 1,
+   "why": "Les mots en -tion sont accentués juste avant : inforMAtion, educAtion."
+  },
+  {
+   "type": "stress",
+   "q": "Où est l'accent tonique dans « economy » ?",
+   "say": "economy",
+   "options": [
+    "EC-o-no-my",
+    "e-CON-o-my",
+    "e-co-NO-my"
+   ],
+   "answer": 1,
+   "why": "eCONomy, mais ecoNOmic : le suffixe -ic accentue la syllabe d'avant."
+  },
+  {
+   "type": "stress",
+   "q": "Où est l'accent tonique dans « record (le nom : un disque) » ?",
+   "say": "record (le nom : un disque)",
+   "options": [
+    "RE-cord",
+    "re-CORD"
+   ],
+   "answer": 0,
+   "why": "Nom : REcord ; verbe : reCORD."
+  },
+  {
+   "type": "stress",
+   "q": "Où est l'accent tonique dans « present (le verbe : présenter) » ?",
+   "say": "present (le verbe : présenter)",
+   "options": [
+    "PRE-sent",
+    "pre-SENT"
+   ],
+   "answer": 1,
+   "why": "Verbe : preSENT ; nom (cadeau) : PREsent."
+  },
+  {
+   "type": "stress",
+   "q": "Où est l'accent tonique dans « develop » ?",
+   "say": "develop",
+   "options": [
+    "DE-ve-lop",
+    "de-VE-lop",
+    "de-ve-LOP"
+   ],
+   "answer": 1,
+   "why": "deVElop, deVElopment."
+  },
+  {
+   "type": "stress",
+   "q": "Où est l'accent tonique dans « important » ?",
+   "say": "important",
+   "options": [
+    "IM-por-tant",
+    "im-POR-tant",
+    "im-por-TANT"
+   ],
+   "answer": 1,
+   "why": "imPORtant."
+  },
+  {
+   "type": "stress",
+   "q": "Où est l'accent tonique dans « event » ?",
+   "say": "event",
+   "options": [
+    "E-vent",
+    "e-VENT"
+   ],
+   "answer": 1,
+   "why": "eVENT."
+  },
+  {
+   "type": "stress",
+   "q": "Où est l'accent tonique dans « politics » ?",
+   "say": "politics",
+   "options": [
+    "PO-li-tics",
+    "po-LI-tics"
+   ],
+   "answer": 0,
+   "why": "POlitics, mais poLItical et poliTIcian."
+  },
+  {
+   "type": "ed",
+   "q": "Comment se prononce la terminaison -ED de « worked » ?",
+   "say": "worked",
+   "options": [
+    "/t/",
+    "/d/",
+    "/ɪd/"
+   ],
+   "answer": 0,
+   "why": "Après un son sourd (/k/, /p/, /s/, /ʃ/, /tʃ/, /f/) : /t/. Worked = « workt »."
+  },
+  {
+   "type": "ed",
+   "q": "Comment se prononce la terminaison -ED de « played » ?",
+   "say": "played",
+   "options": [
+    "/t/",
+    "/d/",
+    "/ɪd/"
+   ],
+   "answer": 1,
+   "why": "Après une voyelle ou un son sonore : /d/."
+  },
+  {
+   "type": "ed",
+   "q": "Comment se prononce la terminaison -ED de « wanted » ?",
+   "say": "wanted",
+   "options": [
+    "/t/",
+    "/d/",
+    "/ɪd/"
+   ],
+   "answer": 2,
+   "why": "Après /t/ ou /d/ : /ɪd/, on ajoute une syllabe."
+  },
+  {
+   "type": "ed",
+   "q": "Comment se prononce la terminaison -ED de « needed » ?",
+   "say": "needed",
+   "options": [
+    "/t/",
+    "/d/",
+    "/ɪd/"
+   ],
+   "answer": 2,
+   "why": "Après /d/ : /ɪd/."
+  },
+  {
+   "type": "ed",
+   "q": "Comment se prononce la terminaison -ED de « watched » ?",
+   "say": "watched",
+   "options": [
+    "/t/",
+    "/d/",
+    "/ɪd/"
+   ],
+   "answer": 0,
+   "why": "Après /tʃ/ : /t/."
+  },
+  {
+   "type": "ed",
+   "q": "Comment se prononce la terminaison -ED de « lived » ?",
+   "say": "lived",
+   "options": [
+    "/t/",
+    "/d/",
+    "/ɪd/"
+   ],
+   "answer": 1,
+   "why": "Après /v/ : /d/."
+  },
+  {
+   "type": "ed",
+   "q": "Comment se prononce la terminaison -ED de « stopped » ?",
+   "say": "stopped",
+   "options": [
+    "/t/",
+    "/d/",
+    "/ɪd/"
+   ],
+   "answer": 0,
+   "why": "Après /p/ : /t/."
+  },
+  {
+   "type": "ed",
+   "q": "Comment se prononce la terminaison -ED de « decided » ?",
+   "say": "decided",
+   "options": [
+    "/t/",
+    "/d/",
+    "/ɪd/"
+   ],
+   "answer": 2,
+   "why": "Après /d/ : /ɪd/."
+  },
+  {
+   "type": "ed",
+   "q": "Comment se prononce la terminaison -ED de « laughed » ?",
+   "say": "laughed",
+   "options": [
+    "/t/",
+    "/d/",
+    "/ɪd/"
+   ],
+   "answer": 0,
+   "why": "Laugh se termine par le son /f/ : /t/."
+  },
+  {
+   "type": "ed",
+   "q": "Comment se prononce la terminaison -ED de « cleaned » ?",
+   "say": "cleaned",
+   "options": [
+    "/t/",
+    "/d/",
+    "/ɪd/"
+   ],
+   "answer": 1,
+   "why": "Après /n/ : /d/."
+  },
+  {
+   "type": "ed",
+   "q": "Comment se prononce la terminaison -ED de « visited » ?",
+   "say": "visited",
+   "options": [
+    "/t/",
+    "/d/",
+    "/ɪd/"
+   ],
+   "answer": 2,
+   "why": "Après /t/ : /ɪd/."
+  },
+  {
+   "type": "ed",
+   "q": "Comment se prononce la terminaison -ED de « kissed » ?",
+   "say": "kissed",
+   "options": [
+    "/t/",
+    "/d/",
+    "/ɪd/"
+   ],
+   "answer": 0,
+   "why": "Après /s/ : /t/."
+  },
+  {
+   "type": "silent",
+   "q": "Quelle lettre est muette dans « knife » ?",
+   "say": "knife",
+   "options": [
+    "k",
+    "n",
+    "f"
+   ],
+   "answer": 0,
+   "why": "Le K est muet devant N : knife, know, knee."
+  },
+  {
+   "type": "silent",
+   "q": "Quelle lettre est muette dans « write » ?",
+   "say": "write",
+   "options": [
+    "w",
+    "r",
+    "t"
+   ],
+   "answer": 0,
+   "why": "Le W est muet devant R : write, wrong, wrist."
+  },
+  {
+   "type": "silent",
+   "q": "Quelle lettre est muette dans « island » ?",
+   "say": "island",
+   "options": [
+    "i",
+    "s",
+    "l"
+   ],
+   "answer": 1,
+   "why": "Le S est muet : « ai-lend »."
+  },
+  {
+   "type": "silent",
+   "q": "Quelle lettre est muette dans « hour » ?",
+   "say": "hour",
+   "options": [
+    "h",
+    "o",
+    "r"
+   ],
+   "answer": 0,
+   "why": "Le H est muet : an hour."
+  },
+  {
+   "type": "silent",
+   "q": "Quelle lettre est muette dans « listen » ?",
+   "say": "listen",
+   "options": [
+    "l",
+    "s",
+    "t"
+   ],
+   "answer": 2,
+   "why": "Le T est muet : « lis-sen »."
+  },
+  {
+   "type": "silent",
+   "q": "Quelle lettre est muette dans « climb » ?",
+   "say": "climb",
+   "options": [
+    "c",
+    "m",
+    "b"
+   ],
+   "answer": 2,
+   "why": "Le B est muet après M : climb, comb, thumb."
+  },
+  {
+   "type": "silent",
+   "q": "Quelle lettre est muette dans « Wednesday » ?",
+   "say": "Wednesday",
+   "options": [
+    "w",
+    "d",
+    "s"
+   ],
+   "answer": 1,
+   "why": "Le premier D est muet : « WENZ-day »."
+  },
+  {
+   "type": "silent",
+   "q": "Quelle lettre est muette dans « honest » ?",
+   "say": "honest",
+   "options": [
+    "h",
+    "n",
+    "t"
+   ],
+   "answer": 0,
+   "why": "Le H est muet : an honest man."
+  },
+  {
+   "type": "silent",
+   "q": "Quelle lettre est muette dans « doubt » ?",
+   "say": "doubt",
+   "options": [
+    "d",
+    "b",
+    "t"
+   ],
+   "answer": 1,
+   "why": "Le B est muet : « daout »."
+  },
+  {
+   "type": "silent",
+   "q": "Quelle lettre est muette dans « castle » ?",
+   "say": "castle",
+   "options": [
+    "c",
+    "s",
+    "t"
+   ],
+   "answer": 2,
+   "why": "Le T est muet : « CAA-sel »."
+  },
+  {
+   "type": "sound",
+   "q": "Quel mot rime avec « through » ?",
+   "say": "through",
+   "options": [
+    "blue",
+    "rough",
+    "though"
+   ],
+   "answer": 0,
+   "why": "Through se prononce /θruː/, comme blue. Rough /rʌf/, though /ðəʊ/ : l'orthographe -ough est trompeuse !"
+  },
+  {
+   "type": "sound",
+   "q": "« Read » au prétérit se prononce comme…",
+   "say": "read",
+   "options": [
+    "reed",
+    "red"
+   ],
+   "answer": 1,
+   "why": "Read (présent) /riːd/, read (prétérit) /red/."
+  },
+  {
+   "type": "sound",
+   "q": "Le « th » de « think » est…",
+   "say": "think",
+   "options": [
+    "sourd /θ/ (langue entre les dents, sans voix)",
+    "sonore /ð/ (avec vibration)"
+   ],
+   "answer": 0,
+   "why": "Think, thank, three : /θ/. This, that, mother : /ð/."
+  },
+  {
+   "type": "sound",
+   "q": "Quel mot n'a PAS le même son voyelle que les autres ?",
+   "say": "ship. sheep. seat.",
+   "options": [
+    "ship",
+    "sheep",
+    "seat"
+   ],
+   "answer": 0,
+   "why": "Ship /ɪ/ (court) ; sheep et seat /iː/ (long)."
+  },
+  {
+   "type": "sound",
+   "q": "Combien de syllabes dans « chocolate » ?",
+   "say": "chocolate",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "why": "On dit « CHOK-lət » : 2 syllabes."
+  },
+  {
+   "type": "sound",
+   "q": "Comment se prononce « clothes » ?",
+   "say": "clothes",
+   "options": [
+    "comme « close »",
+    "« clo-thez » en 2 syllabes"
+   ],
+   "answer": 0,
+   "why": "Clothes se prononce presque comme close /kləʊz/."
+  }
+ ]
+}

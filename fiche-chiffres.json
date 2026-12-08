@@ -1,0 +1,170 @@
+{
+ "id": "chiffres",
+ "title": "Commenter des chiffres et des statistiques",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Lire et commenter un graphique, un sondage ou des pourcentages.",
+ "sub": "Décrire et raconter",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "… percent (%) of…",
+     "… % de",
+     "45 percent of teenagers read every day."
+    ],
+    [
+     "the majority / a minority of…",
+     "la majorité / une minorité de",
+     "The majority of students agree."
+    ],
+    [
+     "half / a third / a quarter of…",
+     "la moitié / un tiers / un quart de",
+     "A quarter of the population is over 65."
+    ],
+    [
+     "almost / nearly / about / roughly",
+     "presque / environ",
+     "nearly 60%"
+    ],
+    [
+     "over / more than / under / less than",
+     "plus de / moins de",
+     "more than one million"
+    ],
+    [
+     "one in five…",
+     "un sur cinq",
+     "One in five young people is unemployed."
+    ],
+    [
+     "According to the graph / survey, …",
+     "selon le graphique / le sondage",
+     "According to the survey, …"
+    ],
+    [
+     "The figures show that…",
+     "les chiffres montrent que",
+     "The figures show that sales are rising."
+    ],
+    [
+     "twice as many… as…",
+     "deux fois plus de… que",
+     "There are twice as many girls as boys."
+    ],
+    [
+     "It is worth noting that…",
+     "il est intéressant de noter que",
+     "It is worth noting that the rate doubled."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "En anglais, les décimales s'écrivent avec un POINT : 2.5 % (two point five percent) ; les milliers avec une virgule : 10,000.",
+  "Percent est invariable : 20 percent (sans -s).",
+  "Ne te contente pas de lire les chiffres : interprète-les (This shows that…, This may be because…)."
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Over ___ of the students voted.",
+     "options": [
+      "the half",
+      "half"
+     ],
+     "answer": 1,
+     "why": "Half of, sans the.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Comment dit-on 3,5 % ?",
+     "options": [
+      "three point five percent",
+      "three comma five percent"
+     ],
+     "answer": 0,
+     "why": "Point décimal.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ in three people have a pet.",
+     "options": [
+      "One",
+      "A"
+     ],
+     "answer": 0,
+     "why": "One in three.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "The ___ of people are against the idea.",
+     "options": [
+      "majority",
+      "most"
+     ],
+     "answer": 0,
+     "why": "The majority of.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Commente ce sondage imaginaire : 70 % des lycéens dorment moins de 8 h ; 25 % utilisent leur téléphone après minuit ; 5 % ne savent pas.",
+   "min": 40,
+   "max": 100,
+   "criteria": [
+    "J'utilise au moins 4 expressions pour les chiffres.",
+    "J'interprète les résultats."
+   ],
+   "toolbox": [
+    "The majority of…",
+    "a quarter of…",
+    "The figures show that…",
+    "This may be because…"
+   ],
+   "model": "According to the survey, the majority of high school students sleep less than eight hours a night: about seventy percent. A quarter of them use their phone after midnight. The figures show that teenagers do not sleep enough. This may be because of social media and homework."
+  }
+ ],
+ "related": [
+  {
+   "id": "evolution",
+   "title": "Décrire une évolution"
+  },
+  {
+   "id": "comparatifs",
+   "title": "Les comparatifs"
+  }
+ ]
+}

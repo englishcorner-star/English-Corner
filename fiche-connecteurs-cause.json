@@ -1,0 +1,249 @@
+{
+ "id": "connecteurs-cause",
+ "title": "Connecteurs de cause et de conséquence",
+ "rubric": "toolbox",
+ "folder": "connecteurs",
+ "group": "Connecteurs",
+ "level": "A2–B2",
+ "status": "a_valider",
+ "goal": "Expliquer pourquoi (because, since, as) et dire ce qui en résulte (so, therefore, as a result).",
+ "tables": [
+  {
+   "head": [
+    "Connecteur",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "because",
+     "parce que",
+     "I stayed home because I was ill."
+    ],
+    [
+     "as / since",
+     "comme, puisque",
+     "As it was raining, we stayed inside. / Since you are here, help me."
+    ],
+    [
+     "because of / due to",
+     "à cause de, en raison de (+ nom)",
+     "because of the traffic"
+    ],
+    [
+     "that is why",
+     "c'est pourquoi",
+     "I love animals. That's why I want to be a vet."
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "La cause"
+  },
+  {
+   "head": [
+    "Connecteur",
+    "Traduction",
+    "Registre",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "so",
+     "donc, alors",
+     "courant",
+     "I was tired, so I went to bed."
+    ],
+    [
+     "therefore",
+     "par conséquent, donc",
+     "soutenu",
+     "Prices rose. Therefore, sales fell."
+    ],
+    [
+     "as a result",
+     "en conséquence, du coup",
+     "neutre",
+     "As a result, many shops closed."
+    ],
+    [
+     "consequently",
+     "par conséquent",
+     "soutenu",
+     "Consequently, the plan failed."
+    ],
+    [
+     "thus",
+     "ainsi, donc",
+     "très soutenu",
+     "Thus, the theory is confirmed."
+    ],
+    [
+     "so … that / such … that",
+     "si … que / tellement … que",
+     "courant",
+     "It was so hot that we stayed inside."
+    ],
+    [
+     "this is why / this explains why",
+     "voilà pourquoi",
+     "neutre",
+     "This is why the law changed."
+    ]
+   ],
+   "en": [
+    0,
+    3
+   ],
+   "title": "La conséquence"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "Pour bien choisir : cause → because / as / since ; conséquence → so / therefore / as a result.",
+  "Because + phrase ; because of + nom. Attention à ne pas confondre !",
+  "À l'écrit, remplace « so » par therefore, as a result ou consequently pour un style plus soutenu.",
+  "Since a deux sens : « depuis » (temps) et « puisque » (cause). C'est le contexte qui tranche."
+ ],
+ "mistakes": [
+  {
+   "wrong": "Because of it was late, …",
+   "right": "Because it was late, …",
+   "rule": "Because + phrase."
+  },
+  {
+   "wrong": "So that, I stayed.",
+   "right": "So, I stayed. / That's why I stayed.",
+   "rule": "So that = pour que (but)."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "He didn't study. ___, he failed.",
+     "options": [
+      "As a result",
+      "Because",
+      "Since"
+     ],
+     "answer": 0,
+     "why": "Conséquence : as a result.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ it was late, we took a taxi.",
+     "options": [
+      "As",
+      "So",
+      "Therefore"
+     ],
+     "answer": 0,
+     "why": "Cause en début de phrase : as.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "The roads were icy. ___, many accidents happened.",
+     "options": [
+      "Therefore",
+      "Because"
+     ],
+     "answer": 0,
+     "why": "Conséquence soutenue : therefore.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "The match was postponed ___ the storm.",
+     "options": [
+      "because",
+      "due to"
+     ],
+     "answer": 1,
+     "why": "Devant un nom : due to.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "It was ",
+     "verb": "si",
+     "after": " cold that the lake froze.",
+     "answers": [
+      "so"
+     ],
+     "why": "So + adjectif + that.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "I missed the bus, ",
+     "verb": "donc",
+     "after": " I was late.",
+     "answers": [
+      "so"
+     ],
+     "why": "Conséquence courante : so.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "She",
+      "was ill,",
+      "because of",
+      "she stayed at home."
+     ],
+     "error": 2,
+     "fix": "She was ill, so she stayed at home.",
+     "why": "Ici on exprime la conséquence : so.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "prep-moyen-cause",
+   "title": "Prépositions de cause"
+  },
+  {
+   "id": "but",
+   "title": "Exprimer le but"
+  },
+  {
+   "id": "opposition-concession",
+   "title": "Opposition et concession"
+  }
+ ]
+}

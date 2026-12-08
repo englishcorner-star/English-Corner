@@ -1,0 +1,173 @@
+{
+ "id": "suggestion",
+ "title": "Faire une suggestion",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "A2–B1",
+ "status": "a_valider",
+ "goal": "Proposer une idée, une activité, une solution.",
+ "sub": "Donner son avis et argumenter",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Let's…",
+     "allons, faisons",
+     "Let's go to the cinema."
+    ],
+    [
+     "Shall we…?",
+     "et si on… ?",
+     "Shall we meet at 6?"
+    ],
+    [
+     "How about / What about + V-ING?",
+     "que dirais-tu de",
+     "How about going to the beach?"
+    ],
+    [
+     "Why don't we…?",
+     "pourquoi ne pas",
+     "Why don't we order a pizza?"
+    ],
+    [
+     "We could…",
+     "on pourrait",
+     "We could watch a film."
+    ],
+    [
+     "I suggest (that) we…",
+     "je suggère que nous",
+     "I suggest we leave early."
+    ],
+    [
+     "I suggest + V-ING",
+     "je propose de",
+     "I suggest taking the train."
+    ],
+    [
+     "Do you fancy + V-ING?",
+     "ça te dit de",
+     "Do you fancy going out?"
+    ],
+    [
+     "That's a good idea / I'm not sure about that",
+     "bonne idée / je ne suis pas sûr",
+     "That's a great idea!"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "How about / What about / Do you fancy + V-ING. Let's / Shall we / Why don't we / We could + base verbale.",
+  "Suggest ne s'emploie jamais avec to + personne + infinitif : I suggest that you go (et non I suggest you to go).",
+  "Pour répondre : Good idea! / Sounds great! / I'd rather not…"
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "How about ___ a picnic?",
+     "options": [
+      "have",
+      "having",
+      "to have"
+     ],
+     "answer": 1,
+     "why": "How about + V-ING.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ we go for a walk?",
+     "options": [
+      "Shall",
+      "Let's"
+     ],
+     "answer": 0,
+     "why": "Question : Shall we…?",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I suggest ___ the museum.",
+     "options": [
+      "to visit",
+      "visiting"
+     ],
+     "answer": 1,
+     "why": "Suggest + V-ING.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "",
+     "verb": "Allons",
+     "after": " to the park!",
+     "answers": [
+      "Let's go"
+     ],
+     "why": "Let's + base verbale.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Ta classe organise une sortie de fin d'année. Propose 3 idées dans un message à tes camarades.",
+   "min": 40,
+   "max": 100,
+   "criteria": [
+    "J'utilise au moins 3 structures de suggestion.",
+    "J'utilise V-ING après how about / what about."
+   ],
+   "toolbox": [
+    "Let's…",
+    "How about…?",
+    "We could…"
+   ],
+   "model": "Hi everyone! For our end-of-year trip, how about going to an escape game? We could also have a picnic in the park afterwards. Or why don't we go to the beach if the weather is nice? Let's vote on Friday!"
+  }
+ ],
+ "related": [
+  {
+   "id": "conseil",
+   "title": "Donner un conseil"
+  },
+  {
+   "id": "imperatif",
+   "title": "L'impératif"
+  }
+ ]
+}

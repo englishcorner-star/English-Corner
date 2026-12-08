@@ -102,7 +102,7 @@ window.Module = (() => {
     box.querySelector('.play').onclick = () => {
       plays++;
       box.querySelector('.plays').textContent = `Écoute ${plays} / 3`;
-      try { const u = new SpeechSynthesisUtterance(a.text); u.lang = 'en-GB'; u.rate = rate; const v = speechSynthesis.getVoices().find(v => /en-GB/i.test(v.lang)) || speechSynthesis.getVoices().find(v => /^en/i.test(v.lang)); if (v) u.voice = v; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch {}
+      EC.speak(a.text, rate);
     };
     box.querySelector('.ck').onclick = () => {
       const notes = key(box.querySelector('textarea').value);

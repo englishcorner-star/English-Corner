@@ -1,0 +1,141 @@
+{
+ "id": "son-i",
+ "title": "Tous les sons de la lettre I",
+ "rubric": "sound",
+ "folder": "voyelles",
+ "group": "Les voyelles",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "Ne plus prononcer tous les I comme le « i » français.",
+ "sub": "La lettre I",
+ "tables": [
+  {
+   "head": [
+    "Son",
+    "Quand ?",
+    "Exemples (clique pour écouter)"
+   ],
+   "rows": [
+    [
+     "/ɪ/ (i court, relâché, entre « i » et « é »)",
+     "I + consonne (syllabe fermée)",
+     "sit /sɪt/, big /bɪɡ/, fish /fɪʃ/, live /lɪv/, city /ˈsɪti/"
+    ],
+    [
+     "/aɪ/ (« aïe »)",
+     "I + consonne + E muet ; IGH ; IND, ILD ; IE ; I en syllabe ouverte",
+     "time /taɪm/, like /laɪk/, night /naɪt/, find /faɪnd/, child /tʃaɪld/, pie /paɪ/, tiger /ˈtaɪɡə/"
+    ],
+    [
+     "/ɜː/ (« eu » long)",
+     "IR",
+     "bird /bɜːd/, first /fɜːst/, girl /ɡɜːl/, shirt /ʃɜːt/"
+    ],
+    [
+     "/aɪə/ (« aïe-eu »)",
+     "IRE",
+     "fire /ˈfaɪə/, tired /ˈtaɪəd/, hire /ˈhaɪə/"
+    ],
+    [
+     "/iː/ (i long)",
+     "mots d'origine française ou italienne ; IE",
+     "police /pəˈliːs/, machine /məˈʃiːn/, pizza /ˈpiːtsə/, piece /piːs/, field /fiːld/"
+    ],
+    [
+     "/ə/ ou /ɪ/",
+     "I dans une syllabe non accentuée",
+     "family /ˈfæməli/, possible /ˈpɒsəbl/, animal /ˈænɪml/"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Les sons de I",
+   "say": [
+    2
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Le « i » français est trop tendu : pour /ɪ/ (sit, it, is), détends les lèvres, comme un « i » paresseux qui tire vers le « é ».",
+  "Attention aux paires : live /lɪv/ (vivre) et live /laɪv/ (en direct) ; wind /wɪnd/ (le vent) et wind /waɪnd/ (enrouler).",
+  "IGH : le GH est muet, le I devient /aɪ/ : light, right, high, sight.",
+  "Clique sur 🔊 pour écouter les exemples. Répète chaque mot à voix haute, en exagérant le son au début."
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Quel mot contient le son /aɪ/ ?",
+     "options": [
+      "kit",
+      "kite",
+      "kitten"
+     ],
+     "answer": 1,
+     "why": "I + consonne + E muet.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Night » se prononce…",
+     "options": [
+      "/nɪt/",
+      "/naɪt/"
+     ],
+     "answer": 1,
+     "why": "IGH → /aɪ/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Quel mot contient le son /ɜː/ ?",
+     "options": [
+      "bird",
+      "bid",
+      "bide"
+     ],
+     "answer": 0,
+     "why": "IR → /ɜː/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le I de « police » se prononce…",
+     "options": [
+      "/iː/",
+      "/aɪ/"
+     ],
+     "answer": 0,
+     "why": "Mot d'origine française → /iː/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-courtes-longues",
+   "title": "Courtes, longues et diphtongues"
+  },
+  {
+   "id": "son-y",
+   "title": "La lettre Y"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "id": "convaincre",
+ "title": "Convaincre et persuader",
+ "rubric": "toolbox",
+ "folder": "fonctions",
+ "group": "Fonctions langagières",
+ "level": "B1–B2",
+ "status": "a_valider",
+ "goal": "Défendre une position avec force pour faire changer d'avis son interlocuteur.",
+ "sub": "Donner son avis et argumenter",
+ "tables": [
+  {
+   "head": [
+    "Expression",
+    "Traduction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "There's no doubt that…",
+     "il ne fait aucun doute que",
+     "There's no doubt that sport is good for you."
+    ],
+    [
+     "It is clear / obvious that…",
+     "il est évident que",
+     "It is clear that we need change."
+    ],
+    [
+     "Surely you agree that…?",
+     "tu es bien d'accord que… ?",
+     "Surely you agree that this is unfair?"
+    ],
+    [
+     "Just think about…",
+     "pense un peu à",
+     "Just think about the consequences!"
+    ],
+    [
+     "Don't you think that…?",
+     "ne penses-tu pas que",
+     "Don't you think it's dangerous?"
+    ],
+    [
+     "The fact is (that)…",
+     "le fait est que",
+     "The fact is, we have no choice."
+    ],
+    [
+     "I'm convinced that…",
+     "je suis convaincu que",
+     "I'm convinced it will work."
+    ],
+    [
+     "Let me give you one good reason:…",
+     "laisse-moi te donner une bonne raison",
+     "Let me give you one good reason: it is free!"
+    ],
+    [
+     "I see your point, but…",
+     "je comprends ton point de vue, mais",
+     "I see your point, but think of the cost."
+    ],
+    [
+     "What would happen if…?",
+     "que se passerait-il si",
+     "What would happen if everyone did that?"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Les expressions utiles"
+  }
+ ],
+ "tablesTitle": "Ta boîte à expressions",
+ "tip": [
+  "Pour convaincre : annonce clairement ta position, appuie-la par des faits et des exemples, réponds aux objections (I see your point, but…).",
+  "Les questions rhétoriques (Don't you think…? Surely…?) impliquent ton interlocuteur.",
+  "Reste poli : I'm afraid I disagree est plus efficace que You're wrong!"
+ ],
+ "tipTitle": "Les conseils pour bien les utiliser",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ you agree that school starts too early?",
+     "options": [
+      "Surely",
+      "Sure"
+     ],
+     "answer": 0,
+     "why": "Question rhétorique : Surely…?",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "I see your ___, but I disagree.",
+     "options": [
+      "point",
+      "opinion of"
+     ],
+     "answer": 0,
+     "why": "I see your point.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "It is ___ that we must act now.",
+     "options": [
+      "obvious",
+      "obviously"
+     ],
+     "answer": 0,
+     "why": "It is obvious that.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "I'm ",
+     "verb": "convaincu",
+     "after": " that uniforms are a good idea.",
+     "answers": [
+      "convinced",
+      "persuaded"
+     ],
+     "why": "I'm convinced that…",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Reuse",
+   "title": "À toi d'écrire",
+   "type": "write",
+   "task": "Convaincs ton proviseur d'installer un distributeur de fruits au lycée.",
+   "min": 50,
+   "max": 110,
+   "criteria": [
+    "J'annonce ma position clairement.",
+    "J'utilise au moins 3 expressions pour convaincre.",
+    "Je réponds à une objection."
+   ],
+   "toolbox": [
+    "There's no doubt that…",
+    "I see your point, but…",
+    "Surely…?"
+   ],
+   "model": "There's no doubt that students need healthy food. Most of us eat sweets during the break because there is nothing else. I see your point: a fruit machine costs money. But surely you agree that our health is more important? Just think about it: better food means better concentration in class!"
+  }
+ ],
+ "related": [
+  {
+   "id": "argumenter",
+   "title": "Développer un argument"
+  },
+  {
+   "id": "opinion",
+   "title": "Donner son opinion"
+  },
+  {
+   "id": "connecteurs-addition",
+   "title": "Connecteurs d'addition"
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "id": "prep-lieu",
+ "title": "Prépositions de lieu, de mouvement et de direction",
+ "rubric": "toolbox",
+ "folder": "prepositions",
+ "group": "Prépositions",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "Dire où se trouve quelque chose, et où l'on va : in, on, at, into, through, towards…",
+ "tables": [
+  {
+   "head": [
+    "Préposition",
+    "Sens",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "in",
+     "dans, à l'intérieur ; villes, pays",
+     "in the box / in London / in France"
+    ],
+    [
+     "on",
+     "sur (en contact) ; étage, rue (US)",
+     "on the table / on the second floor"
+    ],
+    [
+     "at",
+     "à (un point précis, une adresse, un événement)",
+     "at the station / at 10 Baker Street / at a party / at school"
+    ],
+    [
+     "under / below",
+     "sous / en dessous de",
+     "under the bed / below sea level"
+    ],
+    [
+     "above / over",
+     "au-dessus de",
+     "a lamp above the table / a bridge over the river"
+    ],
+    [
+     "next to / beside",
+     "à côté de",
+     "She sits next to me."
+    ],
+    [
+     "between",
+     "entre (deux)",
+     "between the bank and the post office"
+    ],
+    [
+     "among",
+     "parmi",
+     "among the trees"
+    ],
+    [
+     "in front of",
+     "devant",
+     "in front of the school"
+    ],
+    [
+     "behind",
+     "derrière",
+     "behind the door"
+    ],
+    [
+     "opposite",
+     "en face de",
+     "opposite the church"
+    ],
+    [
+     "near",
+     "près de",
+     "near my house"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Le lieu : où est-ce ?"
+  },
+  {
+   "head": [
+    "Préposition",
+    "Sens",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "to",
+     "vers, à (destination)",
+     "I go to school. / We went to Spain."
+    ],
+    [
+     "into",
+     "dans (entrer)",
+     "She walked into the room."
+    ],
+    [
+     "out of",
+     "hors de (sortir)",
+     "He ran out of the house."
+    ],
+    [
+     "onto",
+     "sur (mouvement)",
+     "The cat jumped onto the table."
+    ],
+    [
+     "off",
+     "de (descendre, se détacher)",
+     "Get off the bus."
+    ],
+    [
+     "from",
+     "de (provenance)",
+     "I come from Nantes."
+    ],
+    [
+     "through",
+     "à travers (un volume)",
+     "through the forest / the tunnel"
+    ],
+    [
+     "across",
+     "à travers, d'un côté à l'autre (une surface)",
+     "across the street / the river"
+    ],
+    [
+     "along",
+     "le long de",
+     "along the beach"
+    ],
+    [
+     "towards",
+     "vers, en direction de",
+     "He walked towards me."
+    ],
+    [
+     "up / down",
+     "en haut / en bas",
+     "up the hill / down the stairs"
+    ],
+    [
+     "past",
+     "devant (en passant)",
+     "We drove past the museum."
+    ],
+    [
+     "around",
+     "autour de",
+     "around the world"
+    ]
+   ],
+   "en": [
+    0,
+    2
+   ],
+   "title": "Le mouvement et la direction : où va-t-on ?"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "Lieu (on y est) → in / at ; mouvement (on y va) → to / into. I'm AT school / I go TO school.",
+  "In = à l'intérieur d'un espace ; at = un point sur la carte (at the bus stop, at home, at work).",
+  "Pas de to devant home : I go home (et non to home).",
+  "Beaucoup de verbes de mouvement anglais mettent la manière dans le verbe et la direction dans la préposition : He ran into the room = Il est entré en courant."
+ ],
+ "mistakes": [
+  {
+   "wrong": "I go at school.",
+   "right": "I go to school.",
+   "rule": "Mouvement : to."
+  },
+  {
+   "wrong": "I'm going to home.",
+   "right": "I'm going home.",
+   "rule": "Pas de to devant home."
+  },
+  {
+   "wrong": "He entered in the room.",
+   "right": "He entered the room. / He went into the room.",
+   "rule": "Enter sans préposition."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "The keys are ___ the table.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 1,
+     "why": "Sur : on.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "We arrived ___ the airport at 6.",
+     "options": [
+      "to",
+      "at",
+      "in"
+     ],
+     "answer": 1,
+     "why": "Arrive at + lieu précis.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "The dog jumped ___ the swimming pool.",
+     "options": [
+      "in",
+      "into"
+     ],
+     "answer": 1,
+     "why": "Mouvement vers l'intérieur : into.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "We walked ___ the bridge to the other side.",
+     "options": [
+      "across",
+      "through",
+      "along"
+     ],
+     "answer": 0,
+     "why": "D'un côté à l'autre : across.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "The train went ___ a long tunnel.",
+     "options": [
+      "across",
+      "through"
+     ],
+     "answer": 1,
+     "why": "À travers un volume : through.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "My sister lives ",
+     "verb": "à",
+     "after": " Manchester.",
+     "answers": [
+      "in"
+     ],
+     "why": "Ville : in.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "She took the phone ",
+     "verb": "hors de",
+     "after": " her bag.",
+     "answers": [
+      "out of"
+     ],
+     "why": "Sortir de : out of.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "The bakery is ",
+     "verb": "en face de",
+     "after": " the bank.",
+     "answers": [
+      "opposite",
+      "across from"
+     ],
+     "why": "En face de : opposite.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "Every morning,",
+      "I",
+      "go at",
+      "the gym."
+     ],
+     "error": 2,
+     "fix": "Every morning, I go to the gym.",
+     "why": "Mouvement : go to.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "prep-temps",
+   "title": "Prépositions de temps et de durée"
+  },
+  {
+   "id": "decrire-image",
+   "title": "Décrire une image"
+  }
+ ]
+}

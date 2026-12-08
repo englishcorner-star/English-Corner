@@ -1,0 +1,145 @@
+{
+ "id": "son-u",
+ "title": "Tous les sons de la lettre U",
+ "rubric": "sound",
+ "folder": "voyelles",
+ "group": "Les voyelles",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "U ne se prononce presque jamais « u » à la française : découvre ses vrais sons.",
+ "sub": "La lettre U",
+ "tables": [
+  {
+   "head": [
+    "Son",
+    "Quand ?",
+    "Exemples (clique pour écouter)"
+   ],
+   "rows": [
+    [
+     "/ʌ/ (« a » bref et sourd)",
+     "U + consonne (syllabe fermée)",
+     "cup /kʌp/, sun /sʌn/, bus /bʌs/, but /bʌt/, lunch /lʌntʃ/"
+    ],
+    [
+     "/juː/ (« iou »)",
+     "U + consonne + E muet ; U en syllabe ouverte ; EW, UE",
+     "use /juːz/, cute /kjuːt/, music /ˈmjuːzɪk/, student /ˈstjuːdnt/, few /fjuː/"
+    ],
+    [
+     "/uː/ (ou long)",
+     "après R, L, J, CH : le « i » de /juː/ disparaît",
+     "rule /ruːl/, blue /bluː/, June /dʒuːn/, true /truː/, flute /fluːt/"
+    ],
+    [
+     "/ʊ/ (ou court)",
+     "quelques mots en U + LL, SH, T",
+     "put /pʊt/, push /pʊʃ/, full /fʊl/, pull /pʊl/, sugar /ˈʃʊɡə/"
+    ],
+    [
+     "/ɜː/ (« eu » long)",
+     "UR",
+     "turn /tɜːn/, nurse /nɜːs/, Thursday /ˈθɜːzdeɪ/, church /tʃɜːtʃ/"
+    ],
+    [
+     "/ə/ (schwa)",
+     "U dans une syllabe non accentuée",
+     "support /səˈpɔːt/, success /səkˈses/, autumn /ˈɔːtəm/"
+    ],
+    [
+     "/ɪ/ ou /e/",
+     "exceptions",
+     "busy /ˈbɪzi/, business /ˈbɪznəs/, bury /ˈberi/"
+    ],
+    [
+     "muet",
+     "U après G (il garde le G « dur »)",
+     "guitar /ɡɪˈtɑː/, guess /ɡes/, build /bɪld/"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Les sons de U",
+   "say": [
+    2
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Le « u » français (lune) n'existe PAS en anglais. Les élèves qui disent « buss » pour bus ou « mioujic » pour music francisent : bus = /bʌs/ (« beuss »), music = /ˈmjuːzɪk/.",
+  "U + consonne + E muet donne « iou » : use, cute, huge, tube, computer.",
+  "Attention : put /pʊt/ et but /bʌt/ ne riment pas !",
+  "Clique sur 🔊 pour écouter les exemples. Répète chaque mot à voix haute, en exagérant le son au début."
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "« Bus » se prononce…",
+     "options": [
+      "/bʌs/",
+      "/bus/ comme en français"
+     ],
+     "answer": 0,
+     "why": "U fermé → /ʌ/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Quel mot contient le son /juː/ ?",
+     "options": [
+      "cut",
+      "cute"
+     ],
+     "answer": 1,
+     "why": "U + consonne + E muet.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Quel mot contient le son /ʊ/ ?",
+     "options": [
+      "put",
+      "but"
+     ],
+     "answer": 0,
+     "why": "Put /pʊt/, but /bʌt/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Le U de « guitar » est…",
+     "options": [
+      "prononcé",
+      "muet"
+     ],
+     "answer": 1,
+     "why": "Après G, U est muet.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-courtes-longues",
+   "title": "Courtes, longues et diphtongues"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}

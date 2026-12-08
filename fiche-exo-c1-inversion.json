@@ -1,0 +1,159 @@
+{
+ "id": "exo-c1-inversion",
+ "title": "L'inversion après une expression négative",
+ "rubric": "practice",
+ "folder": "c1",
+ "group": "Niveau C1",
+ "level": "C1",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "En début de phrase, never, rarely, seldom, hardly… when, no sooner… than, not only… but also, under no circumstances, little, only then… entraînent l'inversion auxiliaire + sujet (comme une question).",
+  "Style soutenu, écrit ou oratoire. Never have I seen such a thing."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Never ___ such a beautiful view.",
+     "options": [
+      "I have seen",
+      "have I seen"
+     ],
+     "answer": 1,
+     "why": "Inversion.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Hardly ___ arrived when it started to rain.",
+     "options": [
+      "had we",
+      "we had"
+     ],
+     "answer": 0,
+     "why": "Hardly had + sujet… when.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Not only ___ late, but he also forgot the tickets.",
+     "options": [
+      "he was",
+      "was he"
+     ],
+     "answer": 1,
+     "why": "Not only + inversion.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Under no circumstances ___ open this door.",
+     "options": [
+      "you should",
+      "should you"
+     ],
+     "answer": 1,
+     "why": "Inversion.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "No sooner had she left ___ the phone rang.",
+     "options": [
+      "when",
+      "than"
+     ],
+     "answer": 1,
+     "why": "No sooner… than.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Little ___ that his life was about to change.",
+     "options": [
+      "did he know",
+      "he knew"
+     ],
+     "answer": 0,
+     "why": "Little + did + sujet + base.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "Rarely ",
+     "verb": "do / I",
+     "after": " see him smile.",
+     "answers": [
+      "do I"
+     ],
+     "why": "Rarely + do + sujet.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "Only then ",
+     "verb": "she / realise",
+     "after": " her mistake.",
+     "answers": [
+      "did she realise",
+      "did she realize"
+     ],
+     "why": "Prétérit : did + sujet + base verbale.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "Seldom ",
+     "verb": "have / we",
+     "after": " experienced such a storm.",
+     "answers": [
+      "have we"
+     ],
+     "why": "Inversion avec have.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "Not until the end of the film ",
+     "verb": "I / understand",
+     "after": " the plot.",
+     "answers": [
+      "did I understand"
+     ],
+     "why": "Not until… + inversion.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "relatives",
+   "title": "Phrases complexes"
+  }
+ ]
+}

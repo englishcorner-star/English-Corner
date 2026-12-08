@@ -1,0 +1,133 @@
+{
+ "id": "err-s-3e-personne",
+ "title": "Le -s de la 3e personne",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 6 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "She live in London. He don't like it."
+    ],
+    [
+     "✓ Juste",
+     "She lives in London. He doesn't like it."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "My brother plays…"
+    ],
+    [
+     "Does she play…? / She doesn't play…"
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "Au présent simple, he, she, it (et tout nom singulier : my mother, the dog) imposent un -s au verbe. À la négation et à la question, ce -s passe sur does, et le verbe revient à la base verbale.",
+  "Repère le sujet : he, she, it ou un nom singulier (my mum, the school, Tom) = -s au verbe.",
+  "Moyen mnémotechnique : « He, she, it, le -s est là ! »",
+  "Mais attention : après does / doesn't et après un modal (can, must…), pas de -s."
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "My best friend ___ in Cork.",
+     "options": [
+      "live",
+      "lives"
+     ],
+     "answer": 1,
+     "why": "My best friend = he / she : lives.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "He ___ like horror films.",
+     "options": [
+      "don't",
+      "doesn't"
+     ],
+     "answer": 1,
+     "why": "3e personne : doesn't.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "My father",
+      "work",
+      "in a bank."
+     ],
+     "error": 1,
+     "fix": "My father works in a bank.",
+     "why": "My father = he : works.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    },
+    {
+     "tokens": [
+      "Does",
+      "she",
+      "speaks",
+      "French?"
+     ],
+     "error": 2,
+     "fix": "Does she speak French?",
+     "why": "Après does : base verbale.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "Au présent simple, he, she, it (et tout nom singulier : my mother, the dog) imposent un -s au verbe. À la négation et à la question, ce -s passe sur does, et le verbe revient à la base verbale."
+}

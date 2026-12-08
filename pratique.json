@@ -1,0 +1,599 @@
+{
+ "status": "a_valider",
+ "sets": [
+  {
+   "id": "voyelles",
+   "title": "Voyelles courtes et longues",
+   "level": "A1–B1",
+   "kw": [
+    "ship",
+    "sheep",
+    "voyelles"
+   ],
+   "desc": "Des paires de mots qui ne diffèrent que par la voyelle. Exagère la différence !",
+   "items": [
+    {
+     "text": "ship — sheep",
+     "ipa": "/ʃɪp/ — /ʃiːp/",
+     "tip": "Ship : bouche détendue. Sheep : souris et allonge."
+    },
+    {
+     "text": "live — leave",
+     "ipa": "/lɪv/ — /liːv/",
+     "tip": ""
+    },
+    {
+     "text": "full — fool",
+     "ipa": "/fʊl/ — /fuːl/",
+     "tip": ""
+    },
+    {
+     "text": "cat — cart",
+     "ipa": "/kæt/ — /kɑːt/",
+     "tip": ""
+    },
+    {
+     "text": "hot — heart",
+     "ipa": "/hɒt/ — /hɑːt/",
+     "tip": ""
+    },
+    {
+     "text": "bed — bird",
+     "ipa": "/bed/ — /bɜːd/",
+     "tip": ""
+    },
+    {
+     "text": "cup — cap",
+     "ipa": "/kʌp/ — /kæp/",
+     "tip": ""
+    },
+    {
+     "text": "The sheep is on the ship.",
+     "ipa": "/ðə ˈʃiːp ɪz ɒn ðə ˈʃɪp/",
+     "tip": ""
+    },
+    {
+     "text": "Please sit in this seat.",
+     "ipa": "/pliːz ˈsɪt ɪn ðɪs ˈsiːt/",
+     "tip": ""
+    },
+    {
+     "text": "Look at the full pool!",
+     "ipa": "/ˈlʊk ət ðə ˈfʊl ˈpuːl/",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "diphtongues",
+   "title": "Les diphtongues",
+   "level": "A1–B1",
+   "kw": [
+    "diphtongue",
+    "go",
+    "day"
+   ],
+   "desc": "Fais glisser le son : ce ne sont pas des voyelles simples.",
+   "items": [
+    {
+     "text": "go",
+     "ipa": "/ɡəʊ/",
+     "tip": "« geou », pas « go »."
+    },
+    {
+     "text": "day",
+     "ipa": "/deɪ/",
+     "tip": "« déï », pas « dé »."
+    },
+    {
+     "text": "my",
+     "ipa": "/maɪ/",
+     "tip": ""
+    },
+    {
+     "text": "now",
+     "ipa": "/naʊ/",
+     "tip": ""
+    },
+    {
+     "text": "boy",
+     "ipa": "/bɔɪ/",
+     "tip": ""
+    },
+    {
+     "text": "hair",
+     "ipa": "/heə/",
+     "tip": ""
+    },
+    {
+     "text": "Go home slowly.",
+     "ipa": "/ˈɡəʊ ˈhəʊm ˈsləʊli/",
+     "tip": ""
+    },
+    {
+     "text": "I like my bike.",
+     "ipa": "/aɪ ˈlaɪk maɪ ˈbaɪk/",
+     "tip": ""
+    },
+    {
+     "text": "Today is a great day!",
+     "ipa": "/təˈdeɪ ɪz ə ˈɡreɪt ˈdeɪ/",
+     "tip": ""
+    },
+    {
+     "text": "How about now?",
+     "ipa": "/ˈhaʊ əbaʊt ˈnaʊ/",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "th",
+   "title": "Le TH",
+   "level": "A1–B1",
+   "kw": [
+    "th",
+    "think",
+    "the"
+   ],
+   "desc": "Le bout de la langue entre les dents ! Vérifie dans un miroir.",
+   "items": [
+    {
+     "text": "think",
+     "ipa": "/θɪŋk/",
+     "tip": "Souffle : /θ/."
+    },
+    {
+     "text": "three",
+     "ipa": "/θriː/",
+     "tip": ""
+    },
+    {
+     "text": "thank you",
+     "ipa": "/ˈθæŋk juː/",
+     "tip": ""
+    },
+    {
+     "text": "the",
+     "ipa": "/ðə/",
+     "tip": "Fais vibrer : /ð/."
+    },
+    {
+     "text": "this",
+     "ipa": "/ðɪs/",
+     "tip": ""
+    },
+    {
+     "text": "mother",
+     "ipa": "/ˈmʌðə/",
+     "tip": ""
+    },
+    {
+     "text": "Thursday",
+     "ipa": "/ˈθɜːzdeɪ/",
+     "tip": ""
+    },
+    {
+     "text": "I think this is the thing.",
+     "ipa": "/aɪ ˈθɪŋk ðɪs ɪz ðə ˈθɪŋ/",
+     "tip": ""
+    },
+    {
+     "text": "My brother has three thousand things.",
+     "ipa": "/maɪ ˈbrʌðə həz ˈθriː ˈθaʊznd ˈθɪŋz/",
+     "tip": ""
+    },
+    {
+     "text": "They thanked their father on Thursday.",
+     "ipa": "/ðeɪ ˈθæŋkt ðeə ˈfɑːðə ɒn ˈθɜːzdeɪ/",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "ed",
+   "title": "Le -ED du prétérit",
+   "level": "A1–B1",
+   "kw": [
+    "-ed",
+    "prétérit"
+   ],
+   "desc": "/t/, /d/ ou /ɪd/ : n'ajoute une syllabe qu'après T ou D !",
+   "items": [
+    {
+     "text": "worked",
+     "ipa": "/wɜːkt/",
+     "tip": "Une seule syllabe."
+    },
+    {
+     "text": "played",
+     "ipa": "/pleɪd/",
+     "tip": ""
+    },
+    {
+     "text": "wanted",
+     "ipa": "/ˈwɒntɪd/",
+     "tip": "Deux syllabes."
+    },
+    {
+     "text": "watched",
+     "ipa": "/wɒtʃt/",
+     "tip": ""
+    },
+    {
+     "text": "lived",
+     "ipa": "/lɪvd/",
+     "tip": ""
+    },
+    {
+     "text": "decided",
+     "ipa": "/dɪˈsaɪdɪd/",
+     "tip": ""
+    },
+    {
+     "text": "laughed",
+     "ipa": "/lɑːft/",
+     "tip": ""
+    },
+    {
+     "text": "I worked and played all day.",
+     "ipa": "/aɪ ˈwɜːkt ən ˈpleɪd ɔːl ˈdeɪ/",
+     "tip": ""
+    },
+    {
+     "text": "She wanted to visit Rome, so she booked a flight.",
+     "ipa": "/ʃi ˈwɒntɪd tə ˈvɪzɪt ˈrəʊm səʊ ʃi ˈbʊkt ə ˈflaɪt/",
+     "tip": ""
+    },
+    {
+     "text": "We watched a film and laughed a lot.",
+     "ipa": "/wi ˈwɒtʃt ə ˈfɪlm ən ˈlɑːft ə ˈlɒt/",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "h-r",
+   "title": "Le H et le R",
+   "level": "A1–B1",
+   "kw": [
+    "h",
+    "r",
+    "aspiré"
+   ],
+   "desc": "Souffle le H, et ne racle pas le R.",
+   "items": [
+    {
+     "text": "happy",
+     "ipa": "/ˈhæpi/",
+     "tip": ""
+    },
+    {
+     "text": "house",
+     "ipa": "/haʊs/",
+     "tip": ""
+    },
+    {
+     "text": "hello",
+     "ipa": "/həˈləʊ/",
+     "tip": ""
+    },
+    {
+     "text": "red",
+     "ipa": "/red/",
+     "tip": ""
+    },
+    {
+     "text": "very",
+     "ipa": "/ˈveri/",
+     "tip": ""
+    },
+    {
+     "text": "sorry",
+     "ipa": "/ˈsɒri/",
+     "tip": ""
+    },
+    {
+     "text": "Harry has a horrible headache.",
+     "ipa": "/ˈhæri həz ə ˈhɒrəbl ˈhedeɪk/",
+     "tip": ""
+    },
+    {
+     "text": "How are you? Very happy, thanks!",
+     "ipa": "/ˈhaʊ ə juː ˈveri ˈhæpi ˈθæŋks/",
+     "tip": ""
+    },
+    {
+     "text": "The red rose is really pretty.",
+     "ipa": "/ðə ˈred ˈrəʊz ɪz ˈrɪəli ˈprɪti/",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "schwa",
+   "title": "Le schwa et les formes faibles",
+   "level": "A2–B1",
+   "kw": [
+    "schwa",
+    "formes faibles"
+   ],
+   "desc": "Réduis les petits mots : seuls les mots importants sont forts.",
+   "items": [
+    {
+     "text": "banana",
+     "ipa": "/bəˈnɑːnə/",
+     "tip": ""
+    },
+    {
+     "text": "about",
+     "ipa": "/əˈbaʊt/",
+     "tip": ""
+    },
+    {
+     "text": "doctor",
+     "ipa": "/ˈdɒktə/",
+     "tip": ""
+    },
+    {
+     "text": "a cup of tea",
+     "ipa": "/ə ˈkʌp əv ˈtiː/",
+     "tip": ""
+    },
+    {
+     "text": "fish and chips",
+     "ipa": "/ˈfɪʃ ən ˈtʃɪps/",
+     "tip": ""
+    },
+    {
+     "text": "I want to go to the cinema.",
+     "ipa": "/aɪ ˈwɒnt tə ˈɡəʊ tə ðə ˈsɪnəmə/",
+     "tip": ""
+    },
+    {
+     "text": "Can you give me a glass of water?",
+     "ipa": "/kən ju ˈɡɪv mi ə ˈɡlɑːs əv ˈwɔːtə/",
+     "tip": ""
+    },
+    {
+     "text": "It was a lot of fun.",
+     "ipa": "/ɪt wəz ə ˈlɒt əv ˈfʌn/",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "accent",
+   "title": "L'accent tonique",
+   "level": "A2–B2",
+   "kw": [
+    "accent tonique",
+    "stress"
+   ],
+   "desc": "Écoute quelle syllabe est forte, puis exagère-la.",
+   "items": [
+    {
+     "text": "photograph",
+     "ipa": "/ˈfəʊtəɡrɑːf/",
+     "tip": "PHO-to-graph"
+    },
+    {
+     "text": "photography",
+     "ipa": "/fəˈtɒɡrəfi/",
+     "tip": "pho-TO-gra-phy"
+    },
+    {
+     "text": "photographic",
+     "ipa": "/ˌfəʊtəˈɡræfɪk/",
+     "tip": "pho-to-GRA-phic"
+    },
+    {
+     "text": "information",
+     "ipa": "/ˌɪnfəˈmeɪʃn/",
+     "tip": "in-for-MA-tion"
+    },
+    {
+     "text": "economy",
+     "ipa": "/ɪˈkɒnəmi/",
+     "tip": ""
+    },
+    {
+     "text": "economic",
+     "ipa": "/ˌiːkəˈnɒmɪk/",
+     "tip": ""
+    },
+    {
+     "text": "comfortable",
+     "ipa": "/ˈkʌmftəbl/",
+     "tip": ""
+    },
+    {
+     "text": "develop",
+     "ipa": "/dɪˈveləp/",
+     "tip": ""
+    },
+    {
+     "text": "pollution",
+     "ipa": "/pəˈluːʃn/",
+     "tip": ""
+    },
+    {
+     "text": "electricity",
+     "ipa": "/ɪˌlekˈtrɪsəti/",
+     "tip": ""
+    },
+    {
+     "text": "Pollution is a political problem.",
+     "ipa": "/pəˈluːʃn ɪz ə pəˈlɪtɪkl ˈprɒbləm/",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "pieges",
+   "title": "Les mots pièges",
+   "level": "A2–B1",
+   "kw": [
+    "mots pièges"
+   ],
+   "desc": "Ces mots sont souvent francisés : écoute bien avant de répéter.",
+   "items": [
+    {
+     "text": "Wednesday",
+     "ipa": "/ˈwenzdeɪ/",
+     "tip": ""
+    },
+    {
+     "text": "comfortable",
+     "ipa": "/ˈkʌmftəbl/",
+     "tip": ""
+    },
+    {
+     "text": "vegetable",
+     "ipa": "/ˈvedʒtəbl/",
+     "tip": ""
+    },
+    {
+     "text": "chocolate",
+     "ipa": "/ˈtʃɒklət/",
+     "tip": ""
+    },
+    {
+     "text": "island",
+     "ipa": "/ˈaɪlənd/",
+     "tip": ""
+    },
+    {
+     "text": "recipe",
+     "ipa": "/ˈresəpi/",
+     "tip": ""
+    },
+    {
+     "text": "clothes",
+     "ipa": "/kləʊðz/",
+     "tip": ""
+    },
+    {
+     "text": "hotel",
+     "ipa": "/həʊˈtel/",
+     "tip": ""
+    },
+    {
+     "text": "important",
+     "ipa": "/ɪmˈpɔːtnt/",
+     "tip": ""
+    },
+    {
+     "text": "interesting",
+     "ipa": "/ˈɪntrəstɪŋ/",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "title": "Phrases du quotidien",
+   "level": "A1–B1",
+   "kw": [
+    "phrases",
+    "quotidien",
+    "conversation"
+   ],
+   "desc": "Des phrases entières : copie la mélodie, pas seulement les mots.",
+   "items": [
+    {
+     "text": "How are you doing today?",
+     "ipa": "/ˈhaʊ ə ju ˈduːɪŋ təˈdeɪ/",
+     "tip": ""
+    },
+    {
+     "text": "Could you help me, please?",
+     "ipa": "/kʊd ju ˈhelp mi ˈpliːz/",
+     "tip": ""
+    },
+    {
+     "text": "Nice to meet you.",
+     "ipa": "/ˈnaɪs tə ˈmiːt juː/",
+     "tip": ""
+    },
+    {
+     "text": "I'm looking forward to the weekend.",
+     "ipa": "/aɪm ˈlʊkɪŋ ˈfɔːwəd tə ðə ˌwiːkˈend/",
+     "tip": ""
+    },
+    {
+     "text": "What do you think about it?",
+     "ipa": "/ˈwɒt də ju ˈθɪŋk əbaʊt ɪt/",
+     "tip": ""
+    },
+    {
+     "text": "Sorry, I didn't catch that.",
+     "ipa": "/ˈsɒri aɪ ˈdɪdnt ˈkætʃ ðæt/",
+     "tip": ""
+    },
+    {
+     "text": "Where are you from?",
+     "ipa": "/ˈweər ə ju ˈfrɒm/",
+     "tip": ""
+    },
+    {
+     "text": "I'd like a glass of water, please.",
+     "ipa": "/aɪd ˈlaɪk ə ˈɡlɑːs əv ˈwɔːtə ˈpliːz/",
+     "tip": ""
+    },
+    {
+     "text": "Can I ask you a question?",
+     "ipa": "/kən aɪ ˈɑːsk ju ə ˈkwestʃən/",
+     "tip": ""
+    },
+    {
+     "text": "In my opinion, it's a very good idea.",
+     "ipa": "/ɪn ˈmaɪ əˈpɪnjən ɪts ə ˈveri ˈɡʊd aɪˈdɪə/",
+     "tip": ""
+    }
+   ]
+  },
+  {
+   "id": "virelangues",
+   "title": "Virelangues (tongue twisters)",
+   "level": "B1–B2",
+   "kw": [
+    "virelangues",
+    "tongue twisters"
+   ],
+   "desc": "Commence lentement, puis accélère. Le défi des pros !",
+   "items": [
+    {
+     "text": "She sells seashells by the seashore.",
+     "ipa": "/ʃi ˈselz ˈsiːʃelz baɪ ðə ˈsiːʃɔː/",
+     "tip": "/ʃ/ et /s/."
+    },
+    {
+     "text": "Red lorry, yellow lorry.",
+     "ipa": "/ˈred ˈlɒri ˈjeləʊ ˈlɒri/",
+     "tip": "/r/ et /l/."
+    },
+    {
+     "text": "Three free throws.",
+     "ipa": "/ˈθriː ˈfriː ˈθrəʊz/",
+     "tip": "/θ/ et /f/."
+    },
+    {
+     "text": "Which witch is which?",
+     "ipa": "/ˈwɪtʃ ˈwɪtʃ ɪz ˈwɪtʃ/",
+     "tip": ""
+    },
+    {
+     "text": "A big black bug bit a big black bear.",
+     "ipa": "/ə ˈbɪɡ ˈblæk ˈbʌɡ ˈbɪt ə ˈbɪɡ ˈblæk ˈbeə/",
+     "tip": ""
+    },
+    {
+     "text": "How can a clam cram in a clean cream can?",
+     "ipa": "/ˈhaʊ kən ə ˈklæm ˈkræm ɪn ə ˈkliːn ˈkriːm ˈkæn/",
+     "tip": ""
+    }
+   ]
+  }
+ ]
+}

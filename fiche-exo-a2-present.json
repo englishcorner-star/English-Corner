@@ -1,0 +1,173 @@
+{
+ "id": "exo-a2-present",
+ "title": "Present simple ou présent BE + ING ?",
+ "rubric": "practice",
+ "folder": "a2",
+ "group": "Niveau A2",
+ "level": "A2",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Present simple : habitudes, vérités générales, goûts (every day, usually, always). He plays tennis every Sunday.",
+  "BE + ING : action en cours maintenant (now, at the moment, look!). He is playing tennis now."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Listen! The baby ___.",
+     "options": [
+      "cries",
+      "is crying"
+     ],
+     "answer": 1,
+     "why": "Listen! → action en cours.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "My dad ___ in a bank.",
+     "options": [
+      "works",
+      "is working"
+     ],
+     "answer": 0,
+     "why": "Situation habituelle.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "We ___ to the cinema every Friday.",
+     "options": [
+      "go",
+      "are going"
+     ],
+     "answer": 0,
+     "why": "Every Friday → habitude.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "What ___ you ___ at the moment?",
+     "options": [
+      "do / do",
+      "are / doing"
+     ],
+     "answer": 1,
+     "why": "At the moment → BE + ING.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Water ___ at 100 degrees.",
+     "options": [
+      "boils",
+      "is boiling"
+     ],
+     "answer": 0,
+     "why": "Vérité générale.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "She ___ chocolate.",
+     "options": [
+      "loves",
+      "is loving"
+     ],
+     "answer": 0,
+     "why": "Verbe de goût : present simple.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "Look! It ",
+     "verb": "snow",
+     "after": ".",
+     "answers": [
+      "is snowing",
+      "'s snowing"
+     ],
+     "why": "Look! → BE + ING.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "I usually ",
+     "verb": "get up",
+     "after": " at 7.",
+     "answers": [
+      "get up"
+     ],
+     "why": "Usually → present simple.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "Tom ",
+     "verb": "not / watch",
+     "after": " TV now, he is reading.",
+     "answers": [
+      "isn't watching",
+      "is not watching"
+     ],
+     "why": "Négation BE + ING.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "your sister / speak",
+     "after": " Spanish?",
+     "answers": [
+      "Does your sister speak"
+     ],
+     "why": "Question au present simple : does.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "They ",
+     "verb": "have",
+     "after": " lunch right now.",
+     "answers": [
+      "are having",
+      "'re having"
+     ],
+     "why": "Right now → BE + ING.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "present-simple-be-ing",
+   "title": "Present simple et BE + ING"
+  }
+ ]
+}

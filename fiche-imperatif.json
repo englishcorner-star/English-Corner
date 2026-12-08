@@ -1,0 +1,187 @@
+{
+ "id": "imperatif",
+ "title": "L'impératif",
+ "rubric": "toolbox",
+ "folder": "phrase",
+ "group": "La phrase",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Donner un ordre, un conseil, une consigne ou une invitation.",
+ "sub": "Types de phrases",
+ "tables": [
+  {
+   "head": [
+    "Forme",
+    "Construction",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "Affirmatif",
+     "base verbale",
+     "Open your books."
+    ],
+    [
+     "Négatif",
+     "don't + base verbale",
+     "Don't touch that!"
+    ],
+    [
+     "Avec nous",
+     "let's + base verbale",
+     "Let's go!"
+    ],
+    [
+     "Avec nous, négatif",
+     "let's not + base verbale",
+     "Let's not argue."
+    ],
+    [
+     "Insistance",
+     "do + base verbale",
+     "Do sit down! (Asseyez-vous donc !)"
+    ],
+    [
+     "Plus poli",
+     "please + impératif / impératif + please",
+     "Please be quiet. / Wait here, please."
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "Former l'impératif"
+  }
+ ],
+ "tablesTitle": "Le tableau à retenir",
+ "tip": [
+  "L'impératif n'a pas de sujet : Listen! (et non You listen!).",
+  "Même avec BE, la négation se fait avec don't : Don't be late!",
+  "Un impératif seul peut sembler brusque : ajoute please ou passe à Could you…? pour être poli."
+ ],
+ "mistakes": [
+  {
+   "wrong": "Not touch!",
+   "right": "Don't touch!",
+   "rule": "Négation : don't + base verbale."
+  },
+  {
+   "wrong": "Don't be worry.",
+   "right": "Don't worry.",
+   "rule": "Worry est un verbe : pas de be."
+  }
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "___ late tomorrow!",
+     "options": [
+      "Not be",
+      "Don't be",
+      "Be not"
+     ],
+     "answer": 1,
+     "why": "Don't + be.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "___ go to the beach this weekend!",
+     "options": [
+      "Let's",
+      "Let",
+      "Let us to"
+     ],
+     "answer": 0,
+     "why": "Proposition : let's + base verbale.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Which is more polite?",
+     "options": [
+      "Give me the salt.",
+      "Could you pass me the salt, please?"
+     ],
+     "answer": 1,
+     "why": "Une demande polie avec could.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "",
+     "verb": "ne pas oublier",
+     "after": " your homework!",
+     "answers": [
+      "Don't forget",
+      "Do not forget"
+     ],
+     "why": "Don't + base verbale.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "fermer",
+     "after": " the window, please.",
+     "answers": [
+      "Close",
+      "Shut"
+     ],
+     "why": "Impératif : base verbale.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "You",
+      "listen",
+      "to me",
+      "carefully!"
+     ],
+     "error": 0,
+     "fix": "Listen to me carefully!",
+     "why": "Pas de sujet à l'impératif.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "modaux",
+   "title": "Les modaux"
+  },
+  {
+   "id": "politesse",
+   "title": "Exprimer la politesse"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "conversion",
+ "title": "La conversion (an email → to email)",
+ "rubric": "toolbox",
+ "folder": "formation",
+ "group": "Formation des mots",
+ "level": "B1",
+ "status": "a_valider",
+ "goal": "Comprendre qu'un même mot peut être nom ou verbe sans changer de forme.",
+ "sub": "Conversion et orthographe",
+ "tables": [
+  {
+   "head": [
+    "Nom",
+    "Verbe",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "an email",
+     "to email",
+     "I'll email you tomorrow."
+    ],
+    [
+     "a text",
+     "to text",
+     "Text me when you arrive."
+    ],
+    [
+     "Google",
+     "to google",
+     "Google it!"
+    ],
+    [
+     "a book",
+     "to book",
+     "I booked a table."
+    ],
+    [
+     "a phone",
+     "to phone",
+     "Phone your mum."
+    ],
+    [
+     "water",
+     "to water",
+     "Water the plants."
+    ],
+    [
+     "a face",
+     "to face",
+     "We face a problem."
+    ],
+    [
+     "a run / a walk",
+     "to run / to walk",
+     "Let's go for a walk."
+    ],
+    [
+     "a drink",
+     "to drink",
+     "Do you want a drink?"
+    ],
+    [
+     "a design",
+     "to design",
+     "She designs clothes."
+    ],
+    [
+     "a change",
+     "to change",
+     "Things change."
+    ],
+    [
+     "a hand",
+     "to hand",
+     "Hand me the salt."
+    ]
+   ],
+   "en": [
+    0,
+    1,
+    2
+   ],
+   "title": "Nom ou verbe ?"
+  },
+  {
+   "head": [
+    "Accent sur la 1re syllabe = nom",
+    "Accent sur la 2e syllabe = verbe"
+   ],
+   "rows": [
+    [
+     "a REcord (un disque, un record)",
+     "to reCORD (enregistrer)"
+    ],
+    [
+     "a PREsent (un cadeau)",
+     "to preSENT (présenter)"
+    ],
+    [
+     "an OBject (un objet)",
+     "to obJECT (objecter)"
+    ],
+    [
+     "an INcrease (une hausse)",
+     "to inCREASE (augmenter)"
+    ],
+    [
+     "an EXport",
+     "to exPORT"
+    ]
+   ],
+   "en": [
+    0,
+    1
+   ],
+   "title": "Attention à l'accent tonique !"
+  }
+ ],
+ "tablesTitle": "Les tableaux à retenir",
+ "tip": [
+  "C'est la PLACE du mot dans la phrase qui indique sa nature : après a / the → nom ; après un sujet ou to → verbe.",
+  "L'anglais crée sans cesse de nouveaux verbes ainsi (to google, to zoom, to friend) : c'est très vivant !",
+  "Pour certains mots de deux syllabes, l'accent change : REcord (nom) / reCORD (verbe)."
+ ],
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "Dans « I'll text you », text est :",
+     "options": [
+      "un nom",
+      "un verbe"
+     ],
+     "answer": 1,
+     "why": "Après le sujet : verbe.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Dans « She gave me a present », present se prononce :",
+     "options": [
+      "PREsent",
+      "preSENT"
+     ],
+     "answer": 0,
+     "why": "Nom : accent sur la 1re syllabe.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "Arroser les plantes :",
+     "options": [
+      "water the plants",
+      "make water the plants"
+     ],
+     "answer": 0,
+     "why": "Water = verbe.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "Can you ",
+     "verb": "envoyer un email",
+     "after": " me the document?",
+     "answers": [
+      "email"
+     ],
+     "why": "To email.",
+     "hints": [
+      "Relis la règle de la fiche."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "familles-mots",
+   "title": "Les familles de mots"
+  },
+  {
+   "id": "form-verbes",
+   "title": "Former des verbes"
+  }
+ ]
+}

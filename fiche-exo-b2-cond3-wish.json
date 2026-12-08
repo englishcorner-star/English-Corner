@@ -1,0 +1,165 @@
+{
+ "id": "exo-b2-cond3-wish",
+ "title": "Conditionnel 3, conditionnels mixtes et wish",
+ "rubric": "practice",
+ "folder": "b2",
+ "group": "Niveau B2",
+ "level": "B2",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Type 3 (irréel du passé) : If + past perfect, would have + participe passé.",
+  "Mixte : If + past perfect, would + base verbale (conséquence présente).",
+  "Wish + prétérit (regret présent) ; wish + past perfect (regret passé)."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "If I had known, I ___ you.",
+     "options": [
+      "would tell",
+      "would have told"
+     ],
+     "answer": 1,
+     "why": "Type 3.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "If she ___ harder, she would have passed.",
+     "options": [
+      "worked",
+      "had worked"
+     ],
+     "answer": 1,
+     "why": "If + past perfect.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "If I had taken the job, I ___ in London now.",
+     "options": [
+      "would live",
+      "would have lived"
+     ],
+     "answer": 0,
+     "why": "Mixte : conséquence présente.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I wish I ___ taller.",
+     "options": [
+      "am",
+      "were"
+     ],
+     "answer": 1,
+     "why": "Wish + prétérit.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "I wish I ___ that. I'm sorry.",
+     "options": [
+      "didn't say",
+      "hadn't said"
+     ],
+     "answer": 1,
+     "why": "Regret passé.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "If only you ___ here now!",
+     "options": [
+      "were",
+      "had been"
+     ],
+     "answer": 0,
+     "why": "Souhait présent.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "If we ",
+     "verb": "leave",
+     "after": " earlier, we wouldn't have missed the plane.",
+     "answers": [
+      "had left"
+     ],
+     "why": "Type 3.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "She ",
+     "verb": "come",
+     "after": " if you had invited her.",
+     "answers": [
+      "would have come",
+      "'d have come"
+     ],
+     "why": "Type 3.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "I wish I ",
+     "verb": "can",
+     "after": " play the piano.",
+     "answers": [
+      "could"
+     ],
+     "why": "Wish + prétérit.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "I wish I ",
+     "verb": "not / eat",
+     "after": " so much last night.",
+     "answers": [
+      "hadn't eaten",
+      "had not eaten"
+     ],
+     "why": "Regret passé.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "conditionnels",
+   "title": "Les conditionnels"
+  },
+  {
+   "id": "regrets",
+   "title": "Exprimer des regrets"
+  }
+ ]
+}

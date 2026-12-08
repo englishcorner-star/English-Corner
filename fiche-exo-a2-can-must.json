@@ -1,0 +1,175 @@
+{
+ "id": "exo-a2-can-must",
+ "title": "Can, must, have to, mustn't, don't have to",
+ "rubric": "practice",
+ "folder": "a2",
+ "group": "Niveau A2",
+ "level": "A2",
+ "status": "a_valider",
+ "goal": "Entraîne-toi sur ce point de grammaire : d'abord tu choisis, ensuite tu complètes. Chaque réponse est expliquée.",
+ "tip": [
+  "Can : capacité ou permission. Must / have to : obligation. Mustn't : interdiction. Don't have to : pas obligatoire.",
+  "Après un modal : base verbale, sans to."
+ ],
+ "tipTitle": "Rappel de la règle",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "I ___ swim. I learnt when I was six.",
+     "options": [
+      "can",
+      "must"
+     ],
+     "answer": 0,
+     "why": "Capacité.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "You ___ smoke in the classroom. It's forbidden!",
+     "options": [
+      "mustn't",
+      "don't have to"
+     ],
+     "answer": 0,
+     "why": "Interdiction.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "It's Sunday. I ___ get up early.",
+     "options": [
+      "mustn't",
+      "don't have to"
+     ],
+     "answer": 1,
+     "why": "Pas obligatoire.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "Students ___ wear a uniform in many British schools.",
+     "options": [
+      "have to",
+      "can't"
+     ],
+     "answer": 0,
+     "why": "Règle : have to.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "___ I open the window?",
+     "options": [
+      "Can",
+      "Must"
+     ],
+     "answer": 0,
+     "why": "Permission.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    },
+    {
+     "q": "She can ___ three languages.",
+     "options": [
+      "speak",
+      "to speak",
+      "speaks"
+     ],
+     "answer": 0,
+     "why": "Modal + base verbale.",
+     "hints": [
+      "Relis le rappel de la règle en haut de la page."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Apply",
+   "title": "Complète la phrase",
+   "type": "gap",
+   "intro": "L'indication entre parenthèses t'aide.",
+   "items": [
+    {
+     "before": "You ",
+     "verb": "devoir",
+     "after": " wear a helmet on a bike.",
+     "answers": [
+      "must",
+      "have to"
+     ],
+     "why": "Obligation.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "He ",
+     "verb": "ne pas savoir",
+     "after": " drive yet.",
+     "answers": [
+      "can't",
+      "cannot"
+     ],
+     "why": "Incapacité.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "We ",
+     "verb": "ne pas être obligés",
+     "after": " pay, it's free!",
+     "answers": [
+      "don't have to"
+     ],
+     "why": "Absence d'obligation.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "You ",
+     "verb": "ne pas devoir",
+     "after": " touch the paintings in the museum.",
+     "answers": [
+      "mustn't",
+      "must not"
+     ],
+     "why": "Interdiction.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    },
+    {
+     "before": "",
+     "verb": "pouvoir",
+     "after": " you help me, please?",
+     "answers": [
+      "Can",
+      "Could"
+     ],
+     "why": "Demande.",
+     "hints": [
+      "Relis le rappel de la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "modaux",
+   "title": "Les modaux"
+  }
+ ]
+}

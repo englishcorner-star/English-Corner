@@ -1,0 +1,119 @@
+{
+ "id": "err-age",
+ "title": "Dire son âge",
+ "rubric": "toolbox",
+ "folder": "erreurs",
+ "group": "Erreurs fréquentes",
+ "level": "A1",
+ "status": "a_valider",
+ "goal": "Erreur fréquente n° 8 — comprendre pourquoi on la fait, et comment ne plus jamais la faire.",
+ "tables": [
+  {
+   "head": [
+    "",
+    "Exemple"
+   ],
+   "rows": [
+    [
+     "✗ Faux",
+     "I have 16 years."
+    ],
+    [
+     "✓ Juste",
+     "I am 16 (years old)."
+    ]
+   ],
+   "en": [
+    1
+   ],
+   "title": "Faux ou juste ?"
+  },
+  {
+   "head": [
+    "Autres exemples corrects"
+   ],
+   "rows": [
+    [
+     "How old are you?"
+    ],
+    [
+     "a 16-year-old student"
+    ]
+   ],
+   "en": [
+    0
+   ],
+   "title": "Pour bien s'en souvenir"
+  }
+ ],
+ "tablesTitle": "La règle",
+ "tip": [
+  "En anglais, on « est » son âge : BE + nombre (+ years old). Have ne s'utilise jamais pour l'âge.",
+  "En anglais, on « est » son âge : I am 16.",
+  "Years old est facultatif : I'm 16 = I'm 16 years old.",
+  "Question : How old are you?"
+ ],
+ "tipTitle": "Comment ne plus faire cette erreur",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "My brother ___ 12.",
+     "options": [
+      "has",
+      "is"
+     ],
+     "answer": 1,
+     "why": "L'âge se dit avec BE : is.",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    },
+    {
+     "q": "How old ___ your sister?",
+     "options": [
+      "has",
+      "is"
+     ],
+     "answer": 1,
+     "why": "How old is…?",
+     "hints": [
+      "Relis la règle et l'astuce de la fiche."
+     ]
+    }
+   ]
+  },
+  {
+   "step": "Correct",
+   "title": "Grammar Detective",
+   "type": "detective",
+   "intro": "Chaque phrase contient une erreur. Clique sur le groupe de mots fautif.",
+   "items": [
+    {
+     "tokens": [
+      "My grandmother",
+      "has",
+      "85 years."
+     ],
+     "error": 1,
+     "fix": "My grandmother is 85 (years old).",
+     "why": "L'âge se dit avec BE.",
+     "hints": [
+      "Cherche le mot qui ne respecte pas la règle."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "erreurs",
+   "title": "Toutes les erreurs : le grand quiz",
+   "href": "erreurs.html"
+  }
+ ],
+ "rule": "En anglais, on « est » son âge : BE + nombre (+ years old). Have ne s'utilise jamais pour l'âge."
+}

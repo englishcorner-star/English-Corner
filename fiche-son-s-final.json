@@ -1,0 +1,105 @@
+{
+ "id": "son-s-final",
+ "title": "Le -S final : 3 prononciations",
+ "rubric": "sound",
+ "folder": "consonnes",
+ "group": "Les consonnes et groupes de lettres",
+ "level": "A1–B1",
+ "status": "a_valider",
+ "goal": "Comme -ED, le -S du pluriel, de la 3e personne et du génitif se prononce /s/, /z/ ou /ɪz/.",
+ "tables": [
+  {
+   "head": [
+    "Le mot se termine par le son…",
+    "-S se prononce",
+    "Exemples"
+   ],
+   "rows": [
+    [
+     "/s/, /z/, /ʃ/, /ʒ/, /tʃ/, /dʒ/ (sons « qui sifflent »)",
+     "/ɪz/ — on ajoute une syllabe",
+     "buses /ˈbʌsɪz/, roses /ˈrəʊzɪz/, watches /ˈwɒtʃɪz/, pages /ˈpeɪdʒɪz/, George's /ˈdʒɔːdʒɪz/"
+    ],
+    [
+     "un son SOURD : /p/, /t/, /k/, /f/, /θ/",
+     "/s/",
+     "cats /kæts/, books /bʊks/, stops /stɒps/, laughs /lɑːfs/, months /mʌnθs/"
+    ],
+    [
+     "un son SONORE : voyelle, /b/, /d/, /ɡ/, /v/, /m/, /n/, /l/…",
+     "/z/",
+     "dogs /dɒɡz/, plays /pleɪz/, lives /lɪvz/, pens /penz/, Tom's /tɒmz/"
+    ]
+   ],
+   "en": [
+    2
+   ],
+   "title": "La règle des 3 sons",
+   "say": [
+    2
+   ]
+  }
+ ],
+ "tablesTitle": "Les sons et les règles",
+ "tip": [
+  "Même logique que -ED : la main sur la gorge ! Ça vibre → /z/ ; ça souffle → /s/ ; ça siffle déjà → /ɪz/.",
+  "Le /z/ est très fréquent : is, was, has, his, dogs, goes. Ne le transforme pas en /s/."
+ ],
+ "tipTitle": "Les astuces pour bien prononcer",
+ "exercises": [
+  {
+   "step": "Recognise",
+   "title": "Choisis la bonne réponse",
+   "type": "mcq",
+   "items": [
+    {
+     "q": "« Dogs » se termine par…",
+     "options": [
+      "/s/",
+      "/z/"
+     ],
+     "answer": 1,
+     "why": "G sonore → /z/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Watches » se prononce…",
+     "options": [
+      "en 2 syllabes",
+      "en 1 syllabe"
+     ],
+     "answer": 0,
+     "why": "/tʃ/ siffle → /ɪz/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    },
+    {
+     "q": "« Books » se termine par…",
+     "options": [
+      "/s/",
+      "/z/"
+     ],
+     "answer": 0,
+     "why": "K sourd → /s/.",
+     "hints": [
+      "Relis le tableau de la fiche avant de choisir."
+     ]
+    }
+   ]
+  }
+ ],
+ "related": [
+  {
+   "id": "son-ed",
+   "title": "Le -ED du prétérit"
+  },
+  {
+   "id": "pratique",
+   "title": "S'entraîner à prononcer",
+   "href": "pratique.html"
+  }
+ ]
+}
