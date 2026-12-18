@@ -67,6 +67,23 @@
 .bgroup:first-of-type{margin-top:6px}
 .small-rule{font-size:18px;margin-top:8px}
 .scroll{overflow-x:auto}
+.v2 p{margin:0 0 .7em}.v2 .lead{font-size:19px}
+.hl-r{color:#d6455d;font-weight:800}.hl-v{color:#7a3fd1;font-weight:800}.hl-g{color:#18915a;font-weight:800}.hl-b{color:#2d6cc4;font-weight:800}
+.frbox{display:flex;gap:10px;align-items:flex-start;background:var(--hint-bg);border-radius:16px;padding:12px 16px;margin:6px 0 0;font-size:18px}.frbox .icon{flex:none;margin-top:3px}
+.eglist{display:grid;gap:10px;margin:10px 0 14px}
+.eg{border-left:5px solid var(--toolbox-ink);background:var(--paper);border-radius:0 16px 16px 0;padding:10px 16px}
+.eg .en{font-size:19px;margin:0}.eg .tr{margin:2px 0 0;color:var(--muted);font-style:italic}.eg .why{margin:6px 0 0;font-size:16px;background:var(--bg);border-radius:10px;padding:6px 10px}
+.part{margin-top:22px;padding:20px 22px;border-radius:20px;background:var(--paper);border:1px solid var(--line)}
+.part h3{display:flex;gap:10px;align-items:center;margin:0 0 12px}
+.part .pl{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--toolbox);color:var(--toolbox-ink);font-weight:800;font-size:16px;flex:none}
+.part .eg{background:var(--bg)}
+.how{margin:6px 0 14px;padding-left:0;list-style:none;counter-reset:h;display:grid;gap:8px}
+.how li{display:flex;gap:10px;counter-increment:h}
+.how li::before{content:counter(h);flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--toolbox);color:var(--toolbox-ink);font-weight:800;font-size:14px}
+.v2 ul.dots{margin:4px 0 12px;padding-left:1.2em}.v2 ul.dots li{margin-bottom:4px}
+.warn{display:flex;gap:10px;align-items:flex-start;background:var(--ko-bg);border-radius:16px;padding:12px 16px;margin:8px 0 12px}.warn .icon{flex:none;margin-top:2px}
+.xx{display:grid;gap:2px;background:var(--bg);border-radius:14px;padding:10px 14px;margin:8px 0}.xx .w{color:var(--ko);text-decoration:line-through}.xx .r{color:var(--ok);font-weight:700}
+.v2 h4{margin:16px 0 8px}.v2 .tbl{margin-bottom:12px}.v2 .lk{margin:4px 0 10px}
 </style>
 <section class="band fhead" id="fhead"><div class="wrap" id="headwrap"><p>Chargement de la fiche…</p></div></section>
 <div class="wrap"><nav class="toc" id="toc" aria-label="Sommaire de la fiche"></nav><div id="body"></div></div>
@@ -81,7 +98,7 @@
   const {esc, icon, frame, data, store, deco, speak} = EC;
   frame(/^#son-/.test(location.hash) ? 'sound.html' : /^#exo-/.test(location.hash) ? 'practice.html' : 'toolbox.html');
   deco(document.getElementById('fhead'), ['toolbox', 'bulb', 'pen', 'check', 'clock', 'strat']);
-  const id = (location.hash.slice(1) || 'present-perfect').replace(/[^a-z0-9-]/g, '');
+  const id0 = (location.hash.slice(1) || 'present-perfect').replace(/[^a-z0-9-]/g, ''), id = {'present-simple-be-ing': 'present-simple', 'past-be-ing': 'be-ing'}[id0] || id0;
 
   data(`fiche-${id}.json`).then(f => {
     document.title = f.title + ' — The English Corner';
@@ -96,39 +113,61 @@
 
     const S = [];
     const sec = (id, title, html) => S.push({id, title, html});
-    if (f.intro) sec('intro', "C'est quoi ? Comment ça marche ?", `<div class="intro">
+    const fm = t => esc(t || '').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\{([rvgb]):(.+?)\}/g, '<span class="hl-$1">$2</span>');
+    const plain = t => (t || '').replace(/\*\*/g, '').replace(/\{[rvgb]:(.+?)\}/g, '$1');
+    const sayb = t => `<button type="button" class="btn say" data-t="${esc(plain(t))}" aria-label="Écouter">${icon('speaker')}</button>`;
+    const eg = e => `<div class="eg"><p class="en" lang="en">${fm(e.en)} ${sayb(e.en)}</p>${e.fr ? `<p class="tr">${fm(e.fr)}</p>` : ''}${(e.note || e.why) ? `<p class="why">→ ${fm(e.note || e.why)}</p>` : ''}</div>`;
+    const tab2 = t => `${t.title ? `<h4>${fm(t.title)}</h4>` : ''}<div class="scroll"><table class="tbl stack"><thead><tr>${t.head.map(h => `<th>${fm(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map((c, j) => `<td${t.en.includes(j) ? ' lang="en"' : ''}>${fm(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+    const items = L => { let h = '', i = 0;
+      while (i < L.length) { const it = L[i], grp = [];
+        while (i < L.length && L[i].k === it.k && ['m', 'li', 'e'].includes(it.k)) grp.push(L[i++]);
+        if (grp.length) { h += it.k === 'm' ? `<ol class="how">${grp.map(g => `<li><span>${fm(g.v)}</span></li>`).join('')}</ol>` : it.k === 'li' ? `<ul class="dots">${grp.map(g => `<li>${fm(g.v)}</li>`).join('')}</ul>` : `<div class="eglist">${grp.map(eg).join('')}</div>`; continue; }
+        i++;
+        if (it.k === 'p') h += `<p>${fm(it.v)}</p>`;
+        else if (it.k === '!') h += `<div class="warn">${icon('bulb')}<span>${fm(it.v)}</span></div>`;
+        else if (it.k === 'x') h += `<div class="xx"><span class="w" lang="en">${fm(it.wrong)}</span><span class="r" lang="en">✓ ${fm(it.right)}</span>${it.why ? `<span class="small">${fm(it.why)}</span>` : ''}</div>`;
+        else if (it.k === 'link') h += `<p class="lk"><a class="chip" href="${/\.html/.test(it.to) ? esc(it.to) : 'fiche.html#' + esc(it.to)}">${fm(it.v)} →</a></p>`;
+        else if (it.k === 'tab') h += tab2(it);
+      } return h; };
+    if (f.v2) { const v = f.v2;
+      sec('quoi', "C'est quoi ?", `<div class="v2">${v.quoi.map((q, k) => `<p class="${k ? '' : 'lead'}">${fm(q)}</p>`).join('')}${v.fr ? `<div class="frbox">${icon('bulb')}<span><b>En français :</b> ${fm(v.fr)}</span></div>` : ''}</div>`);
+      sec('observe', 'Observe des exemples', `<div class="v2">${v.obsIntro ? `<p>${fm(v.obsIntro)}</p>` : ''}<div class="eglist">${v.obs.map(eg).join('')}</div></div>`);
+      sec('fonctionnement', 'Comment ça marche ?', `<div class="v2"><p class="muted">On voit chaque élément séparément, une chose après l'autre.</p>${v.parts.map((p, k) => `<div class="part"><h3><span class="pl">${'ABCDEFGHIJKLMNOP'[k]}</span>${fm(p.t)}</h3>${items(p.items)}</div>`).join('')}</div>`);
+      sec('recap', 'Récapitulatif', `<div class="v2">${items(v.recap)}</div>`);
+    }
+    if (!f.v2 && f.intro) sec('intro', "C'est quoi ? Comment ça marche ?", `<div class="intro">
       <p class="what">${esc(f.intro.what)}</p>
       <p class="frq">${icon('bulb')} <span><b>Et en français ?</b> ${esc(f.intro.fr)}</span></p>
       <div class="iex"><p lang="en"><b>${esc(f.intro.ex)}</b> <button type="button" class="say" data-t="${esc(f.intro.ex)}" aria-label="Écouter">${icon('speaker')}</button></p><p class="muted">${esc(f.intro.exfr)}</p></div>
       <h4>Comment ça marche, étape par étape</h4><ol class="how">${f.intro.how.map(h => `<li>${esc(h)}</li>`).join('')}</ol></div>`);
-    if (f.learn) sec('objectifs', 'Ce que tu vas apprendre', `<ul class="learn">${f.learn.map(l => `<li>${icon('check')}<span>${esc(l)}</span></li>`).join('')}</ul>`);
-    if (f.observe) sec('observe', 'Observe', `<p>${esc(f.observe.intro)}</p>
+    if (!f.v2 && f.learn) sec('objectifs', 'Ce que tu vas apprendre', `<ul class="learn">${f.learn.map(l => `<li>${icon('check')}<span>${esc(l)}</span></li>`).join('')}</ul>`);
+    if (!f.v2 && f.observe) sec('observe', 'Observe', `<p>${esc(f.observe.intro)}</p>
       <div class="letter" lang="en">${f.observe.text.map(t => `<p>${esc(t)}</p>`).join('')}</div>
       <p style="margin-top:16px"><b>${esc(f.observe.question)}</b></p>
       <details class="callout var"><summary style="cursor:pointer;font-weight:700">Vérifier mes hypothèses</summary><p style="margin:.6em 0 0">${esc(f.observe.answer)}</p></details>`);
-    if (f.when) sec('quand', f.when.title || 'Quand l\'utiliser ?', `<p>${esc(f.when.intro)}</p>
+    if (!f.v2 && f.when) sec('quand', f.when.title || 'Quand l\'utiliser ?', `<p>${esc(f.when.intro)}</p>
       <table class="tbl stack"><thead><tr><th>Situation</th><th>Exemple</th><th>Pourquoi ?</th></tr></thead><tbody>
       ${f.when.rows.map(r => `<tr><td>${esc(r.situation)}</td><td lang="en">${esc(r.example)}</td><td>${esc(r.why)}</td></tr>`).join('')}</tbody></table>`);
     // Tableaux génériques (ex. : tous les pronoms) : head = intitulés, en = colonnes en anglais
     const gtable = t => `${t.title ? `<h3 style="margin-top:22px">${esc(t.title)}</h3>` : ''}${t.intro ? `<p>${esc(t.intro)}</p>` : ''}
       <div class="scroll"><table class="tbl stack"><thead><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>
       ${t.rows.map(r => `<tr>${r.map((c, k) => `<td${(t.en || []).includes(k) ? ' lang="en"' : ''}>${k === 0 ? `<b>${esc(c)}</b>` : esc(c)}${(t.say || []).includes(k) && c ? ` <button type="button" class="say" data-t="${esc(c)}" aria-label="Écouter">${icon('speaker')}</button>` : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-    if (f.tables) sec('tableaux', f.tablesTitle || 'Le tableau à retenir', f.tables.map(gtable).join(''));
+    if (!f.v2 && f.tables) sec('tableaux', f.tablesTitle || 'Le tableau à retenir', f.tables.map(gtable).join(''));
     // Construction : un seul tableau, ou plusieurs groupes séparés (ex. : present simple / BE + ING)
     const btable = (rows) => `<table class="tbl stack" style="margin-top:14px"><thead><tr><th>Forme</th><th>Construction</th><th>Exemple</th></tr></thead><tbody>
       ${rows.map(r => `<tr><td><b>${esc(r.form)}</b></td><td>${esc(r.pattern)}</td><td lang="en">${esc(r.example)}</td></tr>`).join('')}</tbody></table>`;
-    if (f.build) sec('construction', f.build.title || 'Comment le construire ?',
+    if (!f.v2 && f.build) sec('construction', f.build.title || 'Comment le construire ?',
       (f.build.rule ? `<p class="rule">${esc(f.build.rule)}</p>` : '') +
       (f.build.groups ? f.build.groups.map(g => `<div class="bgroup"><h3>${esc(g.title)}</h3>${g.rule ? `<p class="rule small-rule">${esc(g.rule)}</p>` : ''}${btable(g.rows)}${g.notes ? `<ul class="notes">${g.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}</div>`).join('') : btable(f.build.rows)) +
       (f.build.notes ? `<ul class="notes">${f.build.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>` : ''));
     const col = c => `<div class="card"><h3>${esc(c.label)}</h3><p class="muted" style="margin:0">${esc(c.idea)}</p><div class="markers">${c.markers.map(m => `<span class="chip" lang="en">${esc(m)}</span>`).join('')}</div></div>`;
-    if (f.compare) sec('comparer', f.compare.title || 'Ne pas confondre', `<p>${esc(f.compare.intro)}</p><div class="duo">${f.compare.cols.map(col).join('')}</div>
+    if (!f.v2 && f.compare) sec('comparer', f.compare.title || 'Ne pas confondre', `<p>${esc(f.compare.intro)}</p><div class="duo">${f.compare.cols.map(col).join('')}</div>
       ${f.compare.trap ? `<div class="callout trap">${icon('bulb')}<p style="margin:0"><b>Piège.</b> ${esc(f.compare.trap)}</p></div>` : ''}
       ${f.compare.variant ? `<div class="callout var">${icon('sound')}<p style="margin:0"><b>Variantes de l'anglais.</b> ${esc(f.compare.variant)}</p></div>` : ''}`);
-    if (f.tip) sec('astuce', f.tipTitle || 'Comment ne plus se tromper', `<div class="callout tipbig">${icon('bulb')}<div>${[].concat(f.tip).map(t => `<p style="margin:0 0 .5em">${esc(t)}</p>`).join('')}</div></div>`);
-    if (f.mistakes) sec('erreurs', 'Erreurs fréquentes', `<div class="mist">${f.mistakes.map(m => `<div class="card"><p lang="en" class="w" style="margin:0">${esc(m.wrong)}</p><p lang="en" class="r" style="margin:.2em 0 .5em">${esc(m.right)}</p><p class="small" style="margin:0">${esc(m.rule)}</p></div>`).join('')}</div>`);
-    if (f.exercises) sec('exercices', 'Entraîne-toi', `<p class="muted">Les exercices vont du plus simple au plus complexe. Si tu bloques, demande un indice : la correction n'arrive qu'à la fin.</p><div id="exs"></div>`);
-    if (f.checklist || f.related) sec('bilan', 'Fais le point', `<ul class="checks" id="checks">${(f.checklist || []).map((c, k) => `<li><label><input type="checkbox" data-k="${k}"> ${esc(c)}</label></li>`).join('')}</ul>
+    if (!f.v2 && f.tip) sec('astuce', f.tipTitle || 'Comment ne plus se tromper', `<div class="callout tipbig">${icon('bulb')}<div>${[].concat(f.tip).map(t => `<p style="margin:0 0 .5em">${esc(t)}</p>`).join('')}</div></div>`);
+    if (!f.v2 && f.mistakes) sec('erreurs', 'Erreurs fréquentes', `<div class="mist">${f.mistakes.map(m => `<div class="card"><p lang="en" class="w" style="margin:0">${esc(m.wrong)}</p><p lang="en" class="r" style="margin:.2em 0 .5em">${esc(m.right)}</p><p class="small" style="margin:0">${esc(m.rule)}</p></div>`).join('')}</div>`);
+    if (f.exercises) sec('exercices', f.v2 ? 'Exercices' : 'Entraîne-toi', `<p class="muted">Les exercices vont du plus simple au plus complexe. Si tu bloques, demande un indice : la correction n'arrive qu'à la fin.</p><div id="exs"></div>`);
+    if (f.checklist || f.related) sec('bilan', f.v2 ? 'Pour aller plus loin' : 'Fais le point', `<ul class="checks" id="checks">${(f.checklist || []).map((c, k) => `<li><label><input type="checkbox" data-k="${k}"> ${esc(c)}</label></li>`).join('')}</ul>
       ${f.related ? `<h4>Pour aller plus loin</h4>` : ''}<div class="related">${(f.related || []).map(r => `<a class="chip" href="${r.href ? esc(r.href) : 'fiche.html#' + esc(r.id)}">${esc(r.title)} →</a>`).join('')}</div>`);
 
     document.getElementById('toc').innerHTML = S.map((s, i) => `<a href="#${s.id}">${i + 1}. ${esc(s.title)}</a>`).join('');
