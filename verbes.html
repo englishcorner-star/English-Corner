@@ -42,6 +42,7 @@
   <p class="crumb"><a href="toolbox.html">Language Toolbox</a> · Verbes irréguliers</p>
   <h1>Irregular Verbs</h1>
   <p>Les verbes irréguliers classés par familles : ceux qui se ressemblent s'apprennent ensemble. Commence par l'étape 1, puis avance à ton rythme.</p>
+  <p><b>Pourquoi les apprendre ?</b> D'abord parce que ce sont les verbes les plus utilisés en anglais : en les apprenant, tu apprends aussi beaucoup de <b>vocabulaire</b>, et c'est souvent ce qui manque le plus quand on apprend une langue. Ensuite parce qu'ils t'apprennent à <b>conjuguer</b> : la base verbale (verbe à l'infinitif) sert au présent, la 2e colonne au prétérit et la 3e colonne au present perfect et à la voix passive.</p>
   <div class="steps"><span class="chip">Étape 1 : les incontournables</span><span class="chip">Étape 2</span><span class="chip">Étape 3</span><span class="chip">Étape 4</span><span class="chip">Bonus : les moins connus</span></div>
 </div></section>
 
@@ -65,17 +66,25 @@
 .qlist input.bad{border-color:var(--ko);background:var(--ko-bg)}
 .qlist .fix{grid-column:1/-1;font-size:14px;color:var(--ko);margin-top:-4px}
 .res{font-weight:800;font-size:18px;margin-top:14px}
+.modes{border:1px solid var(--line);border-radius:18px;padding:10px 16px;margin:0 0 12px;display:grid;gap:8px}.modes legend{font-weight:800;padding:0 6px}.modes label{display:flex;gap:8px;align-items:flex-start}
+.qlist li.c3{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:600px){.qlist li.c3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:600px){.qlist li{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.qlist .bv{grid-column:1/-1}}
 </style>
 <section class="band" id="challenge" style="background:var(--strat)"><div class="wrap">
   <h2>Irregular Verb Challenge</h2>
-  <p>Tu vois la base verbale et sa traduction : écris le prétérit et le participe passé. Les variantes (got / gotten, learnt / learned…) sont acceptées.</p>
+  <p>Choisis les verbes à réviser, combien tu en veux, puis ce que tu dois écrire. Les variantes (got / gotten, learnt / learned…) sont acceptées.</p>
   <div class="chal">
     <div class="opts">
-      <label>Verbes : <select id="pool"><option value="1">Étape 1</option><option value="2">Étapes 1 et 2</option><option value="3">Étapes 1 à 3</option><option value="4" selected>Toute la liste</option><option value="5">Les moins connus</option></select></label>
-      <label>Nombre : <select id="nb"><option>5</option><option selected>10</option><option>15</option></select></label>
-      <button type="button" class="primary" id="go">Nouvelle série</button>
+      <label>Quels verbes ? <select id="pool"></select></label>
+      <label>Combien ? <select id="nb"><option value="10" selected>10 verbes</option><option value="20">20 verbes</option><option value="0">Tous les verbes choisis</option></select></label>
     </div>
+    <fieldset class="modes"><legend>Ce que tu vois → ce que tu écris</legend>
+      <label><input type="radio" name="mode" value="bt" checked> Base verbale + traduction → j'écris le prétérit et le participe</label>
+      <label><input type="radio" name="mode" value="t"> Traduction seule → j'écris la base verbale (verbe à l'infinitif), le prétérit et le participe</label>
+      <label><input type="radio" name="mode" value="b"> Base verbale seule → j'écris le prétérit, le participe et la traduction</label>
+    </fieldset>
+    <p><button type="button" class="primary" id="go">Nouvelle série</button></p>
     <ul class="qlist" id="qlist"></ul>
     <button type="button" class="primary" id="ck" hidden>Vérifier</button>
     <p class="res" id="res" aria-live="polite"></p>
@@ -89,7 +98,7 @@
   frame('toolbox.html');
   deco(document.getElementById('vhead'), ['toolbox', 'pen', 'bulb', 'speaker', 'check', 'toolbox']);
   const row = r => `<tr data-k="${esc((r.join(' ')).toLowerCase())}"><td class="en" lang="en">${esc(r[0])}</td><td lang="en">${esc(r[1])}</td><td lang="en">${esc(r[2])}</td><td>${esc(r[3])}</td><td><button type="button" class="say" data-say="${esc(r[0] + ', ' + r[1].replace(/[()]/g, '') + ', ' + r[2].replace(/[()]/g, ''))}" aria-label="Écouter ${esc(r[0])}">${icon('speaker')}</button></td></tr>`;
-  const table = rows => `<table class="vt"><thead><tr><th>BV</th><th>Prétérit</th><th>Participe</th><th>Traduction</th><th></th></tr></thead><tbody>${rows.map(row).join('')}</tbody></table>`;
+  const table = rows => `<table class="vt"><thead><tr><th>Base verbale (verbe à l'infinitif)</th><th>Prétérit</th><th>Participe</th><th>Traduction</th><th></th></tr></thead><tbody>${rows.map(row).join('')}</tbody></table>`;
   let D;
   data('verbes.json').then(d => {
     D = d;
@@ -111,36 +120,53 @@
   q.oninput = filter; st.onchange = filter;
 
   // Challenge
-  const norm = s => s.toLowerCase().replace(/[()]/g, ' ').trim();
+  const norm = s => s.toLowerCase().replace(/[()]/g, ' ').replace(/\s+/g, ' ').trim();
   const forms = s => s.toLowerCase().split(/\s*\/\s*|\s*\(\s*|\s*\)\s*/).map(x => x.trim()).filter(Boolean).concat(s.toLowerCase().replace(/\s/g, ''));
-  let cur = [];
+  const deacc = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’']/g, "'").replace(/\s+/g, ' ').trim();
+  const strip = s => deacc(s).replace(/^\(se\) |^se |^s'/, '').replace(/^(to )/, '');
+  const trOk = (ans, ref) => {
+    const a = strip(ans); if (a.length < 2) return false;
+    const alts = deacc(ref).replace(/\([^)]*\)/g, ' ').split(/[\/,;]/).map(x => strip(x)).filter(Boolean);
+    return alts.some(x => x === a || (a.length >= 3 && (x.includes(a) || a.includes(x))));
+  };
+  let cur = [], mode = 'bt';
+  const sel = document.getElementById('pool');
+  data('verbes.json').then(d => {
+    sel.innerHTML = `<option value="all">Toute la liste (étapes 1 à 4)</option>` + [1, 2, 3, 4].map(n => `<option value="s${n}">Étape ${n}</option>`).join('')
+      + d.groups.map((g, k) => `<option value="g${k}">Famille : ${esc(g.title)}</option>`).join('') + `<option value="x">Les moins connus</option>`;
+  });
+  const COLS = {bt: [[1, 'prétérit'], [2, 'participe']], t: [[0, 'base verbale (verbe à l’infinitif)'], [1, 'prétérit'], [2, 'participe']], b: [[1, 'prétérit'], [2, 'participe'], [3, 'traduction']]};
   document.getElementById('go').onclick = () => {
     if (!D) return;
-    const p = +document.getElementById('pool').value, n = +document.getElementById('nb').value;
-    let pool = p === 5 ? D.extra.rows : D.groups.filter(g => g.step <= p).flatMap(g => g.rows);
+    const v = sel.value, n = +document.getElementById('nb').value;
+    mode = document.querySelector('input[name=mode]:checked').value;
+    let pool = v === 'x' ? D.extra.rows : v === 'all' ? D.groups.flatMap(g => g.rows) : v[0] === 's' ? D.groups.filter(g => g.step === +v[1]).flatMap(g => g.rows) : D.groups[+v.slice(1)].rows;
     pool = pool.slice();
     for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
-    cur = pool.slice(0, n);
-    document.getElementById('qlist').innerHTML = cur.map((r, i) => `<li><span class="bv"><b lang="en">${esc(r[0])}</b><span>${esc(r[3])}</span></span>
-      <input data-i="${i}" data-c="1" placeholder="prétérit" aria-label="Prétérit de ${esc(r[0])}" autocomplete="off" autocapitalize="off" spellcheck="false" lang="en">
-      <input data-i="${i}" data-c="2" placeholder="participe" aria-label="Participe de ${esc(r[0])}" autocomplete="off" autocapitalize="off" spellcheck="false" lang="en"></li>`).join('');
+    cur = n ? pool.slice(0, n) : pool;
+    const inp = (i, c, ph, r) => `<input data-i="${i}" data-c="${c}" placeholder="${ph}" aria-label="${ph} de ${esc(mode === 't' ? r[3] : r[0])}" autocomplete="off" autocapitalize="off" spellcheck="false"${c === 3 ? '' : ' lang="en"'}>`;
+    document.getElementById('qlist').innerHTML = cur.map((r, i) => {
+      const shown = mode === 'bt' ? `<b lang="en">${esc(r[0])}</b><span>${esc(r[3])}</span>` : mode === 't' ? `<b>${esc(r[3])}</b>` : `<b lang="en">${esc(r[0])}</b>`;
+      return `<li class="${COLS[mode].length === 3 ? 'c3' : ''}"><span class="bv">${shown}</span>${COLS[mode].map(([c, ph]) => inp(i, c, ph, r)).join('')}</li>`;
+    }).join('');
     document.getElementById('ck').hidden = false;
     document.getElementById('res').textContent = '';
   };
   document.getElementById('ck').onclick = () => {
     let ok = 0, tot = 0;
-    document.querySelectorAll('#qlist li').forEach(li => { const f = li.querySelector('.fix'); if (f) f.remove(); });
+    document.querySelectorAll('#qlist .fix').forEach(f => f.remove());
     document.querySelectorAll('#qlist input').forEach(inp => {
-      const r = cur[+inp.dataset.i], good = forms(r[+inp.dataset.c]).includes(norm(inp.value).replace(/\s+/g, ' '));
+      const r = cur[+inp.dataset.i], c = +inp.dataset.c;
+      const good = c === 3 ? trOk(inp.value, r[3]) : forms(r[c]).includes(norm(inp.value));
       tot++; if (good) ok++;
       inp.classList.toggle('good', good); inp.classList.toggle('bad', !good);
     });
     document.querySelectorAll('#qlist li').forEach((li, i) => {
-      if (li.querySelector('input.bad')) li.insertAdjacentHTML('beforeend', `<span class="fix">Correction : <b lang="en">${esc(cur[i][0])} – ${esc(cur[i][1])} – ${esc(cur[i][2])}</b></span>`);
+      if (li.querySelector('input.bad')) li.insertAdjacentHTML('beforeend', `<span class="fix">Correction : <b lang="en">${esc(cur[i][0])} – ${esc(cur[i][1])} – ${esc(cur[i][2])}</b> (${esc(cur[i][3])})</span>`);
     });
     const best = store.get('verbs:best', 0), pct = Math.round(ok / tot * 100);
     if (pct > best) store.set('verbs:best', pct);
-    document.getElementById('res').textContent = `${ok} / ${tot} formes correctes (${pct} %)${pct === 100 ? ' — Perfect!' : pct >= 70 ? ' — Well done!' : ' — Keep practising!'} · Ton meilleur score : ${Math.max(best, pct)} %`;
+    document.getElementById('res').textContent = `${ok} / ${tot} réponses correctes (${pct} %)${pct === 100 ? ' — Perfect!' : pct >= 70 ? ' — Well done!' : ' — Keep practising!'} · Ton meilleur score : ${Math.max(best, pct)} %`;
   };
 }
 </script>

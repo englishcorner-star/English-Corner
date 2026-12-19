@@ -72,7 +72,7 @@
 .frbox{display:flex;gap:10px;align-items:flex-start;background:var(--hint-bg);border-radius:16px;padding:12px 16px;margin:6px 0 0;font-size:18px}.frbox .icon{flex:none;margin-top:3px}
 .eglist{display:grid;gap:10px;margin:10px 0 14px}
 .eg{border-left:5px solid var(--toolbox-ink);background:var(--paper);border-radius:0 16px 16px 0;padding:10px 16px}
-.eg .en{font-size:19px;margin:0}.eg .tr{margin:2px 0 0;color:var(--muted);font-style:italic}.eg .why{margin:6px 0 0;font-size:16px;background:var(--bg);border-radius:10px;padding:6px 10px}
+.eg .en{font-size:19px;margin:0}.eg .tr{margin:2px 0 0;color:var(--muted)}.eg .why{margin:6px 0 0;font-size:16px;background:var(--bg);border-radius:10px;padding:6px 10px}
 .part{margin-top:22px;padding:20px 22px;border-radius:20px;background:var(--paper);border:1px solid var(--line)}
 .part h3{display:flex;gap:10px;align-items:center;margin:0 0 12px}
 .part .pl{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--toolbox);color:var(--toolbox-ink);font-weight:800;font-size:16px;flex:none}
@@ -84,6 +84,12 @@
 .warn{display:flex;gap:10px;align-items:flex-start;background:var(--ko-bg);border-radius:16px;padding:12px 16px;margin:8px 0 12px}.warn .icon{flex:none;margin-top:2px}
 .xx{display:grid;gap:2px;background:var(--bg);border-radius:14px;padding:10px 14px;margin:8px 0}.xx .w{color:var(--ko);text-decoration:line-through}.xx .r{color:var(--ok);font-weight:700}
 .v2 h4{margin:16px 0 8px}.v2 .tbl{margin-bottom:12px}.v2 .lk{margin:4px 0 10px}
+.v2 [lang=en],.v2 .hl-r,.v2 .hl-v,.v2 .hl-g,.v2 .hl-b,.eg .en{font-style:italic}
+.bad{color:var(--ko);text-decoration:line-through;text-decoration-color:var(--ko);font-style:italic}.good{color:var(--ok);font-weight:700;font-style:italic}
+.tree{border:2px solid var(--toolbox-ink);border-radius:18px;padding:12px 16px;margin:10px 0;background:var(--bg)}
+.tree .tq{font-weight:800;margin:0 0 8px}.tree .tb{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}
+.tree .ty,.tree .tn{border-radius:12px;padding:8px 12px}.tree .ty{background:var(--ok-bg)}.tree .ty b{color:var(--ok)}.tree .tn{background:var(--paper);border:1px dashed var(--line)}.tree .tn b{color:var(--muted)}
+.xx .w{font-style:italic}.xx .r{font-style:italic}
 </style>
 <section class="band fhead" id="fhead"><div class="wrap" id="headwrap"><p>Chargement de la fiche…</p></div></section>
 <div class="wrap"><nav class="toc" id="toc" aria-label="Sommaire de la fiche"></nav><div id="body"></div></div>
@@ -113,8 +119,8 @@
 
     const S = [];
     const sec = (id, title, html) => S.push({id, title, html});
-    const fm = t => esc(t || '').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\{([rvgb]):(.+?)\}/g, '<span class="hl-$1">$2</span>');
-    const plain = t => (t || '').replace(/\*\*/g, '').replace(/\{[rvgb]:(.+?)\}/g, '$1');
+    const fm = t => esc(t || '').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\{([rvgb]):(.+?)\}/g, '<span class="hl-$1">$2</span>').replace(/\{i:(.+?)\}/g, '<i lang="en">$1</i>').replace(/\{x:(.+?)\}/g, '<s class="bad" lang="en">✗ $1</s>').replace(/\{ok:(.+?)\}/g, '<span class="good" lang="en">✓ $1</span>');
+    const plain = t => (t || '').replace(/\*\*/g, '').replace(/\{[a-z]+:(.+?)\}/g, '$1');
     const sayb = t => `<button type="button" class="btn say" data-t="${esc(plain(t))}" aria-label="Écouter">${icon('speaker')}</button>`;
     const eg = e => `<div class="eg"><p class="en" lang="en">${fm(e.en)} ${sayb(e.en)}</p>${e.fr ? `<p class="tr">${fm(e.fr)}</p>` : ''}${(e.note || e.why) ? `<p class="why">→ ${fm(e.note || e.why)}</p>` : ''}</div>`;
     const tab2 = t => `${t.title ? `<h4>${fm(t.title)}</h4>` : ''}<div class="scroll"><table class="tbl stack"><thead><tr>${t.head.map(h => `<th>${fm(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map((c, j) => `<td${t.en.includes(j) ? ' lang="en"' : ''}>${fm(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
@@ -125,14 +131,16 @@
         i++;
         if (it.k === 'p') h += `<p>${fm(it.v)}</p>`;
         else if (it.k === '!') h += `<div class="warn">${icon('bulb')}<span>${fm(it.v)}</span></div>`;
-        else if (it.k === 'x') h += `<div class="xx"><span class="w" lang="en">${fm(it.wrong)}</span><span class="r" lang="en">✓ ${fm(it.right)}</span>${it.why ? `<span class="small">${fm(it.why)}</span>` : ''}</div>`;
+        else if (it.k === 'dq') { let y = '', n = ''; while (i < L.length && ['dy', 'dn'].includes(L[i].k)) { if (L[i].k === 'dy') y = L[i].v; else n = L[i].v; i++; }
+          h += `<div class="tree"><p class="tq">${fm(it.v)}</p><div class="tb"><div class="ty"><b>✓ OUI →</b> ${fm(y)}</div>${n ? `<div class="tn"><b>✗ NON →</b> ${fm(n)}</div>` : ''}</div></div>`; }
+        else if (it.k === 'x') h += `<div class="xx"><span class="w" lang="en">✗ ${fm(it.wrong)}</span><span class="r" lang="en">✓ ${fm(it.right)}</span>${it.why ? `<span class="small">${fm(it.why)}</span>` : ''}</div>`;
         else if (it.k === 'link') h += `<p class="lk"><a class="chip" href="${/\.html/.test(it.to) ? esc(it.to) : 'fiche.html#' + esc(it.to)}">${fm(it.v)} →</a></p>`;
         else if (it.k === 'tab') h += tab2(it);
       } return h; };
     if (f.v2) { const v = f.v2;
       sec('quoi', "C'est quoi ?", `<div class="v2">${v.quoi.map((q, k) => `<p class="${k ? '' : 'lead'}">${fm(q)}</p>`).join('')}${v.fr ? `<div class="frbox">${icon('bulb')}<span><b>En français :</b> ${fm(v.fr)}</span></div>` : ''}</div>`);
       sec('observe', 'Observe des exemples', `<div class="v2">${v.obsIntro ? `<p>${fm(v.obsIntro)}</p>` : ''}<div class="eglist">${v.obs.map(eg).join('')}</div></div>`);
-      sec('fonctionnement', 'Comment ça marche ?', `<div class="v2"><p class="muted">On voit chaque élément séparément, une chose après l'autre.</p>${v.parts.map((p, k) => `<div class="part"><h3><span class="pl">${'ABCDEFGHIJKLMNOP'[k]}</span>${fm(p.t)}</h3>${items(p.items)}</div>`).join('')}</div>`);
+      sec('fonctionnement', 'Comment ça marche ?', `<div class="v2"><p class="muted">On voit chaque élément séparément, une chose après l'autre.</p>${v.parts.map((p, k) => `<div class="part"><h3><span class="pl">${'ABCDEFGHIJKLMNOP'[k]}</span><span>${fm(p.t)}</span></h3>${items(p.items)}</div>`).join('')}</div>`);
       sec('recap', 'Récapitulatif', `<div class="v2">${items(v.recap)}</div>`);
     }
     if (!f.v2 && f.intro) sec('intro', "C'est quoi ? Comment ça marche ?", `<div class="intro">
