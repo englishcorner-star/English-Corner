@@ -132,7 +132,7 @@
   let cur = [], mode = 'bt';
   const sel = document.getElementById('pool');
   data('verbes.json').then(d => {
-    sel.innerHTML = `<option value="all">Toute la liste (étapes 1 à 4)</option>` + [1, 2, 3, 4].map(n => `<option value="s${n}">Étape ${n}</option>`).join('')
+    sel.innerHTML = `<option value="tout">Tous les verbes (toute la liste + les moins connus)</option><option value="all">Toute la liste (étapes 1 à 4)</option>` + [1, 2, 3, 4].map(n => `<option value="s${n}">Étape ${n}</option>`).join('')
       + d.groups.map((g, k) => `<option value="g${k}">Famille : ${esc(g.title)}</option>`).join('') + `<option value="x">Les moins connus</option>`;
   });
   const COLS = {bt: [[1, 'prétérit'], [2, 'participe']], t: [[0, 'base verbale (verbe à l’infinitif)'], [1, 'prétérit'], [2, 'participe']], b: [[1, 'prétérit'], [2, 'participe'], [3, 'traduction']]};
@@ -140,7 +140,7 @@
     if (!D) return;
     const v = sel.value, n = +document.getElementById('nb').value;
     mode = document.querySelector('input[name=mode]:checked').value;
-    let pool = v === 'x' ? D.extra.rows : v === 'all' ? D.groups.flatMap(g => g.rows) : v[0] === 's' ? D.groups.filter(g => g.step === +v[1]).flatMap(g => g.rows) : D.groups[+v.slice(1)].rows;
+    let pool = v === 'tout' ? D.groups.flatMap(g => g.rows).concat(D.extra.rows) : v === 'x' ? D.extra.rows : v === 'all' ? D.groups.flatMap(g => g.rows) : v[0] === 's' ? D.groups.filter(g => g.step === +v[1]).flatMap(g => g.rows) : D.groups[+v.slice(1)].rows;
     pool = pool.slice();
     for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
     cur = n ? pool.slice(0, n) : pool;
