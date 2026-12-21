@@ -26,10 +26,10 @@
 .tabs button{border-color:var(--line)}
 .tabs button[aria-selected="true"]{background:var(--practice);color:var(--practice-ink);border-color:var(--practice-ink)}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
-.item{display:flex;flex-direction:column;gap:6px;padding:18px 20px;border-radius:var(--radius);background:var(--paper);border:1px solid var(--line);text-decoration:none;color:var(--ink);box-shadow:var(--shadow);min-height:130px;transition:transform .2s}
-.item:hover{transform:translateY(-3px)}
-.item h3{margin:0;font-size:19px}
-.item .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.topic{display:flex;flex-direction:column;gap:6px;padding:18px 20px;border-radius:var(--radius);background:var(--paper);border:1px solid var(--line);text-decoration:none;color:var(--ink);box-shadow:var(--shadow);min-height:130px;transition:transform .2s}
+.topic:hover{transform:translateY(-3px)}
+.topic h3{margin:0;font-size:19px}
+.topic .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
 .chip.p{background:var(--practice);color:var(--practice-ink)}
 .done{background:var(--ok-bg)!important;color:var(--ok)!important}
 </style>
@@ -48,18 +48,18 @@
     const [lid, tab] = location.hash.slice(1).split('/');
     const lv = L.find(l => l.id === lid);
     if (!lv) {
-      hw.innerHTML = `<h1>Practice Zone</h1><p>Practise. Make mistakes. Improve. Choisis ton niveau : des textes avec des questions de compréhension, et des exercices de grammaire classés par thème.</p>`;
+      hw.innerHTML = `<h1>Practice Zone</h1><p>Practise. Make mistakes. Improve. Choisis ton niveau : des textes avec des questions de compréhension, et des exercices de grammaire classés par thème.</p><p class="cecrl" style="background:rgba(255,255,255,.55);border-radius:16px;padding:10px 14px;font-size:16px;margin-top:12px"><b>À propos des niveaux :</b> les niveaux (A1 à C1) s'appuient sur le <b>CECRL</b>, le Cadre européen commun de référence pour les langues : longueur des textes, vocabulaire, grammaire et complexité des idées. Ce sont des <b>repères</b>, pas une certification : un texte peut sembler plus facile ou plus difficile selon le thème et selon chacun. Commence au niveau où tu te sens à l'aise, puis monte quand c'est facile.</p>`;
       view.innerHTML = `<div class="levels">${L.map(l => `<a class="lvl" href="#${l.id}"><span class="big">${esc(l.level)}</span><h2 style="margin:0;font-size:22px">${esc(l.title)}</h2><p>${esc(l.desc)}</p><span class="n">${l.texts.length} textes · ${l.exos.length} exercices de grammaire →</span></a>`).join('')}</div>`;
       return;
     }
     const t = tab === 'grammaire' ? 'grammaire' : 'textes';
     const read = store.get('texts:done', []);
-    hw.innerHTML = `<p class="crumb"><a href="practice.html">Practice Zone</a> · ${esc(lv.title)}</p><h1>${esc(lv.title)}</h1><p>${esc(lv.desc)}</p>`;
+    hw.innerHTML = `<p class="crumb"><a href="practice.html">Practice Zone</a> · ${esc(lv.title)}</p><h1>${esc(lv.title)}</h1><p>${esc(lv.desc)}</p><p class="cecrl" style="background:rgba(255,255,255,.55);border-radius:16px;padding:10px 14px;font-size:16px;margin-top:12px"><b>À propos des niveaux :</b> les niveaux (A1 à C1) s'appuient sur le <b>CECRL</b>, le Cadre européen commun de référence pour les langues : longueur des textes, vocabulaire, grammaire et complexité des idées. Ce sont des <b>repères</b>, pas une certification : un texte peut sembler plus facile ou plus difficile selon le thème et selon chacun. Commence au niveau où tu te sens à l'aise, puis monte quand c'est facile.</p>`;
     view.innerHTML = `<p><a class="btn" href="practice.html">← Tous les niveaux</a></p>
       <div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="${t === 'textes'}" data-t="textes">${icon('vocab')} Textes et compréhension</button><button type="button" role="tab" aria-selected="${t === 'grammaire'}" data-t="grammaire">${icon('toolbox')} Exercices de grammaire</button></div>
       ${t === 'textes'
-        ? `<div class="list">${lv.texts.map(x => `<a class="item" href="texte.html#${esc(x.id)}"><span class="small muted">${esc(x.theme)}</span><h3 lang="en">${esc(x.title)}</h3><span class="small muted">${esc(x.axis)}</span><span class="meta"><span class="chip p">${esc(lv.level)}</span><span class="chip">${x.words} mots</span><span class="chip">5 questions</span>${read.includes(x.id) ? '<span class="chip done">Fait ✓</span>' : ''}</span></a>`).join('')}</div>`
-        : `<div class="list">${lv.exos.map(x => `<a class="item" href="fiche.html#${esc(x.id)}"><h3>${esc(x.title)}</h3><span class="meta"><span class="chip p">${esc(lv.level)}</span><span class="chip">${x.n} exercices corrigés</span></span></a>`).join('')}</div>`}`;
+        ? `<div class="list">${lv.texts.map(x => `<a class="topic" href="texte.html#${esc(x.id)}"><span class="small muted">${esc(x.theme)}</span><h3 lang="en">${esc(x.title)}</h3><span class="small muted">${esc(x.axis)}</span><span class="meta"><span class="chip p">${esc(lv.level)}</span><span class="chip">${x.words} mots</span><span class="chip">5 questions</span>${read.includes(x.id) ? '<span class="chip done">Fait ✓</span>' : ''}</span></a>`).join('')}</div>`
+        : `<div class="list">${lv.exos.map(x => `<a class="topic" href="fiche.html#${esc(x.id)}"><h3>${esc(x.title)}</h3><span class="meta"><span class="chip p">${esc(lv.level)}</span><span class="chip">${x.n} exercices corrigés</span></span></a>`).join('')}</div>`}`;
     view.querySelectorAll('[role=tab]').forEach(b => b.onclick = () => location.hash = lv.id + (b.dataset.t === 'grammaire' ? '/grammaire' : ''));
   }
   data('practice-index.json').then(d => { L = d.levels; draw(); }).catch(() => view.innerHTML = '<p>Le contenu n\'a pas pu être chargé.</p>');

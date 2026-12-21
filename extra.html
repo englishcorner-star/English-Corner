@@ -19,11 +19,11 @@
 .tabs a{padding:10px 18px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:800;background:var(--paper)}
 .tabs a.on{background:var(--extra);color:var(--extra-ink);border-color:var(--extra-ink)}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
-.item{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:var(--radius);background:var(--paper);border:1px solid var(--line);text-decoration:none;color:var(--ink);box-shadow:var(--shadow);min-height:170px;transition:transform .2s}
-.item:hover{transform:translateY(-3px)}
-.item h3{margin:0;font-size:20px}
-.item p{margin:0;font-size:15px;color:var(--muted)}
-.item .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.topic{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:var(--radius);background:var(--paper);border:1px solid var(--line);text-decoration:none;color:var(--ink);box-shadow:var(--shadow);min-height:170px;transition:transform .2s}
+.topic:hover{transform:translateY(-3px)}
+.topic h3{margin:0;font-size:20px}
+.topic p{margin:0;font-size:15px;color:var(--muted)}
+.topic .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
 .chip.x{background:var(--extra);color:var(--extra-ink)}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
 @media(max-width:960px){.layout{grid-template-columns:minmax(0,1fr)}}
@@ -62,7 +62,7 @@ textarea.essay{min-height:340px;font-size:18px;line-height:1.7}
       hw.innerHTML = `<h1>Extra Challenges</h1><p>Go further. Challenge yourself. Des sujets d'expression écrite, en anglais, où tu dois <b>donner ton opinion</b> et <b>la justifier</b>. Choisis ton niveau, puis un sujet. Tu peux ensuite donner ton texte à ton professeur, qui pourra l'évaluer (sans le noter) pour t'aider à progresser.</p>`;
       view.innerHTML = `<nav class="tabs">${['A2', 'B1', 'B2'].map(l => `<a href="#${l}" class="${l === lv ? 'on' : ''}">Niveau ${l} · ${X.min[l]} mots minimum</a>`).join('')}</nav>
         <div class="list">${X.topics.filter(t => t.level === lv).map(t => { const n = count(store.get('essay:' + t.id, ''));
-          return `<a class="item" href="#${esc(t.id)}"><h3 lang="en">${esc(t.title)}</h3><p lang="en">${esc(t.prompt)}</p><span class="meta"><span class="chip x">${t.level}</span><span class="chip">${X.min[t.level]} mots min.</span>${n ? `<span class="chip" style="${n >= X.min[t.level] ? 'background:var(--ok-bg);color:var(--ok)' : 'background:var(--hint-bg)'}">Brouillon : ${n} mots</span>` : ''}</span></a>`; }).join('')}</div>`;
+          return `<a class="topic" href="#${esc(t.id)}"><h3 lang="en">${esc(t.title)}</h3><p lang="en">${esc(t.prompt)}</p><span class="meta"><span class="chip x">${t.level}</span><span class="chip">${X.min[t.level]} mots min.</span>${n ? `<span class="chip" style="${n >= X.min[t.level] ? 'background:var(--ok-bg);color:var(--ok)' : 'background:var(--hint-bg)'}">Brouillon : ${n} mots</span>` : ''}</span></a>`; }).join('')}</div>`;
       return;
     }
     const min = X.min[topic.level], key = 'essay:' + topic.id;
