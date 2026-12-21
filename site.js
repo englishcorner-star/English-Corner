@@ -48,7 +48,7 @@ window.EC = (() => {
       <span><strong>The English Corner</strong> — Small steps, big progress.</span>
       <span>Explications en français · exemples en anglais · de A1 à B2+</span>
       <label style="font-size:14px;display:flex;gap:6px;align-items:center">Voix anglaise : <select id="voicesel" style="min-height:34px;padding:2px 8px;font-size:14px;max-width:260px"></select></label>
-      <p class="legal">© ${new Date().getFullYear()} Madame PROUX — Tous droits réservés. L'ensemble des contenus de ce site (textes, fiches, exercices, mise en forme) est la propriété intellectuelle de Madame PROUX. Toute reproduction ou diffusion, même partielle, est interdite sans son autorisation écrite. · <a href="mentions-legales.html">Mentions légales</a></p>
+      <p class="legal">© ${new Date().getFullYear()} Lorie PROUX — Tous droits réservés. L'ensemble des contenus de ce site (textes, fiches, exercices, mise en forme) est la propriété intellectuelle de Lorie PROUX. Toute reproduction ou diffusion, même partielle, est interdite sans son autorisation écrite. · <a href="mentions-legales.html">Mentions légales</a></p>
     </div></footer>`;
   }
   function frame(current) {
