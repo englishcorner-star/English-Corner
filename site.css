@@ -67,6 +67,7 @@ input,textarea,select{font:inherit;font-size:16px;color:var(--ink);background:va
 /* Pied de page */
 .foot{border-top:1px solid var(--line);margin-top:48px}
 .foot .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;padding-block:28px;font-size:14px;color:var(--muted)}
+.foot .legal{flex-basis:100%;margin:6px 0 0;padding-top:14px;border-top:1px dashed var(--line);font-size:13px;line-height:1.5}.foot .legal a{color:inherit;font-weight:700}
 
 /* Fond décoratif animé : formes pastel et icônes qui flottent lentement */
 .has-deco{position:relative;isolation:isolate;overflow:hidden}
