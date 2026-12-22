@@ -336,6 +336,8 @@
     const sel = selection(parts[0] === 'all' ? ['all'] : parts);
     if (!sel) { home('themes'); return; }
     if (route.last !== h) { F.sub = ''; F.q = ''; F.lv = new Set(); F.pos = new Set(); F.favOnly = false; F.mode = 'list'; route.last = h; }
+    // Lien direct vers un champ lexical ou une banque (depuis le menu) : #theme/s1/Nom du champ
+    if (parts[2] && route.last === h && !F.sub) { const k = sel.sub.findIndex(sb => sb.name === parts.slice(2).join('/')); if (k >= 0) F.sub = String(k + 1); }
     showSelection(sel);
   }
   Promise.all([data('lexique.json'), data('vocab-taxo.json'), data('practice-texts.json').catch(() => ({texts: []}))]).then(([L, T, P]) => {

@@ -56,13 +56,14 @@ input,textarea,select{font:inherit;font-size:16px;color:var(--ink);background:va
 
 /* En-tête */
 .top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:20px;min-height:68px;flex-wrap:wrap}
+.top .wrap{display:flex;align-items:center;gap:12px;min-height:68px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:Fraunces,serif;font-size:22px;font-weight:600}
 .logo svg{width:34px;height:34px}
-.nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
-.nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;padding:8px 12px;border-radius:999px}
+.nav{display:flex;gap:2px;flex-wrap:wrap;margin-left:auto}
+.nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;padding:8px 10px;border-radius:999px}
+@media(min-width:981px) and (max-width:1280px){.logo span{display:none}}
 .nav a:hover,.nav a[aria-current=page]{background:var(--toolbox)}
-@media(max-width:760px){.nav{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:8px}.nav a{flex:none}}
+@media(max-width:980px){.nav{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:8px}.nav a{flex:none}}
 
 /* Pied de page */
 .foot{border-top:1px solid var(--line);margin-top:48px}
@@ -126,3 +127,39 @@ h4{font-size:17px;margin:16px 0 8px}
 .checks{list-style:none;padding:0;display:grid;gap:8px}
 .checks label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
 .related{display:flex;gap:10px;flex-wrap:wrap}
+
+/* ---------- Menu déroulant */
+.menubtn{min-height:40px;padding:6px 14px;font-size:15px;border-color:var(--line)}
+.menubtn .icon{width:20px;height:20px}
+html.menu-open{overflow:hidden}
+.mshade{position:fixed;inset:0;z-index:40;background:color-mix(in srgb,var(--ink) 35%,transparent)}
+.ecmenu{position:fixed;top:0;left:0;bottom:0;z-index:41;width:min(420px,92vw);overflow-y:auto;background:var(--bg);border-right:1px solid var(--line);box-shadow:var(--shadow);padding:0 16px 32px;animation:mslide .2s ease-out}
+@keyframes mslide{from{transform:translateX(-24px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.ecmenu{animation:none}}
+.mhead{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:14px 0 10px;background:var(--bg);font-family:Fraunces,serif;font-size:24px;z-index:1}
+.mclose{min-height:40px;width:40px;padding:0;justify-content:center;border-color:var(--line)}
+.mtop{margin:0 0 12px;font-weight:700}
+.mtop a{color:var(--ink)}
+.ecmenu details{margin:0}
+.ecmenu summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:12px;font-weight:700}
+.ecmenu summary::-webkit-details-marker{display:none}
+.ecmenu summary::before{content:"";flex:none;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .15s;margin-right:2px}
+.ecmenu details[open]>summary::before{transform:rotate(45deg)}
+.ecmenu summary:hover{background:var(--paper)}
+.ecmenu .cat{margin-bottom:8px;border-radius:18px;background:var(--c);color:var(--ci)}
+.ecmenu .cat>summary{padding:12px 14px;border-radius:18px}
+.ecmenu .cat>summary:hover{background:color-mix(in srgb,var(--paper) 30%,transparent)}
+.ecmenu .cat>summary .icon{width:26px;height:26px;flex:none}
+.ecmenu .cat>summary span{display:flex;flex-direction:column;line-height:1.2}
+.ecmenu .cat>summary small{font-weight:600;font-size:13px;opacity:.85}
+.ecmenu .cat>.mbody{background:var(--paper);color:var(--ink);border-radius:0 0 18px 18px;padding:8px 8px 10px}
+.ecmenu .mbody .mbody{padding-left:14px;border-left:2px solid var(--line);margin-left:13px}
+.ecmenu details details summary{font-size:15px}
+.ecmenu ul{list-style:none;margin:0 0 4px;padding:0}
+.ecmenu li a,.ecmenu li .soon{display:block;padding:6px 10px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:15px}
+.ecmenu li a:hover{background:var(--bg);text-decoration:underline}
+.ecmenu .soon{opacity:.6}
+.ecmenu .soon em{font-size:12px}
+.ecmenu .lv{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
+.ecmenu .mall{margin:2px 0 4px;padding:0 10px;font-size:14px;font-weight:700}
+.ecmenu .mall a{color:var(--accent)}

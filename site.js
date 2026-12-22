@@ -34,11 +34,12 @@ window.EC = (() => {
     {id:'extra',    name:'Extra Challenges',   fr:'Expression écrite',                tag:'Go further. Challenge yourself.',     href:'extra.html'}
   ];
 
-  const LOGO = `<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="11" fill="var(--toolbox)"/><path d="M13 12h9M13 12v16h9M13 20h7" stroke="var(--toolbox-ink)" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M30 13a7 7 0 1 0 0 14" stroke="var(--vocab-ink)" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>`;
+  const LOGO = `<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="11" fill="#dcd2f5"/><path d="M10 18h17v5a8.5 8.5 0 0 1-17 0z" fill="#fff" stroke="#4b3a8c" stroke-width="1.8" stroke-linejoin="round"/><path d="M27 19.5h1.8a3 3 0 0 1 0 6H26" fill="none" stroke="#4b3a8c" stroke-width="1.8" stroke-linecap="round"/><path d="M8.5 31.5h20" stroke="#4b3a8c" stroke-width="1.8" stroke-linecap="round"/><path d="M15 14c-1.5-1.5 1.5-2.5 0-4M19.5 14c-1.5-1.5 1.5-2.5 0-4" fill="none" stroke="#e58aa6" stroke-width="1.6" stroke-linecap="round"/><text x="18.5" y="26.3" font-family="Fraunces,serif" font-weight="700" font-size="7" text-anchor="middle" fill="#4b3a8c">EC</text></svg>`;
 
   function header(current) {
     const links = [['index.html','Accueil'],['toolbox.html','Language Toolbox'],['vocab.html','Vocabulary'],['strategies.html','Strategy Lab'],['daily.html','Révision du jour'],['index.html#archive','Word of the Day']];
     return `<header class="top"><div class="wrap">
+      <button type="button" class="menubtn" id="menubtn" aria-expanded="false" aria-controls="ecmenu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
       <a class="logo" href="index.html">${LOGO}<span>The English Corner</span></a>
       <nav class="nav" aria-label="Navigation principale">${links.map(([h,t]) => `<a href="${h}"${h===current?' aria-current="page"':''}>${t}</a>`).join('')}</nav>
     </div></header>`;
@@ -52,9 +53,93 @@ window.EC = (() => {
     </div></footer>`;
   }
   function frame(current) {
+    if (!document.querySelector('link[rel=icon]')) { const l = document.createElement('link'); l.rel = 'icon'; l.href = 'data:image/svg+xml,' + encodeURIComponent(LOGO.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ')); document.head.appendChild(l); }
     document.body.insertAdjacentHTML('afterbegin', header(current));
     document.body.insertAdjacentHTML('beforeend', footer());
     voicePicker();
+    menu(current);
+  }
+
+  // ---------- Menu déroulant (rubriques › dossiers › sous-dossiers › fiches)
+  // Construit à la première ouverture à partir des index déjà utilisés par les pages.
+  const PAGE_OF = {toolbox:'toolbox.html', vocab:'vocab.html', strat:'strategies.html', sound:'sound.html', practice:'practice.html', extra:'extra.html'};
+  const MENU_ORDER = ['toolbox', 'vocab', 'strat', 'sound', 'practice', 'extra'];
+  const link = (href, text, extra = '') => href ? `<a href="${esc(href)}">${esc(text)}${extra}</a>` : `<span class="soon">${esc(text)} <em>bientôt</em></span>`;
+  const branch = (title, inner, open = false) => `<details${open ? ' open' : ''}><summary>${esc(title)}</summary><div class="mbody">${inner}</div></details>`;
+  const leafList = items => `<ul>${items.map(x => `<li>${x}</li>`).join('')}</ul>`;
+  const ficheHref = f => f.ready === false ? null : (f.href || 'fiche.html#' + f.id);
+
+  // Dossiers de fiches (Language Toolbox, Sound & Speak) : dossier › sous-dossier › fiche
+  function folderTree(idx, page) {
+    return idx.folders.map(d => {
+      const fs = idx.fiches.filter(f => f.folder === d.id);
+      const fl = f => link(ficheHref(f), f.title, f.level ? ` <span class="lv">${esc(f.level)}</span>` : '');
+      let inner = `<p class="mall">${link(page + '#' + d.id, 'Ouvrir le dossier →')}</p>`;
+      if (d.subs && d.subs.length) {
+        inner += d.subs.map(sn => { const l = fs.filter(f => f.sub === sn); return l.length ? branch(sn, leafList(l.map(fl))) : ''; }).join('');
+        const rest = fs.filter(f => !f.sub || !d.subs.includes(f.sub));
+        if (rest.length) inner += leafList(rest.map(fl));
+      } else inner += leafList(fs.map(fl));
+      return branch(d.title, inner);
+    }).join('');
+  }
+  const BUILD = {
+    toolbox: () => data('fiches-index.json').then(idx => folderTree(idx, 'toolbox.html')),
+    sound: () => data('sons-index.json').then(idx => folderTree(idx, 'sound.html')),
+    vocab: () => data('vocab-taxo.json').then(X => {
+      const CL = [['seconde', 'Seconde'], ['premiere', 'Première'], ['terminale', 'Terminale']];
+      const enc = encodeURIComponent;
+      const themes = X.sections.map(s => branch(`${s.n}. ${s.title}`, `<p class="mall">${link('vocab.html#theme/' + s.id, 'Tout le thème →')}</p>` +
+        leafList(s.champs.map(c => link(`vocab.html#theme/${s.id}/${enc(c.name)}`, c.name))))).join('');
+      const axes = CL.map(([c, n]) => branch(n, leafList(X.axes.filter(a => a.classe === c).map(a => link('vocab.html#axe/' + a.id, `Axe ${a.n} : ${a.title}`))))).join('');
+      const banks = X.banks.map(g => branch(g.title, `<p class="mall">${link('vocab.html#bank/' + g.id, 'Toute la banque →')}</p>` +
+        leafList(g.banks.map(b => link(`vocab.html#bank/${g.id}/${enc(b.name)}`, b.name))))).join('');
+      return branch('Par thème', themes) + branch('Par classe et axe', axes) + branch('Vocabulary Toolbox', banks) +
+        leafList([link('vocab.html#all', 'Tout le lexique'), link('vocab.html#mine', 'Mes mots et mes listes'), link('vocab.html#review', 'Mes révisions')]);
+    }),
+    strat: () => data('labs-index.json').then(({labs}) => {
+      const lab = labs.filter(l => l.page !== 'module'), mods = labs.filter(l => l.page === 'module');
+      const href = l => l.ready === false ? null : (l.page || 'module') + '.html#' + l.id;
+      return (lab.length ? branch('Strategy Lab : parcours complets', leafList(lab.map(l => link(href(l), l.title, ` <span class="lv">${esc(l.level)}</span>`)))) : '') +
+        (mods.length ? branch('Les stratégies une par une', leafList(mods.map(l => link(href(l), l.title, ` <span class="lv">${esc(l.skill)}</span>`)))) : '');
+    }),
+    practice: () => data('practice-index.json').then(({levels}) => levels.map(l => branch(l.title,
+      `<p class="mall">${link('practice.html#' + l.id, 'Ouvrir le niveau →')}</p>` +
+      (l.texts.length ? branch('Textes', leafList(l.texts.map(x => link('texte.html#' + x.id, x.title)))) : '') +
+      (l.exos.length ? branch('Exercices de grammaire', leafList(l.exos.map(x => link('fiche.html#' + x.id, x.title)))) : ''))).join('')),
+    extra: () => data('extra.json').then(X => ['A2', 'B1', 'B2'].map(lv => {
+      const t = X.topics.filter(x => x.level === lv);
+      return t.length ? branch(`Niveau ${lv} · ${X.min[lv]} mots minimum`, `<p class="mall">${link('extra.html#' + lv, 'Tous les sujets →')}</p>` + leafList(t.map(x => link('extra.html#' + x.id, x.title)))) : '';
+    }).join(''))
+  };
+
+  function menu(current) {
+    const here = Object.keys(PAGE_OF).find(k => PAGE_OF[k] === current);
+    document.body.insertAdjacentHTML('beforeend', `<div class="mshade" id="mshade" hidden></div>
+      <nav class="ecmenu" id="ecmenu" aria-label="Menu du site" hidden>
+        <div class="mhead"><b>Menu</b><button type="button" class="mclose" id="mclose" aria-label="Fermer le menu">✕</button></div>
+        <p class="mtop"><a href="index.html">Accueil</a> · <a href="daily.html">Révision du jour</a></p>
+        ${MENU_ORDER.map(id => { const r = RUBRICS.find(x => x.id === id); return `<details class="cat" data-cat="${id}" style="--c:var(--${id});--ci:var(--${id}-ink)"${id === here ? ' open' : ''}>
+          <summary>${icon(id)}<span><b>${esc(r.name)}</b><small>${esc(r.fr)}</small></span></summary>
+          <div class="mbody"><p class="mall">${link(r.href, 'Ouvrir la rubrique →')}</p><div class="mtree"><p class="small muted">Chargement…</p></div></div></details>`; }).join('')}
+      </nav>`);
+    const btn = document.getElementById('menubtn'), panel = document.getElementById('ecmenu'), shade = document.getElementById('mshade');
+    const fill = cat => {
+      if (cat.dataset.done) return; cat.dataset.done = 1;
+      const tree = cat.querySelector('.mtree');
+      BUILD[cat.dataset.cat]().then(html => tree.innerHTML = html).catch(() => { tree.innerHTML = '<p class="small muted">Le contenu n\'a pas pu être chargé.</p>'; delete cat.dataset.done; });
+    };
+    panel.querySelectorAll('details.cat').forEach(cat => {
+      cat.addEventListener('toggle', () => { if (cat.open) fill(cat); });
+      if (cat.open) fill(cat);
+    });
+    const open = () => { panel.hidden = shade.hidden = false; btn.setAttribute('aria-expanded', 'true'); document.documentElement.classList.add('menu-open'); document.getElementById('mclose').focus(); };
+    const close = () => { panel.hidden = shade.hidden = true; btn.setAttribute('aria-expanded', 'false'); document.documentElement.classList.remove('menu-open'); };
+    btn.onclick = () => panel.hidden ? open() : close();
+    document.getElementById('mclose').onclick = () => { close(); btn.focus(); };
+    shade.onclick = close;
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) { close(); btn.focus(); } });
+    panel.addEventListener('click', e => { if (e.target.closest('a[href]')) close(); });
   }
 
   async function data(path) {
